@@ -29372,7 +29372,10 @@ lorientrust.com
 lorraineminiatures.com
 *.losethegame.com
 losethegame.com
+2dev.update.asdf.loseyourip.com
 mvd.370532dev.update.asdf.loseyourip.com
+whm.40207705370532dev.update.asdf.loseyourip.com
+nbepwwhm.dev.update.asdf.loseyourip.com
 m05atbkv40hy1g6y.update.asdf.loseyourip.com
 whm.update.asdf.loseyourip.com
 *.losjuegosdehoradeaventura.com
@@ -52537,6 +52540,7 @@ gomjabbar.de
 *.gondal.de
 gondal.de
 notexistswww.update.kugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
+tswhm.update.kugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 arcade.graf-cedric.de
 *.grandprix2.de
 grandprix2.de
@@ -52751,6 +52755,7 @@ mariospielespielen.de
 matemaster.de
 *.mausland.de
 mausland.de
+notexistsen.backend.v2202211108857209545.megasrv.de
 *.mein-mmo.de
 mein-mmo.de
 *.mein-wahres-ich.de
@@ -53381,6 +53386,7 @@ zitronenbande.de
 zolitaire.de
 *.gg.deals
 gg.deals
+super3t.aggiovato.dev
 *.amountle.dev
 amountle.dev
 15-204-247-166.anyip.dev
@@ -75281,6 +75287,7 @@ update.en.we.bebanndakorou-scandj.accesscam.org
 update.ww.bebanndakorou-scandj.accesscam.org
 5update.beta.wwwapp.bebanndakorou-scandj.accesscam.org
 update.wwwwwportal.bebanndakorou-scandj.accesscam.org
+9update.staging.cloudfart.cyberspeedtech.accesscam.org
 mvd.www.en.cyberspeedtech.accesscam.org
 4notexists7053dev.update.cyberspeedtech.accesscam.org
 65dnotexists7053dev.update.cyberspeedtech.accesscam.org
@@ -75289,6 +75296,7 @@ mvd.www.en.cyberspeedtech.accesscam.org
 notexists7053dev.update.cyberspeedtech.accesscam.org
 notexistsnotexists7053dev.update.cyberspeedtech.accesscam.org
 update.eu.testaaa.drgd.accesscam.org
+update.uat.dev.scantemeh23ye32yeh.accesscam.org
 *.acpedia.org
 acpedia.org
 *.actorsplayhouse.org

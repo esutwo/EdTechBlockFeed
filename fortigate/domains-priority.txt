@@ -6659,7 +6659,10 @@ loopchomp.com
 lopigames.com
 *.lordswm.com
 lordswm.com
+2dev.update.asdf.loseyourip.com
 mvd.370532dev.update.asdf.loseyourip.com
+whm.40207705370532dev.update.asdf.loseyourip.com
+nbepwwhm.dev.update.asdf.loseyourip.com
 m05atbkv40hy1g6y.update.asdf.loseyourip.com
 whm.update.asdf.loseyourip.com
 *.losjuegosdehoradeaventura.com
@@ -11052,6 +11055,7 @@ girlsgogames.de
 *.gondal.de
 gondal.de
 notexistswww.update.kugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
+tswhm.update.kugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 arcade.graf-cedric.de
 *.gsrca.de
 gsrca.de
@@ -11113,6 +11117,7 @@ mahjong-shanghai.de
 mahjongspielen.de
 *.mariospielespielen.de
 mariospielespielen.de
+notexistsen.backend.v2202211108857209545.megasrv.de
 *.minecraft.de
 minecraft.de
 *.murphys-gesetz.de
@@ -11241,6 +11246,7 @@ xn--solitrspider-kcb.de
 yepi.de
 *.yucata.de
 yucata.de
+super3t.aggiovato.dev
 *.amountle.dev
 amountle.dev
 15-204-247-166.anyip.dev
@@ -22732,6 +22738,7 @@ update.en.we.bebanndakorou-scandj.accesscam.org
 update.ww.bebanndakorou-scandj.accesscam.org
 5update.beta.wwwapp.bebanndakorou-scandj.accesscam.org
 update.wwwwwportal.bebanndakorou-scandj.accesscam.org
+9update.staging.cloudfart.cyberspeedtech.accesscam.org
 mvd.www.en.cyberspeedtech.accesscam.org
 4notexists7053dev.update.cyberspeedtech.accesscam.org
 65dnotexists7053dev.update.cyberspeedtech.accesscam.org
@@ -22740,6 +22747,7 @@ mvd.www.en.cyberspeedtech.accesscam.org
 notexists7053dev.update.cyberspeedtech.accesscam.org
 notexistsnotexists7053dev.update.cyberspeedtech.accesscam.org
 update.eu.testaaa.drgd.accesscam.org
+update.uat.dev.scantemeh23ye32yeh.accesscam.org
 *.agariogame.org
 agariogame.org
 *.agarioonline.org
