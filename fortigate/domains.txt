@@ -53328,6 +53328,7 @@ virtualforces.de
 *.vmlabs.de
 vmlabs.de
 wordpress.dev.yuzu-1.vpn64.de
+www.yuzu-1.vpn64.de
 www.en.yuzu-2.vpn64.de
 mvd.yuzu-2.vpn64.de
 www.mvd.yuzu-2.vpn64.de
