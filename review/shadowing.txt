@@ -144,6 +144,7 @@ fsdoifasfiao.educationlearningcollege.lovestoblog.com	confirmed	different-server
 full.boxathome.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 fyxogsit.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 games.abdullahbinfahad.info	confirmed	cname->abdullahbinfahad.github.io	github:abdullahbinfahad/Online-Fun-Games
+games.juergenkoller.software	pending	different-servers-than-parent	github-readme:drewbitt/browser-game-night
 games.wyf0931.cn	confirmed	cname->oma-games.pages.dev,different-servers-than-parent	github-readme:wyf0931/games
 gfufgf.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 gfufgfgth.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm

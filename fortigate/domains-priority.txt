@@ -8044,6 +8044,8 @@ playbloonstowerdefense.com
 playbloxd.com
 *.playboardgameonline.com
 playboardgameonline.com
+*.playboardit.com
+playboardit.com
 *.playbrain.com
 playbrain.com
 *.playbrainrotgames.com
@@ -8871,6 +8873,8 @@ tungtung.ronginbari.com
 rooftopsnipers-unblocked.com
 *.roomescapes.com
 roomescapes.com
+*.roomforgames.com
+roomforgames.com
 *.roomrecess.com
 roomrecess.com
 *.roseonlinegame.com
@@ -20383,6 +20387,8 @@ friv.me
 funkin.me
 *.gamecollections.me
 gamecollections.me
+*.gamesnight.me
+gamesnight.me
 *.gartic.me
 gartic.me
 *.geometry-dash.me

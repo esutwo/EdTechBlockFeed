@@ -36374,6 +36374,8 @@ playblueprotocol.com
 playbluesguitar.com
 *.playboardgameonline.com
 playboardgameonline.com
+*.playboardit.com
+playboardit.com
 *.playboicarti.com
 playboicarti.com
 *.playboogiewoogiepiano.com
@@ -40445,6 +40447,8 @@ room8studio.com
 roomescapegames247.com
 *.roomescapes.com
 roomescapes.com
+*.roomforgames.com
+roomforgames.com
 *.roomrecess.com
 roomrecess.com
 *.roosterteeth.com
@@ -67691,6 +67695,8 @@ friv.me
 funkin.me
 *.gamecollections.me
 gamecollections.me
+*.gamesnight.me
+gamesnight.me
 *.gartic.me
 gartic.me
 *.geometry-dash.me
