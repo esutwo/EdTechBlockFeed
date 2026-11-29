@@ -289,6 +289,7 @@ nerdlegame.netlify.app
 newportgrizfun.netlify.app
 ninegame3.netlify.app
 nsk-warrior.netlify.app
+orcade.netlify.app
 outofofficegamessitmap.netlify.app
 papas-freezeria.netlify.app
 paperiogame.netlify.app
@@ -498,6 +499,7 @@ block-blast-online.vercel.app
 bloxcraft.vercel.app
 bloxcraftubg.vercel.app
 bloxorz-unblocked.vercel.app
+bluffdeck.vercel.app
 bn-games.vercel.app
 braden-board-games.vercel.app
 brainrot-clicker-online.vercel.app
@@ -1368,6 +1370,7 @@ kogama.com.br
 lagged.com.br
 amps.lovefilm.com.br
 schoolgetgome.meridiano.com.br
+youandmeschool.meridiano.com.br
 *.minijogos.com.br
 minijogos.com.br
 *.mrjogos.com.br
@@ -11235,6 +11238,7 @@ www.mvd.yuzu-2.vpn64.de
 update.en.mw.yuzu-4.vpn64.de
 notexistswww.dev.we.yuzu-4.vpn64.de
 notexistsdev.we.yuzu-4.vpn64.de
+nwww.we.yuzu-4.vpn64.de
 *.warofdragons.de
 warofdragons.de
 *.wimmelbildspiele.de
@@ -11425,6 +11429,7 @@ bitlife-online.pages.dev
 bitlife-unblocked.pages.dev
 bitlife-unblocked-games.pages.dev
 blackjack-browser-game.pages.dev
+blaze-arena8.pages.dev
 block-blast-online.pages.dev
 block-blast-unblocked.pages.dev
 blockblast-free-nocms-publish.pages.dev
