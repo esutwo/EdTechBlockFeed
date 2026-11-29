@@ -3666,6 +3666,8 @@ dhtmlgames.com
 dice-play.com
 *.dicegameeos.com
 dicegameeos.com
+*.diceydeal.com
+diceydeal.com
 *.diceydungeons.com
 diceydungeons.com
 games.dictionary.com
@@ -8030,6 +8032,8 @@ play1v1.com
 play2048games.com
 *.playa-games.com
 playa-games.com
+*.playabstractgames.com
+playabstractgames.com
 *.playabsurdle.com
 playabsurdle.com
 *.playagames.com
@@ -8317,6 +8321,8 @@ playstunts.com
 playsuikagame.com
 *.playszgames.com
 playszgames.com
+*.playtak.com
+playtak.com
 *.playtestcloud.com
 playtestcloud.com
 *.playtherapysupply.com
@@ -15413,6 +15419,7 @@ ashutosh10075.github.io
 asistenprovikom.github.io
 asriel-deemurr.github.io
 astasolfo.github.io
+astraunblockedgames.github.io
 astromeyt.github.io
 atelloblue.github.io
 atharvchoudhari123.github.io
@@ -16760,6 +16767,7 @@ kiiyoika.github.io
 kinetic-csharp.github.io
 kingbest0.github.io
 kingdragunz111.github.io
+kingens2013.github.io
 kingfoot2020.github.io
 kingisking0404.github.io
 kingjarvis-byte.github.io
@@ -18983,6 +18991,8 @@ keymash.io
 kingsinthecorner.io
 *.kinoa.io
 kinoa.io
+*.kiraya.io
+kiraya.io
 *.kirka.io
 kirka.io
 *.kiwigames.io

@@ -13975,6 +13975,8 @@ dicelegend.com
 diceserver.com
 *.dicesetter.com
 dicesetter.com
+*.diceydeal.com
+diceydeal.com
 *.diceydungeons.com
 diceydungeons.com
 games.dictionary.com
@@ -36262,6 +36264,8 @@ playable.com
 playableworlds.com
 *.playabowls.com
 playabowls.com
+*.playabstractgames.com
+playabstractgames.com
 *.playabsurdle.com
 playabsurdle.com
 *.playacommunity.com
@@ -37444,6 +37448,8 @@ playsyzygy.com
 playszgames.com
 *.playtablecraft.com
 playtablecraft.com
+*.playtak.com
+playtak.com
 *.playtalent.com
 playtalent.com
 *.playteachrepeat.com
@@ -61415,6 +61421,7 @@ ashutosh10075.github.io
 asistenprovikom.github.io
 asriel-deemurr.github.io
 astasolfo.github.io
+astraunblockedgames.github.io
 astromeyt.github.io
 atelloblue.github.io
 atharvchoudhari123.github.io
@@ -62768,6 +62775,7 @@ kiiyoika.github.io
 kinetic-csharp.github.io
 kingbest0.github.io
 kingdragunz111.github.io
+kingens2013.github.io
 kingfoot2020.github.io
 kingisking0404.github.io
 kingjarvis-byte.github.io
@@ -65036,6 +65044,8 @@ kingsinthecorner.io
 kinoa.io
 *.kiomet.io
 kiomet.io
+*.kiraya.io
+kiraya.io
 *.kirka.io
 kirka.io
 *.kiwigames.io
