@@ -6659,6 +6659,7 @@ loopchomp.com
 lopigames.com
 *.lordswm.com
 lordswm.com
+mvl.07705370532dev.update.asdf.loseyourip.com
 2dev.update.asdf.loseyourip.com
 mvd.370532dev.update.asdf.loseyourip.com
 whm.40207705370532dev.update.asdf.loseyourip.com
@@ -12478,6 +12479,7 @@ games.bucket-ported.workers.dev
 go-to.bucket-ported.workers.dev
 sqpfyesz8f.bucket-ported.workers.dev
 ubg.bucket-ported.workers.dev
+figurecc.cine-softwares.workers.dev
 shar-wasm.cjoseph.workers.dev
 winf-dictionary.dk-ubg.workers.dev
 wirestone-park.helpful-learning.workers.dev
@@ -18183,6 +18185,7 @@ unblockedgames76ubg.github.io
 unblockedgames8386.github.io
 unblockedgamesaw.github.io
 unblockedgamesaz.github.io
+unblockedgamesbb.github.io
 unblockedgamesbest.github.io
 unblockedgamesbrowser.github.io
 unblockedgamesforschools.github.io
@@ -19903,6 +19906,8 @@ wings.io
 wonderhop.io
 *.woogames.io
 woogames.io
+*.woogles.io
+woogles.io
 *.wordle2.io
 wordle2.io
 *.worldboss.io
