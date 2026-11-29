@@ -19,6 +19,8 @@ automatio.ai
 beacons.ai
 *.doodleduel.ai
 doodleduel.ai
+*.evonx.ai
+evonx.ai
 *.farcade.ai
 farcade.ai
 *.gamedaily.ai
@@ -3529,6 +3531,8 @@ crinklecutgames.com
 criteo.com
 *.criticalpointgroup.com
 criticalpointgroup.com
+*.crokocat.com
+crokocat.com
 *.cross-code.com
 cross-code.com
 *.crossy-roadgame.com
@@ -6670,6 +6674,8 @@ mvl.07705370532dev.update.asdf.loseyourip.com
 2dev.update.asdf.loseyourip.com
 mvd.370532dev.update.asdf.loseyourip.com
 whm.40207705370532dev.update.asdf.loseyourip.com
+66042dev.update.asdf.loseyourip.com
+whm.70532dev.update.asdf.loseyourip.com
 nbepwwhm.dev.update.asdf.loseyourip.com
 m05atbkv40hy1g6y.update.asdf.loseyourip.com
 whm.update.asdf.loseyourip.com
@@ -11131,6 +11137,7 @@ mahjongspielen.de
 *.mariospielespielen.de
 mariospielespielen.de
 notexistsen.backend.v2202211108857209545.megasrv.de
+update.www.status.v2202211108857209545.megasrv.de
 *.minecraft.de
 minecraft.de
 *.murphys-gesetz.de
@@ -11282,6 +11289,8 @@ burning-tomato-697ahxlo-dp57vgbi7wwf.edgeone.dev
 classhubtestingupdate-dp850j3oou5p.edgeone.dev
 classhubtestingupdate-dpwvz6mtljhw.edgeone.dev
 coding-calculators-31415-dp6qxx0el5du.edgeone.dev
+coding-calculators-dpthuc2gsp8f.edgeone.dev
+coding-calculators-dpvhmysy5bsf.edgeone.dev
 curved-amethyst-h5gwicht-dpcvrpwmagjv.edgeone.dev
 dead-maroon-m1psr1ml-dpr1n0m3de55.edgeone.dev
 duckmathlearning-dpwektsw5t93.edgeone.dev
@@ -11758,6 +11767,7 @@ granny-unblocked.pages.dev
 grannyunblocked.pages.dev
 grow-a-garden-game.pages.dev
 gta-chinatown-wars.pages.dev
+gta5-87g.pages.dev
 gta6minigames.pages.dev
 guided-roblox.pages.dev
 gunmayhem.pages.dev
@@ -13144,6 +13154,8 @@ ogame.fun
 plaingame.fun
 *.playgamesonline.fun
 playgamesonline.fun
+*.playtab.fun
+playtab.fun
 *.polytrack.fun
 polytrack.fun
 *.randomgames.fun
@@ -19396,6 +19408,8 @@ retrobowl-game.io
 retrobowlfree.io
 *.reui.io
 reui.io
+*.rgames.io
+rgames.io
 *.rhythmgames.io
 rhythmgames.io
 *.richup.io
@@ -22770,6 +22784,7 @@ math.canvas-lms.22web.org
 67clicker.org
 games.aarp.org
 update.dev.ci.bebanndakorou-scandj.accesscam.org
+dev.login.bebanndakorou-scandj.accesscam.org
 update.en.we.bebanndakorou-scandj.accesscam.org
 update.ww.bebanndakorou-scandj.accesscam.org
 5update.beta.wwwapp.bebanndakorou-scandj.accesscam.org
@@ -22778,12 +22793,14 @@ update.wwwwwportal.bebanndakorou-scandj.accesscam.org
 mvd.www.en.cyberspeedtech.accesscam.org
 4notexists7053dev.update.cyberspeedtech.accesscam.org
 65dnotexists7053dev.update.cyberspeedtech.accesscam.org
+83dev.update.cyberspeedtech.accesscam.org
 8765dnotexists7053dev.update.cyberspeedtech.accesscam.org
 98765dnotexists7053dev.update.cyberspeedtech.accesscam.org
 notexists7053dev.update.cyberspeedtech.accesscam.org
 notexistsnotexists7053dev.update.cyberspeedtech.accesscam.org
 update.eu.testaaa.drgd.accesscam.org
 update.uat.dev.scantemeh23ye32yeh.accesscam.org
+update.www.henlrjbf.scantemeh23ye32yeh.accesscam.org
 *.agariogame.org
 agariogame.org
 *.agarioonline.org
