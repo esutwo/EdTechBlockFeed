@@ -19,6 +19,8 @@ automatio.ai
 beacons.ai
 *.doodleduel.ai
 doodleduel.ai
+*.farcade.ai
+farcade.ai
 *.gamedaily.ai
 gamedaily.ai
 *.gamescript.ai
@@ -13829,6 +13831,8 @@ playit.gg
 plix.gg
 *.ragdollhit.gg
 ragdollhit.gg
+*.remix.gg
+remix.gg
 *.retro-bowl.gg
 retro-bowl.gg
 *.retrobowl.gg
@@ -17800,6 +17804,7 @@ steal-a-brainrot-unblocked-77.github.io
 stealabrainrotunblocked.github.io
 steezy943.github.io
 stefanbogoev4545-cyber.github.io
+stephenc98.github.io
 stephenlb.github.io
 stephenlucerne.github.io
 steveniotech.github.io

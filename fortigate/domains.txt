@@ -59,6 +59,8 @@ crushon.ai
 doodleduel.ai
 *.dream.ai
 dream.ai
+*.farcade.ai
+farcade.ai
 *.figgs.ai
 figgs.ai
 *.gamedaily.ai
@@ -58806,6 +58808,8 @@ racinggames.gg
 ragdollhit.gg
 *.reforged.gg
 reforged.gg
+*.remix.gg
+remix.gg
 *.repeat.gg
 repeat.gg
 *.retro-bowl.gg
@@ -63809,6 +63813,7 @@ steal-a-brainrot-unblocked-77.github.io
 stealabrainrotunblocked.github.io
 steezy943.github.io
 stefanbogoev4545-cyber.github.io
+stephenc98.github.io
 stephenlb.github.io
 stephenlucerne.github.io
 steveniotech.github.io
