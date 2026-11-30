@@ -20,6 +20,7 @@ gh ParrrotVR       # 2026-11-27 review: Holy Unblocker and Mysmic Unblocker prox
 npm unblocking
 npm educationate
 npm @fowntain
+gh zaka13alt       # 2026-11-30 review: "zaka" games/proxy site and WurstX repos; links to the zakaon.top decoy page
 gh frnlol          # 2026-11-24: "fern" proxy/games app (frnlol/frn), loaded by an SVG on S3 via jsDelivr/githack/raw GitHub
 gh Stockable       # 2026-11-26 review: games repos (Backrooms game page, duckmath clone); 21 confirmed game files under this owner
 gh lolration       # 2026-11-26 review: SVG bypass loaders (lolration/svg) and a Minecraft web port (Mojang-hello)

@@ -23,6 +23,11 @@ ksd-resource.sababat.com           # 2026-11-23: proxy front end on 108.181.32.7
 homeworkhelp.cc                    # 2026-11-24 review: PeteZah proxy disguised as "HypeStudy" study platform on 51.222.141.36
 sciencenews.cc                     # 2026-11-24 review: PeteZah proxy disguised as "HypeStudy" study platform on 51.222.141.36
 info.videnom.com                   # 2026-11-24 review: hijacked subdomain serving the PeteZah "HypeStudy" proxy gate on 51.222.141.36
+# 2026-11-30 review: blocked sites whose fingerprint lapsed, re-checked by hand
+dndnoob.github.io                  # 2026-11-30 review: /EmberDeep/ is "Door Simulator", a browser game
+fallline-9zo.pages.dev             # 2026-11-30 review: "Fall Line" downhill mountain-bike browser game
+huisky.xyz                         # 2026-11-30 review: personal hub of AI-made browser games (Cold Smoke, Chord Hero)
+zakaon.top                         # 2026-11-30 review: fake "Ashcobe Academy" decoy page linked from the zaka13alt games/proxy site
 # 2026-11-24: Google Cloud Storage bucket "canvas-lms" (not Instructure): primary host of the
 # "unblocking" games app; same page and analytics ID as unpkg.com/unblocking
 canvas-lms.storage.googleapis.com

@@ -21,6 +21,17 @@ gitea.com
 gitee.com
 pastebin.com
 assets.editor.p5js.org
+# 2026-11-30 review
+assetstore.unity.com         # 2026-11-30 review: Asset Store product page (3D model), not a game; unity.com already in fortigate/domains.txt
+studio.connections.icu       # 2026-11-30 review: redirects to a "coming soon" page of a business-assistant app, not a game site
+domainexpansioninfinitediamonds.global.ssl.fastly.net  # 2026-11-30 review: Fastly service name (CDN hostname) fronting easyfun.gg; easyfun.gg already blocked
+cdn:gh/Bubbergamesites/Cobalt-Games/COBALT.html  # 2026-11-30 review: live games/proxy page; owner gh Bubbergamesites already blocked at owner level
+cdn:gh/zaka13alt/WurstX/WurstX.html  # 2026-11-30 review: file over jsDelivr's 20 MB limit; owner blocked at owner level (seeds/cdn-owners-block.txt)
+cdn:gh/zaka13alt/zaka-static/index.html  # 2026-11-30 review: "zaka" games site (Roblox icons, proxy, chat); owner blocked at owner level
+# 2026-11-30 review: kept blocked through seeds/confirmed.txt; listed here so they leave review/held.txt
+dndnoob.github.io            # 2026-11-30 review: kept blocked (seeds/confirmed.txt)
+fallline-9zo.pages.dev       # 2026-11-30 review: kept blocked (seeds/confirmed.txt)
+huisky.xyz                   # 2026-11-30 review: kept blocked (seeds/confirmed.txt)
 # 2026-11-20 review: already blocked by a parent domain in fortigate/domains.txt
 about.roblox.com             # 2026-11-20 review: Roblox education page; *.roblox.com already blocked
 corp.roblox.com              # 2026-11-20 review: Roblox education page; *.roblox.com already blocked
