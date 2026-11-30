@@ -49224,8 +49224,6 @@ vnggames.com
 vnstudioelan.com
 *.vntsm.com
 vntsm.com
-*.vocabulary.com
-vocabulary.com
 *.vogclub.com
 vogclub.com
 *.vogueplay.com
@@ -59267,7 +59265,6 @@ videoplayer.hu
 3isk.icu
 poly2.benlaunches.icu
 watch.benlaunches.icu
-studio.connections.icu
 *.freeslotsgames.icu
 freeslotsgames.icu
 *.8mgame.id
@@ -69814,7 +69811,6 @@ deltarunesim.global.ssl.fastly.net
 digger.global.ssl.fastly.net
 divinity.global.ssl.fastly.net
 doctor-ge-laoshi.global.ssl.fastly.net
-domainexpansioninfinitediamonds.global.ssl.fastly.net
 dr-ge-laoshi.global.ssl.fastly.net
 duck-2.global.ssl.fastly.net
 duck-math.global.ssl.fastly.net
@@ -82077,6 +82073,8 @@ arthis.space
 bitbridge.space
 *.buildz.space
 buildz.space
+*.catclass.space
+catclass.space
 *.drifthunters.space
 drifthunters.space
 *.ed-td.space
@@ -82668,6 +82666,8 @@ xplaybetco.top
 xyz123topx.top
 *.yoyugame.top
 yoyugame.top
+*.zakaon.top
+zakaon.top
 *.bunk.town
 bunk.town
 *.gather.town

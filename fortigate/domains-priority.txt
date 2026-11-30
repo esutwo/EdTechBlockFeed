@@ -14075,7 +14075,6 @@ secretrelict.hu
 the-west.hu
 poly2.benlaunches.icu
 watch.benlaunches.icu
-studio.connections.icu
 *.calcsolver.id
 calcsolver.id
 crazygames.co.id
@@ -21341,7 +21340,6 @@ deltarunesim.global.ssl.fastly.net
 digger.global.ssl.fastly.net
 divinity.global.ssl.fastly.net
 doctor-ge-laoshi.global.ssl.fastly.net
-domainexpansioninfinitediamonds.global.ssl.fastly.net
 dr-ge-laoshi.global.ssl.fastly.net
 duck-2.global.ssl.fastly.net
 duck-math.global.ssl.fastly.net
@@ -24882,6 +24880,8 @@ peeloffyour.skin
 arthis.space
 *.buildz.space
 buildz.space
+*.catclass.space
+catclass.space
 *.drifthunters.space
 drifthunters.space
 *.erigato.space
@@ -25052,6 +25052,8 @@ unblockedgames911.top
 wgameax.top
 *.yoyugame.top
 yoyugame.top
+*.zakaon.top
+zakaon.top
 *.bunk.town
 bunk.town
 *.pony.town
