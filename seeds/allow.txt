@@ -124,3 +124,5 @@ gofund.me
 *.minecraftedu.com                # Minecraft Education (older domain)
 *.minecraft-services.net          # Minecraft Education / Bedrock services (also allows Bedrock sign-in)
 *.minecraft.net                   # education.minecraft.net, educommunity.minecraft.net (official Minecraft site)
+# 2026-11-30: vocabulary.com (vocabulary/spelling practice used in classrooms); listed as games by UT1 and gjohnpaull
+*.vocabulary.com
