@@ -186,6 +186,8 @@ gamezone-live.lovable.app
 level36arcade.lovable.app
 *.mahjong-solitaire.app
 mahjong-solitaire.app
+*.miniforge.app
+miniforge.app
 *.naijagames.app
 naijagames.app
 *.nealfun.app
@@ -19014,7 +19016,6 @@ jocs.io
 jogos.io
 *.jokoak.io
 jokoak.io
-help.journy.io
 *.juegos.io
 juegos.io
 *.jumpar.io
@@ -19122,8 +19123,6 @@ madalinstuntcars2.io
 mageclash.io
 *.magickeyboard.io
 magickeyboard.io
-*.magist.io
-magist.io
 *.mahjongfree.io
 mahjongfree.io
 *.mahjongonline.io

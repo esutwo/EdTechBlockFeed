@@ -78,8 +78,7 @@ cdn.esm.sh/gh/ap5z/lucide-svg@*
 cdn.esm.sh/gh/applebeescheese16-glitch/*
 cdn.esm.sh/gh/baneeishaque/ljt-520_openclaw-backup/*
 cdn.esm.sh/gh/baneeishaque/ljt-520_openclaw-backup@*
-cdn.esm.sh/gh/blunts294/saleen/*
-cdn.esm.sh/gh/blunts294/saleen@*
+cdn.esm.sh/gh/blunts294/*
 cdn.esm.sh/gh/bombedbyxander/*
 cdn.esm.sh/gh/breezeontop/svg/*
 cdn.esm.sh/gh/breezeontop/svg@*
@@ -279,8 +278,7 @@ cdn.githubraw.com/ap5z/lucide-svg@*
 cdn.githubraw.com/applebeescheese16-glitch/*
 cdn.githubraw.com/baneeishaque/ljt-520_openclaw-backup/*
 cdn.githubraw.com/baneeishaque/ljt-520_openclaw-backup@*
-cdn.githubraw.com/blunts294/saleen/*
-cdn.githubraw.com/blunts294/saleen@*
+cdn.githubraw.com/blunts294/*
 cdn.githubraw.com/bombedbyxander/*
 cdn.githubraw.com/breezeontop/svg/*
 cdn.githubraw.com/breezeontop/svg@*
@@ -401,6 +399,7 @@ cdn.githubraw.com/whosrogo/*
 cdn.githubraw.com/zaapiz/*
 cdn.githubraw.com/zaka13alt/*
 cdn.githubraw.com/zanez-arcade-games/*
+cdn.inksoft.com/images/clipart/svg/2570/designer2092032341814427648under*
 cdn.jsdelivr.net/combine/gh/2hz4kjwbr5-ux/*
 cdn.jsdelivr.net/combine/gh/619amandagaiser-del/*
 cdn.jsdelivr.net/combine/gh/AetherGamesOfficial/*
@@ -470,8 +469,7 @@ cdn.jsdelivr.net/combine/gh/ap5z/lucide-svg@*
 cdn.jsdelivr.net/combine/gh/applebeescheese16-glitch/*
 cdn.jsdelivr.net/combine/gh/baneeishaque/ljt-520_openclaw-backup/*
 cdn.jsdelivr.net/combine/gh/baneeishaque/ljt-520_openclaw-backup@*
-cdn.jsdelivr.net/combine/gh/blunts294/saleen/*
-cdn.jsdelivr.net/combine/gh/blunts294/saleen@*
+cdn.jsdelivr.net/combine/gh/blunts294/*
 cdn.jsdelivr.net/combine/gh/bombedbyxander/*
 cdn.jsdelivr.net/combine/gh/breezeontop/svg/*
 cdn.jsdelivr.net/combine/gh/breezeontop/svg@*
@@ -661,8 +659,7 @@ cdn.jsdelivr.net/gh/ap5z/lucide-svg@*
 cdn.jsdelivr.net/gh/applebeescheese16-glitch/*
 cdn.jsdelivr.net/gh/baneeishaque/ljt-520_openclaw-backup/*
 cdn.jsdelivr.net/gh/baneeishaque/ljt-520_openclaw-backup@*
-cdn.jsdelivr.net/gh/blunts294/saleen/*
-cdn.jsdelivr.net/gh/blunts294/saleen@*
+cdn.jsdelivr.net/gh/blunts294/*
 cdn.jsdelivr.net/gh/bombedbyxander/*
 cdn.jsdelivr.net/gh/breezeontop/svg/*
 cdn.jsdelivr.net/gh/breezeontop/svg@*
@@ -872,8 +869,7 @@ cdn.jsdmirror.com/combine/gh/ap5z/lucide-svg@*
 cdn.jsdmirror.com/combine/gh/applebeescheese16-glitch/*
 cdn.jsdmirror.com/combine/gh/baneeishaque/ljt-520_openclaw-backup/*
 cdn.jsdmirror.com/combine/gh/baneeishaque/ljt-520_openclaw-backup@*
-cdn.jsdmirror.com/combine/gh/blunts294/saleen/*
-cdn.jsdmirror.com/combine/gh/blunts294/saleen@*
+cdn.jsdmirror.com/combine/gh/blunts294/*
 cdn.jsdmirror.com/combine/gh/bombedbyxander/*
 cdn.jsdmirror.com/combine/gh/breezeontop/svg/*
 cdn.jsdmirror.com/combine/gh/breezeontop/svg@*
@@ -1063,8 +1059,7 @@ cdn.jsdmirror.com/gh/ap5z/lucide-svg@*
 cdn.jsdmirror.com/gh/applebeescheese16-glitch/*
 cdn.jsdmirror.com/gh/baneeishaque/ljt-520_openclaw-backup/*
 cdn.jsdmirror.com/gh/baneeishaque/ljt-520_openclaw-backup@*
-cdn.jsdmirror.com/gh/blunts294/saleen/*
-cdn.jsdmirror.com/gh/blunts294/saleen@*
+cdn.jsdmirror.com/gh/blunts294/*
 cdn.jsdmirror.com/gh/bombedbyxander/*
 cdn.jsdmirror.com/gh/breezeontop/svg/*
 cdn.jsdmirror.com/gh/breezeontop/svg@*
@@ -1272,8 +1267,7 @@ cdn.statically.io/gh/ap5z/lucide-svg@*
 cdn.statically.io/gh/applebeescheese16-glitch/*
 cdn.statically.io/gh/baneeishaque/ljt-520_openclaw-backup/*
 cdn.statically.io/gh/baneeishaque/ljt-520_openclaw-backup@*
-cdn.statically.io/gh/blunts294/saleen/*
-cdn.statically.io/gh/blunts294/saleen@*
+cdn.statically.io/gh/blunts294/*
 cdn.statically.io/gh/bombedbyxander/*
 cdn.statically.io/gh/breezeontop/svg/*
 cdn.statically.io/gh/breezeontop/svg@*
@@ -1463,8 +1457,7 @@ cdn.staticdelivr.com/combine/gh/ap5z/lucide-svg@*
 cdn.staticdelivr.com/combine/gh/applebeescheese16-glitch/*
 cdn.staticdelivr.com/combine/gh/baneeishaque/ljt-520_openclaw-backup/*
 cdn.staticdelivr.com/combine/gh/baneeishaque/ljt-520_openclaw-backup@*
-cdn.staticdelivr.com/combine/gh/blunts294/saleen/*
-cdn.staticdelivr.com/combine/gh/blunts294/saleen@*
+cdn.staticdelivr.com/combine/gh/blunts294/*
 cdn.staticdelivr.com/combine/gh/bombedbyxander/*
 cdn.staticdelivr.com/combine/gh/breezeontop/svg/*
 cdn.staticdelivr.com/combine/gh/breezeontop/svg@*
@@ -1654,8 +1647,7 @@ cdn.staticdelivr.com/gh/ap5z/lucide-svg@*
 cdn.staticdelivr.com/gh/applebeescheese16-glitch/*
 cdn.staticdelivr.com/gh/baneeishaque/ljt-520_openclaw-backup/*
 cdn.staticdelivr.com/gh/baneeishaque/ljt-520_openclaw-backup@*
-cdn.staticdelivr.com/gh/blunts294/saleen/*
-cdn.staticdelivr.com/gh/blunts294/saleen@*
+cdn.staticdelivr.com/gh/blunts294/*
 cdn.staticdelivr.com/gh/bombedbyxander/*
 cdn.staticdelivr.com/gh/breezeontop/svg/*
 cdn.staticdelivr.com/gh/breezeontop/svg@*
@@ -1877,8 +1869,7 @@ esm.sh/gh/ap5z/lucide-svg@*
 esm.sh/gh/applebeescheese16-glitch/*
 esm.sh/gh/baneeishaque/ljt-520_openclaw-backup/*
 esm.sh/gh/baneeishaque/ljt-520_openclaw-backup@*
-esm.sh/gh/blunts294/saleen/*
-esm.sh/gh/blunts294/saleen@*
+esm.sh/gh/blunts294/*
 esm.sh/gh/bombedbyxander/*
 esm.sh/gh/breezeontop/svg/*
 esm.sh/gh/breezeontop/svg@*
@@ -2079,8 +2070,7 @@ fastly.jsdelivr.net/combine/gh/ap5z/lucide-svg@*
 fastly.jsdelivr.net/combine/gh/applebeescheese16-glitch/*
 fastly.jsdelivr.net/combine/gh/baneeishaque/ljt-520_openclaw-backup/*
 fastly.jsdelivr.net/combine/gh/baneeishaque/ljt-520_openclaw-backup@*
-fastly.jsdelivr.net/combine/gh/blunts294/saleen/*
-fastly.jsdelivr.net/combine/gh/blunts294/saleen@*
+fastly.jsdelivr.net/combine/gh/blunts294/*
 fastly.jsdelivr.net/combine/gh/bombedbyxander/*
 fastly.jsdelivr.net/combine/gh/breezeontop/svg/*
 fastly.jsdelivr.net/combine/gh/breezeontop/svg@*
@@ -2270,8 +2260,7 @@ fastly.jsdelivr.net/gh/ap5z/lucide-svg@*
 fastly.jsdelivr.net/gh/applebeescheese16-glitch/*
 fastly.jsdelivr.net/gh/baneeishaque/ljt-520_openclaw-backup/*
 fastly.jsdelivr.net/gh/baneeishaque/ljt-520_openclaw-backup@*
-fastly.jsdelivr.net/gh/blunts294/saleen/*
-fastly.jsdelivr.net/gh/blunts294/saleen@*
+fastly.jsdelivr.net/gh/blunts294/*
 fastly.jsdelivr.net/gh/bombedbyxander/*
 fastly.jsdelivr.net/gh/breezeontop/svg/*
 fastly.jsdelivr.net/gh/breezeontop/svg@*
@@ -2479,8 +2468,7 @@ gcore.jsdelivr.net/combine/gh/ap5z/lucide-svg@*
 gcore.jsdelivr.net/combine/gh/applebeescheese16-glitch/*
 gcore.jsdelivr.net/combine/gh/baneeishaque/ljt-520_openclaw-backup/*
 gcore.jsdelivr.net/combine/gh/baneeishaque/ljt-520_openclaw-backup@*
-gcore.jsdelivr.net/combine/gh/blunts294/saleen/*
-gcore.jsdelivr.net/combine/gh/blunts294/saleen@*
+gcore.jsdelivr.net/combine/gh/blunts294/*
 gcore.jsdelivr.net/combine/gh/bombedbyxander/*
 gcore.jsdelivr.net/combine/gh/breezeontop/svg/*
 gcore.jsdelivr.net/combine/gh/breezeontop/svg@*
@@ -2670,8 +2658,7 @@ gcore.jsdelivr.net/gh/ap5z/lucide-svg@*
 gcore.jsdelivr.net/gh/applebeescheese16-glitch/*
 gcore.jsdelivr.net/gh/baneeishaque/ljt-520_openclaw-backup/*
 gcore.jsdelivr.net/gh/baneeishaque/ljt-520_openclaw-backup@*
-gcore.jsdelivr.net/gh/blunts294/saleen/*
-gcore.jsdelivr.net/gh/blunts294/saleen@*
+gcore.jsdelivr.net/gh/blunts294/*
 gcore.jsdelivr.net/gh/bombedbyxander/*
 gcore.jsdelivr.net/gh/breezeontop/svg/*
 gcore.jsdelivr.net/gh/breezeontop/svg@*
@@ -2879,8 +2866,7 @@ jsd.liiiu.cn/combine/gh/ap5z/lucide-svg@*
 jsd.liiiu.cn/combine/gh/applebeescheese16-glitch/*
 jsd.liiiu.cn/combine/gh/baneeishaque/ljt-520_openclaw-backup/*
 jsd.liiiu.cn/combine/gh/baneeishaque/ljt-520_openclaw-backup@*
-jsd.liiiu.cn/combine/gh/blunts294/saleen/*
-jsd.liiiu.cn/combine/gh/blunts294/saleen@*
+jsd.liiiu.cn/combine/gh/blunts294/*
 jsd.liiiu.cn/combine/gh/bombedbyxander/*
 jsd.liiiu.cn/combine/gh/breezeontop/svg/*
 jsd.liiiu.cn/combine/gh/breezeontop/svg@*
@@ -3070,8 +3056,7 @@ jsd.liiiu.cn/gh/ap5z/lucide-svg@*
 jsd.liiiu.cn/gh/applebeescheese16-glitch/*
 jsd.liiiu.cn/gh/baneeishaque/ljt-520_openclaw-backup/*
 jsd.liiiu.cn/gh/baneeishaque/ljt-520_openclaw-backup@*
-jsd.liiiu.cn/gh/blunts294/saleen/*
-jsd.liiiu.cn/gh/blunts294/saleen@*
+jsd.liiiu.cn/gh/blunts294/*
 jsd.liiiu.cn/gh/bombedbyxander/*
 jsd.liiiu.cn/gh/breezeontop/svg/*
 jsd.liiiu.cn/gh/breezeontop/svg@*
@@ -3279,8 +3264,7 @@ jsd.onmicrosoft.cn/combine/gh/ap5z/lucide-svg@*
 jsd.onmicrosoft.cn/combine/gh/applebeescheese16-glitch/*
 jsd.onmicrosoft.cn/combine/gh/baneeishaque/ljt-520_openclaw-backup/*
 jsd.onmicrosoft.cn/combine/gh/baneeishaque/ljt-520_openclaw-backup@*
-jsd.onmicrosoft.cn/combine/gh/blunts294/saleen/*
-jsd.onmicrosoft.cn/combine/gh/blunts294/saleen@*
+jsd.onmicrosoft.cn/combine/gh/blunts294/*
 jsd.onmicrosoft.cn/combine/gh/bombedbyxander/*
 jsd.onmicrosoft.cn/combine/gh/breezeontop/svg/*
 jsd.onmicrosoft.cn/combine/gh/breezeontop/svg@*
@@ -3470,8 +3454,7 @@ jsd.onmicrosoft.cn/gh/ap5z/lucide-svg@*
 jsd.onmicrosoft.cn/gh/applebeescheese16-glitch/*
 jsd.onmicrosoft.cn/gh/baneeishaque/ljt-520_openclaw-backup/*
 jsd.onmicrosoft.cn/gh/baneeishaque/ljt-520_openclaw-backup@*
-jsd.onmicrosoft.cn/gh/blunts294/saleen/*
-jsd.onmicrosoft.cn/gh/blunts294/saleen@*
+jsd.onmicrosoft.cn/gh/blunts294/*
 jsd.onmicrosoft.cn/gh/bombedbyxander/*
 jsd.onmicrosoft.cn/gh/breezeontop/svg/*
 jsd.onmicrosoft.cn/gh/breezeontop/svg@*
@@ -3679,8 +3662,7 @@ jsdelivr.b-cdn.net/combine/gh/ap5z/lucide-svg@*
 jsdelivr.b-cdn.net/combine/gh/applebeescheese16-glitch/*
 jsdelivr.b-cdn.net/combine/gh/baneeishaque/ljt-520_openclaw-backup/*
 jsdelivr.b-cdn.net/combine/gh/baneeishaque/ljt-520_openclaw-backup@*
-jsdelivr.b-cdn.net/combine/gh/blunts294/saleen/*
-jsdelivr.b-cdn.net/combine/gh/blunts294/saleen@*
+jsdelivr.b-cdn.net/combine/gh/blunts294/*
 jsdelivr.b-cdn.net/combine/gh/bombedbyxander/*
 jsdelivr.b-cdn.net/combine/gh/breezeontop/svg/*
 jsdelivr.b-cdn.net/combine/gh/breezeontop/svg@*
@@ -3870,8 +3852,7 @@ jsdelivr.b-cdn.net/gh/ap5z/lucide-svg@*
 jsdelivr.b-cdn.net/gh/applebeescheese16-glitch/*
 jsdelivr.b-cdn.net/gh/baneeishaque/ljt-520_openclaw-backup/*
 jsdelivr.b-cdn.net/gh/baneeishaque/ljt-520_openclaw-backup@*
-jsdelivr.b-cdn.net/gh/blunts294/saleen/*
-jsdelivr.b-cdn.net/gh/blunts294/saleen@*
+jsdelivr.b-cdn.net/gh/blunts294/*
 jsdelivr.b-cdn.net/gh/bombedbyxander/*
 jsdelivr.b-cdn.net/gh/breezeontop/svg/*
 jsdelivr.b-cdn.net/gh/breezeontop/svg@*
@@ -4079,8 +4060,7 @@ originfastly.jsdelivr.net/combine/gh/ap5z/lucide-svg@*
 originfastly.jsdelivr.net/combine/gh/applebeescheese16-glitch/*
 originfastly.jsdelivr.net/combine/gh/baneeishaque/ljt-520_openclaw-backup/*
 originfastly.jsdelivr.net/combine/gh/baneeishaque/ljt-520_openclaw-backup@*
-originfastly.jsdelivr.net/combine/gh/blunts294/saleen/*
-originfastly.jsdelivr.net/combine/gh/blunts294/saleen@*
+originfastly.jsdelivr.net/combine/gh/blunts294/*
 originfastly.jsdelivr.net/combine/gh/bombedbyxander/*
 originfastly.jsdelivr.net/combine/gh/breezeontop/svg/*
 originfastly.jsdelivr.net/combine/gh/breezeontop/svg@*
@@ -4270,8 +4250,7 @@ originfastly.jsdelivr.net/gh/ap5z/lucide-svg@*
 originfastly.jsdelivr.net/gh/applebeescheese16-glitch/*
 originfastly.jsdelivr.net/gh/baneeishaque/ljt-520_openclaw-backup/*
 originfastly.jsdelivr.net/gh/baneeishaque/ljt-520_openclaw-backup@*
-originfastly.jsdelivr.net/gh/blunts294/saleen/*
-originfastly.jsdelivr.net/gh/blunts294/saleen@*
+originfastly.jsdelivr.net/gh/blunts294/*
 originfastly.jsdelivr.net/gh/bombedbyxander/*
 originfastly.jsdelivr.net/gh/breezeontop/svg/*
 originfastly.jsdelivr.net/gh/breezeontop/svg@*
@@ -4479,8 +4458,7 @@ quantil.jsdelivr.net/combine/gh/ap5z/lucide-svg@*
 quantil.jsdelivr.net/combine/gh/applebeescheese16-glitch/*
 quantil.jsdelivr.net/combine/gh/baneeishaque/ljt-520_openclaw-backup/*
 quantil.jsdelivr.net/combine/gh/baneeishaque/ljt-520_openclaw-backup@*
-quantil.jsdelivr.net/combine/gh/blunts294/saleen/*
-quantil.jsdelivr.net/combine/gh/blunts294/saleen@*
+quantil.jsdelivr.net/combine/gh/blunts294/*
 quantil.jsdelivr.net/combine/gh/bombedbyxander/*
 quantil.jsdelivr.net/combine/gh/breezeontop/svg/*
 quantil.jsdelivr.net/combine/gh/breezeontop/svg@*
@@ -4670,8 +4648,7 @@ quantil.jsdelivr.net/gh/ap5z/lucide-svg@*
 quantil.jsdelivr.net/gh/applebeescheese16-glitch/*
 quantil.jsdelivr.net/gh/baneeishaque/ljt-520_openclaw-backup/*
 quantil.jsdelivr.net/gh/baneeishaque/ljt-520_openclaw-backup@*
-quantil.jsdelivr.net/gh/blunts294/saleen/*
-quantil.jsdelivr.net/gh/blunts294/saleen@*
+quantil.jsdelivr.net/gh/blunts294/*
 quantil.jsdelivr.net/gh/bombedbyxander/*
 quantil.jsdelivr.net/gh/breezeontop/svg/*
 quantil.jsdelivr.net/gh/breezeontop/svg@*
@@ -4887,8 +4864,7 @@ raw.esm.sh/gh/ap5z/lucide-svg@*
 raw.esm.sh/gh/applebeescheese16-glitch/*
 raw.esm.sh/gh/baneeishaque/ljt-520_openclaw-backup/*
 raw.esm.sh/gh/baneeishaque/ljt-520_openclaw-backup@*
-raw.esm.sh/gh/blunts294/saleen/*
-raw.esm.sh/gh/blunts294/saleen@*
+raw.esm.sh/gh/blunts294/*
 raw.esm.sh/gh/bombedbyxander/*
 raw.esm.sh/gh/breezeontop/svg/*
 raw.esm.sh/gh/breezeontop/svg@*
@@ -5089,8 +5065,7 @@ raw.githack.com/ap5z/lucide-svg@*
 raw.githack.com/applebeescheese16-glitch/*
 raw.githack.com/baneeishaque/ljt-520_openclaw-backup/*
 raw.githack.com/baneeishaque/ljt-520_openclaw-backup@*
-raw.githack.com/blunts294/saleen/*
-raw.githack.com/blunts294/saleen@*
+raw.githack.com/blunts294/*
 raw.githack.com/bombedbyxander/*
 raw.githack.com/breezeontop/svg/*
 raw.githack.com/breezeontop/svg@*
@@ -5283,8 +5258,7 @@ rawcdn.githack.com/ap5z/lucide-svg@*
 rawcdn.githack.com/applebeescheese16-glitch/*
 rawcdn.githack.com/baneeishaque/ljt-520_openclaw-backup/*
 rawcdn.githack.com/baneeishaque/ljt-520_openclaw-backup@*
-rawcdn.githack.com/blunts294/saleen/*
-rawcdn.githack.com/blunts294/saleen@*
+rawcdn.githack.com/blunts294/*
 rawcdn.githack.com/bombedbyxander/*
 rawcdn.githack.com/breezeontop/svg/*
 rawcdn.githack.com/breezeontop/svg@*
@@ -5474,8 +5448,7 @@ s4.zstatic.net/combine/gh/ap5z/lucide-svg@*
 s4.zstatic.net/combine/gh/applebeescheese16-glitch/*
 s4.zstatic.net/combine/gh/baneeishaque/ljt-520_openclaw-backup/*
 s4.zstatic.net/combine/gh/baneeishaque/ljt-520_openclaw-backup@*
-s4.zstatic.net/combine/gh/blunts294/saleen/*
-s4.zstatic.net/combine/gh/blunts294/saleen@*
+s4.zstatic.net/combine/gh/blunts294/*
 s4.zstatic.net/combine/gh/bombedbyxander/*
 s4.zstatic.net/combine/gh/breezeontop/svg/*
 s4.zstatic.net/combine/gh/breezeontop/svg@*
@@ -5665,8 +5638,7 @@ s4.zstatic.net/gh/ap5z/lucide-svg@*
 s4.zstatic.net/gh/applebeescheese16-glitch/*
 s4.zstatic.net/gh/baneeishaque/ljt-520_openclaw-backup/*
 s4.zstatic.net/gh/baneeishaque/ljt-520_openclaw-backup@*
-s4.zstatic.net/gh/blunts294/saleen/*
-s4.zstatic.net/gh/blunts294/saleen@*
+s4.zstatic.net/gh/blunts294/*
 s4.zstatic.net/gh/bombedbyxander/*
 s4.zstatic.net/gh/breezeontop/svg/*
 s4.zstatic.net/gh/breezeontop/svg@*
@@ -5928,8 +5900,7 @@ testingcf.jsdelivr.net/combine/gh/ap5z/lucide-svg@*
 testingcf.jsdelivr.net/combine/gh/applebeescheese16-glitch/*
 testingcf.jsdelivr.net/combine/gh/baneeishaque/ljt-520_openclaw-backup/*
 testingcf.jsdelivr.net/combine/gh/baneeishaque/ljt-520_openclaw-backup@*
-testingcf.jsdelivr.net/combine/gh/blunts294/saleen/*
-testingcf.jsdelivr.net/combine/gh/blunts294/saleen@*
+testingcf.jsdelivr.net/combine/gh/blunts294/*
 testingcf.jsdelivr.net/combine/gh/bombedbyxander/*
 testingcf.jsdelivr.net/combine/gh/breezeontop/svg/*
 testingcf.jsdelivr.net/combine/gh/breezeontop/svg@*
@@ -6119,8 +6090,7 @@ testingcf.jsdelivr.net/gh/ap5z/lucide-svg@*
 testingcf.jsdelivr.net/gh/applebeescheese16-glitch/*
 testingcf.jsdelivr.net/gh/baneeishaque/ljt-520_openclaw-backup/*
 testingcf.jsdelivr.net/gh/baneeishaque/ljt-520_openclaw-backup@*
-testingcf.jsdelivr.net/gh/blunts294/saleen/*
-testingcf.jsdelivr.net/gh/blunts294/saleen@*
+testingcf.jsdelivr.net/gh/blunts294/*
 testingcf.jsdelivr.net/gh/bombedbyxander/*
 testingcf.jsdelivr.net/gh/breezeontop/svg/*
 testingcf.jsdelivr.net/gh/breezeontop/svg@*
@@ -6296,3 +6266,4 @@ unpkg.com/whyureadingthis/*
 unpkg.com/whyureadingthis@*
 unpkg.com/youareabadapple/*
 unpkg.com/youareabadapple@*
+www.sololearn.com/en/compiler-playground/w6oap0w77da1*

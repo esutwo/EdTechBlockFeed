@@ -266,6 +266,8 @@ level36arcade.lovable.app
 mahjong-solitaire.app
 *.mega888game.app
 mega888game.app
+*.miniforge.app
+miniforge.app
 *.mrpg.app
 mrpg.app
 *.mygameday.app
@@ -65065,7 +65067,6 @@ jogos.io
 jojoy.io
 *.jokoak.io
 jokoak.io
-help.journy.io
 *.juegos.io
 juegos.io
 *.jumpar.io
@@ -65197,8 +65198,6 @@ madbox.io
 mageclash.io
 *.magickeyboard.io
 magickeyboard.io
-*.magist.io
-magist.io
 *.mahjongfree.io
 mahjongfree.io
 *.mahjongonline.io
