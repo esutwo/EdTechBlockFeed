@@ -3537,6 +3537,8 @@ crazylabs.com
 crazymonkeygames.com
 *.crazyschoolgames.com
 crazyschoolgames.com
+*.cretycoon.com
+cretycoon.com
 *.crinklecutgames.com
 crinklecutgames.com
 *.criteo.com
@@ -9095,6 +9097,8 @@ silvercrk.com
 silvergames.com
 *.simcitybuildit.com
 simcitybuildit.com
+*.simcompanies.com
+simcompanies.com
 *.simplecardgames.com
 simplecardgames.com
 *.simsplay-game.com
@@ -10113,6 +10117,8 @@ trophymanager.com
 truegames.com
 *.truemythgames.com
 truemythgames.com
+*.tryarcade.com
+tryarcade.com
 *.trynowgames.com
 trynowgames.com
 *.tubeclicker.com
@@ -13494,6 +13500,8 @@ gamefree.games
 gamespa.games
 *.gd.games
 gd.games
+*.geoguess.games
+geoguess.games
 *.geometry.games
 geometry.games
 *.geometryarrow.games
@@ -16204,6 +16212,7 @@ family-arcade.github.io
 fancy-pantsadventure.github.io
 fanelli-tech.github.io
 far-han-sa-d-ik.github.io
+farland-games-unblocked.github.io
 fastestk5.github.io
 fatgarfield777.github.io
 fathiwbs-alt.github.io
@@ -17860,6 +17869,7 @@ sprunkiphase4.github.io
 sprunkisprunk.github.io
 sprunkiunblocked.github.io
 squishlish.github.io
+srcxs.github.io
 srijal62044.github.io
 srijanreddy.github.io
 srivris1.github.io
@@ -19890,6 +19900,8 @@ traffic-rider.io
 trafficroad.io
 *.trappersquares.io
 trappersquares.io
+*.traprush.io
+traprush.io
 *.trapz.io
 trapz.io
 *.trendgames.io
@@ -19912,6 +19924,8 @@ tuggowar.io
 tunnelrushgame.io
 *.turball.io
 turball.io
+*.tycoonhub.io
+tycoonhub.io
 *.typearena.io
 typearena.io
 *.tyran.io
