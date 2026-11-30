@@ -380,6 +380,8 @@ nuddle.app
 oldgames.app
 *.pagamerican.app
 pagamerican.app
+*.partygamehub.app
+partygamehub.app
 *.playeggs.app
 playeggs.app
 *.pokerogue.app
@@ -8331,6 +8333,8 @@ playsuikagame.com
 playszgames.com
 *.playtak.com
 playtak.com
+*.playtapatan.com
+playtapatan.com
 *.playtestcloud.com
 playtestcloud.com
 *.playtherapysupply.com
@@ -11400,6 +11404,7 @@ anime-games-roblox-reddit.pages.dev
 anime-roblox-games-rpg.pages.dev
 apex-appcraft-website.pages.dev
 apk0-com-games.pages.dev
+appleflyernano.pages.dev
 arcadegalaxy49.pages.dev
 architecture-games-on-roblox.pages.dev
 archixubg-site.pages.dev
@@ -11826,6 +11831,7 @@ italianbrainrot.pages.dev
 items-gratis-roblox-juegos.pages.dev
 itsfunneh-roblox-scary-games.pages.dev
 jab-arcade.pages.dev
+jakessecondgithub.pages.dev
 jayperiperi.pages.dev
 jelly-truck.pages.dev
 jellytruckgame.pages.dev
@@ -11981,6 +11987,7 @@ plantsvs-zombies.pages.dev
 play-buddy.pages.dev
 play-gamerco-click.pages.dev
 play-games-school-wifi.pages.dev
+play-github-io-games.pages.dev
 play-pad.pages.dev
 playasmrgirl.pages.dev
 playback-contact.pages.dev
@@ -13277,6 +13284,8 @@ minesweeper.game
 op.game
 *.pacman.game
 pacman.game
+*.pioneers.game
+pioneers.game
 *.playable.game
 playable.game
 *.player2.game
@@ -14315,8 +14324,10 @@ azgames.io
 *.backgammonworld.io
 backgammonworld.io
 10update.104-243-38-18.backname.io
+mvd.0dev.update.104-243-38-18.backname.io
 4020dev.update.104-243-38-18.backname.io
 uxsocen.update.104-243-38-18.backname.io
+www.update.104-243-38-18.backname.io
 z0yc0nkgtwf913s2.update.104-243-38-18.backname.io
 *.backroomsgame.io
 backroomsgame.io
@@ -14560,6 +14571,8 @@ bloxdio.io
 bloxgames.io
 *.bluesky-labelers.io
 bluesky-labelers.io
+*.boardbattle.io
+boardbattle.io
 *.bombcrypto.io
 bombcrypto.io
 *.bombhopper.io
@@ -18343,6 +18356,7 @@ warewolfey2-commits.github.io
 warren-bank.github.io
 watergirl-and-fireboy.github.io
 watermelongame-play.github.io
+wavde.github.io
 waylonmassey8-prog.github.io
 waynetd777.github.io
 wbmaker01-ai.github.io
@@ -19977,6 +19991,8 @@ wonderhop.io
 woogames.io
 *.woogles.io
 woogles.io
+*.wordban.io
+wordban.io
 *.wordle2.io
 wordle2.io
 *.worldboss.io
@@ -22480,6 +22496,8 @@ blockblastgame.online
 blockblastunblocked.online
 *.bloxdunblocked.online
 bloxdunblocked.online
+*.boardgamextreme.online
+boardgamextreme.online
 *.bollgames.online
 bollgames.online
 *.boxingrandom.online
@@ -24878,6 +24896,7 @@ silenthillorigins.zeliaopen.space
 play.st
 *.afganistan.stream
 afganistan.stream
+portal.kirby.stream
 *.onlinegames.stream
 onlinegames.stream
 stockbloc.ai.studio
