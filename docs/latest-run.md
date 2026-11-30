@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-11-30 08:58 UTC  
+Run: 2026-11-30 10:42 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -8,27 +8,27 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Check | Count |
 |---|---:|
 | Curated lists downloaded | 14 |
-| List entries parsed and normalized | 87,278 |
+| List entries parsed and normalized | 87,298 |
 | GitHub repository searches | 31 |
 | GitHub repositories examined | 1,813 |
-| README files scanned for links | 49 |
+| README files scanned for links | 31 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,661 |
-| Certificate Transparency queries | 0 |
-| Certificates examined | 0 |
-|   certificate-log source unreachable this run (skipped) | 1 |
-| CDN owners expanded (repo listings) | 17 |
-| CDN owner repositories listed | 411 |
-| CDN entry files found in owner repos | 596 |
+| Certificate Transparency queries | 9 |
+| Certificates examined | 8 |
+|   certificate-log source unreachable this run (skipped) | 0 |
+| CDN owners expanded (repo listings) | 2 |
+| CDN owner repositories listed | 0 |
+| CDN entry files found in owner repos | 0 |
 | GitHub code searches for loader files | 6 |
 | Loader-candidate files from code search | 569 |
 |   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
-| Links examined by the filters | 40,266 |
-|   dropped: allowlist | 17,618 |
-|   dropped: known non-game service | 226 |
-|   dropped: bare hosting-platform domain | 3 |
-|   dropped: README link with no game/bypass hint | 11,583 |
-|   dropped: CDN file that isn't a page (js/css/img) | 2 |
+| Links examined by the filters | 34,228 |
+|   dropped: allowlist | 11,282 |
+|   dropped: known non-game service | 160 |
+|   dropped: bare hosting-platform domain | 1 |
+|   dropped: README link with no game/bypass hint | 12,433 |
+|   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 10 |
 | urlscan.io searches (proxy framework files, page titles) | 0 |
@@ -49,7 +49,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Stalled bypass-list sites blocked as clones of known bypass pages | 0 |
 | Stalled bypass-list sites blocked for impersonating a known service | 0 |
 | Stalled bypass-list sites held for review (second signal) | 0 |
-| List domains checked in DNS for dead-domain maintenance | 757 |
+| List domains checked in DNS for dead-domain maintenance | 774 |
 |   no answer / inconclusive (re-checked later) | 757 |
 |   answered 'does not exist' (NXDOMAIN) | 0 |
 |   DNS check skipped (resolvers unreachable) | 0 |
@@ -60,21 +60,19 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   servers excluded as shared hosting | 3 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 1 |
 |   proxy server IPs held for review | 0 |
-| Live checks performed this run | 2 |
+| Live checks performed this run | 0 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
-| host | alive | 1 |
-| host | game | 1 |
 
 ## Feed output
 
 | Item | Count |
 |---|---:|
-| `domains.txt` entries | 85,613 |
-| `domains-priority.txt` entries | 25,560 |
+| `domains.txt` entries | 85,633 |
+| `domains-priority.txt` entries | 25,580 |
 | `urls.txt` entries | 6,236 |
 | `proxyips.txt` entries (proxy server IPs) | 24 |
 | CDN owners blocked at owner level | 67 |
@@ -110,7 +108,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | dkorunic-browser-games | 1,000 |
 | game-proxy-gist | 393 |
 | gjohnpaull-games | 35,636 |
-| josuha-games | 13,070 |
+| josuha-games | 13,090 |
 | marcuccione-browser-games | 91 |
 | mmcohen-online-games | 65 |
 | nuneze54-games | 2,587 |

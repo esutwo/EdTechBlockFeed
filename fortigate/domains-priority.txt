@@ -495,6 +495,7 @@ argiegames.vercel.app
 arqs-arcade-labs.vercel.app
 avi-patel-game-hub.vercel.app
 awana-arcade.vercel.app
+ayana-laoshi-games.vercel.app
 backend-games-oddlatent.vercel.app
 backgammon-io.vercel.app
 backyard-rascals.vercel.app
@@ -802,6 +803,7 @@ pip-games.vercel.app
 play-dupe.vercel.app
 play-gta5.vercel.app
 play-time-past.vercel.app
+playforge-games-jwqz.vercel.app
 playgtav.vercel.app
 playscramble.vercel.app
 playsunblocked.vercel.app
@@ -11374,6 +11376,7 @@ oddisbest.dev
 2playergamesunblocked.pages.dev
 3xpsmjs.pages.dev
 4k-teavm.pages.dev
+4sgames.pages.dev
 5nightsatepsteins.pages.dev
 64ordle.pages.dev
 76-unblocked-games-roblox.pages.dev
@@ -11382,9 +11385,11 @@ oddisbest.dev
 99nightsio.pages.dev
 9games.pages.dev
 a-small-world-cup-unblocked-games.pages.dev
+accounts-mapcraft.pages.dev
 active-learning-games-famparentlife.pages.dev
 adlessgamescf.pages.dev
 advertise-roblox-games-discord.pages.dev
+advertising-game-center-2024.pages.dev
 agar-io-unblocked.pages.dev
 agario.pages.dev
 agario-unblocked.pages.dev
@@ -11451,6 +11456,7 @@ best-math-hub.pages.dev
 best-roblox-superhero-games.pages.dev
 best-roblox-vr-games.pages.dev
 bestfightinggamesonroblox.pages.dev
+bestgamesbatman.pages.dev
 bestsimulatorgamesonroblox.pages.dev
 bgp-paolos-game.pages.dev
 bgs.pages.dev
@@ -11707,6 +11713,7 @@ gag-city-roblox.pages.dev
 game-dna.pages.dev
 game-ohmao.pages.dev
 game-verify.pages.dev
+game198x.pages.dev
 gamedevservice.pages.dev
 gameonline-vip288.pages.dev
 games-afterhours.pages.dev
@@ -11717,7 +11724,9 @@ games-jiroop-com.pages.dev
 games-like-aut-roblox.pages.dev
 games-like-demonfall-roblox.pages.dev
 games-like-kitty-roblox.pages.dev
+games-like-mob-control.pages.dev
 games-like-roblox-vr.pages.dev
+games-mobile.pages.dev
 games-not-filtered-school.pages.dev
 games-online-offer-review.pages.dev
 games-play-on-roblox.pages.dev
@@ -11899,6 +11908,7 @@ minesweepergame.pages.dev
 mini-golf.pages.dev
 minisgame-love-money-game.pages.dev
 mobile4kgames.pages.dev
+money-pool-game.pages.dev
 moneyhangame.pages.dev
 monkey-mart-unblocked.pages.dev
 monkeyball-online.pages.dev
@@ -12055,6 +12065,7 @@ popular-roblox-car-games.pages.dev
 ppsspp-game-football.pages.dev
 ppsspp-simulation-games.pages.dev
 precisionclient-88k.pages.dev
+primata-arcade.pages.dev
 protypinggames.pages.dev
 psc-games.pages.dev
 puzzle-games.pages.dev
@@ -12082,6 +12093,7 @@ resent5.pages.dev
 retro-bowl-online.pages.dev
 retro-bowl-unblocked.pages.dev
 retro-bowl-unblocked-games.pages.dev
+retro-game-center.pages.dev
 retrobowl-game.pages.dev
 retrobowlunblocked.pages.dev
 roblox-admin2.pages.dev
@@ -12307,6 +12319,7 @@ spaceinvadersgame.pages.dev
 spacewaves-unblocked.pages.dev
 speedstars.pages.dev
 spellingbeenyt.pages.dev
+spgames-home.pages.dev
 spider-solitaire-free.pages.dev
 spider-solitaire-game.pages.dev
 sprinter-unblocked.pages.dev
@@ -12389,6 +12402,7 @@ theluigiplayer.pages.dev
 thepizzaeditions-github-io.pages.dev
 ti-89-calculator-games.pages.dev
 tiberava.pages.dev
+tideforgegames-website.pages.dev
 tiktokgetpaidtoplayblockblasttesterupgamesukk.pages.dev
 tiny-fishing-game.pages.dev
 tinyfishing.pages.dev
@@ -13561,6 +13575,8 @@ my.games
 mycafe.games
 *.nakamoto.games
 nakamoto.games
+*.neyo.games
+neyo.games
 *.nite.games
 nite.games
 *.nitzan.games
@@ -22916,6 +22932,8 @@ bcgames.org
 bestonlinegames.org
 *.bikesense.org
 bikesense.org
+*.billybobgames.org
+billybobgames.org
 *.bitefight.org
 bitefight.org
 *.bitlife-game.org
@@ -25208,6 +25226,8 @@ watermelongame.co.uk
 wixgames.co.uk
 *.consto.uk
 consto.uk
+*.cookieclicker.uk
+cookieclicker.uk
 *.flappy-bird.uk
 flappy-bird.uk
 *.huedle.uk
