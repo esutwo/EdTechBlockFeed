@@ -41459,6 +41459,8 @@ shadersmods.com
 shadetreemicro.com
 *.shadowbane.com
 shadowbane.com
+*.shadowbanradar.com
+shadowbanradar.com
 *.shadowfallstudios.com
 shadowfallstudios.com
 *.shadowfist.com
@@ -53362,7 +53364,10 @@ www.en.yuzu-2.vpn64.de
 mvd.yuzu-2.vpn64.de
 www.mvd.yuzu-2.vpn64.de
 update.en.mw.yuzu-4.vpn64.de
+whm.dev.rxjeve.yuzu-4.vpn64.de
+cbuohhfopapp.we.yuzu-4.vpn64.de
 notexistswww.dev.we.yuzu-4.vpn64.de
+en.we.yuzu-4.vpn64.de
 notexistsdev.we.yuzu-4.vpn64.de
 nwww.we.yuzu-4.vpn64.de
 *.warofdragons.de
@@ -61557,6 +61562,7 @@ bchs-html-games.github.io
 bcpofficial.github.io
 bdmunnaua.github.io
 bds-games.github.io
+beatapi.github.io
 beatbone95-source.github.io
 bee-that-works.github.io
 beefalo1234.github.io
