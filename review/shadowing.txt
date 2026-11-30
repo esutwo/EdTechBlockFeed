@@ -7,12 +7,14 @@
 15-204-116-29.my.local-ip.co	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 15.204.247.166.xip.lhjmmc.cn	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 2dev.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+3staging.7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 4020dev.update.104-243-38-18.backname.io	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 4notexists7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 51.222.206.184.xip.lhjmmc.cn	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 5update.beta.wwwapp.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 65dnotexists7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 66042dev.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+765dnotexists7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 83dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 8765dnotexists7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 98765dnotexists7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -74,6 +76,7 @@ bird.hijaxdesigns.com	confirmed	different-servers-than-parent	aggregator:https:/
 bite.svmblocker.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 bled.argusdenshi.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 blew.carcano.me	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+blog.en.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 blog.free-dyndns.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 bloxy.goguardian.site	confirmed	cname->ported.pages.dev,different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 blur.casadotricolor.com.br	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -114,6 +117,7 @@ curiousscience.garoli.com.mx	confirmed	different-servers-than-parent	aggregator:
 deend.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 deephook.mobx.games	confirmed	cname->d7r6vx111wgoq.cloudfront.net,different-servers-than-parent	github-readme:JefferyLee/awesome-vibe-coded-apps
 dev.login.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+dev.xwsqagwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 developer.playgama.com	confirmed	different-servers-than-parent	github-readme:Playgama/bridge-unity
 dgzfgfyfz.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 docs.crllect.dev	confirmed	cname->proxdocs.pages.dev,different-servers-than-parent	github:crllect/ProxDocs
@@ -320,10 +324,10 @@ zlami.unibutton.com	confirmed	different-servers-than-parent	aggregator:https://r
 # Parent domains with 3+ discovered subdomains in the last 14 days:
 # parent	subdomains	examples
 lovestoblog.com	21	awdawkpdiawa.educationlearningcollege.lovestoblog.com awdjawofiaofia.educationlearningcollege.lovestoblog.com awfijawpireia.educationlearningcollege.lovestoblog.com awidjawjfofaaa.educationlearningcollege.lovestoblog.com awifjafjaoifa.educationlearningcollege.lovestoblog.com
+accesscam.org	20	3staging.7053dev.update.cyberspeedtech.accesscam.org 4notexists7053dev.update.cyberspeedtech.accesscam.org 5update.beta.wwwapp.bebanndakorou-scandj.accesscam.org 65dnotexists7053dev.update.cyberspeedtech.accesscam.org 765dnotexists7053dev.update.cyberspeedtech.accesscam.org
 fwh.is	20	dgzfgfyfz.ceifjskdj.fwh.is dphckbc9.ceifjskdj.fwh.is edu.67lol.fwh.is edu.ceifjskdj.fwh.is fyxogsit.ceifjskdj.fwh.is
-accesscam.org	18	4notexists7053dev.update.cyberspeedtech.accesscam.org 5update.beta.wwwapp.bebanndakorou-scandj.accesscam.org 65dnotexists7053dev.update.cyberspeedtech.accesscam.org 83dev.update.cyberspeedtech.accesscam.org 8765dnotexists7053dev.update.cyberspeedtech.accesscam.org
 com.ar	14	able.itlogistics.com.ar ably.7dejunio.com.ar aide.tuapel.com.ar amen.zabiasrl.com.ar ames.agus-87.com.ar
-vpn64.de	12	cbuohhfopapp.we.yuzu-4.vpn64.de en.we.yuzu-4.vpn64.de mvd.yuzu-2.vpn64.de notexistsdev.we.yuzu-4.vpn64.de notexistswww.dev.we.yuzu-4.vpn64.de
+vpn64.de	14	blog.en.yuzu-2.vpn64.de cbuohhfopapp.we.yuzu-4.vpn64.de dev.xwsqagwwea.yuzu-4.vpn64.de en.we.yuzu-4.vpn64.de mvd.yuzu-2.vpn64.de
 loseyourip.com	9	2dev.update.asdf.loseyourip.com 66042dev.update.asdf.loseyourip.com m05atbkv40hy1g6y.update.asdf.loseyourip.com mvd.370532dev.update.asdf.loseyourip.com mvl.07705370532dev.update.asdf.loseyourip.com
 gcpservicios.cl	7	bias.gcpservicios.cl deend.gcpservicios.cl good.gcpservicios.cl makes.gcpservicios.cl quotes.gcpservicios.cl
 bumon.ar	7	cipher.bumon.ar ford.bumon.ar homie.bumon.ar sky.haze.bumon.ar smartstudy.bumon.ar
