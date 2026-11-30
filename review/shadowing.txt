@@ -119,7 +119,7 @@ developer.playgama.com	confirmed	different-servers-than-parent	github-readme:Pla
 dgzfgfyfz.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 docs.crllect.dev	confirmed	cname->proxdocs.pages.dev,different-servers-than-parent	github:crllect/ProxDocs
 docs.mindpal.space	pending	different-servers-than-parent	github-readme:mcpHQ/awesome-mcp-servers
-dominoes.playdrift.com	pending	cname->dominoesplaydrift.b-cdn.net,different-servers-than-parent	github-readme:drewbitt/browser-game-night
+docs.zokogames.com	confirmed	different-servers-than-parent	redirect:zokogames.com
 dphckbc9.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 dreams.night.int.yt	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 duck.freezenova.chat	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -135,7 +135,6 @@ ela.next-education-learning.sbs	confirmed	different-servers-than-parent	aggregat
 engagesirok.art-motel.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 english.next-education-learning.online	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 english.rusticrivergear.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-exponential.scottsun.io	pending	cname->scottstts.github.io	github-readme:fengyiqicoder/awesome-fable-5.2
 fablelist.000ooo.ooo	confirmed	cname->fengyiqicoder.github.io	github:fengyiqicoder/awesome-fable-5.2
 felt.cthulhu.li	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 ford.bumon.ar	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -220,7 +219,6 @@ pcroomsir.art-motel.com	confirmed	different-servers-than-parent	aggregator:https
 play.jiogames.com	confirmed	different-servers-than-parent	github-readme:Playgama/bridge-unity
 play.lakera.ai	confirmed	different-servers-than-parent	github-readme:nilveryboring/awesome-ai-browser-games
 play.mint.gg	confirmed	different-servers-than-parent	github:mintdotgg/mint-playground
-play.unofreak.com	pending	different-servers-than-parent	github-readme:drewbitt/browser-game-night
 play.woodle.today	confirmed	cname->d244qxv724hj4j.cloudfront.net,different-servers-than-parent	github-readme:ryviuszero/awesome-daily-games
 quotes.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 rawoprrrrawirpoeiwafazzz.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -251,7 +249,6 @@ smartbio.elemporio.ar	confirmed	different-servers-than-parent	aggregator:https:/
 smartstudy.bumon.ar	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 sni.educations.mytunnel.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 sparklygames.lgbt.sh	confirmed	cname->mutualstand2187.github.io	github:MutualStand2187/MutualStand2187.github.io
-sparkx3.lgbt.sh	pending	cname->spark-x3-launcher.pages.dev	github:sparkly-games/spark-x3
 stockbloc.ai.studio	confirmed	different-servers-than-parent	github-readme:punkpeye/awesome-remote-mcp-servers
 store.raidshadowlegends.com	confirmed	different-servers-than-parent	github-readme:odedkovach/awesome-web-games
 study-hub.inmobiliariamardelplata.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -322,7 +319,7 @@ zlami.unibutton.com	confirmed	different-servers-than-parent	aggregator:https://r
 # parent	subdomains	examples
 lovestoblog.com	21	awdawkpdiawa.educationlearningcollege.lovestoblog.com awdjawofiaofia.educationlearningcollege.lovestoblog.com awfijawpireia.educationlearningcollege.lovestoblog.com awidjawjfofaaa.educationlearningcollege.lovestoblog.com awifjafjaoifa.educationlearningcollege.lovestoblog.com
 fwh.is	20	dgzfgfyfz.ceifjskdj.fwh.is dphckbc9.ceifjskdj.fwh.is edu.67lol.fwh.is edu.ceifjskdj.fwh.is fyxogsit.ceifjskdj.fwh.is
-accesscam.org	19	4notexists7053dev.update.cyberspeedtech.accesscam.org 5update.beta.wwwapp.bebanndakorou-scandj.accesscam.org 65dnotexists7053dev.update.cyberspeedtech.accesscam.org 83dev.update.cyberspeedtech.accesscam.org 8765dnotexists7053dev.update.cyberspeedtech.accesscam.org
+accesscam.org	18	4notexists7053dev.update.cyberspeedtech.accesscam.org 5update.beta.wwwapp.bebanndakorou-scandj.accesscam.org 65dnotexists7053dev.update.cyberspeedtech.accesscam.org 83dev.update.cyberspeedtech.accesscam.org 8765dnotexists7053dev.update.cyberspeedtech.accesscam.org
 com.ar	14	able.itlogistics.com.ar ably.7dejunio.com.ar aide.tuapel.com.ar amen.zabiasrl.com.ar ames.agus-87.com.ar
 loseyourip.com	9	2dev.update.asdf.loseyourip.com 66042dev.update.asdf.loseyourip.com m05atbkv40hy1g6y.update.asdf.loseyourip.com mvd.370532dev.update.asdf.loseyourip.com mvl.07705370532dev.update.asdf.loseyourip.com
 vpn64.de	9	mvd.yuzu-2.vpn64.de notexistsdev.we.yuzu-4.vpn64.de notexistswww.dev.we.yuzu-4.vpn64.de nwww.we.yuzu-4.vpn64.de update.en.mw.yuzu-4.vpn64.de

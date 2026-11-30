@@ -553,6 +553,7 @@ dinosaurgame.vercel.app
 doge-omega-nine.vercel.app
 doodle-jump-unblocked.vercel.app
 doombrowser.vercel.app
+dots-and-boxes-game-three.vercel.app
 dragon-ball-javascript.vercel.app
 dragonclient.vercel.app
 duckmath-sigma.vercel.app
@@ -766,6 +767,7 @@ mini-game-hub-neon-chi.vercel.app
 mini-games-amber.vercel.app
 mini-offline-games.vercel.app
 minisnake.vercel.app
+mintiendo.vercel.app
 mintplay-agent.vercel.app
 moto-x3m-beta.vercel.app
 moto-x3m-io.vercel.app
@@ -795,6 +797,7 @@ outredio-outred.vercel.app
 outredsite-outred.vercel.app
 paper-maner-io-2.vercel.app
 pip-games.vercel.app
+play-dupe.vercel.app
 play-gta5.vercel.app
 play-time-past.vercel.app
 playgtav.vercel.app
@@ -920,6 +923,7 @@ superfun-games.vercel.app
 supermath84.vercel.app
 superpark-games.vercel.app
 surviv-io.vercel.app
+tabletop-games.vercel.app
 tambayan-arcade.vercel.app
 tarcadegames.vercel.app
 tejagamehub.vercel.app
@@ -3103,6 +3107,8 @@ cardgame.com
 cardgamefreecell.com
 *.cardgameklondike.com
 cardgameklondike.com
+*.cardgameparade.com
+cardgameparade.com
 *.cardgamepatience.com
 cardgamepatience.com
 *.cardgamesolitaire.com
@@ -3758,6 +3764,8 @@ dosgames.com
 dosgamesonline.com
 *.dota2.com
 dota2.com
+*.dotboxes.com
+dotboxes.com
 *.dotjeux.com
 dotjeux.com
 *.doublespeakgames.com
@@ -12861,6 +12869,8 @@ zoopaloola.eu
 1v1.fail
 *.agario.fans
 agario.fans
+*.webgame.fans
+webgame.fans
 *.orb.farm
 orb.farm
 *.crazygames.fi
@@ -13379,6 +13389,8 @@ dbtorrent.games
 deadastronauts.games
 *.deadshotio.games
 deadshotio.games
+*.deckchair.games
+deckchair.games
 *.delphic.games
 delphic.games
 *.deviltower.games
@@ -14274,6 +14286,8 @@ aquar.io
 arc.io
 *.arcadeindex.io
 arcadeindex.io
+*.arcadiagames.io
+arcadiagames.io
 *.arras.io
 arras.io
 *.arrowsgames.io
@@ -16462,6 +16476,7 @@ hiksipt.github.io
 hiteshkamila56-eng.github.io
 hitokoto-dev.github.io
 hjholivia.github.io
+hoanghoang290393.github.io
 holeiounblocked.github.io
 holgrave777.github.io
 homeworkplanet.github.io
@@ -17221,6 +17236,7 @@ opboi1234.github.io
 opengames-dev.github.io
 opensourcegames01.github.io
 openzot.github.io
+opgamescreactor.github.io
 opivankristovi.github.io
 oqureqzz.github.io
 oriera26.github.io
@@ -17397,6 +17413,7 @@ purplesstrat.github.io
 purplyeye7.github.io
 puzzlegamesa.github.io
 pwa-dino.github.io
+pwr-firedragon.github.io
 pxngs.github.io
 pyprogrammer1.github.io
 pythondevparas.github.io
