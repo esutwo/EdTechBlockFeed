@@ -32,6 +32,18 @@ cdn:gh/zaka13alt/zaka-static/index.html  # 2026-11-30 review: "zaka" games site 
 dndnoob.github.io            # 2026-11-30 review: kept blocked (seeds/confirmed.txt)
 fallline-9zo.pages.dev       # 2026-11-30 review: kept blocked (seeds/confirmed.txt)
 huisky.xyz                   # 2026-11-30 review: kept blocked (seeds/confirmed.txt)
+# 2026-12-01 review: kept blocked through seeds/confirmed.txt; listed here so they leave review/held.txt
+arcade.ashwinsathian.com     # 2026-12-01 review: kept blocked (seeds/confirmed.txt)
+jayperiperi.pages.dev        # 2026-12-01 review: kept blocked (seeds/confirmed.txt)
+autocode.com                 # 2026-12-01 review: kept blocked (seeds/confirmed.txt)
+superuser.app                # 2026-12-01 review: kept blocked (seeds/confirmed.txt)
+eymc-group.github.io         # 2026-12-01 review: kept blocked (seeds/confirmed.txt)
+kegillion.io                 # 2026-12-01 review: kept blocked (seeds/confirmed.txt)
+meticulai.com                # 2026-12-01 review: kept blocked (seeds/confirmed.txt)
+poly2.benlaunches.icu        # 2026-12-01 review: kept blocked (seeds/confirmed.txt)
+valodokagames.github.io      # 2026-12-01 review: kept blocked (seeds/confirmed.txt)
+vh-prod-math-class-main-6f638f-09230ec8.livemy.site # 2026-12-01 review: kept blocked (seeds/confirmed.txt)
+xiafei.netlify.app           # 2026-12-01 review: kept blocked (seeds/confirmed.txt)
 # 2026-11-20 review: already blocked by a parent domain in fortigate/domains.txt
 about.roblox.com             # 2026-11-20 review: Roblox education page; *.roblox.com already blocked
 corp.roblox.com              # 2026-11-20 review: Roblox education page; *.roblox.com already blocked
