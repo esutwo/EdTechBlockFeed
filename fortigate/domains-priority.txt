@@ -5893,6 +5893,7 @@ hvpb.com
 hwgamecloud.com
 *.hybridarcade.com
 hybridarcade.com
+dsada.hyperclay.com
 *.hyruleguessr.com
 hyruleguessr.com
 *.i6.com
@@ -10637,6 +10638,7 @@ wintersolitaire.com
 winwilder.com
 *.winzygame.com
 winzygame.com
+abnormaldesigns0.wixsite.com
 hookedln.wixsite.com
 stock95633.wixsite.com
 *.wizardcards.com
@@ -17447,6 +17449,7 @@ polyyuu.github.io
 poppyplaytimegames.github.io
 poppytime.github.io
 populardoodlegames.github.io
+prateek121.github.io
 predadorbr.github.io
 premiumunblockedgames.github.io
 prestondonut340.github.io
@@ -18094,6 +18097,7 @@ tlewis13730-cloud.github.io
 tmrxjd.github.io
 toastytoastytoes.github.io
 tobiasmue91.github.io
+toiletsailor.github.io
 tom6676.github.io
 tomb-of-the-mask-online.github.io
 tomfordgames.github.io
