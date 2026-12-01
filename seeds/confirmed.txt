@@ -28,6 +28,9 @@ dndnoob.github.io                  # 2026-11-30 review: /EmberDeep/ is "Door Sim
 fallline-9zo.pages.dev             # 2026-11-30 review: "Fall Line" downhill mountain-bike browser game
 huisky.xyz                         # 2026-11-30 review: personal hub of AI-made browser games (Cold Smoke, Chord Hero)
 zakaon.top                         # 2026-11-30 review: fake "Ashcobe Academy" decoy page linked from the zaka13alt games/proxy site
+# 2026-12-01 review: blocked sites whose fingerprint lapsed, re-checked by hand
+arcade.ashwinsathian.com           # 2026-12-01 review: "The Arcade" hub of twelve browser games (snake, pinball, air hockey, minesweeper)
+jayperiperi.pages.dev              # 2026-12-01 review: "Groupcat Minecraft" browser edition (Minecraft web port)
 # 2026-11-24: Google Cloud Storage bucket "canvas-lms" (not Instructure): primary host of the
 # "unblocking" games app; same page and analytics ID as unpkg.com/unblocking
 canvas-lms.storage.googleapis.com
