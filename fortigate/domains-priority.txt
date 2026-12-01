@@ -11366,6 +11366,8 @@ xrompf.is-a.dev
 learnbybuilding.dev
 *.libe.dev
 libe.dev
+*.m-dash.dev
+m-dash.dev
 games.markusmayer.dev
 *.mathstudy.dev
 mathstudy.dev
@@ -12583,6 +12585,7 @@ stickman-chaos.stickman-c06.workers.dev
 billiards.tailuge.workers.dev
 tops-games.workers.dev
 subway-surfers-london.tops-games.workers.dev
+g.ubgs.workers.dev
 golf-orbit.unblockedgameswtf.workers.dev
 happy-wheels.unblockedgameswtf.workers.dev
 frontend.viztrrx.workers.dev
@@ -14634,6 +14637,8 @@ brick-breaker.io
 brickbreaker.io
 *.brogames.io
 brogames.io
+*.brosgames.io
+brosgames.io
 *.browser-games.io
 browser-games.io
 *.browserquest.io
@@ -17021,6 +17026,7 @@ matiascomputador122-crypto.github.io
 mattbread.github.io
 matthecatt.github.io
 matthewborman118-bot.github.io
+mattkienholz.github.io
 mattstarxx-crypto.github.io
 mavego268-cmyk.github.io
 mavix12.github.io
