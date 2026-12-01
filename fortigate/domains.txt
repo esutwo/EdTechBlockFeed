@@ -60088,6 +60088,8 @@ eaglercraft.42web.io
 911games.io
 *.99games.io
 99games.io
+*.aaif.io
+aaif.io
 *.abcya.io
 abcya.io
 *.aceofblocks.io
@@ -82078,6 +82080,8 @@ ninasays.so
 nrw.social
 *.sigma.software
 sigma.software
+*.napplet.soy
+napplet.soy
 *.algorithms-aviator-game-ar.space
 algorithms-aviator-game-ar.space
 *.algorithms-aviator-game-bg.space
