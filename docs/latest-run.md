@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-01 02:52 UTC  
+Run: 2026-12-01 04:58 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -11,33 +11,33 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | List entries parsed and normalized | 87,306 |
 | GitHub repository searches | 31 |
 | GitHub repositories examined | 1,824 |
-| README files scanned for links | 44 |
+| README files scanned for links | 47 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,683 |
-| Certificate Transparency queries | 9 |
-| Certificates examined | 6 |
-|   certificate-log source unreachable this run (skipped) | 0 |
-| CDN owners expanded (repo listings) | 40 |
-| CDN owner repositories listed | 997 |
-| CDN entry files found in owner repos | 1,005 |
+| Certificate Transparency queries | 0 |
+| Certificates examined | 0 |
+|   certificate-log source unreachable this run (skipped) | 1 |
+| CDN owners expanded (repo listings) | 20 |
+| CDN owner repositories listed | 436 |
+| CDN entry files found in owner repos | 624 |
 | GitHub code searches for loader files | 6 |
-| Loader-candidate files from code search | 570 |
+| Loader-candidate files from code search | 569 |
 |   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
-| Links examined by the filters | 21,316 |
-|   dropped: allowlist | 4,806 |
-|   dropped: known non-game service | 553 |
+| Links examined by the filters | 31,477 |
+|   dropped: allowlist | 7,399 |
+|   dropped: known non-game service | 279 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 6,167 |
+|   dropped: README link with no game/bypass hint | 13,139 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 10 |
-| urlscan.io searches (proxy framework files, page titles) | 0 |
-|   urlscan.io results examined | 0 |
-|   skipped as wildcard-DNS noise | 0 |
+| urlscan.io searches (proxy framework files, page titles) | 5 |
+|   urlscan.io results examined | 302 |
+|   skipped as wildcard-DNS noise | 215 |
 | Repositories listed from watched GitHub orgs | 135 |
 | Script URLs from confirmed pages re-queued for mirror detection | 0 |
 | Game engines (GitHub owners) newly confirmed from page scripts | 0 |
-| Sites with domain-shadowing DNS signals | 1 |
+| Sites with domain-shadowing DNS signals | 5 |
 | Sites re-queued after a fingerprint upgrade | 0 |
 | Links with a CDN path shape on unknown hosts | 0 |
 | Unknown hosts tested for being a new CDN/mirror | 0 |
@@ -56,27 +56,26 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Dead list domains kept out of the feed | 0 |
 |   failing, not yet dropped (need 3 checks over 14 days) | 4,710 |
 |   came back to life and returned to the feed | 0 |
-| Hostnames resolved for proxy-server detection | 2 |
+| Hostnames resolved for proxy-server detection | 5 |
 |   servers excluded as shared hosting | 5 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 0 |
 |   proxy server IPs held for review | 0 |
-| Live checks performed this run | 23 |
+| Live checks performed this run | 10 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
-| cdn | alive | 15 |
-| cdn | dead | 1 |
 | host | alive | 4 |
-| host | game | 3 |
+| host | dead | 1 |
+| host | proxy | 5 |
 
 ## Feed output
 
 | Item | Count |
 |---|---:|
-| `domains.txt` entries | 85,669 |
-| `domains-priority.txt` entries | 25,618 |
+| `domains.txt` entries | 85,674 |
+| `domains-priority.txt` entries | 25,623 |
 | `urls.txt` entries | 6,300 |
 | `proxyips.txt` entries (proxy server IPs) | 24 |
 | CDN owners blocked at owner level | 69 |
@@ -94,9 +93,9 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | cdn | dismissed | 19 |
 | cdn | pending | 41 |
 | cdn | rejected | 1,987 |
-| host | confirmed | 1,386 |
+| host | confirmed | 1,391 |
 | host | dismissed | 66 |
-| host | pending | 39 |
+| host | pending | 44 |
 | host | rejected | 6,860 |
 | url | confirmed | 60 |
 | url | rejected | 9 |
