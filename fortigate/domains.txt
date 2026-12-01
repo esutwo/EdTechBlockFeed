@@ -53402,6 +53402,7 @@ notexistswww.dev.we.yuzu-4.vpn64.de
 en.we.yuzu-4.vpn64.de
 notexistsdev.we.yuzu-4.vpn64.de
 nwww.we.yuzu-4.vpn64.de
+old.en.wwwea.yuzu-4.vpn64.de
 dev.xwsqagwwea.yuzu-4.vpn64.de
 *.warofdragons.de
 warofdragons.de
@@ -62813,6 +62814,7 @@ jonnyhaggs.github.io
 jordi2214.github.io
 jordnanblee.github.io
 jose2000moneyy-lang.github.io
+joseph1268.github.io
 josephworks.github.io
 joshua-franco.github.io
 joueys-wq.github.io
@@ -68046,6 +68048,7 @@ opaque.media
 playwise.media
 *.stitch.media
 stitch.media
+classroom.the-game-vault.men
 *.makegames.miami
 makegames.miami
 gamebox.com.mk
