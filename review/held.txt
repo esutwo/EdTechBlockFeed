@@ -8,14 +8,3 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
-arcade.ashwinsathian.com	2026-11-24	blocked, but the game fingerprint no longer matches	https://arcade.ashwinsathian.com	https://arcade.ashwinsathian.com HTTP 200 title='The Arcade: twelve free browser games by Ashwin Sathian'
-autocode.com	2026-11-19	blocked, but the game fingerprint no longer matches	https://autocode.com/stabilityai/templates/discord-diffusion/	https://miniforge.app/ HTTP 200 title='Miniforge - Cozy 3D world sandbox'
-eymc-group.github.io	2026-11-19	blocked, but the game fingerprint no longer matches	https://eymc-group.github.io/WorkStudy/	https://eymc-group.github.io/WorkStudy/ HTTP 200 title='WorkStudy Update Required'
-jayperiperi.pages.dev	2026-11-24	blocked, but the game fingerprint no longer matches	https://jayperiperi.pages.dev/	https://jayperiperi.pages.dev/ HTTP 200 title='Groupcat Minecraft'
-kegillion.io	2026-11-19	blocked, but the game fingerprint no longer matches	https://kegillion.io/?utm_source=bestdaily.games&utm_medium=referral	https://kegillion.io/?utm_source=bestdaily.games&utm_medium=referral HTTP 200 title=''
-meticulai.com	2026-11-19	blocked, but the game fingerprint no longer matches	https://meticulai.com/games/show-of-hands/	https://meticulai.com/games/show-of-hands/ HTTP 200 title='Show of Hands'
-poly2.benlaunches.icu	2026-11-19	blocked, but the game fingerprint no longer matches	https://poly2.benlaunches.icu	HTTP 429
-superuser.app	2026-11-19	blocked, but the game fingerprint no longer matches	https://superuser.app/	https://miniforge.app/ HTTP 200 title='Miniforge - Cozy 3D world sandbox'
-valodokagames.github.io	2026-11-19	blocked, but the game fingerprint no longer matches	https://valodokagames.github.io/	Valodoka Games'
-vh-prod-math-class-main-6f638f-09230ec8.livemy.site	2026-11-19	blocked, but the game fingerprint no longer matches	https://vh-prod-math-class-main-6f638f-09230ec8.livemy.site	HTTP 503
-xiafei.netlify.app	2026-11-19	blocked, but the game fingerprint no longer matches	https://xiafei.netlify.app	https://xiafei.netlify.app HTTP 200 title=''

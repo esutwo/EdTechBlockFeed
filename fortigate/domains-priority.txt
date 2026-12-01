@@ -424,6 +424,8 @@ sprunki.app
 sprunkipyramixed.app
 *.sprunkiretake.app
 sprunkiretake.app
+*.stellarodyssey.app
+stellarodyssey.app
 *.subwaysurfers.app
 subwaysurfers.app
 *.sudokuonline.app
@@ -2702,6 +2704,8 @@ basketballzerocalculator.com
 basketrandom.com
 *.basketrandomgame.com
 basketrandomgame.com
+*.bathysia.com
+bathysia.com
 *.batterystaplegames.com
 batterystaplegames.com
 *.battlefield.com
@@ -3655,6 +3659,8 @@ decompgames.com
 dedragames.com
 db2.deepresearch2markdown.com
 duck.deepresearch2markdown.com
+*.deepveinidle.com
+deepveinidle.com
 *.deltarunefree.com
 deltarunefree.com
 *.deltarunesim.com
@@ -3778,6 +3784,8 @@ dotboxes.com
 dotjeux.com
 *.doublespeakgames.com
 doublespeakgames.com
+*.doublewordle.com
+doublewordle.com
 *.douyu.com
 douyu.com
 *.downandoutgames.com
@@ -5919,6 +5927,8 @@ idlebanktycoon.com
 idlefactorytycoon.com
 *.idlefirefightertycoon.com
 idlefirefightertycoon.com
+*.idlegalaxia.com
+idlegalaxia.com
 *.idlehighschooltycoon.com
 idlehighschooltycoon.com
 *.idlemailtycoon.com
@@ -7981,6 +7991,8 @@ pizzaeditiongames.com
 pkmnreborn.com
 *.planete-games.com
 planete-games.com
+*.planetidle.com
+planetidle.com
 *.plarium.com
 plarium.com
 *.platinumgames.com
@@ -8141,6 +8153,8 @@ playfabapi.com
 playfg.com
 *.playfiddlebops.com
 playfiddlebops.com
+*.playfissure.com
+playfissure.com
 *.playfreeonlinegames.com
 playfreeonlinegames.com
 *.playfridaynightfunkin.com
@@ -19187,6 +19201,8 @@ melonsandboxgame.io
 mercz.io
 *.merge-fellas.io
 merge-fellas.io
+*.mergeciv.io
+mergeciv.io
 *.mergefruit.io
 mergefruit.io
 *.microgravity.io
@@ -22849,6 +22865,7 @@ youmakethishouseahome.online
 *.zombsroyale.online
 zombsroyale.online
 fablelist.000ooo.ooo
+opuslist.000ooo.ooo
 *.game.ooo
 game.ooo
 *.geometryspot.ooo

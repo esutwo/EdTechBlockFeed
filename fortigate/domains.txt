@@ -521,6 +521,8 @@ sprunki.app
 sprunkipyramixed.app
 *.sprunkiretake.app
 sprunkiretake.app
+*.stellarodyssey.app
+stellarodyssey.app
 *.subwaysurfers.app
 subwaysurfers.app
 *.sudokuonline.app
@@ -8147,6 +8149,8 @@ batallitas.com
 batbarian.com
 *.batemansbaybridgeclub.com
 batemansbaybridgeclub.com
+*.bathysia.com
+bathysia.com
 *.batmite.com
 batmite.com
 *.batovi.com
@@ -13687,6 +13691,8 @@ deeproute.com
 deepsilver.com
 *.deepthoughtgames.com
 deepthoughtgames.com
+*.deepveinidle.com
+deepveinidle.com
 games.deerbeards.com
 *.deevinteractive.com
 deevinteractive.com
@@ -14636,6 +14642,8 @@ doublespeakgames.com
 doubletongamestudio.com
 *.doubleugames.com
 doubleugames.com
+*.doublewordle.com
+doublewordle.com
 *.doublezeroonezero.com
 doublezeroonezero.com
 *.douchegames.com
@@ -24655,6 +24663,8 @@ idlebirch.com
 idlefactorytycoon.com
 *.idlefirefightertycoon.com
 idlefirefightertycoon.com
+*.idlegalaxia.com
+idlegalaxia.com
 *.idlehighschooltycoon.com
 idlehighschooltycoon.com
 *.idlemailtycoon.com
@@ -36039,6 +36049,8 @@ planetgamecube.com
 planetgamers.com
 *.planetgloom.com
 planetgloom.com
+*.planetidle.com
+planetidle.com
 *.planetjay.com
 planetjay.com
 *.planetkingpin.com
@@ -36695,6 +36707,8 @@ playfirst.com
 playfirstwatch.com
 *.playfish.com
 playfish.com
+*.playfissure.com
+playfissure.com
 *.playflasharcade.com
 playflasharcade.com
 *.playflaz.com
@@ -65266,6 +65280,8 @@ melonsandboxgame.io
 mercz.io
 *.merge-fellas.io
 merge-fellas.io
+*.mergeciv.io
+mergeciv.io
 *.mergefruit.io
 mergefruit.io
 *.mgba.io
@@ -75332,6 +75348,7 @@ zeflix.online
 *.zombsroyale.online
 zombsroyale.online
 fablelist.000ooo.ooo
+opuslist.000ooo.ooo
 *.game.ooo
 game.ooo
 *.geometryspot.ooo
