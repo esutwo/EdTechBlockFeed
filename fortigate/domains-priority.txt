@@ -11361,6 +11361,7 @@ gaminglab.dev
 *.gn-math.dev
 gn-math.dev
 albertoortiz.is-a.dev
+nafis.is-a.dev
 xrompf.is-a.dev
 *.learnbybuilding.dev
 learnbybuilding.dev
@@ -19863,6 +19864,8 @@ taproadgame.io
 teacherbot.io
 *.teamball.io
 teamball.io
+*.terraday.io
+terraday.io
 *.terrariagame.io
 terrariagame.io
 *.territorial.io
@@ -25440,6 +25443,7 @@ trendtech.win
 vuigame.win
 *.berrry.wine
 berrry.wine
+human.adamwhite.work
 *.player.work
 player.work
 *.plutoniumnet.work
