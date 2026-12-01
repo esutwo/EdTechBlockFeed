@@ -669,6 +669,7 @@ gamehub-one-navy.vercel.app
 gameportal-chi.vercel.app
 gameportal-livid.vercel.app
 gameportal-sigma.vercel.app
+gamerate.vercel.app
 games-arcade-gray.vercel.app
 games-centre.vercel.app
 games-hub-beryl-nine.vercel.app
@@ -803,6 +804,7 @@ outred-io-site.vercel.app
 outredio-outred.vercel.app
 outredsite-outred.vercel.app
 paper-maner-io-2.vercel.app
+party-games-nu.vercel.app
 pip-games.vercel.app
 play-dupe.vercel.app
 play-gta5.vercel.app
@@ -1139,6 +1141,8 @@ worldofsolitaire.app
 ysgs.app
 *.2048.ar
 2048.ar
+*.buenapalabra.ar
+buenapalabra.ar
 cipher.bumon.ar
 ford.bumon.ar
 sky.haze.bumon.ar
@@ -4820,6 +4824,8 @@ funiogames.com
 funkypool.com
 *.funkypotato.com
 funkypotato.com
+*.funnygames.com
+funnygames.com
 *.funnypgames.com
 funnypgames.com
 *.funselektor.com
@@ -11358,6 +11364,7 @@ medieval-white-8cfmyend-dp8ibdquu1we.edgeone.dev
 mrs-tomatogames-dpi107mnzm49.edgeone.dev
 noble-maroon-8vftdev7-dpepvy73o1nv.edgeone.dev
 panicky-blush-tkr6nsui-dpleo3tpef28.edgeone.dev
+poki-hu-es-dpkon2u8plwj.edgeone.dev
 powerful-violet-yuqisylo-dp3sctuh9hva.edgeone.dev
 prime-fuchsia-hddpy9wu-dppud9yoyyyh.edgeone.dev
 regulatory-red-bfhkyxm1-dpcqj1ltial6.edgeone.dev
@@ -11411,6 +11418,7 @@ oddisbest.dev
 2048-game.pages.dev
 2048-online.pages.dev
 2048game-hjd.pages.dev
+2playergames-a0q.pages.dev
 2playergamesunblocked.pages.dev
 3xpsmjs.pages.dev
 4k-teavm.pages.dev
@@ -11448,6 +11456,7 @@ anime-roblox-games-rpg.pages.dev
 apex-appcraft-website.pages.dev
 apk0-com-games.pages.dev
 appleflyernano.pages.dev
+applepinegames-com.pages.dev
 arcadegalaxy49.pages.dev
 architecture-games-on-roblox.pages.dev
 archixubg-site.pages.dev
@@ -11704,6 +11713,7 @@ escaperoad-unblocked.pages.dev
 euloge-arcade.pages.dev
 ev-rush-game.pages.dev
 exploration-games-in-roblox.pages.dev
+exploration-games-roblox-reddit.pages.dev
 f-games.pages.dev
 fairgames.pages.dev
 fallline-9zo.pages.dev
@@ -11711,7 +11721,9 @@ falorant-5qk.pages.dev
 fashion-model-games-roblox.pages.dev
 fast-paced-games-roblox.pages.dev
 fdzgames-guessmith.pages.dev
+feenix-games-center.pages.dev
 firewall-safe-games.pages.dev
+fit-together-games.pages.dev
 five-nights-at-freddys.pages.dev
 fivenightsatfreddysgame.pages.dev
 fivestarontop.pages.dev
@@ -11738,6 +11750,7 @@ free-unblocked-games-chromebook.pages.dev
 freecell-game.pages.dev
 freecellgame.pages.dev
 freegames.pages.dev
+freepopular-games.pages.dev
 friday-night-funkin-unblocked.pages.dev
 fridaynightfunkingame.pages.dev
 friends-games-on-roblox.pages.dev
@@ -11771,6 +11784,7 @@ games-play-on-roblox.pages.dev
 games-related-to-weeworld.pages.dev
 games-unblocked.pages.dev
 gamesdoodle.pages.dev
+gamesforkids-cfq.pages.dev
 gamestudiohub.pages.dev
 gameunc.pages.dev
 gameviet46.pages.dev
@@ -11799,6 +11813,7 @@ geordle.pages.dev
 getaway-shootout-games.pages.dev
 getting-over-it-free-online.pages.dev
 gettingoverit.pages.dev
+github-io-games.pages.dev
 githubgamesforschool.pages.dev
 globle-game.pages.dev
 globle-infinite.pages.dev
@@ -11863,6 +11878,7 @@ horror-games-roblox-mobile.pages.dev
 horror-games-roblox-tagalog.pages.dev
 horror-maps-roblox.pages.dev
 howtoplaygames.pages.dev
+hungergamesarchive.pages.dev
 idplay188-lucid-pointc.pages.dev
 immaculategrid.pages.dev
 impostergamegenerator-click.pages.dev
@@ -11943,6 +11959,7 @@ minesweeper-google.pages.dev
 minesweeper-online.pages.dev
 minesweeper-unblocked.pages.dev
 minesweepergame.pages.dev
+mini-game-privacy-site.pages.dev
 mini-golf.pages.dev
 minisgame-love-money-game.pages.dev
 mobile4kgames.pages.dev
@@ -12012,6 +12029,7 @@ parkingfury-online.pages.dev
 passportgame.pages.dev
 peakplay.pages.dev
 pet-care-games-roblox.pages.dev
+pgplay-f0y.pages.dev
 phone-controller-games.pages.dev
 phone-controller-games-ivh.pages.dev
 phrazle.pages.dev
@@ -12089,6 +12107,8 @@ playwhatawalk.pages.dev
 plinko-games-on-roblox.pages.dev
 pocket-horizon-games-website.pages.dev
 01af8209.pocket-horizon-games-website.pages.dev
+pocketagentgames.pages.dev
+pogogamessigninmyaccount.pages.dev
 poki2-portal.pages.dev
 pokigames.pages.dev
 poly-track.pages.dev
@@ -12351,6 +12371,7 @@ solidstart-games.pages.dev
 solitaire-63d.pages.dev
 solitaire-free-online.pages.dev
 solitaire-online.pages.dev
+sp1games-link-login.pages.dev
 space-exploration-games-roblox.pages.dev
 spaceinvaders.pages.dev
 spaceinvadersgame.pages.dev
@@ -12456,6 +12477,7 @@ top-marvel-games-roblox.pages.dev
 top-memes.pages.dev
 top-roblox-games-earnings.pages.dev
 totallyscience-unblocked.pages.dev
+tradesafe-stream-games.pages.dev
 traffic-jam-unblocked.pages.dev
 trafficrider.pages.dev
 tripleogames-web.pages.dev
@@ -12519,6 +12541,7 @@ underratedrobloxgamestwitter.pages.dev
 unixgame-github-io.pages.dev
 untitledproxy.pages.dev
 up-and-coming-roblox.pages.dev
+urgent-games-apostas.pages.dev
 us-steam-game.pages.dev
 userplay.pages.dev
 vampire-roblox-games.pages.dev
@@ -16484,6 +16507,7 @@ gta6unblocked.github.io
 gtagusers.github.io
 gtg0116.github.io
 guarapott.github.io
+gummyowlgames.github.io
 gumusr818-cpu.github.io
 gun-games.github.io
 gunbloodunblocked.github.io
@@ -25474,6 +25498,7 @@ vuigame.win
 *.berrry.wine
 berrry.wine
 human.adamwhite.work
+play.adamwhite.work
 *.player.work
 player.work
 *.plutoniumnet.work
