@@ -487,15 +487,32 @@ def _ct_postgres(ct: dict, terms: list[str], lookback_days: int) -> dict[str, li
     except ImportError:
         log("[ct] psycopg not installed; using the crt.sh web endpoint")
         return None
+    host = ct.get("pg_host", "crt.sh")
+    port = int(ct.get("pg_port", 5432))
+    # GitHub-hosted runners have no IPv6 route, and crt.sh publishes AAAA
+    # records, so connect by its IPv4 addresses explicitly (hostaddr keeps
+    # TLS/auth against the hostname).
     try:
-        conn = psycopg.connect(
-            host=ct.get("pg_host", "crt.sh"), port=ct.get("pg_port", 5432),
-            dbname="certwatch", user="guest", connect_timeout=ct.get("probe_timeout", 20),
-            options=f"-c statement_timeout={int(ct.get('pg_statement_timeout_s', 120)) * 1000}",
-            autocommit=True,
-        )
-    except Exception as e:  # noqa: BLE001
-        log(f"[ct] crt.sh postgres unreachable ({str(e)[:80]})")
+        addrs = sorted({ai[4][0] for ai in socket.getaddrinfo(host, port, socket.AF_INET, socket.SOCK_STREAM)})
+    except socket.gaierror as e:
+        log(f"[ct] crt.sh postgres: cannot resolve {host} ({e})")
+        return None
+    conn = None
+    err = None
+    for addr in addrs or [None]:
+        try:
+            conn = psycopg.connect(
+                host=host, hostaddr=addr, port=port, dbname="certwatch", user="guest",
+                connect_timeout=int(ct.get("probe_timeout", 20)),
+                options=f"-c statement_timeout={int(ct.get('pg_statement_timeout_s', 120)) * 1000}",
+                autocommit=True,
+            )
+            break
+        except Exception as e:  # noqa: BLE001
+            err = e
+            conn = None
+    if conn is None:
+        log(f"[ct] crt.sh postgres unreachable ({str(err)[:80]})")
         return None
     # The full-text index on identities() is the only fast path; the ILIKE
     # re-check keeps substring semantics (the FTS parser splits on dots and
@@ -559,6 +576,9 @@ def _ct_web(ct: dict, terms: list[str], lookback_days: int) -> dict[str, list[tu
             try:
                 data, _ = http_get(url, timeout=90, max_bytes=100_000_000)
                 rows = json.loads(data or b"[]")
+                if not isinstance(rows, list):
+                    rows = []
+                log(f"[ct] {term}: web endpoint returned {len(rows)} certificates (all dates)")
                 out = []
                 for row in rows:
                     try:
