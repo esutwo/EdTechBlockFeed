@@ -128,3 +128,5 @@ gofund.me
 *.vocabulary.com
 # 2026-12-02: buzzin.live (free online classroom buzzer: host shares a game code, students buzz in from their devices; no game content, no proxy). Reported as a false positive; listed as games by gjohnpaull
 *.buzzin.live
+# 2026-12-02: baamboozle.com (teacher-hosted classroom quiz game, same family as Kahoot/Gimkit); listed as games by gjohnpaull and dkorunic
+*.baamboozle.com
