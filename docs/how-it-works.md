@@ -122,6 +122,19 @@ urlscan.io indexes millions of web pages that people and security tools submit f
 
 Counted in latest-run.md under *GitHub repository searches* through *Sites re-queued after a fingerprint upgrade*.
 
+### 2i. YouTube
+
+Videos titled "new unblocked proxy 2026 working" are the main way links reach students; the site is in the description or pinned in the comments. Once a day the collector runs the queries in `config/sources.toml → [youtube]` against the YouTube Data API (videos uploaded in the last 7 days), reads each relevant video's description and top 20 comments, and harvests the links.
+
+- **Relevance gate:** only videos whose title or description mentions unblocking, proxies, bypassing a filter, school or Chromebooks are read further, so a query that returns ordinary gaming videos costs no extra quota.
+- **De-obfuscation:** `site [dot] com`, `(dot)`, `hxxp://`, split `https : //` and bare domains without a scheme are all read as links.
+- **Noise:** the uploader's own socials, Discord invites, donation pages and YouTube itself are dropped before the filters; everything else goes through the normal filter chain and live fingerprint. `youtube:` counts as a dedicated bypass source (like `urlscan:`), so the stalled-site rules in Stage 4 apply to its links.
+- **Object-storage buckets:** the first sweep showed proxy front ends served straight from public buckets with education-flavoured names (`<name>.s3.amazonaws.com`, `<name>.<region>.linodeobjects.com`, Bunny CDN zones). A hostname that is one bucket or zone (`is_bucket_host()` in `hostutil.py`: S3 virtual-hosted, GCS, Linode, DigitalOcean Spaces, Azure Blob, Cloudflare R2, Alibaba OSS) can be blocked on its own even though its service is allowlisted; the shared service hosts never are. Path-style bucket links (`s3.amazonaws.com/<bucket>/...`) become URL entries via `seeds/url-platforms.txt`.
+- **Key and quota:** set the `YOUTUBE_API_KEY` repository secret (Google Cloud → YouTube Data API v3 → API key, restricted to that API). Without it the source is skipped and counted. A sweep uses about 3,000–3,500 of the free 10,000 daily units; `quota_budget` stops searches early if a run would go past it.
+
+Counted in latest-run.md under *YouTube searches*, with videos examined, videos relevant, links harvested and quota units used.
+
+
 ---
 
 ## Stage 3: Filtering

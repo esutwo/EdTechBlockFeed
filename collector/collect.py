@@ -34,6 +34,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import cdn  # noqa: E402
 import liveness  # noqa: E402
 import proxyips  # noqa: E402
+import youtube  # noqa: E402
 import hashlib  # noqa: E402
 import socket  # noqa: E402
 from fingerprint import FINGERPRINT_VERSION, classify  # noqa: E402
@@ -314,7 +315,7 @@ class Candidates:
             return
 
         # 3. Whole hosts.
-        if self.allow.matches(host):
+        if allowed(self.allow, host):  # a single bucket host is not covered by its service's wildcard
             METRICS["links_dropped_allowlist"] += 1
             return
         if NOISE.matches(host):
@@ -824,6 +825,17 @@ def discover_urlscan(cfg: dict, cands: Candidates, state: dict) -> None:
             n += 1
         log(f"[urlscan] {q!r}: {len(results)} results, {n} candidates")
     state["urlscan_last"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+
+
+def discover_youtube(cfg: dict, cands: Candidates, state: dict) -> None:
+    """Links posted in the descriptions and comments of YouTube videos about
+    unblocked proxies and games. See youtube.py; needs YOUTUBE_API_KEY."""
+    n = 0
+    for url, source in youtube.discover(cfg, state, http_get, log, METRICS):
+        cands.add(url, source, priority=2)
+        n += 1
+    if n:
+        log(f"[youtube] {n} links passed to the candidate filters")
 
 
 def requeue_harvested(cands: Candidates, state: dict) -> None:
@@ -1435,6 +1447,7 @@ def main() -> int:
         discover_github(cfg, cands, state)
         discover_aggregators(cfg, cands)
         discover_urlscan(cfg, cands, state)
+        discover_youtube(cfg, cands, state)
         if not args.no_ct:
             discover_ct(cfg, cands, state)
         discover_cdn(cfg, cands, state)
@@ -1656,6 +1669,14 @@ def write_run_report(stats: dict, entries: dict) -> None:
         ("README files scanned for links", g("github_readmes_scanned")),
         ("Student link-list pages scanned", g("aggregator_pages_fetched")),
         ("Links harvested from link lists", g("aggregator_links_harvested")),
+        ("YouTube searches (video descriptions and comments)", g("youtube_searches")),
+        ("  videos examined", g("youtube_videos_examined")),
+        ("  videos relevant (bypass wording in title/description)", g("youtube_videos_relevant")),
+        ("  links harvested", g("youtube_links_harvested")),
+        ("  videos with comments disabled or unavailable", g("youtube_comments_unavailable")),
+        ("  API quota units used (free tier: 10,000/day)", g("youtube_quota_units")),
+        ("  skipped: YOUTUBE_API_KEY not set", g("youtube_no_key")),
+        ("  daily quota exhausted", g("youtube_quota_exhausted")),
         ("Certificate Transparency queries", g("ct_queries")),
         ("Certificate names examined (last few days only)", g("ct_certificates_examined")),
         ("  names matching a keyword or look-alike term", g("ct_names_matched")),

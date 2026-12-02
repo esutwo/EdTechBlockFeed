@@ -95,3 +95,8 @@ ic0.app                            # 2026-11-23 review: older Internet Computer 
 us.com                             # 2026-11-23 review: CentralNic shared second-level domain (like it.com); anyone registers names under it
 livemy.site                        # 2026-11-26 review: livemy.app deploy hosting; one subdomain per user app
 ts.net                             # 2026-12-02 review: Tailscale Funnel/MagicDNS; one subdomain per user tailnet
+amazonaws.com                      # 2026-12-02: one S3 bucket per hostname may be blocked (is_bucket_host); never the service
+linodeobjects.com                  # 2026-12-02: Linode Object Storage; <bucket>.<region>.linodeobjects.com (YouTube-advertised proxy fleet)
+digitaloceanspaces.com             # 2026-12-02: DigitalOcean Spaces; <bucket>.<region>.digitaloceanspaces.com
+blob.core.windows.net              # 2026-12-02: Azure Blob static sites; <account>.blob.core.windows.net
+r2.dev                             # 2026-12-02: Cloudflare R2 public buckets; pub-<id>.r2.dev

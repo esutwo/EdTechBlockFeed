@@ -212,6 +212,36 @@ urls = [
 ]
 
 # ---------------------------------------------------------------------------
+# YouTube (Data API v3). Videos titled "new unblocked proxy ... working" are
+# how most links reach students; the sites are in the description or pinned
+# in the comments, often obfuscated ("site [dot] com"). Needs an API key in
+# the YOUTUBE_API_KEY secret (see docs/how-it-works.md). Quota: search costs
+# 100 units per query, descriptions/comments ~1 per call; free tier 10,000/day.
+# ---------------------------------------------------------------------------
+
+[youtube]
+enabled = true
+interval_hours = 24           # one sweep per day
+published_within_days = 7     # only videos uploaded in the last N days
+max_videos_per_query = 50
+comments = true               # also read the top comments (pinned links)
+max_comments_per_video = 20
+max_links_per_video = 15
+quota_budget = 4000           # stop searching past this many units per sweep
+queries = [
+  "unblocked proxy", "unblocked proxy new link", "unblocked proxy school chromebook",
+  "scramjet proxy link", "ultraviolet proxy link", "interstellar proxy link",
+  "nebula proxy link", "shadow proxy unblocked", "holy unblocker link",
+  "rammerhead proxy link", "unblocked games new site", "unblocked games 2026",
+  "unblocked games chromebook", "games unblocked at school", "ubg new link",
+  "how to unblock websites on school chromebook", "bypass goguardian",
+  "bypass securly", "bypass lightspeed filter", "bypass linewize",
+  "unblocked youtube at school", "unblocked discord school", "eaglercraft unblocked",
+  "gn math unblocked", "classroom 6x", "now.gg unblocked", "unblocked roblox school",
+  "unblocked tiktok school", "school proxy link in description",
+]
+
+# ---------------------------------------------------------------------------
 # Certificate Transparency (crt.sh). Every HTTPS site gets a public
 # certificate; searching the logs for names containing bypass keywords finds
 # sites hours after they are created, before any link list has them.
@@ -317,6 +347,7 @@ enabled = true
 trusted_sources = [
   "aggregator:https://raw.githubusercontent.com/yourworstnightmare1/proxy-list/",
   "urlscan:",
+  "youtube:",     # links advertised in bypass/proxy videos (2026-12-02)
 ]
 # Same normalized page on this many hosts from those sources = a deployed clone.
 min_cluster = 3
