@@ -96,3 +96,4 @@ cdn.inksoft.com              # 2026-11-26 review: merch-designer image CDN; the 
 bridge.playgama.com          # 2026-11-26 review: Playgama game SDK script; *.playgama.com already blocked
 cdn:gh/Stockable/games/ballerjerb.html            # 2026-11-26 review: Backrooms game page; owner blocked via seeds/cdn-owners-block.txt
 cdn:gh/lolration/Mojang-hello/Novix_26.1.2.html   # 2026-11-26 review: Minecraft web port; owner blocked via seeds/cdn-owners-block.txt
+cdn:gh/c3p0r2d2luke/lla/s/cloud/main-260521.svg   # 2026-12-02 review: still a live SVG loader for CloudMoon; owner blocked via seeds/cdn-owners-block.txt

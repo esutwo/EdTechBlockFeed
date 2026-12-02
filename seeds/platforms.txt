@@ -94,3 +94,4 @@ icp0.io                            # 2026-11-23 review: Internet Computer canist
 ic0.app                            # 2026-11-23 review: older Internet Computer canister domain (same service as icp0.io)
 us.com                             # 2026-11-23 review: CentralNic shared second-level domain (like it.com); anyone registers names under it
 livemy.site                        # 2026-11-26 review: livemy.app deploy hosting; one subdomain per user app
+ts.net                             # 2026-12-02 review: Tailscale Funnel/MagicDNS; one subdomain per user tailnet
