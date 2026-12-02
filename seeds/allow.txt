@@ -126,3 +126,5 @@ gofund.me
 *.minecraft.net                   # education.minecraft.net, educommunity.minecraft.net (official Minecraft site)
 # 2026-11-30: vocabulary.com (vocabulary/spelling practice used in classrooms); listed as games by UT1 and gjohnpaull
 *.vocabulary.com
+# 2026-12-02: buzzin.live (free online classroom buzzer: host shares a game code, students buzz in from their devices; no game content, no proxy). Reported as a false positive; listed as games by gjohnpaull
+*.buzzin.live
