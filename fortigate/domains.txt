@@ -67563,8 +67563,6 @@ anilife.live
 arca.live
 *.booyah.live
 booyah.live
-*.buzzin.live
-buzzin.live
 *.c77.live
 c77.live
 *.calcsolver.live

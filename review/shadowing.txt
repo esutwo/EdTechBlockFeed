@@ -125,6 +125,7 @@ dev.xwsqagwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:f
 developer.playgama.com	confirmed	different-servers-than-parent	github-readme:Playgama/bridge-unity
 dgzfgfyfz.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 docs.crllect.dev	confirmed	cname->proxdocs.pages.dev,different-servers-than-parent	github:crllect/ProxDocs
+docs.fish.audio	pending	different-servers-than-parent	github-readme:public-apis/public-apis
 docs.zokogames.com	confirmed	different-servers-than-parent	redirect:zokogames.com
 dphckbc9.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 dreams.night.int.yt	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
