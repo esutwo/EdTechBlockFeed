@@ -655,6 +655,12 @@ def discover_ct(cfg: dict, cands: Candidates, state: dict) -> None:
         METRICS["ct_names_matched"] += n
         total_rows += len(rows)
         log(f"[ct] {term}: {len(rows)} names in {lookback}d, {n} candidates ({method})")
+    if total_rows == 0:
+        # Every term came back empty: almost certainly a failed/rate-limited
+        # source rather than a quiet week. Don't start the interval timer, so
+        # the next run tries again.
+        log(f"[ct] {method}: nothing returned for {len(results)} terms; will retry next run")
+        return
     state["ct_last"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     log(f"[ct] {method}: {total_rows} names examined over {len(results)} terms")
 
