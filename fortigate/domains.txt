@@ -9398,6 +9398,8 @@ boardgamegeek.com
 boardgamegeekstore.com
 *.boardgamehalv.com
 boardgamehalv.com
+*.boardgamehelpers.com
+boardgamehelpers.com
 *.boardgameman.com
 boardgameman.com
 *.boardgamenews.com
@@ -67571,6 +67573,7 @@ idolsofash.live
 iogames.live
 *.kingdomofmarionettes.live
 kingdomofmarionettes.live
+play.lostatlas.live
 *.math-class.live
 math-class.live
 *.morquendrix.live

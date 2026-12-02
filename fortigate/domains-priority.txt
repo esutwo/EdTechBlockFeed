@@ -2916,6 +2916,8 @@ board4uk.com
 boardgamearena.com
 *.boardgamecentral.com
 boardgamecentral.com
+*.boardgamehelpers.com
+boardgamehelpers.com
 *.boardgameman.com
 boardgameman.com
 *.boardgameplay.com
@@ -20380,6 +20382,7 @@ idolsofash.live
 iogames.live
 *.kingdomofmarionettes.live
 kingdomofmarionettes.live
+play.lostatlas.live
 *.morquendrix.live
 morquendrix.live
 *.rotto.live
