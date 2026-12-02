@@ -4,6 +4,12 @@ An automatically maintained **Network threat feed of gaming and "unblocked games
 
 Students reach games through sites that are quick to stand up and change often: GitHub Pages, Cloudflare Pages, Vercel or Netlify mirrors, custom domains made to look like schools, and npm packages served from jsDelivr. FortiGuard often rates these as Education, Information Technology, Personal Websites or Unrated, not as Games, so a category block misses them. This repo pulls together curated community blocklists, discovers new sites on its own, checks them live, and publishes plain-text files that a FortiGate polls.
 
+## Scope
+
+This feed exists to close one gap: the **web-proxy and bypass corridor** that category filters and classroom filtering tools (Linewize, GoGuardian, Securly, Lightspeed) are not built to see. That means Scramjet, Ultraviolet, Rammerhead and similar proxy front ends; the loader files that bootstrap them from CDNs, npm packages and object-storage buckets; the "unblocked games" mirrors that host them; sites built to impersonate a school, co-op or learning tool; and the tunnel and dynamic-DNS hosts students use to serve all of this from home.
+
+It is **not** a general games or gambling list. Ordinary games sites, gambling, and the big commercial gaming platforms are rated correctly by FortiGuard's *Games* and *Gambling* categories and should be blocked there. Two broad general-gaming catalogues (UT1 and its adblock re-publication) were used in the feed's first two weeks as a stop-gap; they are kept in `config/sources.toml` for reference but disabled since 2026-12-02, because the categories already covered them and they were the source of most false positives. A list is worth adding here only if it tracks the bypass corridor specifically.
+
 ## Use this feed
 
 **Any ESU, district, school or library is welcome to use these feeds, free.** You don't need to run anything: point your firewall at the published files below. They're rebuilt hourly during the school day and reviewed every school morning.
