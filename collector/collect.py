@@ -158,6 +158,9 @@ def fetch_lists(cfg: dict) -> dict[str, tuple[str, set[str], bool]]:
     result = {}
     for src in cfg.get("lists", []):
         name, tier = src["name"], src.get("tier", "general")
+        if not src.get("enabled", True):
+            log(f"[lists] {name}: disabled in config; skipped")
+            continue
         cache = cache_dir / f"{name}.txt"
         hosts: set[str] = set()
         try:

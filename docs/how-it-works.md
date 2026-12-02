@@ -18,7 +18,7 @@ The collector (`collector/collect.py`) runs in GitHub Actions hourly during scho
 
 ## Stage 1: Curated lists
 
-**What:** downloads 14 community-maintained gaming blocklists (`config/sources.toml → [[lists]]`).
+**What:** downloads the community-maintained gaming blocklists enabled in `config/sources.toml → [[lists]]` (12 of 14; the two broad general-gaming catalogues, UT1 and its adblock re-publication, are kept in the config but disabled since 2026-12-02 — FortiGuard's Games and Gambling categories already cover them and they were the main source of false positives).
 
 | Check | What it does |
 |---|---|

@@ -5,7 +5,8 @@
 #                      school-bypass game sites (the ones FortiGuard usually does
 #                      NOT rate as Games). A smaller feed for low-capacity models.
 # tier = "general"  -> broad gaming category lists (mostly also rated Games by
-#                      FortiGuard; included anyway as defense in depth).
+#                      FortiGuard). enabled = false keeps a list's config but
+#                      skips it; set it back to true to restore the list.
 #
 # trusted = true    -> entries go straight into the feed (curated lists)
 # trusted = false   -> entries must pass the live fingerprint check first;
@@ -99,11 +100,15 @@ tier = "priority"
 trusted = true
 
 [[lists]]
-name = "gjohnpaull-games"       # merged list incl. bypass proxies, now.gg mirrors
+name = "gjohnpaull-games"       # UT1 games re-published in adblock form (+~2k); general gaming
 url = "https://raw.githubusercontent.com/gjohnpaull/adguard-games-blocklist/master/dist/games.txt"
 format = "adblock"
 tier = "general"
 trusted = true
+# 2026-12-02: disabled. 94% identical to ut1-games; FortiGuard's Games and
+# Gambling categories already rate these sites, and this list produced 5 of
+# the feed's first 6 false positives (classroom tools rated as games).
+enabled = false
 
 [[lists]]
 name = "marcuccione-browser-games"
@@ -148,6 +153,10 @@ url = "https://dsi.ut-capitole.fr/blacklists/download/games.tar.gz"
 format = "ut1"
 tier = "general"
 trusted = true
+# 2026-12-02: disabled. A catalogue of every games and gambling site on the
+# web (31.7k hosts not on any school-focused list; 15 of them bypass-related),
+# all rated Games/Gambling by FortiGuard already. Not this feed's purpose.
+enabled = false
 
 [[lists]]
 name = "adguard-services-gaming"  # Steam, Epic, Roblox, Minecraft, Riot, Xbox...
