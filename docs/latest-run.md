@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-02 11:08 UTC  
+Run: 2026-12-02 12:58 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -10,30 +10,30 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Curated lists downloaded | 14 |
 | List entries parsed and normalized | 87,339 |
 | GitHub repository searches | 31 |
-| GitHub repositories examined | 1,842 |
-| README files scanned for links | 27 |
+| GitHub repositories examined | 1,844 |
+| README files scanned for links | 36 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,693 |
-| Certificate Transparency queries | 9 |
-| Certificates examined | 6 |
-|   certificate-log source unreachable this run (skipped) | 0 |
+| Certificate Transparency queries | 0 |
+| Certificates examined | 0 |
+|   certificate-log source unreachable this run (skipped) | 1 |
 | CDN owners expanded (repo listings) | 3 |
 | CDN owner repositories listed | 0 |
 | CDN entry files found in owner repos | 0 |
 | GitHub code searches for loader files | 6 |
-| Loader-candidate files from code search | 470 |
-|   code searches that failed (check CODE_SEARCH_TOKEN) | 1 |
-| Links examined by the filters | 19,752 |
-|   dropped: allowlist | 4,986 |
-|   dropped: known non-game service | 162 |
+| Loader-candidate files from code search | 570 |
+|   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
+| Links examined by the filters | 27,937 |
+|   dropped: allowlist | 5,490 |
+|   dropped: known non-game service | 256 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 6,034 |
+|   dropped: README link with no game/bypass hint | 12,303 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 10 |
-| urlscan.io searches (proxy framework files, page titles) | 5 |
-|   urlscan.io results examined | 304 |
-|   skipped as wildcard-DNS noise | 241 |
+| urlscan.io searches (proxy framework files, page titles) | 0 |
+|   urlscan.io results examined | 0 |
+|   skipped as wildcard-DNS noise | 0 |
 | Repositories listed from watched GitHub orgs | 135 |
 | Script URLs from confirmed pages re-queued for mirror detection | 0 |
 | Game engines (GitHub owners) newly confirmed from page scripts | 0 |
@@ -49,7 +49,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Stalled bypass-list sites blocked as clones of known bypass pages | 0 |
 | Stalled bypass-list sites blocked for impersonating a known service | 0 |
 | Stalled bypass-list sites held for review (second signal) | 0 |
-| List domains checked in DNS for dead-domain maintenance | 751 |
+| List domains checked in DNS for dead-domain maintenance | 750 |
 |   no answer / inconclusive (re-checked later) | 750 |
 |   answered 'does not exist' (NXDOMAIN) | 0 |
 |   DNS check skipped (resolvers unreachable) | 0 |
@@ -60,15 +60,13 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   servers excluded as shared hosting | 3 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 1 |
 |   proxy server IPs held for review | 0 |
-| Live checks performed this run | 4 |
+| Live checks performed this run | 6 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
-| host | alive | 1 |
-| host | dead | 1 |
-| host | game | 2 |
+| host | alive | 6 |
 
 ## Feed output
 
@@ -95,7 +93,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | cdn | rejected | 2,012 |
 | host | confirmed | 1,404 |
 | host | dismissed | 77 |
-| host | pending | 71 |
+| host | pending | 77 |
 | host | rejected | 6,893 |
 | url | confirmed | 60 |
 | url | rejected | 9 |
