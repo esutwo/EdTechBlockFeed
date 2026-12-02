@@ -8,3 +8,4 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+cdn:gh/c3p0r2d2luke/lla/s/cloud/main-260521.svg	2026-11-25	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/c3p0r2d2luke/lla/s/cloud/main-260521.svg	HTTP 403
