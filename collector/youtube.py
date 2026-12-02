@@ -19,6 +19,7 @@ Standard library only.
 from __future__ import annotations
 
 import datetime as dt
+import gzip
 import json
 import os
 import re
@@ -114,12 +115,24 @@ def _call(http_get, endpoint: str, params: dict, key: str, log, metrics: dict, c
     except urllib.error.HTTPError as e:
         body = ""
         try:
-            body = e.read().decode("utf-8", "replace")[:300]
+            raw = e.read()
+            if (e.headers.get("Content-Encoding") or "").lower() == "gzip" or raw[:2] == b"\x1f\x8b":
+                raw = gzip.decompress(raw)
+            body = raw.decode("utf-8", "replace")[:300]
         except Exception:  # noqa: BLE001
             pass
-        if e.code == 403 and "quota" in body.lower():
-            raise QuotaExceeded(body) from e
-        log(f"[youtube] {endpoint}: HTTP {e.code} {body[:120]}")
+        reason = ""
+        try:
+            reason = json.loads(body)["error"]["errors"][0]["reason"]
+        except Exception:  # noqa: BLE001
+            pass
+        if e.code == 403 and ("quota" in body.lower() or reason == "quotaExceeded"):
+            raise QuotaExceeded(reason or body) from e
+        if endpoint == "commentThreads" and e.code in (403, 404):
+            # commentsDisabled / videoNotFound: routine, not worth a log line each
+            metrics["youtube_comments_unavailable"] += 1
+            return None
+        log(f"[youtube] {endpoint}: HTTP {e.code} {reason or body[:120]}")
         return None
     except Exception as e:  # noqa: BLE001
         log(f"[youtube] {endpoint}: {e}")

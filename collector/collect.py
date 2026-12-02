@@ -1647,6 +1647,7 @@ def write_run_report(stats: dict, entries: dict) -> None:
         ("  videos examined", g("youtube_videos_examined")),
         ("  videos relevant (bypass wording in title/description)", g("youtube_videos_relevant")),
         ("  links harvested", g("youtube_links_harvested")),
+        ("  videos with comments disabled or unavailable", g("youtube_comments_unavailable")),
         ("  API quota units used (free tier: 10,000/day)", g("youtube_quota_units")),
         ("  skipped: YOUTUBE_API_KEY not set", g("youtube_no_key")),
         ("  daily quota exhausted", g("youtube_quota_exhausted")),
