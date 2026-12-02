@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-02 22:59 UTC  
+Run: 2026-12-02 23:09 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -11,9 +11,17 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | List entries parsed and normalized | 87,339 |
 | GitHub repository searches | 31 |
 | GitHub repositories examined | 1,848 |
-| README files scanned for links | 8 |
+| README files scanned for links | 11 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,698 |
+| YouTube searches (video descriptions and comments) | 29 |
+|   videos examined | 160 |
+|   videos relevant (bypass wording in title/description) | 152 |
+|   links harvested | 592 |
+|   videos with comments disabled or unavailable | 11 |
+|   API quota units used (free tier: 10,000/day) | 3,056 |
+|   skipped: YOUTUBE_API_KEY not set | 0 |
+|   daily quota exhausted | 0 |
 | Certificate Transparency queries | 0 |
 | Certificate names examined (last few days only) | 0 |
 |   names matching a keyword or look-alike term | 0 |
@@ -24,11 +32,11 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | GitHub code searches for loader files | 6 |
 | Loader-candidate files from code search | 570 |
 |   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
-| Links examined by the filters | 9,333 |
-|   dropped: allowlist | 1,809 |
-|   dropped: known non-game service | 35 |
+| Links examined by the filters | 19,053 |
+|   dropped: allowlist | 4,434 |
+|   dropped: known non-game service | 63 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 11 |
+|   dropped: README link with no game/bypass hint | 5,546 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 10 |
@@ -38,18 +46,18 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Repositories listed from watched GitHub orgs | 135 |
 | Script URLs from confirmed pages re-queued for mirror detection | 0 |
 | Game engines (GitHub owners) newly confirmed from page scripts | 0 |
-| Sites with domain-shadowing DNS signals | 0 |
+| Sites with domain-shadowing DNS signals | 76 |
 | Sites re-queued after a fingerprint upgrade | 0 |
 | Links with a CDN path shape on unknown hosts | 0 |
 | Unknown hosts tested for being a new CDN/mirror | 0 |
 |   live checks on those hosts | 0 |
 |   new CDNs/mirrors confirmed this run | 0 |
-| Discovered sites held for review: top-ranked domain | 0 |
+| Discovered sites held for review: top-ranked domain | 2 |
 | Discovered sites held for review: established site, only a sub-page is a game | 0 |
 | Discovered sites held for review: possible domain shadowing | 0 |
-| Stalled bypass-list sites blocked as clones of known bypass pages | 0 |
-| Stalled bypass-list sites blocked for impersonating a known service | 0 |
-| Stalled bypass-list sites held for review (second signal) | 0 |
+| Stalled bypass-list sites blocked as clones of known bypass pages | 83 |
+| Stalled bypass-list sites blocked for impersonating a known service | 4 |
+| Stalled bypass-list sites held for review (second signal) | 4 |
 | List domains checked in DNS for dead-domain maintenance | 749 |
 |   no answer / inconclusive (re-checked later) | 749 |
 |   answered 'does not exist' (NXDOMAIN) | 0 |
@@ -57,45 +65,58 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Dead list domains kept out of the feed | 0 |
 |   failing, not yet dropped (need 3 checks over 14 days) | 4,710 |
 |   came back to life and returned to the feed | 0 |
-| Hostnames resolved for proxy-server detection | 0 |
-|   servers excluded as shared hosting | 3 |
+| Hostnames resolved for proxy-server detection | 104 |
+|   servers excluded as shared hosting | 22 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 1 |
-|   proxy server IPs held for review | 0 |
-| Live checks performed this run | 0 |
+|   proxy server IPs held for review | 1 |
+| Live checks performed this run | 330 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
+| cdn | alive | 2 |
+| cdn | loader | 7 |
+| host | alive | 186 |
+| host | dead | 45 |
+| host | game | 17 |
+| host | loader | 10 |
+| host | proxy | 18 |
+| url | alive | 34 |
+| url | dead | 2 |
+| url | game | 1 |
+| url | loader | 6 |
+| url | proxy | 2 |
 
 ## Feed output
 
 | Item | Count |
 |---|---:|
-| `domains.txt` entries | 85,763 |
-| `domains-priority.txt` entries | 25,714 |
-| `urls.txt` entries | 6,300 |
-| `proxyips.txt` entries (proxy server IPs) | 24 |
+| `domains.txt` entries | 85,901 |
+| `domains-priority.txt` entries | 25,850 |
+| `urls.txt` entries | 6,450 |
+| `proxyips.txt` entries (proxy server IPs) | 33 |
 | CDN owners blocked at owner level | 69 |
-| CDN repos blocked at repo level | 26 |
+| CDN repos blocked at repo level | 27 |
 | npm packages blocked | 6 |
 | Game engines blocked at owner level (learned + seeded) | 21 |
 | CDN mirror hosts covered | 21 |
-| Waiting for a human decision (`review/held.txt`) | 1 |
+| Waiting for a human decision (`review/held.txt`) | 8 |
 
 ## Tracked discoveries
 
 | Entry type | Status | Count |
 |---|---|---:|
-| cdn | confirmed | 1,641 |
+| cdn | confirmed | 1,648 |
 | cdn | dismissed | 20 |
-| cdn | pending | 25 |
+| cdn | pending | 27 |
 | cdn | rejected | 2,012 |
-| host | confirmed | 1,420 |
+| host | confirmed | 1,550 |
 | host | dismissed | 78 |
-| host | pending | 96 |
+| host | pending | 242 |
 | host | rejected | 6,893 |
-| url | confirmed | 60 |
+| url | confirmed | 87 |
+| url | pending | 18 |
 | url | rejected | 9 |
 
 ## Lists

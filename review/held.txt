@@ -8,4 +8,11 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+bullbstlol.s3.amazonaws.com	2026-12-02	stalled bypass-list site with registers a service worker	https://bullbstlol.s3.amazonaws.com/index.html	https://bullbstlol.s3.amazonaws.com/index.html HTTP 200 title='cherri'
+bullbstlol.s3.us-east-1.amazonaws.com	2026-12-02	stalled bypass-list site with registers a service worker	https://bullbstlol.s3.us-east-1.amazonaws.com/index.html	https://bullbstlol.s3.us-east-1.amazonaws.com/index.html HTTP 200 title='cherri'
+d29nzunukwpbhb.cloudfront.net	2026-12-02	stalled bypass-list site with registers a service worker	https://d29nzunukwpbhb.cloudfront.net	https://d29nzunukwpbhb.cloudfront.net HTTP 200 title='fern'
+d2e69ruz364kme.cloudfront.net	2026-12-02	stalled bypass-list site with registers a service worker	https://d2e69ruz364kme.cloudfront.net	https://d2e69ruz364kme.cloudfront.net HTTP 200 title='fern'
+instructure.storage.googleapis.com	2026-12-02	googleapis.com is a top-10000 site (Tranco #9); confirm manually	https://instructure.storage.googleapis.com/index.svg	https://instructure.storage.googleapis.com/index.svg svg foreignObject=True xhtml=True fullview=True active=['<script', "createelement('scrip", 'location.replace']
+ixlwork.storage.googleapis.com	2026-12-02	googleapis.com is a top-10000 site (Tranco #9); confirm manually	https://ixlwork.storage.googleapis.com/	https://ixlwork.storage.googleapis.com/ title='' strong=['3kh0', 'gnmath', 'selenite', 'truffled'] weak=['games', 'minecraft'] proxy=['/baremux/index.js', '/libcurl/index.mjs', '/scram/scramjet']
 ski.becker.foo	2026-12-02	possible domain shadowing (cname->n915g2d.skifree-multiplayer.fly.dev), no fingerprint yet	https://ski.becker.foo/	https://ski.becker.foo/ HTTP 200 title='SkiFree'
+ip:15.204.209.192	2026-12-02	6 names on one dedicated server, none confirmable (e.g. behind a challenge); names like tutor.paulaana.ro	server: mizu.tastytaters.org super.churchofsaintjohn.cfd test.aproposmarine.com tutor.paulaana.ro work.geo-sistemas.com.ar work.joe-ac-lawsuit.info	block -> add the IP to seeds/proxyips-confirmed.txt

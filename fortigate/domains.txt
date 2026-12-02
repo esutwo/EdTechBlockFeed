@@ -1361,6 +1361,11 @@ playcanv.as
 855crown.asia
 *.funnygames.asia
 funnygames.asia
+goguardian.g2g.asia
+goguardian2.g2g.asia
+goguardian3.g2g.asia
+goguardian4.g2g.asia
+goguardian5.g2g.asia
 *.gamescom.asia
 gamescom.asia
 *.gnjoy.asia
@@ -1369,6 +1374,8 @@ gnjoy.asia
 irunblocked.asia
 *.juegosjuegos.asia
 juegosjuegos.asia
+*.larp.asia
+larp.asia
 *.leetgamers.asia
 leetgamers.asia
 *.linkgamebaidoithuong.asia
@@ -1737,6 +1744,7 @@ alia.customer.netspace.net.au
 playbytherules.net.au
 *.pubgames.net.au
 pubgames.net.au
+work.raps.net.au
 *.roaring.net.au
 roaring.net.au
 *.trumps.net.au
@@ -2005,6 +2013,7 @@ lagged.bg
 myfreezoo.bg
 *.poki.bg
 poki.bg
+h2fdf5e.primebuildings.bg
 *.vgames.bg
 vgames.bg
 *.playstore.bio
@@ -3315,6 +3324,7 @@ christianity-rocks.cfd
 poly-track.cfd
 *.scramupdate.cfd
 scramupdate.cfd
+math.sealiesarcade.cfd
 *.1001spiele.ch
 1001spiele.ch
 *.29a.ch
@@ -3467,6 +3477,7 @@ adventurejump.cl
 amnesiagames.cl
 *.bura.cl
 bura.cl
+work.casaskrater.cl
 approving.at.certified.cl
 came.confiarriendo.cl
 acid.contactme.cl
@@ -3478,6 +3489,7 @@ thg-ms.dila.cl
 tung-school.dila.cl
 bums.edificare.cl
 bell.espinosa.cl
+no.explomillacura.cl
 *.fifachile.cl
 fifachile.cl
 bias.gcpservicios.cl
@@ -3487,6 +3499,7 @@ makes.gcpservicios.cl
 quotes.gcpservicios.cl
 self.gcpservicios.cl
 wee.gcpservicios.cl
+work.grilli.cl
 *.habbo.cl
 habbo.cl
 not-phishing-for-the-last-time.inoa.cl
@@ -3517,6 +3530,7 @@ thelord.cl
 *.travian.cl
 travian.cl
 adds.vaizer.cl
+h3206dd.wechchile.cl
 *.cargames.click
 cargames.click
 *.casinogametwist.click
@@ -6131,6 +6145,7 @@ al-qadim.com
 al3ab.com
 *.alabamacornhole.com
 alabamacornhole.com
+no.alalalal.com
 *.alawar.com
 alawar.com
 *.albedogames.com
@@ -6428,6 +6443,36 @@ amazinggamesnetwork.com
 *.amazingroulettecheapgamez.com
 amazingroulettecheapgamez.com
 luna.amazon.com
+algebranotebook.s3.amazonaws.com
+atlasgeography.s3.amazonaws.com
+biologyworkbook.s3.amazonaws.com
+chemistryworkshop.s3.amazonaws.com
+roundgames.com.s3.amazonaws.com
+fklarpers.s3.amazonaws.com
+fortnite-storage-live.s3.amazonaws.com
+lessonloft.s3.amazonaws.com
+lichgames.s3.amazonaws.com
+mathkit.s3.amazonaws.com
+notehaven.s3.amazonaws.com
+quillstudy.s3.amazonaws.com
+strawbloom.s3.amazonaws.com
+studyorbit.s3.amazonaws.com
+sumimath.s3.amazonaws.com
+unblocked-games.s3.amazonaws.com
+bullbstlol.s3.dualstack.us-east-1.amazonaws.com
+fklarpers.s3.dualstack.us-east-1.amazonaws.com
+lessonloft.s3.dualstack.us-east-1.amazonaws.com
+mathkit.s3.dualstack.us-east-1.amazonaws.com
+fklarpers.s3.us-east-1.amazonaws.com
+lessonloft.s3.us-east-1.amazonaws.com
+mathkit.s3.us-east-1.amazonaws.com
+strawberri-261110-p2cvcz.s3.us-east-1.amazonaws.com
+bluehaven-studyhub-6.s3.us-east-2.amazonaws.com
+cedarbrook-learnspot-9.s3.us-east-2.amazonaws.com
+copperhill-learndesk-8.s3.us-east-2.amazonaws.com
+goldfield-homework-12.s3.us-east-2.amazonaws.com
+ironwood-classwork-3.s3.us-east-2.amazonaws.com
+silvergate-classzone-5.s3.us-east-2.amazonaws.com
 *.amazongames.com
 amazongames.com
 balk.amber-cypress.com
@@ -11752,6 +11797,11 @@ cleverendeavourgames.com
 cleverlike.com
 *.clevermedia.com
 clevermedia.com
+hotdog.clicademia.com
+hotdoggoodatfortnite.clicademia.com
+hotdoggy.clicademia.com
+vdrtes.clicademia.com
+vrdtesucksatfortnite.clicademia.com
 innercore.clicdev.com
 *.clickcritters.com
 clickcritters.com
@@ -17146,6 +17196,7 @@ drive-mad-unblocked.firebaseapp.com
 drivemad.firebaseapp.com
 duck-life-game.firebaseapp.com
 ducklife.firebaseapp.com
+educationfr.firebaseapp.com
 emuvault-2.firebaseapp.com
 escaperoad.firebaseapp.com
 escaperoad2.firebaseapp.com
@@ -23318,6 +23369,7 @@ hagstromelectronics.com
 hahagames.com
 *.hahamini.com
 hahamini.com
+otra-vez.haigmed.com
 *.hailingfrequency.com
 hailingfrequency.com
 *.hainyah.com
@@ -25813,6 +25865,7 @@ jazzsports.com
 jbfsoftware.com
 *.jbones.com
 jbones.com
+nyxedu.jcoenen.com
 *.jcomjeune.com
 jcomjeune.com
 *.jcstudio-game.com
@@ -28162,6 +28215,7 @@ koboldsatemybaby.com
 kochmedia.com
 *.kochonland.com
 kochonland.com
+cheerfulpoems.kodkert.com
 *.kodotsgames.com
 kodotsgames.com
 *.kodugamelab.com
@@ -29100,8 +29154,25 @@ linkevolutionpro.com
 linkgameh5.com
 *.linkvertise.com
 linkvertise.com
+us-lax-4.linodeobjects.com
+classbay.us-lax-4.linodeobjects.com
+learnpad.us-lax-4.linodeobjects.com
+lessondesk.us-lax-4.linodeobjects.com
+notegrid.us-lax-4.linodeobjects.com
 notewell.us-lax-4.linodeobjects.com
+quizdesk.us-lax-4.linodeobjects.com
+rookexam.us-lax-4.linodeobjects.com
+rookgrade.us-lax-4.linodeobjects.com
+rooknote.us-lax-4.linodeobjects.com
+rookpage.us-lax-4.linodeobjects.com
+rookquiz.us-lax-4.linodeobjects.com
 studyloft.us-lax-4.linodeobjects.com
+studynook.us-lax-4.linodeobjects.com
+thinkbaby4.us-lax-4.linodeobjects.com
+thinkbaby5.us-lax-4.linodeobjects.com
+thinkbaby6.us-lax-4.linodeobjects.com
+thinkbaby7.us-lax-4.linodeobjects.com
+thinkbaby8.us-lax-4.linodeobjects.com
 *.linux-games.com
 linux-games.com
 *.linuxgamecast.com
@@ -29742,6 +29813,7 @@ m5games.com
 ma-bimbo.com
 *.maaslalani.com
 maaslalani.com
+aircargo.maasrazinternational.com
 *.mabination.com
 mabination.com
 *.mabinogiworld.com
@@ -33168,6 +33240,8 @@ nexusplanet.com
 nexusstudios.com
 *.nexustk.com
 nexustk.com
+bull.education.nexvoltepcbd.com
+learn.more.nexvoltepcbd.com
 *.nfggames.com
 nfggames.com
 *.nfl-picks.com
@@ -41342,6 +41416,7 @@ sega-dreamcast-info-games-preservation.com
 sega-mj.com
 *.segaarcade.com
 segaarcade.com
+creativeidea.segvlab.com
 *.seikens.com
 seikens.com
 *.seismicgames.com
@@ -43847,6 +43922,7 @@ stockholdergame.com
 stocking-galls.com
 *.stockrush.com
 stockrush.com
+sinceregrammar.stofcheck-ballinger.com
 *.stoicstudio.com
 stoicstudio.com
 *.stoigr.com
@@ -47048,6 +47124,7 @@ no.tribalwars.com
 tribalwars2.com
 *.tribearcade.com
 tribearcade.com
+calmthread.tribeoftwo.com
 *.tribetoy.com
 tribetoy.com
 *.tribox.com
@@ -48559,6 +48636,9 @@ urbansquall.com
 urbanstrifegame.com
 *.urbanwarthegame.com
 urbanwarthegame.com
+studyhub.urdunva.com
+sumi.urdunva.com
+voya.urdunva.com
 *.urgames.com
 urgames.com
 *.urlsnake.com
@@ -49759,6 +49839,7 @@ webgamesworld.com
 *.webglgames.com
 webglgames.com
 counter-strike.webi-fr.com
+work.webinfinite.com
 shadowfist.webjaw.com
 *.webjeux.com
 webjeux.com
@@ -55653,6 +55734,11 @@ spiele-spielen.eu
 spieleplanet.eu
 *.sudokuz.eu
 sudokuz.eu
+flver.syn-ack.eu
+kite.syn-ack.eu
+qasar.syn-ack.eu
+studyhub.syn-ack.eu
+sumi.syn-ack.eu
 *.themafiawarz.eu
 themafiawarz.eu
 *.toogames.eu
@@ -59349,6 +59435,7 @@ watch.benlaunches.icu
 freeslotsgames.icu
 *.8mgame.id
 8mgame.id
+hba2335.adiwarna.id
 *.agate.id
 agate.id
 *.asiangames2018.id
@@ -64006,6 +64093,7 @@ stormyskitten.github.io
 stratos-technologies-fzco.github.io
 strongdogxp.github.io
 studuser-git.github.io
+studyhallpro.github.io
 stunblocked.github.io
 stunt-simulator.github.io
 suasponte1313.github.io
@@ -67639,6 +67727,7 @@ skate.aaddpp.lol
 aim.lol
 *.arch.lol
 arch.lol
+math.bellschedule.lol
 *.bitlife.lol
 bitlife.lol
 *.brawl.lol
@@ -67685,6 +67774,7 @@ funshot.lol
 games.lol
 *.geometrydash.lol
 geometrydash.lol
+math.hi-ms-sailer.lol
 *.interstellar.lol
 interstellar.lol
 potion-of.invisibility.lol
@@ -67738,6 +67828,8 @@ skool.lol
 slopegame.lol
 *.snakebus.lol
 snakebus.lol
+*.speedgames.lol
+speedgames.lol
 *.stickbattle.lol
 stickbattle.lol
 *.suikagame.lol
@@ -68659,16 +68751,40 @@ uohlqsfi2d4.map.azionedge.net
 azuregaming.net
 delightful-pebble-0477dc310.6.azurestaticapps.net
 2dynamic.azurewebsites.net
+anchor3.b-cdn.net
+bloom13.b-cdn.net
+cedar9.b-cdn.net
+classnotes9.b-cdn.net
 d22cacc37ef3cc12d1ff.b-cdn.net
 duck-math.b-cdn.net
+fable4.b-cdn.net
+flare7.b-cdn.net
+flint12.b-cdn.net
+flint5.b-cdn.net
+frogfrog.b-cdn.net
 fusion-formula.b-cdn.net
 gsmedia.b-cdn.net
+ivory11.b-cdn.net
+learnspace9.b-cdn.net
 math-a1.b-cdn.net
 math-a2.b-cdn.net
 mathlessons.b-cdn.net
+pank.b-cdn.net
+peak10.b-cdn.net
+pine14.b-cdn.net
+quizpractice.b-cdn.net
+revisionpad.b-cdn.net
+sable8.b-cdn.net
 science-v1.b-cdn.net
 science-v2.b-cdn.net
+silver15.b-cdn.net
+solar1.b-cdn.net
+solar6.b-cdn.net
+timber2.b-cdn.net
 uni-class.b-cdn.net
+xycts.b-cdn.net
+xylo.b-cdn.net
+xylorr.b-cdn.net
 *.backgammon-online.net
 backgammon-online.net
 *.backgammoned.net
@@ -68679,6 +68795,7 @@ backroomsgame.net
 badagames.net
 *.badpiggies.net
 badpiggies.net
+h9161ce.badrag.net
 *.balloons1.net
 balloons1.net
 *.banal.net
@@ -69064,6 +69181,7 @@ clicjeux.net
 click-jeux.net
 d11jzht7mj96rr.cloudfront.net
 d139khpwsw1rlp.cloudfront.net
+d1b37nav7ubkpu.cloudfront.net
 d1b8zsan60tues.cloudfront.net
 d1imv5hmyw4kfp.cloudfront.net
 d1ljihqku73jk2.cloudfront.net
@@ -69080,6 +69198,7 @@ d2f6m7iljdd0z6.cloudfront.net
 d2gid9ydi5u955.cloudfront.net
 d2gve52fz9syn8.cloudfront.net
 d2nz5cnyijiuet.cloudfront.net
+d2vf22km7u4b9e.cloudfront.net
 d2xwcv6le5oreh.cloudfront.net
 d322cqt584bo4o.cloudfront.net
 d36l8uvdr9o0bm.cloudfront.net
@@ -69089,6 +69208,7 @@ d3mapax0c3izpi.cloudfront.net
 d3qubjunifc70f.cloudfront.net
 d3u0ui99s4kkgt.cloudfront.net
 dbdb8oq1j5mbu.cloudfront.net
+dj334tuxfntx2.cloudfront.net
 dnrweqffuwjtx.cloudfront.net
 dosl6rc74a8u6.cloudfront.net
 gointerstellar.cloudwatch.net
@@ -71559,6 +71679,7 @@ konoblemen.net
 kopy.net
 *.kostenlosspielen.net
 kostenlosspielen.net
+no.koyevi.net
 *.kraftzone.net
 kraftzone.net
 *.kreuzwort.net
@@ -73903,6 +74024,7 @@ vcmobile.net
 vdlp.net
 *.ventrue.net
 ventrue.net
+bull-33.venver.net
 *.verbobonc.net
 verbobonc.net
 *.vertigogaming.net
@@ -74810,6 +74932,7 @@ viaplay.no
 larp.now
 river.wave.bhimupadhyaya.com.np
 bestspark.windowpublication.com.np
+no.maryadafoundation.org.np
 *.schulministerium.nrw
 schulministerium.nrw
 *.allgames.nu
@@ -77303,6 +77426,8 @@ holyunblocker.org
 homearcade.org
 *.homepageclub.org
 homepageclub.org
+*.honeysaw.org
+honeysaw.org
 *.hopelab.org
 hopelab.org
 *.horse-games.org
@@ -79141,6 +79266,7 @@ ill.tantrum.org
 tarotux.org
 *.tarrantcountychessclub.org
 tarrantcountychessclub.org
+sharpcalculus.tasproject.org
 *.tasweb.org
 tasweb.org
 *.tauonline.org
@@ -79269,6 +79395,7 @@ torrentsgames.org
 tortillagames.org
 *.totalwar.org
 totalwar.org
+family.touchgrassnow.org
 *.tower-defense-games.org
 tower-defense-games.org
 *.towersdefense.org
@@ -80338,6 +80465,7 @@ ejocuri.ro
 ford.ekocleaner.ro
 schoolast3.ekocleaner.ro
 triplet.ekocleaner.ro
+work.eminescusm.ro
 afar.euasazic.ro
 *.farmerama.ro
 farmerama.ro
@@ -80540,6 +80668,7 @@ basketball-game-kz.ru
 *.bestgamer.ru
 bestgamer.ru
 totallynotsuspicious.at.all.biblosconsulting.ru
+bulet.biletscaner.ru
 thebestvideogames4u.blogspot.ru
 *.boardgamer.ru
 boardgamer.ru
@@ -81358,6 +81487,8 @@ ramcraft.ru
 razlozhi.ru
 *.restartcraft.ru
 restartcraft.ru
+losangeles.rezn.ru
+nyxlearning.rezn.ru
 *.royal-game.ru
 royal-game.ru
 *.ru-minecraft.ru
@@ -81478,6 +81609,7 @@ minecraft-kz.ucoz.ru
 ultragamer.ru
 *.ultraminepe.ru
 ultraminepe.ru
+bull.edu.unbendingwill.ru
 terra.uplanet.ru
 *.upminecraft.ru
 upminecraft.ru
@@ -81965,6 +82097,8 @@ crazygamesunblocked.site
 cutedressup.site
 *.dodi-repacks.site
 dodi-repacks.site
+*.dylanclient.site
+dylanclient.site
 *.fireboyandwatergirl.site
 fireboyandwatergirl.site
 *.fitgirl-repacks.site
@@ -83079,6 +83213,7 @@ gamerating.org.tw
 *.poedb.tw
 poedb.tw
 body.treetech.tw
+no.truefruit.tw
 *.yygame.tw
 yygame.tw
 acemodel.com.ua
@@ -85112,6 +85247,9 @@ tymedia.us
 *.unblockedgames76.us
 unblockedgames76.us
 uo.unreal.us
+flver.urrutia.us
+kite.urrutia.us
+qasar.urrutia.us
 *.valsoft.us
 valsoft.us
 *.viagamega.us
