@@ -1440,6 +1440,7 @@ freegame.build
 dominos.buzz
 *.freegames.bz
 freegames.bz
+login.360technologies.ca
 tb.caeland.ca
 *.gamesfree.ca
 gamesfree.ca
@@ -6709,6 +6710,7 @@ mvl.07705370532dev.update.asdf.loseyourip.com
 2dev.update.asdf.loseyourip.com
 mvd.370532dev.update.asdf.loseyourip.com
 whm.40207705370532dev.update.asdf.loseyourip.com
+54370532dev.update.asdf.loseyourip.com
 66042dev.update.asdf.loseyourip.com
 whm.70532dev.update.asdf.loseyourip.com
 nbepwwhm.dev.update.asdf.loseyourip.com
@@ -11302,6 +11304,7 @@ shop.dev.en.yuzu-2.vpn64.de
 www.en.yuzu-2.vpn64.de
 mvd.yuzu-2.vpn64.de
 www.mvd.yuzu-2.vpn64.de
+test.e.yuzu-4.vpn64.de
 update.en.mw.yuzu-4.vpn64.de
 wp.nmyjjas.yuzu-4.vpn64.de
 whm.dev.rxjeve.yuzu-4.vpn64.de
@@ -11652,6 +11655,7 @@ dinosaurgame-3d.pages.dev
 dirtline.pages.dev
 disease-spread-simulation-roblox.pages.dev
 dlpsgames-click-y68.pages.dev
+dm-unbl0cker-azg.pages.dev
 dmg-db.pages.dev
 doctor-like-roblox-games.pages.dev
 dombesteindata-play.pages.dev
@@ -18414,6 +18418,7 @@ vanshulgoyal101.github.io
 vasquezjosiah20-lang.github.io
 vattenfisk3n.github.io
 vbhl-overlord.github.io
+veenabadgujar.github.io
 verikoolguy.github.io
 verkerkand-cyber.github.io
 vertextvv.github.io
@@ -22807,6 +22812,8 @@ retrobowlonline.online
 riddle-school.online
 *.robloxunblocked.online
 robloxunblocked.online
+*.science-learning.online
+science-learning.online
 *.skribblio.online
 skribblio.online
 *.slimerancher.online
@@ -22935,6 +22942,7 @@ math.canvas-lms.22web.org
 games.aarp.org
 update.dev.ci.bebanndakorou-scandj.accesscam.org
 dev.login.bebanndakorou-scandj.accesscam.org
+api.www.login.bebanndakorou-scandj.accesscam.org
 update.en.we.bebanndakorou-scandj.accesscam.org
 update.ww.bebanndakorou-scandj.accesscam.org
 5update.beta.wwwapp.bebanndakorou-scandj.accesscam.org
