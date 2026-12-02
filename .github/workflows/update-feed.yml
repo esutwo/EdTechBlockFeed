@@ -73,6 +73,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           URLSCAN_API_KEY: ${{ secrets.URLSCAN_API_KEY }}   # optional
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}   # optional: YouTube description/comment links
           CODE_SEARCH_TOKEN: ${{ secrets.CODE_SEARCH_TOKEN }}   # read-only PAT for GitHub code search
         run: python3 collector/collect.py
 
