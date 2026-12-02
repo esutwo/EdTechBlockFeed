@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-02 21:42 UTC  
+Run: 2026-12-02 21:47 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -11,7 +11,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | List entries parsed and normalized | 87,339 |
 | GitHub repository searches | 31 |
 | GitHub repositories examined | 1,847 |
-| README files scanned for links | 19 |
+| README files scanned for links | 5 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,698 |
 | Certificate Transparency queries | 9 |
@@ -23,11 +23,11 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | GitHub code searches for loader files | 6 |
 | Loader-candidate files from code search | 570 |
 |   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
-| Links examined by the filters | 12,388 |
-|   dropped: allowlist | 2,080 |
-|   dropped: known non-game service | 95 |
+| Links examined by the filters | 9,440 |
+|   dropped: allowlist | 1,864 |
+|   dropped: known non-game service | 58 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 2,097 |
+|   dropped: README link with no game/bypass hint | 27 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 10 |
@@ -37,7 +37,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Repositories listed from watched GitHub orgs | 135 |
 | Script URLs from confirmed pages re-queued for mirror detection | 0 |
 | Game engines (GitHub owners) newly confirmed from page scripts | 0 |
-| Sites with domain-shadowing DNS signals | 1 |
+| Sites with domain-shadowing DNS signals | 0 |
 | Sites re-queued after a fingerprint upgrade | 0 |
 | Links with a CDN path shape on unknown hosts | 0 |
 | Unknown hosts tested for being a new CDN/mirror | 0 |
@@ -60,20 +60,19 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   servers excluded as shared hosting | 3 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 1 |
 |   proxy server IPs held for review | 0 |
-| Live checks performed this run | 3 |
+| Live checks performed this run | 0 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
-| host | alive | 3 |
 
 ## Feed output
 
 | Item | Count |
 |---|---:|
-| `domains.txt` entries | 85,764 |
-| `domains-priority.txt` entries | 25,715 |
+| `domains.txt` entries | 85,763 |
+| `domains-priority.txt` entries | 25,714 |
 | `urls.txt` entries | 6,300 |
 | `proxyips.txt` entries (proxy server IPs) | 24 |
 | CDN owners blocked at owner level | 69 |
@@ -81,19 +80,19 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | npm packages blocked | 6 |
 | Game engines blocked at owner level (learned + seeded) | 21 |
 | CDN mirror hosts covered | 21 |
-| Waiting for a human decision (`review/held.txt`) | 3 |
+| Waiting for a human decision (`review/held.txt`) | 1 |
 
 ## Tracked discoveries
 
 | Entry type | Status | Count |
 |---|---|---:|
-| cdn | confirmed | 1,642 |
-| cdn | dismissed | 19 |
+| cdn | confirmed | 1,641 |
+| cdn | dismissed | 20 |
 | cdn | pending | 25 |
 | cdn | rejected | 2,012 |
 | host | confirmed | 1,420 |
-| host | dismissed | 77 |
-| host | pending | 95 |
+| host | dismissed | 78 |
+| host | pending | 94 |
 | host | rejected | 6,893 |
 | url | confirmed | 60 |
 | url | rejected | 9 |

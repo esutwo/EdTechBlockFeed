@@ -2608,8 +2608,6 @@ azaleasdolls.com
 azerion.com
 *.azurgames.com
 azurgames.com
-*.baamboozle.com
-baamboozle.com
 *.babygames.com
 babygames.com
 *.babyhazelgames.com
@@ -22287,6 +22285,7 @@ trochoi.net
 trollrunner.net
 *.truckloader.net
 truckloader.net
+google.taildad5f7.ts.net
 *.ttvnw.net
 ttvnw.net
 *.ubg100.net

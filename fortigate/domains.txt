@@ -7841,8 +7841,6 @@ azzer.com
 b2bslots.com
 *.b3ta.com
 b3ta.com
-*.baamboozle.com
-baamboozle.com
 *.babaroga.com
 babaroga.com
 *.babeltimeus.com
@@ -73798,6 +73796,7 @@ tron20.net
 tropicana.net
 *.truckloader.net
 truckloader.net
+google.taildad5f7.ts.net
 *.tt-forums.net
 tt-forums.net
 *.ttdpatch.net
