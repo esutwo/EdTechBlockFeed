@@ -91,6 +91,8 @@ url = "https://raw.githubusercontent.com/dkorunic/browser-games-blocklist/main/h
 format = "adblock"
 tier = "priority"
 trusted = true
+# 2026-12-02: disabled. general browser-game portals (Friv, Kongregate, Ikariam); rated Games by FortiGuard; source of a classroom-tool false positive. Outside this feed's scope (see README › Scope).
+enabled = false
 
 [[lists]]
 name = "nuneze54-games"         # strong on github.io / onrender mirrors
@@ -116,6 +118,8 @@ url = "https://raw.githubusercontent.com/marcuccione/pihole-browser-games-blockl
 format = "hosts"
 tier = "priority"
 trusted = true
+# 2026-12-02: disabled. chess.com, sporcle.com, kongregate.com and similar; classroom-used sites, Games category. Outside this feed's scope (see README › Scope).
+enabled = false
 
 [[lists]]
 name = "bridgerhung-games"
@@ -123,6 +127,8 @@ url = "https://raw.githubusercontent.com/bridgerhung/adblock/main/games"
 format = "adblock"
 tier = "priority"
 trusted = true
+# 2026-12-02: disabled. commercial games (Sega, Tarkov) plus a few unblockedgames* sites josuha already carries. Outside this feed's scope (see README › Scope).
+enabled = false
 
 [[lists]]
 name = "panamastem-minigames"
@@ -130,6 +136,8 @@ url = "https://raw.githubusercontent.com/panamastem/Pihole-BlockLists-OnlineMini
 format = "hosts"
 tier = "priority"
 trusted = true
+# 2026-12-02: disabled. general gaming incl. roblox.com, minecraft.com and youtube.com; rated Games by FortiGuard. Outside this feed's scope (see README › Scope).
+enabled = false
 
 [[lists]]
 name = "mmcohen-online-games"   # MIT
@@ -137,6 +145,8 @@ url = "https://raw.githubusercontent.com/mmcohen-tech/parsa-blocklists/main/onli
 format = "hosts"
 tier = "priority"
 trusted = true
+# 2026-12-02: disabled. poki, friv, fortnite; rated Games by FortiGuard. Outside this feed's scope (see README › Scope).
+enabled = false
 
 [[lists]]
 name = "game-proxy-gist"        # stale (2025-05); many hijacked small-business
@@ -164,6 +174,8 @@ url = "https://raw.githubusercontent.com/AdguardTeam/HostlistsRegistry/main/asse
 format = "adguard-services"
 tier = "general"
 trusted = true
+# 2026-12-02: disabled. commercial platforms (Steam, Epic, Rockstar, Roblox); rated Games by FortiGuard. Outside this feed's scope (see README › Scope).
+enabled = false
 
 # ---------------------------------------------------------------------------
 # GitHub discovery: repositories tagged with these topics / matching these
