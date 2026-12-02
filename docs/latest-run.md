@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-02 22:47 UTC  
+Run: 2026-12-02 22:55 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -11,10 +11,10 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | List entries parsed and normalized | 87,339 |
 | GitHub repository searches | 31 |
 | GitHub repositories examined | 1,848 |
-| README files scanned for links | 27 |
+| README files scanned for links | 9 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,698 |
-| Certificate Transparency queries | 16 |
+| Certificate Transparency queries | 0 |
 | Certificate names examined (last few days only) | 0 |
 |   names matching a keyword or look-alike term | 0 |
 |   certificate-log source unreachable this run (skipped) | 0 |
@@ -24,11 +24,11 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | GitHub code searches for loader files | 6 |
 | Loader-candidate files from code search | 570 |
 |   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
-| Links examined by the filters | 19,536 |
-|   dropped: allowlist | 11,513 |
-|   dropped: known non-game service | 77 |
+| Links examined by the filters | 9,360 |
+|   dropped: allowlist | 1,808 |
+|   dropped: known non-game service | 34 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 287 |
+|   dropped: README link with no game/bypass hint | 37 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 10 |
@@ -38,7 +38,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Repositories listed from watched GitHub orgs | 135 |
 | Script URLs from confirmed pages re-queued for mirror detection | 0 |
 | Game engines (GitHub owners) newly confirmed from page scripts | 0 |
-| Sites with domain-shadowing DNS signals | 1 |
+| Sites with domain-shadowing DNS signals | 0 |
 | Sites re-queued after a fingerprint upgrade | 0 |
 | Links with a CDN path shape on unknown hosts | 0 |
 | Unknown hosts tested for being a new CDN/mirror | 0 |
@@ -94,7 +94,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | cdn | rejected | 2,012 |
 | host | confirmed | 1,420 |
 | host | dismissed | 78 |
-| host | pending | 95 |
+| host | pending | 96 |
 | host | rejected | 6,893 |
 | url | confirmed | 60 |
 | url | rejected | 9 |
