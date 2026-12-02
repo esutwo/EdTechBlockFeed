@@ -846,6 +846,7 @@ krunker-game-frontend.vercel.app
 kyles-game-hub.vercel.app
 launchpad-games-lobby.vercel.app
 lmogolyan-arcade.vercel.app
+luckbox-kappa.vercel.app
 lullwood.vercel.app
 madeleine-os2.vercel.app
 main-retro-bowl.vercel.app
@@ -49318,6 +49319,8 @@ vosenigmes.com
 vostokgames.com
 *.voxelstorm.com
 voxelstorm.com
+*.voxmaxa.com
+voxmaxa.com
 *.voxraygames.com
 voxraygames.com
 *.voyagerliveaction.com
@@ -63773,6 +63776,7 @@ shadowsonic1997.github.io
 shaffear.github.io
 shafik86.github.io
 shahisha1.github.io
+shahryartariq.github.io
 shahzaib2014khan1-hue.github.io
 shajhgsjhgajshgkjajasfhlkahlalfd.github.io
 shakespearegeek.github.io
