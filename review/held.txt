@@ -10,3 +10,4 @@
 # entry	held_since	reason	check_url	evidence
 cdn:gh/c3p0r2d2luke/lla/s/cloud/main-260521.svg	2026-11-25	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/c3p0r2d2luke/lla/s/cloud/main-260521.svg	HTTP 403
 google.taildad5f7.ts.net	2026-12-02	ts.net is a top-10000 site (Tranco #3611); confirm manually	https://google.taildad5f7.ts.net/	https://google.taildad5f7.ts.net/ title='Scramjet Proxy' strong=[] weak=[] proxy=['/baremux/index.js', '/scram/scramjet', 'baremux']
+ski.becker.foo	2026-12-02	possible domain shadowing (cname->n915g2d.skifree-multiplayer.fly.dev), no fingerprint yet	https://ski.becker.foo/	https://ski.becker.foo/ HTTP 200 title='SkiFree'
