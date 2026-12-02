@@ -315,7 +315,7 @@ class Candidates:
             return
 
         # 3. Whole hosts.
-        if self.allow.matches(host):
+        if allowed(self.allow, host):  # a single bucket host is not covered by its service's wildcard
             METRICS["links_dropped_allowlist"] += 1
             return
         if NOISE.matches(host):

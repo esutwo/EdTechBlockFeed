@@ -347,6 +347,7 @@ enabled = true
 trusted_sources = [
   "aggregator:https://raw.githubusercontent.com/yourworstnightmare1/proxy-list/",
   "urlscan:",
+  "youtube:",     # links advertised in bypass/proxy videos (2026-12-02)
 ]
 # Same normalized page on this many hosts from those sources = a deployed clone.
 min_cluster = 3

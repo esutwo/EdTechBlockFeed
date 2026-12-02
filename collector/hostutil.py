@@ -108,11 +108,29 @@ class Matcher:
 # Google Cloud Storage bucket addresses (<bucket>.storage.googleapis.com).
 # Each one belongs to a single bucket owner, so blocking one never affects a
 # Google service; the broad *.googleapis.com protection doesn't apply to them.
-_GCS_BUCKET = re.compile(r"^[a-z0-9][a-z0-9_.-]{1,220}[a-z0-9]\.storage\.googleapis\.com$")
+# One object-storage bucket or CDN zone per hostname. Such a host belongs to
+# whoever made the bucket, so it may be blocked on its own even though the
+# service as a whole (*.amazonaws.com, *.googleapis.com) is allowlisted.
+# Shared path-style endpoints (s3.amazonaws.com/<bucket>) are not matched;
+# those are handled by path in seeds/url-platforms.txt.
+_B = r"[a-z0-9][a-z0-9_.-]{1,220}[a-z0-9]"
+_BUCKET_HOST = re.compile(
+    r"^(?:"
+    + _B + r"\.storage\.googleapis\.com"                                   # GCS
+    + r"|" + _B + r"\.s3\.amazonaws\.com"                                   # S3 global
+    + r"|" + _B + r"\.s3[.-](?:dualstack\.)?[a-z]{2}-[a-z]+-\d\.amazonaws\.com"   # S3 regional
+    + r"|" + _B + r"\.s3-website[.-][a-z]{2}-[a-z]+-\d\.amazonaws\.com"     # S3 static site
+    + r"|" + _B + r"\.[a-z]{2}-[a-z]+-\d\.linodeobjects\.com"               # Linode Object Storage
+    + r"|" + _B + r"\.[a-z]{3}\d\.(?:cdn\.)?digitaloceanspaces\.com"        # DigitalOcean Spaces
+    + r"|" + _B + r"\.blob\.core\.windows\.net"                            # Azure Blob
+    + r"|pub-[0-9a-f]{32}\.r2\.dev"                                          # Cloudflare R2 public
+    + r"|" + _B + r"\.oss-[a-z]{2}-[a-z]+(?:-\d)?\.aliyuncs\.com"           # Alibaba OSS
+    + r")$")
 
 
 def is_bucket_host(host: str) -> bool:
-    return bool(_GCS_BUCKET.match(host))
+    """One bucket / zone per hostname (see _BUCKET_HOST)."""
+    return bool(_BUCKET_HOST.match(host))
 
 
 def allowed(allow: "Matcher", host: str) -> bool:

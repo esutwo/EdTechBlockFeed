@@ -5,3 +5,13 @@
 sites.google.com    ^/(?:view/[^/?#]+|a/[^/]+/[^/?#]+|(?!view/|a/|u/|new|s/)[^/]+\.[^/]+/[^/?#]+)
 script.google.com   ^/(?:a/macros/[^/]+/s/[^/]+|macros/s/[^/]+)
 codehs.com          ^/(?:sandbox|share)/[^/]+/[^/?#]+
+# Path-style object storage: the shared endpoint is never blocked whole, one
+# bucket (first path segment) can be. Virtual-hosted buckets
+# (<bucket>.s3.amazonaws.com) are whole hosts; see is_bucket_host().
+storage.googleapis.com          ^/[^/?#]+
+s3.amazonaws.com                ^/[^/?#]+
+s3.us-east-1.amazonaws.com      ^/[^/?#]+
+s3.us-east-2.amazonaws.com      ^/[^/?#]+
+s3.us-west-1.amazonaws.com      ^/[^/?#]+
+s3.us-west-2.amazonaws.com      ^/[^/?#]+
+s3.dualstack.us-east-1.amazonaws.com    ^/[^/?#]+
