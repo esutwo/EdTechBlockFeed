@@ -10480,6 +10480,8 @@ capcommobile.com
 capcomusa.com
 *.capeplayhouse.com
 capeplayhouse.com
+*.caperarcade.com
+caperarcade.com
 *.capitalatplay.com
 capitalatplay.com
 *.capitalgainsandgames.com
@@ -11466,6 +11468,8 @@ chronocompendium.com
 chronodivide.com
 *.chronogame.com
 chronogame.com
+*.chronologygame.com
+chronologygame.com
 *.chronx.com
 chronx.com
 *.chubbypixel.com
@@ -30197,6 +30201,8 @@ maplesimulator.com
 mapletip.com
 *.mapmage.com
 mapmage.com
+*.maponica.com
+maponica.com
 *.maps4heroes.com
 maps4heroes.com
 *.mapwow.com
@@ -30768,6 +30774,8 @@ melkot.com
 mellow-games.com
 *.melnworld.com
 melnworld.com
+*.melodyfight.com
+melodyfight.com
 *.melodyvr.com
 melodyvr.com
 *.melonsandbox.com
@@ -33928,6 +33936,7 @@ okayplayer.com
 okbridge.com
 *.okgamehay.com
 okgamehay.com
+games.okhten.com
 *.okino.com
 okino.com
 *.okko-thegame.com
@@ -35035,6 +35044,8 @@ panicball.com
 panicbarn.com
 *.panicbuttongames.com
 panicbuttongames.com
+*.panicpit.com
+panicpit.com
 *.panicpop.com
 panicpop.com
 *.panlogicgames.com
@@ -58540,6 +58551,8 @@ sudokuonline.games
 sukabet.games
 *.sums.games
 sums.games
+*.superglue.games
+superglue.games
 *.superliquidsoccer.games
 superliquidsoccer.games
 *.surefire.games
@@ -61725,6 +61738,7 @@ blueberri0.github.io
 blueisancat.github.io
 blunts294.github.io
 bmanblox.github.io
+bmdy5.github.io
 bmdy6.github.io
 bmiqueias-07.github.io
 bns34.github.io
@@ -84647,7 +84661,8 @@ flappy-bird.uk
 freesphere.uk
 *.huedle.uk
 huedle.uk
-games.mathclass.uk
+*.mathclass.uk
+mathclass.uk
 *.mathsolver.uk
 mathsolver.uk
 *.mattle.uk

@@ -3109,6 +3109,8 @@ candystood.com
 canopian.com
 *.capcom.com
 capcom.com
+*.caperarcade.com
+caperarcade.com
 *.capybara-clicker.com
 capybara-clicker.com
 *.capybara-game.com
@@ -3263,6 +3265,8 @@ chromedino.com
 chromedinogame.com
 *.chronodivide.com
 chronodivide.com
+*.chronologygame.com
+chronologygame.com
 *.chuchugame.com
 chuchugame.com
 *.cincodemayosolitaire.com
@@ -6880,6 +6884,8 @@ studyhub.mantavyagajjar.com
 ttpscience.mantavyagajjar.com
 *.manyland.com
 manyland.com
+*.maponica.com
+maponica.com
 *.marapets.com
 marapets.com
 *.marbleblast.com
@@ -6969,6 +6975,8 @@ meelandio.com
 meeplixgames.com
 *.megafunz.com
 megafunz.com
+*.melodyfight.com
+melodyfight.com
 *.melonsandbox.com
 melonsandbox.com
 *.melvoridle.com
@@ -7485,6 +7493,7 @@ ogienwoda.com
 alga.ohbah.com
 *.okagame.com
 okagame.com
+games.okhten.com
 *.okonaonline.com
 okonaonline.com
 bond.okzk.com
@@ -7863,6 +7872,8 @@ paisdelosjuegos.com
 paixnidia.com
 *.panicbuttongames.com
 panicbuttongames.com
+*.panicpit.com
+panicpit.com
 *.panzerrush.com
 panzerrush.com
 *.papalouie.com
@@ -13768,6 +13779,8 @@ sudokufree.games
 sudokuonline.games
 *.sums.games
 sums.games
+*.superglue.games
+superglue.games
 *.superliquidsoccer.games
 superliquidsoccer.games
 *.sz.games
@@ -15724,6 +15737,7 @@ blueberri0.github.io
 blueisancat.github.io
 blunts294.github.io
 bmanblox.github.io
+bmdy5.github.io
 bmdy6.github.io
 bmiqueias-07.github.io
 bns34.github.io
@@ -25344,7 +25358,8 @@ cookieclicker.uk
 flappy-bird.uk
 *.huedle.uk
 huedle.uk
-games.mathclass.uk
+*.mathclass.uk
+mathclass.uk
 *.mathsolver.uk
 mathsolver.uk
 baba.icemail.me.uk
