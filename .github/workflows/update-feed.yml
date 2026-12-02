@@ -64,6 +64,11 @@ jobs:
             exit 1
           fi
 
+      - name: Install optional dependencies
+        # psycopg: crt.sh's PostgreSQL interface for Certificate Transparency.
+        # The collector is otherwise standard library only and runs without it.
+        run: python3 -m pip install -q "psycopg[binary]>=3.2,<4"
+
       - name: Run collector
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

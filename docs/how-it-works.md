@@ -68,7 +68,14 @@ Nine pages that students pass around, each listing hundreds to thousands of live
 
 ### 2c. Certificate Transparency
 
-Every HTTPS site needs a public certificate, so a search of the public certificate logs (crt.sh) for names containing `unblocked`, `ubg`, `gn-math`, `eaglercraft` and similar finds new sites within hours of their creation. Certificates older than 45 days are ignored. crt.sh is often slow, so this source is best-effort.
+Every HTTPS site needs a public certificate, so a search of the public certificate logs for names containing bypass keywords (`unblocked`, `ubg`, `gn-math`, `eaglercraft`, `scramjet`, ... in `config/sources.toml → [ct]`) finds new sites within hours of their creation, before any link list has them. Optional **look-alike terms** (`lookalike_terms`: the short names of member districts, co-ops and ESUs) catch sites built to impersonate a school, such as a `<school>-coop.org` subdomain that FortiGuard rates as Education.
+
+- **Source:** crt.sh's public PostgreSQL interface (`host crt.sh, db certwatch, user guest`), which accepts a date window, so each term returns only the last `lookback_days` (7) of certificates in seconds. The JSON web endpoint is the automatic fallback; it has no date filter and is often slow, which is why earlier runs examined only a handful of certificates.
+- **Cadence:** at most one sweep every `interval_hours` (6). An unreachable run leaves the timestamp alone so the next run retries.
+- **What it can and cannot see:** platforms that issue one certificate per site (`it.com`, `ts.net`, `web.app`, `edgeone.dev`, dynamic-DNS providers) and custom domains show up here. Platforms with a wildcard certificate (`pages.dev`, `github.io`, `vercel.app`, `netlify.app`, `workers.dev`) never list individual sites in CT; the other sources cover those.
+- **Noise control:** wildcard-DNS and throwaway services in `skip_domains` are dropped; short terms must sit inside one label piece (`ubg77`, `my-ubg`), so `ubg` does not match `club-grand`.
+
+Counted in latest-run.md as *Certificate Transparency queries*, *Certificate names examined* and *names matching a keyword or look-alike term*.
 
 ### 2d. CDN loaders: owner expansion
 

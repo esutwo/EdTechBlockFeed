@@ -212,15 +212,39 @@ urls = [
 ]
 
 # ---------------------------------------------------------------------------
-# Certificate Transparency (crt.sh). Finds brand-new hosts on free hosting
-# platforms whose names contain these keywords. crt.sh is often slow/down;
-# failures are logged and skipped.
+# Certificate Transparency (crt.sh). Every HTTPS site gets a public
+# certificate; searching the logs for names containing bypass keywords finds
+# sites hours after they are created, before any link list has them.
+#
+# Catches custom domains and platforms that issue one certificate per site
+# (it.com, ts.net, web.app, edgeone.dev, duckdns.org ...). Platforms with a
+# wildcard certificate (pages.dev, github.io, vercel.app, netlify.app,
+# workers.dev) never show individual sites here; other sources cover those.
+#
+# method = "postgres" uses crt.sh's public PostgreSQL interface (host crt.sh,
+# db certwatch, user guest; needs the psycopg package, installed by the
+# workflow). It accepts a date window, so each term costs seconds instead of
+# a full-history scan. Falls back to the JSON web endpoint automatically.
 # ---------------------------------------------------------------------------
 
 [ct]
 enabled = true
-keywords = ["unblocked", "unblockedgames", "ubg", "gnmath", "gn-math", "eaglercraft", "freegames", "schoolgames", "mathgames"]
-suffixes = ["pages.dev", "vercel.app", "netlify.app", "github.io", "workers.dev", "onrender.com", "it.com", "web.app"]
+method = "postgres"           # "postgres" (fallback: web) or "web"
+interval_hours = 6            # at most one CT sweep per this many hours
+lookback_days = 7             # certificates issued within this window
+max_names_per_term = 5000
+pg_statement_timeout_s = 120
+probe_timeout = 20
+keywords = [
+  "unblocked", "unblock", "ubg", "unblockedgames", "gnmath", "gn-math",
+  "eaglercraft", "freegames", "schoolgames", "mathgames", "classroom6x",
+  "nowgg", "scramjet", "ultraviolet", "rammerhead", "interstellar-proxy",
+]
+# Names of member districts, co-ops and ESUs that bypass sites imitate
+# (e.g. "educationalcoop", a district's short name). Lower-case, no dots.
+lookalike_terms = []
+# Noise: dynamic-DNS and wildcard-IP services that flood keyword matches.
+skip_domains = ["sslip.io", "nip.io", "traefik.me", "local-ip.co", "local-ip.sh", "localtest.me"]
 
 # ---------------------------------------------------------------------------
 # Shared-CDN loaders (GitHub repos / npm packages opened through jsDelivr,

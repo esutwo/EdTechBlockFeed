@@ -450,13 +450,97 @@ def discover_aggregators(cfg: dict, cands: Candidates) -> None:
         log(f"[aggregator] {url}: {n} links")
 
 
-def discover_ct(cfg: dict, cands: Candidates) -> None:
-    ct = cfg.get("ct", {})
-    if not ct.get("enabled"):
-        return
-    cutoff = TODAY - dt.timedelta(days=45)
-    # Fail fast: crt.sh is often unreachable from CI runners; one short probe
-    # instead of minutes of retries per keyword.
+def _ct_terms(ct: dict) -> list[str]:
+    """Search terms: the configured keywords plus any look-alike terms (names
+    of member districts, co-ops and school tools that bypass sites imitate)."""
+    terms = list(ct.get("keywords", [])) + list(ct.get("lookalike_terms", []))
+    seen: set[str] = set()
+    out = []
+    for t in terms:
+        t = t.strip().lower()
+        if t and t not in seen:
+            seen.add(t)
+            out.append(t)
+    return out
+
+
+def _ct_name_matches(term: str, host: str) -> bool:
+    """Does a certificate name contain the term? Short terms must sit inside
+    one label piece ('ubg77', 'my-ubg') so 'ubg' does not match 'club-grand';
+    longer terms also match across a hyphen ('gnmath' in 'gn-math')."""
+    labels = host.split(".")
+    pieces = [p for lb in labels for p in lb.split("-")]
+    if any(term in p for p in pieces) or any(term in lb for lb in labels):
+        return True
+    flat = term.replace("-", "")
+    return len(flat) >= 6 and any(flat in lb.replace("-", "") for lb in labels)
+
+
+def _ct_postgres(ct: dict, terms: list[str], lookback_days: int) -> dict[str, list[tuple[str, dt.date]]] | None:
+    """Query crt.sh's public PostgreSQL interface (host crt.sh, db certwatch,
+    user guest). Unlike the web endpoint it accepts a date window, so each
+    term returns only the last few days of certificates instead of every
+    certificate ever logged. Returns None if the interface is unusable this
+    run (no driver, unreachable, or every query failed)."""
+    try:
+        import psycopg  # type: ignore  # optional dependency, installed in CI
+    except ImportError:
+        log("[ct] psycopg not installed; using the crt.sh web endpoint")
+        return None
+    try:
+        conn = psycopg.connect(
+            host=ct.get("pg_host", "crt.sh"), port=ct.get("pg_port", 5432),
+            dbname="certwatch", user="guest", connect_timeout=ct.get("probe_timeout", 20),
+            options=f"-c statement_timeout={int(ct.get('pg_statement_timeout_s', 120)) * 1000}",
+            autocommit=True,
+        )
+    except Exception as e:  # noqa: BLE001
+        log(f"[ct] crt.sh postgres unreachable ({str(e)[:80]})")
+        return None
+    # The full-text index on identities() is the only fast path; the ILIKE
+    # re-check keeps substring semantics (the FTS parser splits on dots and
+    # hyphens, so it alone would also match e.g. 'ubg' inside 'club-grand').
+    sql = (
+        "SELECT ci.name_value, x509_notBefore(ci.certificate)::date "
+        "FROM certificate_and_identities ci "
+        "WHERE plainto_tsquery('certwatch', %s) @@ identities(ci.certificate) "
+        "  AND ci.name_value ILIKE %s "
+        "  AND ci.name_type IN ('dNSName', 'commonName') "
+        "  AND x509_notBefore(ci.certificate) >= now() - make_interval(days => %s) "
+        "LIMIT %s"
+    )
+    limit = int(ct.get("max_names_per_term", 5000))
+    out: dict[str, list[tuple[str, dt.date]]] = {}
+    failed = 0
+    try:
+        with conn, conn.cursor() as cur:
+            for term in terms:
+                try:
+                    cur.execute(sql, (term, f"%{term}%", lookback_days, limit))
+                    out[term] = [(r[0], r[1]) for r in cur.fetchall()]
+                except Exception as e:  # noqa: BLE001
+                    failed += 1
+                    out[term] = []
+                    log(f"[ct] {term}: postgres query failed ({str(e)[:80]})")
+                    try:
+                        conn.rollback()
+                    except Exception:  # noqa: BLE001
+                        pass
+    finally:
+        try:
+            conn.close()
+        except Exception:  # noqa: BLE001
+            pass
+    if terms and failed == len(terms):
+        return None
+    return out
+
+
+def _ct_web(ct: dict, terms: list[str], lookback_days: int) -> dict[str, list[tuple[str, dt.date]]]:
+    """Fallback: the crt.sh JSON endpoint. It has no date filter, so each
+    query returns every unexpired certificate matching the term; slow and
+    often times out, which is why it is only the fallback."""
+    cutoff = TODAY - dt.timedelta(days=lookback_days)
     try:
         http_get("https://crt.sh/?q=example.com&output=json&exclude=expired",
                  timeout=ct.get("probe_timeout", 20), max_bytes=200_000)
@@ -464,42 +548,95 @@ def discover_ct(cfg: dict, cands: Candidates) -> None:
         pass  # reachable, just unhappy with the probe query
     except Exception as e:  # noqa: BLE001
         METRICS["ct_unreachable"] += 1
-        log(f"[ct] crt.sh unreachable ({str(e)[:60]}); skipped this run")
-        return
+        log(f"[ct] crt.sh web endpoint unreachable ({str(e)[:60]}); skipped this run")
+        return {}
 
-    def one(kw):
+    def one(term):
         url = ("https://crt.sh/?" + urllib.parse.urlencode(
-            {"q": f"%{kw}%", "output": "json", "exclude": "expired"}))
+            {"q": f"%{term}%", "output": "json", "exclude": "expired"}))
+        err = None
         for attempt in range(3):
             try:
-                data, _ = http_get(url, timeout=60, max_bytes=100_000_000)
-                return kw, json.loads(data or b"[]")
+                data, _ = http_get(url, timeout=90, max_bytes=100_000_000)
+                rows = json.loads(data or b"[]")
+                out = []
+                for row in rows:
+                    try:
+                        nb = dt.date.fromisoformat(str(row.get("not_before", ""))[:10])
+                    except ValueError:
+                        continue
+                    if nb < cutoff:
+                        continue
+                    for name in str(row.get("name_value", "")).split("\n"):
+                        out.append((name, nb))
+                return term, out
             except Exception as e:  # noqa: BLE001
                 err = e
                 if not isinstance(e, urllib.error.HTTPError):
                     break  # network-level failure: retrying won't help this run
                 time.sleep(5 * (attempt + 1))
-        log(f"[ct] {kw}: {err}")
-        return kw, []
+        log(f"[ct] {term}: {err}")
+        return term, []
 
-    with cf.ThreadPoolExecutor(3) as ex:
-        for kw, rows in ex.map(one, ct.get("keywords", [])):
-            n = 0
-            for row in rows:
-                try:
-                    if dt.date.fromisoformat(row.get("not_before", "")[:10]) < cutoff:
-                        continue
-                except ValueError:
-                    continue
-                for name in str(row.get("name_value", "")).split("\n"):
-                    h = normalize_host(name)
-                    if h and kw.replace("-", "") in h.replace("-", ""):
-                        cands.add(f"https://{h}/", f"ct:{kw}", priority=2)
-                        n += 1
-            METRICS["ct_queries"] += 1
-            METRICS["ct_certificates_examined"] += len(rows)
-            METRICS["ct_names_matched"] += n
-            log(f"[ct] {kw}: {len(rows)} certs, {n} names")
+    with cf.ThreadPoolExecutor(2) as ex:
+        return dict(ex.map(one, terms))
+
+
+def discover_ct(cfg: dict, cands: Candidates, state: dict) -> None:
+    """Certificate Transparency: new certificates whose names contain a
+    bypass keyword or a look-alike term. Catches custom domains and hosts on
+    platforms that issue one certificate per site (it.com, ts.net, web.app,
+    edgeone.dev, ...). Platforms with a wildcard certificate (pages.dev,
+    github.io, vercel.app, netlify.app, workers.dev) never appear here; those
+    are covered by the other sources."""
+    ct = cfg.get("ct", {})
+    if not ct.get("enabled"):
+        return
+    last = state.get("ct_last")
+    if last:
+        age_h = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(last)).total_seconds() / 3600
+        if age_h < ct.get("interval_hours", 6):
+            log(f"[ct] skipped (last run {age_h:.1f}h ago)")
+            return
+    terms = _ct_terms(ct)
+    if not terms:
+        return
+    # Look back far enough to cover a few missed runs; names already known are
+    # de-duplicated by the candidate set / state, so overlap is harmless.
+    lookback = int(ct.get("lookback_days", 7))
+    results = None
+    if ct.get("method", "postgres") == "postgres":
+        results = _ct_postgres(ct, terms, lookback)
+        method = "postgres"
+    if results is None:
+        results = _ct_web(ct, terms, lookback)
+        method = "web"
+        if not results:
+            return  # unreachable: leave ct_last alone so the next run retries
+    skip = Matcher(["*." + d for d in ct.get("skip_domains", [])])
+    total_rows = 0
+    for term, rows in results.items():
+        n = 0
+        seen: set[str] = set()
+        for name, _nb in rows:
+            if name.startswith("*."):
+                name = name[2:]  # a wildcard cert names the parent; test that
+            h = normalize_host(name)
+            if not h or h in seen:
+                continue
+            seen.add(h)
+            if skip.matches(h):
+                continue
+            if _ct_name_matches(term, h):
+                cands.add(f"https://{h}/", f"ct:{term}", priority=2)
+                n += 1
+        METRICS["ct_queries"] += 1
+        METRICS["ct_certificates_examined"] += len(rows)
+        METRICS["ct_names_matched"] += n
+        total_rows += len(rows)
+        log(f"[ct] {term}: {len(rows)} names in {lookback}d, {n} candidates ({method})")
+    state["ct_last"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    log(f"[ct] {method}: {total_rows} names examined over {len(results)} terms")
 
 
 def discover_cdn(cfg: dict, cands: Candidates, state: dict) -> None:
@@ -1273,7 +1410,7 @@ def main() -> int:
         discover_aggregators(cfg, cands)
         discover_urlscan(cfg, cands, state)
         if not args.no_ct:
-            discover_ct(cfg, cands)
+            discover_ct(cfg, cands, state)
         discover_cdn(cfg, cands, state)
         detect_new_cdns(cfg, cands, state)
         log(f"[discovery] {len(cands.items)} candidate entries")
@@ -1494,7 +1631,8 @@ def write_run_report(stats: dict, entries: dict) -> None:
         ("Student link-list pages scanned", g("aggregator_pages_fetched")),
         ("Links harvested from link lists", g("aggregator_links_harvested")),
         ("Certificate Transparency queries", g("ct_queries")),
-        ("Certificates examined", g("ct_certificates_examined")),
+        ("Certificate names examined (last few days only)", g("ct_certificates_examined")),
+        ("  names matching a keyword or look-alike term", g("ct_names_matched")),
         ("  certificate-log source unreachable this run (skipped)", g("ct_unreachable")),
         ("CDN owners expanded (repo listings)", g("cdn_owners_expanded")),
         ("CDN owner repositories listed", g("cdn_owner_repos_listed")),
