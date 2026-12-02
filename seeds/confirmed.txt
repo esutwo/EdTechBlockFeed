@@ -99,3 +99,4 @@ poly2.benlaunches.icu              # 2026-11-26 review: math_class games network
 valodokagames.github.io            # 2026-11-26 review: "Valodoka Games" game site ("built for gamers & students"), currently a coming-soon page
 vh-prod-math-class-main-6f638f-09230ec8.livemy.site  # 2026-11-26 review: "math_class" games deploy; host sleeping, platform closing
 xiafei.netlify.app                 # 2026-11-26 review: interactive character-poking toy ("player name"), game-like, no school use
+google.taildad5f7.ts.net           # 2026-12-02 review: Tailscale Funnel host serving a Scramjet web proxy (baremux/scramjet loader); offline at review time
