@@ -28,6 +28,7 @@ jobs:
           python-version: "3.12"
       - name: Restore saved state (read-only, for learned words / maintainers)
         run: |
+          mkdir -p data
           git fetch --depth=1 origin state && git show origin/state:data/state.json > data/state.json || true
       - name: Run the source
         env:

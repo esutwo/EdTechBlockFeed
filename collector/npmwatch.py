@@ -37,6 +37,7 @@ import collections
 import datetime as dt
 import json
 import re
+import time
 import urllib.error
 import urllib.parse
 
@@ -115,17 +116,33 @@ def _name_hit(text: str, words: list[str]) -> str | None:
     return None
 
 
-def _get_json(http_get, url: str, log, timeout: int = 30, headers: dict | None = None):
-    try:
-        data, _ = http_get(url, timeout=timeout, headers=headers or {"Accept": "application/json"})
-        return json.loads(data)
-    except urllib.error.HTTPError as e:
-        if e.code not in (404,):
-            log(f"[npm] {url.split('?')[0][:90]}: HTTP {e.code}")
-        return None
-    except Exception as e:  # noqa: BLE001
-        log(f"[npm] {url.split('?')[0][:90]}: {str(e)[:80]}")
-        return None
+def _get_json(http_get, url: str, log, timeout: int = 30, headers: dict | None = None, attempts: int = 3):
+    for attempt in range(attempts):
+        try:
+            data, _ = http_get(url, timeout=timeout, headers=headers or {"Accept": "application/json"})
+            return json.loads(data)
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < attempts - 1:
+                try:
+                    wait = int(e.headers.get("Retry-After", "0"))
+                except ValueError:
+                    wait = 0
+                time.sleep(max(wait, 5 * (attempt + 1)))
+                continue
+            if e.code not in (404,):
+                log(f"[npm] {url.split('?')[0][:90]}: HTTP {e.code}")
+            return None
+        except Exception as e:  # noqa: BLE001
+            log(f"[npm] {url.split('?')[0][:90]}: {str(e)[:80]}")
+            return None
+    return None
+
+
+def _search_call(http_get, query: str, size: int, log):
+    """registry search, spaced out: the registry rate-limits bursts (429)."""
+    time.sleep(1.5)
+    return _get_json(http_get, f"{REGISTRY}-/v1/search?" + urllib.parse.urlencode(
+        {"text": query, "size": size}), log)
 
 
 # --- the three discovery directions ----------------------------------------
@@ -182,8 +199,7 @@ def _search(cfg: dict, http_get, log, metrics: dict, words: list[str], seen: dic
     queries = list(n.get("search_queries", [])) + words[: int(n.get("search_learned_words", 15))]
     found: set[str] = set()
     for q in dict.fromkeys(queries):
-        res = _get_json(http_get, f"{REGISTRY}-/v1/search?" + urllib.parse.urlencode(
-            {"text": q, "size": int(n.get("search_size", 100))}), log)
+        res = _search_call(http_get, q, int(n.get("search_size", 100)), log)
         metrics["npm_searches"] += 1
         if not res:
             continue
@@ -226,8 +242,7 @@ def _maintainers(cfg: dict, state: dict, http_get, log, metrics: dict) -> set[st
            if not a.get("last_expanded") or (dt.date.today() - dt.date.fromisoformat(a["last_expanded"])).days >= expand_days]
     found: set[str] = set()
     for user in due[:per_run]:
-        res = _get_json(http_get, f"{REGISTRY}-/v1/search?" + urllib.parse.urlencode(
-            {"text": f"maintainer:{user}", "size": 250}), log)
+        res = _search_call(http_get, f"maintainer:{user}", 250, log)
         metrics["npm_searches"] += 1
         if res is None:
             continue
@@ -266,7 +281,8 @@ def _triage(cfg: dict, name: str, http_get, log, metrics: dict, words: list[str]
     if not word and not static_like:
         return None
     # File listing from jsDelivr (also primes the CDN cache, harmless).
-    listing = _get_json(http_get, f"{JSDELIVR_API}{urllib.parse.quote(name, safe='@')}@{version}?structure=flat",
+    # jsDelivr wants @scope/name literally; the registry wanted the slash encoded.
+    listing = _get_json(http_get, f"{JSDELIVR_API}{urllib.parse.quote(name, safe='@/')}@{version}?structure=flat",
                         log, timeout=45)
     names: list[str] = []
     if listing and isinstance(listing.get("files"), list):
@@ -274,18 +290,18 @@ def _triage(cfg: dict, name: str, http_get, log, metrics: dict, words: list[str]
     markers = [f for f in names if MARKER_RE.search(f)]
     if names and not markers:
         metrics["npm_triaged_no_markers"] += 1
-        return None
+        return None  # listed, and nothing page-like inside: a library
+    if not names and not (word and static_like):
+        metrics["npm_triaged_unlisted"] += 1
+        return None  # no listing: only a static-shaped package with a word is worth a fetch
     entry = None
     for pref in ENTRY_PREFERENCE:
         if pref in markers:
             entry = pref
             break
-    if entry is None and markers:
-        entry = sorted(markers, key=len)[0]
     if entry is None:
-        if not word:
-            return None
-        entry = "index.html"  # listing unavailable: let the fingerprint try the usual entry
+        pages = sorted((f for f in markers if re.search(r"\.(html?|svg)$", f, re.I)), key=len)
+        entry = pages[0] if pages else (sorted(markers, key=len)[0] if markers else "index.html")
     reason = f"word:{word}" if word else f"static:{files}files,0deps"
     if markers:
         reason += f",markers:{len(markers)}"

@@ -1707,6 +1707,8 @@ def write_run_report(stats: dict, entries: dict) -> None:
         ("  registry searches (seed words, learned words, maintainers)", g("npm_searches")),
         ("  maintainer accounts expanded", g("npm_maintainers_expanded")),
         ("  packages triaged (packument + file listing)", g("npm_packages_triaged")),
+        ("  rejected at triage: listed but no page-like file inside", g("npm_triaged_no_markers")),
+        ("  rejected at triage: no file listing and not static-shaped", g("npm_triaged_unlisted")),
         ("  candidates handed to the fingerprint", g("npm_candidates")),
         ("  already removed by npm (security holding package)", g("npm_already_removed")),
         ("  decoy words learned from confirmed names", g("npm_words_learned")),
