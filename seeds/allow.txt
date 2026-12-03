@@ -130,3 +130,6 @@ gofund.me
 *.buzzin.live
 # 2026-12-02: baamboozle.com (teacher-hosted classroom quiz game, same family as Kahoot/Gimkit); listed as games by gjohnpaull and dkorunic
 *.baamboozle.com
+# 2026-12-03: GameMaker (game engine used in CS/game-design classes; engine site, not a games portal). Confirmed on weak markers only ('games', '2048') via a README mention -> redirect
+*.gamemaker.io
+*.yoyogames.com
