@@ -23,3 +23,7 @@ bulsobk.s3.amazonaws.com/index.svg
 # 2026-11-26 review: gn-math game loaders on hosts that can't be blocked whole
 cdn.inksoft.com/images/clipart/svg/2570/designer2092032341814427648under/
 www.sololearn.com/en/compiler-playground/W6oaP0W77da1
+# 2026-12-03 reported: path-style S3 bucket; "Solara" games/proxy front end tab-cloaked as IXL, hidden SEO text and an
+# EducationalOrganization schema.org block to get rated Education. Same IXL cloak as the accesscam.org DDNS fleet.
+s3.amazonaws.com/caddyprep
+caddyprep.s3.amazonaws.com
