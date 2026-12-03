@@ -318,7 +318,6 @@ shopping.elemporio.ar	confirmed	different-servers-than-parent	aggregator:https:/
 sinceregrammar.stofcheck-ballinger.com	confirmed	different-servers-than-parent	youtube:4S2ONHpA2HM
 sirmathgood.art-motel.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 siryessir.srivaishnavam.org.au	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-ski.becker.foo	pending	cname->n915g2d.skifree-multiplayer.fly.dev	aggregator:https://raw.githubusercontent.com/Carter54git/Ult
 sky.haze.bumon.ar	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 smartbio.elemporio.ar	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 smartstudy.bumon.ar	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm

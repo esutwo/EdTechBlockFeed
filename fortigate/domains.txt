@@ -6581,8 +6581,6 @@ meaburro.com
 mecharoyale.com
 *.mediagecko.com
 mediagecko.com
-*.mediareduce.com
-mediareduce.com
 *.mediatonicgames.com
 mediatonicgames.com
 *.meegames.com
@@ -8516,8 +8514,6 @@ scarymazegameworld.com
 scaryshawarmakiosk.com
 *.scaryteacher.com
 scaryteacher.com
-*.scenario.com
-scenario.com
 *.schoolgamesfree.com
 schoolgamesfree.com
 *.schoolnetworkadminsarethebest.com
@@ -10213,8 +10209,6 @@ yourwebgame.com
 youxionline.com
 *.yovogames.com
 yovogames.com
-*.yoyogames.com
-yoyogames.com
 *.yp3d.com
 yp3d.com
 *.yu-gi-oh-arena.com
@@ -11925,8 +11919,6 @@ client.tlochsta.dev
 *.unblockedgames.dev
 unblockedgames.dev
 eaglercraft-launcher.vexr.dev
-*.voidless.dev
-voidless.dev
 hoof-game.a2040404.workers.dev
 super-3t.aggiovato.workers.dev
 bloxcraft-ubg.bucket-ported.workers.dev
@@ -12299,6 +12291,7 @@ freegames.fm
 game.fm
 *.games.fm
 games.fm
+ski.becker.foo
 *.10001games.fr
 10001games.fr
 *.1001games.fr
@@ -13265,8 +13258,6 @@ retromania.gg
 retrovault.gg
 *.run3.gg
 run3.gg
-*.scenario.gg
-scenario.gg
 *.slopegame.gg
 slopegame.gg
 *.snake-game.gg
@@ -14432,8 +14423,6 @@ gamebuddies.io
 gameer.io
 *.gamelite.io
 gamelite.io
-*.gamemaker.io
-gamemaker.io
 *.gamerelay.io
 gamerelay.io
 *.games-online.io
@@ -18854,8 +18843,6 @@ shootem.io
 shootup.io
 *.shotwars.io
 shotwars.io
-*.sifting.io
-sifting.io
 *.silvergames.io
 silvergames.io
 *.simplegames.io
@@ -19120,8 +19107,6 @@ swordmasters.io
 swordz.io
 *.sworm.io
 sworm.io
-*.synthesys.io
-synthesys.io
 *.tacticscore.io
 tacticscore.io
 *.takemine.io
@@ -20179,6 +20164,8 @@ d1wnrmoe2jrw0g.cloudfront.net
 d21u3ic0kp9e91.cloudfront.net
 d239rcypmdrr3x.cloudfront.net
 d294gk6z3w9l13.cloudfront.net
+d29nzunukwpbhb.cloudfront.net
+d2e69ruz364kme.cloudfront.net
 d2f6m7iljdd0z6.cloudfront.net
 d2gid9ydi5u955.cloudfront.net
 d2gve52fz9syn8.cloudfront.net
