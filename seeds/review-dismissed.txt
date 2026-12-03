@@ -97,3 +97,16 @@ bridge.playgama.com          # 2026-11-26 review: Playgama game SDK script; *.pl
 cdn:gh/Stockable/games/ballerjerb.html            # 2026-11-26 review: Backrooms game page; owner blocked via seeds/cdn-owners-block.txt
 cdn:gh/lolration/Mojang-hello/Novix_26.1.2.html   # 2026-11-26 review: Minecraft web port; owner blocked via seeds/cdn-owners-block.txt
 cdn:gh/c3p0r2d2luke/lla/s/cloud/main-260521.svg   # 2026-12-02 review: still a live SVG loader for CloudMoon; owner blocked via seeds/cdn-owners-block.txt
+# 2026-12-03 review
+mediareduce.com              # 2026-12-03 review: Amazon/Shopify product-image tool, not a game site
+scenario.com                 # 2026-12-03 review: AI game-asset generation tool (behind a Vercel checkpoint), not a game site
+scenario.gg                  # 2026-12-03 review: redirects to scenario.com (AI asset tool), not a game site
+sifting.io                   # 2026-12-03 review: market-data API, not a game site
+synthesys.io                 # 2026-12-03 review: AI marketing-video tool, not a game site
+voidless.dev                 # 2026-12-03 review: AI game-asset marketplace for developers, not a playable game site
+repl.it                      # 2026-12-03 review: Replit coding platform (login page for a repo import); established tool, not a game site
+cdn:gh/task4z/classroom-15x/images/4723dd7441/catclass/logo.svg   # 2026-12-03 review: live catclass.space loader; owner blocked via seeds/cdn-owners-block.txt
+cdn:gh/task4z/classroom-15x/images/f3033a32d3/catclass/logo.svg   # 2026-12-03 review: catclass.space loader; owner blocked via seeds/cdn-owners-block.txt
+cdn:gh/rykcbaoolNEW/duck/duckmath.svg   # 2026-12-03 review: live duckmath games SVG loader (Quizlet-disguised); owner blocked via seeds/cdn-owners-block.txt
+# 2026-12-03 review: kept blocked through seeds/confirmed.txt; listed here so they leave review/held.txt
+aha.game                     # 2026-12-03 review: kept blocked (seeds/confirmed.txt)

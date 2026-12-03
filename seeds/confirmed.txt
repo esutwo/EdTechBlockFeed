@@ -100,3 +100,9 @@ valodokagames.github.io            # 2026-11-26 review: "Valodoka Games" game si
 vh-prod-math-class-main-6f638f-09230ec8.livemy.site  # 2026-11-26 review: "math_class" games deploy; host sleeping, platform closing
 xiafei.netlify.app                 # 2026-11-26 review: interactive character-poking toy ("player name"), game-like, no school use
 google.taildad5f7.ts.net           # 2026-12-02 review: Tailscale Funnel host serving a Scramjet web proxy (baremux/scramjet loader); offline at review time
+# 2026-12-03 review
+d29nzunukwpbhb.cloudfront.net      # 2026-12-03 review: "fern" bypass app (from a bypass list); service-worker shell, tab cloaked as "Dashboard | Coursera", loads from unrelated mirror domains, Adsterra ads
+d2e69ruz364kme.cloudfront.net      # 2026-12-03 review: same "fern" bypass app as d29nzunukwpbhb.cloudfront.net (identical page and service worker)
+ski.becker.foo                     # 2026-12-03 review: SkiFree multiplayer browser game (CNAME to a fly.dev game app)
+# 2026-12-03 review: blocked sites whose fingerprint lapsed, re-checked by hand
+aha.game                           # 2026-12-03 review: "AHA Games" casual game portal (2000+ games, Play Now)
