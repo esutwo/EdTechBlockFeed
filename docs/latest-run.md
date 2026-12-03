@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-03 17:03 UTC  
+Run: 2026-12-03 21:00 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -10,8 +10,8 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Curated lists downloaded | 6 |
 | List entries parsed and normalized | 16,350 |
 | GitHub repository searches | 31 |
-| GitHub repositories examined | 1,850 |
-| README files scanned for links | 13 |
+| GitHub repositories examined | 1,851 |
+| README files scanned for links | 54 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,704 |
 | YouTube searches (video descriptions and comments) | 0 |
@@ -22,18 +22,18 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   API quota units used (free tier: 10,000/day) | 0 |
 |   skipped: YOUTUBE_API_KEY not set | 0 |
 |   daily quota exhausted | 0 |
-| npm registry: publishes scanned from the changes feed | 0 |
-|   name hits in the changes feed | 0 |
-|   registry searches (seed words, learned words, maintainers) | 0 |
+| npm registry: publishes scanned from the changes feed | 20,000 |
+|   name hits in the changes feed | 79 |
+|   registry searches (seed words, learned words, maintainers) | 21 |
 |   maintainer accounts expanded | 0 |
-|   packages triaged (packument + file listing) | 0 |
-|   rejected at triage: listed but no page-like file inside | 0 |
+|   packages triaged (packument + file listing) | 55 |
+|   rejected at triage: listed but no page-like file inside | 31 |
 |   rejected at triage: pages only under test/example/docs | 0 |
-|   rejected at triage: generic word (game, math...) without a static-site shape | 0 |
+|   rejected at triage: generic word (game, math...) without a static-site shape | 23 |
 |   rejected at triage: no file listing and not static-shaped | 0 |
-|   candidates handed to the fingerprint | 0 |
+|   candidates handed to the fingerprint | 1 |
 |   already removed by npm (security holding package) | 0 |
-|   decoy words learned from confirmed names | 0 |
+|   decoy words learned from confirmed names | 26 |
 |   changes feed unavailable | 0 |
 | Certificate Transparency queries | 16 |
 | Certificate names examined (last few days only) | 0 |
@@ -43,23 +43,23 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | CDN owner repositories listed | 0 |
 | CDN entry files found in owner repos | 0 |
 | GitHub code searches for loader files | 6 |
-| Loader-candidate files from code search | 570 |
-|   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
-| Links examined by the filters | 24,787 |
-|   dropped: allowlist | 5,187 |
-|   dropped: known non-game service | 548 |
+| Loader-candidate files from code search | 470 |
+|   code searches that failed (check CODE_SEARCH_TOKEN) | 1 |
+| Links examined by the filters | 22,290 |
+|   dropped: allowlist | 2,980 |
+|   dropped: known non-game service | 212 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 9,783 |
+|   dropped: README link with no game/bypass hint | 8,935 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
-|   dropped: CDN file in a test/fixture folder | 9 |
-| urlscan.io searches (proxy framework files, page titles) | 0 |
-|   urlscan.io results examined | 0 |
-|   skipped as wildcard-DNS noise | 0 |
+|   dropped: CDN file in a test/fixture folder | 10 |
+| urlscan.io searches (proxy framework files, page titles) | 5 |
+|   urlscan.io results examined | 310 |
+|   skipped as wildcard-DNS noise | 249 |
 | Repositories listed from watched GitHub orgs | 135 |
 | Script URLs from confirmed pages re-queued for mirror detection | 0 |
 | Game engines (GitHub owners) newly confirmed from page scripts | 0 |
-| Sites with domain-shadowing DNS signals | 0 |
+| Sites with domain-shadowing DNS signals | 3 |
 | Sites re-queued after a fingerprint upgrade | 0 |
 | Links with a CDN path shape on unknown hosts | 0 |
 | Unknown hosts tested for being a new CDN/mirror | 0 |
@@ -69,7 +69,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Discovered sites held for review: established site, only a sub-page is a game | 0 |
 | Discovered sites held for review: possible domain shadowing | 0 |
 | Stalled bypass-list sites blocked as clones of known bypass pages | 0 |
-| Stalled bypass-list sites blocked for impersonating a known service | 0 |
+| Stalled bypass-list sites blocked for impersonating a known service | 1 |
 | Stalled bypass-list sites held for review (second signal) | 0 |
 | List domains checked in DNS for dead-domain maintenance | 34 |
 |   no answer / inconclusive (re-checked later) | 34 |
@@ -78,23 +78,28 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Dead list domains kept out of the feed | 0 |
 |   failing, not yet dropped (need 3 checks over 14 days) | 208 |
 |   came back to life and returned to the feed | 0 |
-| Hostnames resolved for proxy-server detection | 0 |
+| Hostnames resolved for proxy-server detection | 3 |
 |   servers excluded as shared hosting | 21 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 0 |
 |   proxy server IPs held for review | 0 |
-| Live checks performed this run | 0 |
+| Live checks performed this run | 19 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
+| cdn | alive | 1 |
+| host | alive | 11 |
+| host | dead | 1 |
+| host | game | 2 |
+| host | proxy | 4 |
 
 ## Feed output
 
 | Item | Count |
 |---|---:|
-| `domains.txt` entries | 24,700 |
-| `domains-priority.txt` entries | 24,700 |
+| `domains.txt` entries | 24,707 |
+| `domains-priority.txt` entries | 24,707 |
 | `urls.txt` entries | 7,070 |
 | `proxyips.txt` entries (proxy server IPs) | 35 |
 | CDN owners blocked at owner level | 70 |
@@ -110,11 +115,11 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |---|---|---:|
 | cdn | confirmed | 1,710 |
 | cdn | dismissed | 23 |
-| cdn | pending | 246 |
+| cdn | pending | 247 |
 | cdn | rejected | 2,028 |
-| host | confirmed | 1,560 |
+| host | confirmed | 1,567 |
 | host | dismissed | 93 |
-| host | pending | 221 |
+| host | pending | 232 |
 | host | rejected | 6,953 |
 | url | confirmed | 87 |
 | url | pending | 18 |
