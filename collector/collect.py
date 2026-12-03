@@ -1708,6 +1708,7 @@ def write_run_report(stats: dict, entries: dict) -> None:
         ("  maintainer accounts expanded", g("npm_maintainers_expanded")),
         ("  packages triaged (packument + file listing)", g("npm_packages_triaged")),
         ("  rejected at triage: listed but no page-like file inside", g("npm_triaged_no_markers")),
+        ("  rejected at triage: pages only under test/example/docs", g("npm_triaged_incidental")),
         ("  rejected at triage: no file listing and not static-shaped", g("npm_triaged_unlisted")),
         ("  candidates handed to the fingerprint", g("npm_candidates")),
         ("  already removed by npm (security holding package)", g("npm_already_removed")),

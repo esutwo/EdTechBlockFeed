@@ -70,6 +70,10 @@ MARKER_RE = re.compile(
     r"scramjet\.[a-z.]*js|bare-?mux[^/]*\.js|epoxy[^/]*\.js|wisp[^/]*\.js|"
     r"rammerhead[^/]*\.js|games?\.json|.*\.swf)$", re.I)
 ENTRY_PREFERENCE = ("index.html", "index.svg", "index.htm")
+# A page that only exists under one of these directories is a library's
+# example or test fixture, not a site.
+INCIDENTAL_DIR_RE = re.compile(r"(^|/)(tests?|__tests__|spec|specs|fixtures?|examples?|demos?|docs?|"
+                               r"templates?|samples?|benchmarks?|coverage|storybook|\.storybook)/", re.I)
 
 
 def _tokens(name: str) -> list[str]:
@@ -288,6 +292,10 @@ def _triage(cfg: dict, name: str, http_get, log, metrics: dict, words: list[str]
     if listing and isinstance(listing.get("files"), list):
         names = [f.get("name", "").lstrip("/") for f in listing["files"] if isinstance(f, dict)]
     markers = [f for f in names if MARKER_RE.search(f)]
+    if markers and all(INCIDENTAL_DIR_RE.search(f) for f in markers):
+        metrics["npm_triaged_incidental"] += 1
+        return None  # pages only under test/example/docs: a library's fixtures
+    markers = [f for f in markers if not INCIDENTAL_DIR_RE.search(f)]
     if names and not markers:
         metrics["npm_triaged_no_markers"] += 1
         return None  # listed, and nothing page-like inside: a library
