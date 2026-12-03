@@ -24,3 +24,4 @@ gh zaka13alt       # 2026-11-30 review: "zaka" games/proxy site and WurstX repos
 gh frnlol          # 2026-11-24: "fern" proxy/games app (frnlol/frn), loaded by an SVG on S3 via jsDelivr/githack/raw GitHub
 gh Stockable       # 2026-11-26 review: games repos (Backrooms game page, duckmath clone); 21 confirmed game files under this owner
 gh lolration       # 2026-11-26 review: SVG bypass loaders (lolration/svg) and a Minecraft web port (Mojang-hello)
+gh rykcbaoolNEW    # 2026-12-03 review: "duck" repo serves a duckmath games SVG loader disguised as Quizlet; rykcbaoolnew.github.io already blocked
