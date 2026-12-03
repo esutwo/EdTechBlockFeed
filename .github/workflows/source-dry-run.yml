@@ -8,8 +8,11 @@ on:
       source:
         description: "Which source to run"
         type: choice
-        options: [youtube, npm]
+        options: [youtube, npm, probe]
         default: youtube
+      url:
+        description: "probe: the URL to fetch and fingerprint"
+        default: ""
       queries:
         description: "Only the first N queries (0 = all)"
         default: "0"
@@ -36,6 +39,8 @@ jobs:
         run: |
           if [ "${{ inputs.source }}" = "npm" ]; then
             python3 tools/npm_dry_run.py
+          elif [ "${{ inputs.source }}" = "probe" ]; then
+            python3 tools/probe_url.py "${{ inputs.url }}"
           else
             python3 tools/youtube_dry_run.py --queries "${{ inputs.queries }}"
           fi
