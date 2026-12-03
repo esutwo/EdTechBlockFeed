@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-03 16:30 UTC  
+Run: 2026-12-03 17:03 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -11,9 +11,9 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | List entries parsed and normalized | 16,350 |
 | GitHub repository searches | 31 |
 | GitHub repositories examined | 1,850 |
-| README files scanned for links | 25 |
+| README files scanned for links | 13 |
 | Student link-list pages scanned | 8 |
-| Links harvested from link lists | 6,698 |
+| Links harvested from link lists | 6,704 |
 | YouTube searches (video descriptions and comments) | 0 |
 |   videos examined | 0 |
 |   videos relevant (bypass wording in title/description) | 0 |
@@ -43,13 +43,13 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | CDN owner repositories listed | 0 |
 | CDN entry files found in owner repos | 0 |
 | GitHub code searches for loader files | 6 |
-| Loader-candidate files from code search | 470 |
-|   code searches that failed (check CODE_SEARCH_TOKEN) | 1 |
-| Links examined by the filters | 18,844 |
-|   dropped: allowlist | 4,533 |
-|   dropped: known non-game service | 73 |
+| Loader-candidate files from code search | 570 |
+|   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
+| Links examined by the filters | 24,787 |
+|   dropped: allowlist | 5,187 |
+|   dropped: known non-game service | 548 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 5,908 |
+|   dropped: README link with no game/bypass hint | 9,783 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 9 |
