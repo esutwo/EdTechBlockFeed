@@ -2797,12 +2797,14 @@ maddox.blogbott.com
 bestonlineplaygames.blogspot.com
 espurnescomplementos.blogspot.com
 flashgamesonline1.blogspot.com
+futurebyte55.blogspot.com
 games76-walker.blogspot.com
 gamesgizmo.blogspot.com
 grajzadarmo.blogspot.com
 millseagles.blogspot.com
 ruby-games.blogspot.com
 run4unblocked.blogspot.com
+skeducationyt.blogspot.com
 sktechproxies.blogspot.com
 unblockedgames-264.blogspot.com
 unblockedgames-66-hudson.blogspot.com
@@ -15067,6 +15069,7 @@ cbgamesdev.github.io
 cbingham222-cpu.github.io
 cdata.github.io
 cdn-augames.github.io
+cegc-7.github.io
 celestefang77.github.io
 celestialdevsalot.github.io
 ceo-art.github.io
@@ -15735,6 +15738,7 @@ gotetio.github.io
 gplockedin.github.io
 gplusunblocked.github.io
 gr4ys0n.github.io
+graceysera.github.io
 grahamkayton17-art.github.io
 grannyunblockedonline.github.io
 gravityrail.github.io
@@ -19443,8 +19447,6 @@ myfreezoo.it
 onlinefootballmanager.it
 *.playcombo.it
 playcombo.it
-*.repl.it
-repl.it
 *.supremacy1914.it
 supremacy1914.it
 *.the-west.it
@@ -23842,13 +23844,16 @@ sparklygames.lgbt.sh
 1v1-lol.surge.sh
 60366a19ed6c.surge.sh
 77082d89b226.surge.sh
+9aa67f1e0362.surge.sh
 9f02c543aec5.surge.sh
 a89b788b48e0.surge.sh
 asmallworldcup.surge.sh
+b926dd09fb24.surge.sh
 boxingrandom.surge.sh
 browser-games.surge.sh
 bubbleshooter.surge.sh
 bulletforce.surge.sh
+cb2ea5527d29.surge.sh
 diepio.surge.sh
 dresstoimpress.surge.sh
 driftking.surge.sh

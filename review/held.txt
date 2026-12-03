@@ -8,7 +8,18 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+aha.game	2026-11-19	blocked, but the game fingerprint no longer matches	https://aha.game	https://aha.game HTTP 200 title='AHA Games, Play More Live More'
+cdn:gh/rykcbaoolNEW/duck/duckmath.svg	2026-11-19	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/rykcbaoolNEW/duck@main/duckmath.svg	https://cdn.jsdelivr.net/gh/rykcbaoolNEW/duck@main/duckmath.svg HTTP 200 title=''
+cdn:gh/task4z/classroom-15x/images/4723dd7441/catclass/logo.svg	2026-11-19	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/task4z/classroom-15x/images/4723dd7441/catclass/logo.svg	HTTP 403
+cdn:gh/task4z/classroom-15x/images/f3033a32d3/catclass/logo.svg	2026-11-19	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/task4z/classroom-15x/images/f3033a32d3/catclass/logo.svg	HTTP 403
 d29nzunukwpbhb.cloudfront.net	2026-12-02	stalled bypass-list site with registers a service worker	https://d29nzunukwpbhb.cloudfront.net	https://d29nzunukwpbhb.cloudfront.net HTTP 200 title='fern'
 d2e69ruz364kme.cloudfront.net	2026-12-02	stalled bypass-list site with registers a service worker	https://d2e69ruz364kme.cloudfront.net	https://d2e69ruz364kme.cloudfront.net HTTP 200 title='fern'
+mediareduce.com	2026-11-19	blocked, but the game fingerprint no longer matches	https://mediareduce.com/	https://mediareduce.com/ HTTP 200 title='MediaReduce: Automate Amazon & Shopify Product Images'
+repl.it	2026-11-19	established site: game content only at a sub-page, homepage is not a game site	https://repl.it/github/QuiteAFancyEmerald/HolyUnblockerPublic	https://replit.com/login?source=%2Fgithub%2F*&goto=%2Fimport%2Fgithub%2FQuiteAFancyEmerald%2FHolyUnblockerPublic title='Sign Up - Replit' strong=[] weak=[] proxy=['holyunblocker']
+scenario.com	2026-11-19	blocked, but the game fingerprint no longer matches	https://www.scenario.com/	HTTP 429
+scenario.gg	2026-11-19	blocked, but the game fingerprint no longer matches	https://www.scenario.gg/	HTTP 429
+sifting.io	2026-11-19	blocked, but the game fingerprint no longer matches	https://sifting.io/	SiftingIO'
 ski.becker.foo	2026-12-02	possible domain shadowing (cname->n915g2d.skifree-multiplayer.fly.dev), no fingerprint yet	https://ski.becker.foo/	https://ski.becker.foo/ HTTP 200 title='SkiFree'
+synthesys.io	2026-11-19	blocked, but the game fingerprint no longer matches	https://synthesys.io	Synthesys'
+voidless.dev	2026-11-19	blocked, but the game fingerprint no longer matches	https://voidless.dev	https://voidless.dev HTTP 200 title='Voidless: Game-Ready Assets for AI Game Builders'
 ip:15.204.209.192	2026-12-02	6 names on one dedicated server, none confirmable (e.g. behind a challenge); names like tutor.paulaana.ro	server: mizu.tastytaters.org super.churchofsaintjohn.cfd test.aproposmarine.com tutor.paulaana.ro work.geo-sistemas.com.ar work.joe-ac-lawsuit.info	block -> add the IP to seeds/proxyips-confirmed.txt

@@ -110,6 +110,7 @@ bullsub.zanottofamilywines.com	pending	different-servers-than-parent	youtube:c5c
 bums.edificare.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 butidontwanttacos.duia.us	confirmed	different-servers-than-parent	list:game-proxy-gist
 c00lkiddtech.15-204-116-29.my.local-ip.co	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+calm-ember-nvz8.view.miinideck.com	pending	different-servers-than-parent	youtube:JSi_DtjmGm4
 calmthread.tribeoftwo.com	confirmed	different-servers-than-parent	youtube:4S2ONHpA2HM
 came.confiarriendo.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 canvas-lms.storage.googleapis.com	pending	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -239,7 +240,6 @@ math-school.dila.cl	confirmed	different-servers-than-parent	aggregator:https://r
 math.bellschedule.lol	confirmed	different-servers-than-parent	youtube:Fu5-REbcvIs
 math.canvas-lms.22web.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 math.free-dyndns.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-math.hjinlabs.com	pending	different-servers-than-parent	github-readme:rarelygoeshere/WordleWeb
 math.next-education-learning.sbs	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 math.sealiesarcade.cfd	confirmed	different-servers-than-parent	youtube:Fu5-REbcvIs
 mathsri.krepche.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
