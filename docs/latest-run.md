@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-03 14:43 UTC  
+Run: 2026-12-03 15:23 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -9,9 +9,9 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |---|---:|
 | Curated lists downloaded | 6 |
 | List entries parsed and normalized | 16,350 |
-| GitHub repository searches | 30 |
-| GitHub repositories examined | 1,759 |
-| README files scanned for links | 9 |
+| GitHub repository searches | 31 |
+| GitHub repositories examined | 1,850 |
+| README files scanned for links | 13 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,698 |
 | YouTube searches (video descriptions and comments) | 0 |
@@ -22,18 +22,18 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   API quota units used (free tier: 10,000/day) | 0 |
 |   skipped: YOUTUBE_API_KEY not set | 0 |
 |   daily quota exhausted | 0 |
-| npm registry: publishes scanned from the changes feed | 0 |
-|   name hits in the changes feed | 0 |
-|   registry searches (seed words, learned words, maintainers) | 0 |
-|   maintainer accounts expanded | 0 |
-|   packages triaged (packument + file listing) | 0 |
-|   rejected at triage: listed but no page-like file inside | 0 |
+| npm registry: publishes scanned from the changes feed | 9,885 |
+|   name hits in the changes feed | 93 |
+|   registry searches (seed words, learned words, maintainers) | 35 |
+|   maintainer accounts expanded | 14 |
+|   packages triaged (packument + file listing) | 300 |
+|   rejected at triage: listed but no page-like file inside | 210 |
 |   rejected at triage: pages only under test/example/docs | 0 |
-|   rejected at triage: generic word (game, math...) without a static-site shape | 0 |
+|   rejected at triage: generic word (game, math...) without a static-site shape | 34 |
 |   rejected at triage: no file listing and not static-shaped | 0 |
-|   candidates handed to the fingerprint | 0 |
-|   already removed by npm (security holding package) | 0 |
-|   decoy words learned from confirmed names | 0 |
+|   candidates handed to the fingerprint | 3 |
+|   already removed by npm (security holding package) | 1 |
+|   decoy words learned from confirmed names | 26 |
 |   changes feed unavailable | 0 |
 | Certificate Transparency queries | 16 |
 | Certificate names examined (last few days only) | 0 |
@@ -45,11 +45,11 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | GitHub code searches for loader files | 6 |
 | Loader-candidate files from code search | 570 |
 |   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
-| Links examined by the filters | 9,361 |
-|   dropped: allowlist | 1,742 |
-|   dropped: known non-game service | 43 |
+| Links examined by the filters | 9,981 |
+|   dropped: allowlist | 1,789 |
+|   dropped: known non-game service | 345 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 58 |
+|   dropped: README link with no game/bypass hint | 187 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 10 |
@@ -82,12 +82,13 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   servers excluded as shared hosting | 21 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 0 |
 |   proxy server IPs held for review | 0 |
-| Live checks performed this run | 0 |
+| Live checks performed this run | 3 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
+| cdn | alive | 3 |
 
 ## Feed output
 
@@ -110,7 +111,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |---|---|---:|
 | cdn | confirmed | 1,710 |
 | cdn | dismissed | 23 |
-| cdn | pending | 243 |
+| cdn | pending | 246 |
 | cdn | rejected | 2,028 |
 | host | confirmed | 1,560 |
 | host | dismissed | 93 |
