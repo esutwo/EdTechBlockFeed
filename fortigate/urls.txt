@@ -1,6 +1,7 @@
 api.tuplantaforma.com
 bulsobk.s3.amazonaws.com/index.svg*
 bulsobk.s3.amazonaws.com/math.html*
+caddyprep.s3.amazonaws.com
 cdn.esm.sh/@dogesploitdev/gnmath-npm/*
 cdn.esm.sh/@dogesploitdev/gnmath-npm@*
 cdn.esm.sh/@everymatrix/live-lobby-game-section/*
@@ -5984,6 +5985,7 @@ s3.amazonaws.com/angelfern*
 s3.amazonaws.com/bulledu*
 s3.amazonaws.com/bullmath*
 s3.amazonaws.com/bullubg*
+s3.amazonaws.com/caddyprep*
 s3.amazonaws.com/deaganfern*
 s3.amazonaws.com/deltamath-demo*
 s3.amazonaws.com/educationate*
