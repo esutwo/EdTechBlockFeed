@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-03 13:09 UTC  
+Run: 2026-12-03 14:31 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -9,9 +9,9 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |---|---:|
 | Curated lists downloaded | 6 |
 | List entries parsed and normalized | 16,350 |
-| GitHub repository searches | 31 |
-| GitHub repositories examined | 1,850 |
-| README files scanned for links | 52 |
+| GitHub repository searches | 24 |
+| GitHub repositories examined | 1,290 |
+| README files scanned for links | 28 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,698 |
 | YouTube searches (video descriptions and comments) | 0 |
@@ -22,17 +22,18 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   API quota units used (free tier: 10,000/day) | 0 |
 |   skipped: YOUTUBE_API_KEY not set | 0 |
 |   daily quota exhausted | 0 |
-| npm registry: publishes scanned from the changes feed | 13,840 |
-|   name hits in the changes feed | 89 |
-|   registry searches (seed words, learned words, maintainers) | 21 |
+| npm registry: publishes scanned from the changes feed | 0 |
+|   name hits in the changes feed | 0 |
+|   registry searches (seed words, learned words, maintainers) | 0 |
 |   maintainer accounts expanded | 0 |
-|   packages triaged (packument + file listing) | 62 |
-|   rejected at triage: listed but no page-like file inside | 52 |
+|   packages triaged (packument + file listing) | 0 |
+|   rejected at triage: listed but no page-like file inside | 0 |
 |   rejected at triage: pages only under test/example/docs | 0 |
-|   rejected at triage: no file listing and not static-shaped | 1 |
-|   candidates handed to the fingerprint | 9 |
+|   rejected at triage: generic word (game, math...) without a static-site shape | 0 |
+|   rejected at triage: no file listing and not static-shaped | 0 |
+|   candidates handed to the fingerprint | 0 |
 |   already removed by npm (security holding package) | 0 |
-|   decoy words learned from confirmed names | 26 |
+|   decoy words learned from confirmed names | 0 |
 |   changes feed unavailable | 0 |
 | Certificate Transparency queries | 16 |
 | Certificate names examined (last few days only) | 0 |
@@ -44,17 +45,17 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | GitHub code searches for loader files | 6 |
 | Loader-candidate files from code search | 387 |
 |   code searches that failed (check CODE_SEARCH_TOKEN) | 2 |
-| Links examined by the filters | 24,533 |
-|   dropped: allowlist | 5,299 |
-|   dropped: known non-game service | 474 |
+| Links examined by the filters | 9,178 |
+|   dropped: allowlist | 1,779 |
+|   dropped: known non-game service | 127 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 9,212 |
+|   dropped: README link with no game/bypass hint | 109 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 9 |
-| urlscan.io searches (proxy framework files, page titles) | 5 |
-|   urlscan.io results examined | 308 |
-|   skipped as wildcard-DNS noise | 250 |
+| urlscan.io searches (proxy framework files, page titles) | 0 |
+|   urlscan.io results examined | 0 |
+|   skipped as wildcard-DNS noise | 0 |
 | Repositories listed from watched GitHub orgs | 135 |
 | Script URLs from confirmed pages re-queued for mirror detection | 0 |
 | Game engines (GitHub owners) newly confirmed from page scripts | 0 |
@@ -81,15 +82,12 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   servers excluded as shared hosting | 22 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 0 |
 |   proxy server IPs held for review | 1 |
-| Live checks performed this run | 15 |
+| Live checks performed this run | 0 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
-| cdn | alive | 7 |
-| cdn | game | 2 |
-| host | alive | 6 |
 
 ## Feed output
 
