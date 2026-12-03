@@ -263,6 +263,33 @@ queries = [
 ]
 
 # ---------------------------------------------------------------------------
+# npm registry watcher. A package with an index.html/index.svg is a web page
+# at cdn.jsdelivr.net/npm/<name>/... the moment it is published. Watches the
+# registry's live changes feed, searches it for bypass and decoy words, and
+# expands every npm account behind a confirmed package. The decoy vocabulary
+# is learned from confirmed names (see latest-run.md). No API key needed.
+# ---------------------------------------------------------------------------
+
+[npm]
+enabled = true
+interval_hours = 2            # every run
+max_changes_per_run = 20000   # publishes read from the changes feed per run
+changes_page = 5000
+search_queries = [
+  "unblocked games", "unblocked", "unblocker", "school proxy", "proxy games",
+  "games for school", "ubg", "scramjet", "ultraviolet proxy", "eaglercraft",
+]
+search_learned_words = 15     # also search this many learned decoy words
+search_recent_days = 14       # from search results keep new/updated packages
+search_size = 100
+extra_words = []              # your own additions to the name filter
+maintainer_expand_days = 1
+maintainer_expand_max = 25
+max_triage_per_run = 300      # packument + jsDelivr file-listing lookups
+max_files = 60                # a static site has few files and no dependencies
+remember_days = 30
+
+# ---------------------------------------------------------------------------
 # Certificate Transparency (crt.sh). Every HTTPS site gets a public
 # certificate; searching the logs for names containing bypass keywords finds
 # sites hours after they are created, before any link list has them.

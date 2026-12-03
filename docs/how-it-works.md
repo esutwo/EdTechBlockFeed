@@ -135,6 +135,20 @@ Videos titled "new unblocked proxy 2026 working" are the main way links reach st
 Counted in latest-run.md under *YouTube searches*, with videos examined, videos relevant, links harvested and quota units used.
 
 
+### 2j. npm registry watcher
+
+A package containing an `index.html` or `index.svg` is a web page at `cdn.jsdelivr.net/npm/<name>/index.html` the moment it is published — no domain, no hosting account, nothing for a category filter to rate (the `opiumbest` sample). Stage 2a–2f only catch such a package once a link to it appears somewhere; this watcher finds them at publish time, from three directions (`config/sources.toml → [npm]`, no API key):
+
+- **Changes feed:** `replicate.npmjs.com/_changes` lists every publish on the registry. The cursor starts at "now" on the first run (no backfill) and advances each run; package names are matched against the bypass words and the decoy vocabulary. Short words (`ubg`, `wisp`) must stand alone, so `ubg` does not match `subgraph`.
+- **Registry search:** the same words as search queries, keeping new or recently updated packages.
+- **Maintainer expansion:** every npm account behind a confirmed package has all of its other packages checked daily. Decoy-named packages (`career-plans`, `classroomduck`) are found this way, since the same account publishes the next one.
+
+**Triage without downloading:** a package's packument gives its file count and dependencies (a static site has a handful of files and none), and jsDelivr's file-listing API says whether an `index.html`/`index.svg`, `sw.js` or a proxy framework file is inside. Only then is the entry file handed to the candidate pipeline as a `cdn.jsdelivr.net/npm/...` URL, where the live fingerprint and per-package URL entries work exactly as for packages found through links. Packages npm has already replaced with a security-holding package are counted and skipped.
+
+**Learned decoy vocabulary:** words that recur in the names of confirmed packages and confirmed discovered hosts across at least three different domains (`games`, `math`, `study`, `arcade`, `unblocker`, and operator brand names such as `bloxcraft`) are added to the name filter and to the search queries automatically. The current list is in `state.npm_words_learned` and counted in latest-run.md, so the filter follows the naming fashion without a config edit. `extra_words` in `[npm]` adds your own.
+
+Counted in latest-run.md under *npm registry*.
+
 ---
 
 ## Stage 3: Filtering

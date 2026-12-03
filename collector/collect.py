@@ -35,6 +35,7 @@ import cdn  # noqa: E402
 import liveness  # noqa: E402
 import proxyips  # noqa: E402
 import youtube  # noqa: E402
+import npmwatch  # noqa: E402
 import hashlib  # noqa: E402
 import socket  # noqa: E402
 from fingerprint import FINGERPRINT_VERSION, classify  # noqa: E402
@@ -503,20 +504,27 @@ def _ct_postgres(ct: dict, terms: list[str], lookback_days: int) -> dict[str, li
         return None
     conn = None
     err = None
-    for addr in addrs or [None]:
-        try:
-            conn = psycopg.connect(
-                host=host, hostaddr=addr, port=port, dbname="certwatch", user="guest",
-                connect_timeout=int(ct.get("probe_timeout", 20)),
-                options=f"-c statement_timeout={int(ct.get('pg_statement_timeout_s', 120)) * 1000}",
-                autocommit=True,
-            )
+    # crt.sh's guest role is oversubscribed; a refusal is usually "too many
+    # connections" rather than an outage, so retry a few times with backoff.
+    for attempt in range(int(ct.get("pg_connect_attempts", 4))):
+        for addr in addrs or [None]:
+            try:
+                conn = psycopg.connect(
+                    host=host, hostaddr=addr, port=port, dbname="certwatch", user="guest",
+                    connect_timeout=int(ct.get("probe_timeout", 20)),
+                    options=f"-c statement_timeout={int(ct.get('pg_statement_timeout_s', 120)) * 1000}",
+                    autocommit=True,
+                )
+                break
+            except Exception as e:  # noqa: BLE001
+                err = e
+                conn = None
+        if conn is not None:
             break
-        except Exception as e:  # noqa: BLE001
-            err = e
-            conn = None
+        log(f"[ct] crt.sh postgres connect attempt {attempt + 1} failed: {' '.join(str(err).split())[:240]}")
+        time.sleep(20 * (attempt + 1))
     if conn is None:
-        log(f"[ct] crt.sh postgres unreachable ({str(err)[:80]})")
+        log("[ct] crt.sh postgres unreachable after retries; falling back to the web endpoint")
         return None
     # The full-text index on identities() is the only fast path; the ILIKE
     # re-check keeps substring semantics (the FTS parser splits on dots and
@@ -839,6 +847,19 @@ def discover_youtube(cfg: dict, cands: Candidates, state: dict) -> None:
         n += 1
     if n:
         log(f"[youtube] {n} links passed to the candidate filters")
+
+
+def discover_npm(cfg: dict, cands: Candidates, state: dict) -> None:
+    """Proxy/games sites published as npm packages, found at publish time
+    (changes feed), by registry search, and by expanding the accounts behind
+    confirmed packages. See npmwatch.py. Entry files arrive as
+    cdn.jsdelivr.net/npm/... URLs and go through the normal CDN handling."""
+    n = 0
+    for url, source in npmwatch.discover(cfg, state, http_get, log, METRICS):
+        cands.add(url, source, priority=1)
+        n += 1
+    if n:
+        log(f"[npm] {n} package entry files passed to the candidate filters")
 
 
 def requeue_harvested(cands: Candidates, state: dict) -> None:
@@ -1451,6 +1472,7 @@ def main() -> int:
         discover_aggregators(cfg, cands)
         discover_urlscan(cfg, cands, state)
         discover_youtube(cfg, cands, state)
+        discover_npm(cfg, cands, state)
         if not args.no_ct:
             discover_ct(cfg, cands, state)
         discover_cdn(cfg, cands, state)
@@ -1680,6 +1702,15 @@ def write_run_report(stats: dict, entries: dict) -> None:
         ("  API quota units used (free tier: 10,000/day)", g("youtube_quota_units")),
         ("  skipped: YOUTUBE_API_KEY not set", g("youtube_no_key")),
         ("  daily quota exhausted", g("youtube_quota_exhausted")),
+        ("npm registry: publishes scanned from the changes feed", g("npm_changes_scanned")),
+        ("  name hits in the changes feed", g("npm_changes_name_hits")),
+        ("  registry searches (seed words, learned words, maintainers)", g("npm_searches")),
+        ("  maintainer accounts expanded", g("npm_maintainers_expanded")),
+        ("  packages triaged (packument + file listing)", g("npm_packages_triaged")),
+        ("  candidates handed to the fingerprint", g("npm_candidates")),
+        ("  already removed by npm (security holding package)", g("npm_already_removed")),
+        ("  decoy words learned from confirmed names", g("npm_words_learned")),
+        ("  changes feed unavailable", g("npm_changes_unavailable")),
         ("Certificate Transparency queries", g("ct_queries")),
         ("Certificate names examined (last few days only)", g("ct_certificates_examined")),
         ("  names matching a keyword or look-alike term", g("ct_names_matched")),

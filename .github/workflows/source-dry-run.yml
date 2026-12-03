@@ -1,0 +1,40 @@
+name: Source dry run
+
+# Manual test of one discovery source on a branch. Prints the links it would
+# hand to the collector; writes no state and no feed files.
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: "Which source to run"
+        type: choice
+        options: [youtube, npm]
+        default: youtube
+      queries:
+        description: "Only the first N queries (0 = all)"
+        default: "0"
+
+permissions:
+  contents: read
+
+jobs:
+  dry-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Restore saved state (read-only, for learned words / maintainers)
+        run: |
+          git fetch --depth=1 origin state && git show origin/state:data/state.json > data/state.json || true
+      - name: Run the source
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          if [ "${{ inputs.source }}" = "npm" ]; then
+            python3 tools/npm_dry_run.py
+          else
+            python3 tools/youtube_dry_run.py --queries "${{ inputs.queries }}"
+          fi
