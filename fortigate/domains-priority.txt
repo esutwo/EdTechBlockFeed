@@ -10213,6 +10213,8 @@ yourwebgame.com
 youxionline.com
 *.yovogames.com
 yovogames.com
+*.yoyogames.com
+yoyogames.com
 *.yp3d.com
 yp3d.com
 *.yu-gi-oh-arena.com
@@ -14430,6 +14432,8 @@ gamebuddies.io
 gameer.io
 *.gamelite.io
 gamelite.io
+*.gamemaker.io
+gamemaker.io
 *.gamerelay.io
 gamerelay.io
 *.games-online.io

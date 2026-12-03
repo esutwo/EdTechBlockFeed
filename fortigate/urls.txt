@@ -5,6 +5,10 @@ cdn.esm.sh/@dogesploitdev/gnmath-npm/*
 cdn.esm.sh/@dogesploitdev/gnmath-npm@*
 cdn.esm.sh/@fowntain/*
 cdn.esm.sh/@fowntain@*
+cdn.esm.sh/@ywkrlerche/mathwizard/*
+cdn.esm.sh/@ywkrlerche/mathwizard@*
+cdn.esm.sh/@ywkrlerche/richard-games-vault/*
+cdn.esm.sh/@ywkrlerche/richard-games-vault@*
 cdn.esm.sh/@ywkrlerche/richardwho/*
 cdn.esm.sh/@ywkrlerche/richardwho@*
 cdn.esm.sh/browselucide/*
@@ -212,6 +216,8 @@ cdn.esm.sh/gh/whosrogo/*
 cdn.esm.sh/gh/zaapiz/*
 cdn.esm.sh/gh/zaka13alt/*
 cdn.esm.sh/gh/zanez-arcade-games/*
+cdn.esm.sh/gn-algebra-static/*
+cdn.esm.sh/gn-algebra-static@*
 cdn.esm.sh/gn-math-dontdmca/*
 cdn.esm.sh/gn-math-dontdmca@*
 cdn.esm.sh/gn-math.github.io-main/*
@@ -826,6 +832,10 @@ cdn.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
 cdn.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 cdn.jsdelivr.net/npm/@fowntain/*
 cdn.jsdelivr.net/npm/@fowntain@*
+cdn.jsdelivr.net/npm/@ywkrlerche/mathwizard/*
+cdn.jsdelivr.net/npm/@ywkrlerche/mathwizard@*
+cdn.jsdelivr.net/npm/@ywkrlerche/richard-games-vault/*
+cdn.jsdelivr.net/npm/@ywkrlerche/richard-games-vault@*
 cdn.jsdelivr.net/npm/@ywkrlerche/richardwho/*
 cdn.jsdelivr.net/npm/@ywkrlerche/richardwho@*
 cdn.jsdelivr.net/npm/browselucide/*
@@ -841,6 +851,8 @@ cdn.jsdelivr.net/npm/eclipse-unblocked@*
 cdn.jsdelivr.net/npm/educationate/*
 cdn.jsdelivr.net/npm/educationate@*
 cdn.jsdelivr.net/npm/edurocks*
+cdn.jsdelivr.net/npm/gn-algebra-static/*
+cdn.jsdelivr.net/npm/gn-algebra-static@*
 cdn.jsdelivr.net/npm/gn-math-dontdmca/*
 cdn.jsdelivr.net/npm/gn-math-dontdmca@*
 cdn.jsdelivr.net/npm/gn-math.github.io-main/*
@@ -1262,6 +1274,10 @@ cdn.jsdmirror.com/npm/@dogesploitdev/gnmath-npm/*
 cdn.jsdmirror.com/npm/@dogesploitdev/gnmath-npm@*
 cdn.jsdmirror.com/npm/@fowntain/*
 cdn.jsdmirror.com/npm/@fowntain@*
+cdn.jsdmirror.com/npm/@ywkrlerche/mathwizard/*
+cdn.jsdmirror.com/npm/@ywkrlerche/mathwizard@*
+cdn.jsdmirror.com/npm/@ywkrlerche/richard-games-vault/*
+cdn.jsdmirror.com/npm/@ywkrlerche/richard-games-vault@*
 cdn.jsdmirror.com/npm/@ywkrlerche/richardwho/*
 cdn.jsdmirror.com/npm/@ywkrlerche/richardwho@*
 cdn.jsdmirror.com/npm/browselucide/*
@@ -1276,6 +1292,8 @@ cdn.jsdmirror.com/npm/eclipse-unblocked/*
 cdn.jsdmirror.com/npm/eclipse-unblocked@*
 cdn.jsdmirror.com/npm/educationate/*
 cdn.jsdmirror.com/npm/educationate@*
+cdn.jsdmirror.com/npm/gn-algebra-static/*
+cdn.jsdmirror.com/npm/gn-algebra-static@*
 cdn.jsdmirror.com/npm/gn-math-dontdmca/*
 cdn.jsdmirror.com/npm/gn-math-dontdmca@*
 cdn.jsdmirror.com/npm/gn-math.github.io-main/*
@@ -1889,6 +1907,10 @@ cdn.staticdelivr.com/npm/@dogesploitdev/gnmath-npm/*
 cdn.staticdelivr.com/npm/@dogesploitdev/gnmath-npm@*
 cdn.staticdelivr.com/npm/@fowntain/*
 cdn.staticdelivr.com/npm/@fowntain@*
+cdn.staticdelivr.com/npm/@ywkrlerche/mathwizard/*
+cdn.staticdelivr.com/npm/@ywkrlerche/mathwizard@*
+cdn.staticdelivr.com/npm/@ywkrlerche/richard-games-vault/*
+cdn.staticdelivr.com/npm/@ywkrlerche/richard-games-vault@*
 cdn.staticdelivr.com/npm/@ywkrlerche/richardwho/*
 cdn.staticdelivr.com/npm/@ywkrlerche/richardwho@*
 cdn.staticdelivr.com/npm/browselucide/*
@@ -1903,6 +1925,8 @@ cdn.staticdelivr.com/npm/eclipse-unblocked/*
 cdn.staticdelivr.com/npm/eclipse-unblocked@*
 cdn.staticdelivr.com/npm/educationate/*
 cdn.staticdelivr.com/npm/educationate@*
+cdn.staticdelivr.com/npm/gn-algebra-static/*
+cdn.staticdelivr.com/npm/gn-algebra-static@*
 cdn.staticdelivr.com/npm/gn-math-dontdmca/*
 cdn.staticdelivr.com/npm/gn-math-dontdmca@*
 cdn.staticdelivr.com/npm/gn-math.github.io-main/*
@@ -1942,6 +1966,10 @@ esm.sh/@dogesploitdev/gnmath-npm/*
 esm.sh/@dogesploitdev/gnmath-npm@*
 esm.sh/@fowntain/*
 esm.sh/@fowntain@*
+esm.sh/@ywkrlerche/mathwizard/*
+esm.sh/@ywkrlerche/mathwizard@*
+esm.sh/@ywkrlerche/richard-games-vault/*
+esm.sh/@ywkrlerche/richard-games-vault@*
 esm.sh/@ywkrlerche/richardwho/*
 esm.sh/@ywkrlerche/richardwho@*
 esm.sh/browselucide/*
@@ -2150,6 +2178,8 @@ esm.sh/gh/whosrogo/*
 esm.sh/gh/zaapiz/*
 esm.sh/gh/zaka13alt/*
 esm.sh/gh/zanez-arcade-games/*
+esm.sh/gn-algebra-static/*
+esm.sh/gn-algebra-static@*
 esm.sh/gn-math-dontdmca/*
 esm.sh/gn-math-dontdmca@*
 esm.sh/gn-math.github.io-main/*
@@ -2571,6 +2601,10 @@ fastly.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
 fastly.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 fastly.jsdelivr.net/npm/@fowntain/*
 fastly.jsdelivr.net/npm/@fowntain@*
+fastly.jsdelivr.net/npm/@ywkrlerche/mathwizard/*
+fastly.jsdelivr.net/npm/@ywkrlerche/mathwizard@*
+fastly.jsdelivr.net/npm/@ywkrlerche/richard-games-vault/*
+fastly.jsdelivr.net/npm/@ywkrlerche/richard-games-vault@*
 fastly.jsdelivr.net/npm/@ywkrlerche/richardwho/*
 fastly.jsdelivr.net/npm/@ywkrlerche/richardwho@*
 fastly.jsdelivr.net/npm/browselucide/*
@@ -2585,6 +2619,8 @@ fastly.jsdelivr.net/npm/eclipse-unblocked/*
 fastly.jsdelivr.net/npm/eclipse-unblocked@*
 fastly.jsdelivr.net/npm/educationate/*
 fastly.jsdelivr.net/npm/educationate@*
+fastly.jsdelivr.net/npm/gn-algebra-static/*
+fastly.jsdelivr.net/npm/gn-algebra-static@*
 fastly.jsdelivr.net/npm/gn-math-dontdmca/*
 fastly.jsdelivr.net/npm/gn-math-dontdmca@*
 fastly.jsdelivr.net/npm/gn-math.github.io-main/*
@@ -3005,6 +3041,10 @@ gcore.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
 gcore.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 gcore.jsdelivr.net/npm/@fowntain/*
 gcore.jsdelivr.net/npm/@fowntain@*
+gcore.jsdelivr.net/npm/@ywkrlerche/mathwizard/*
+gcore.jsdelivr.net/npm/@ywkrlerche/mathwizard@*
+gcore.jsdelivr.net/npm/@ywkrlerche/richard-games-vault/*
+gcore.jsdelivr.net/npm/@ywkrlerche/richard-games-vault@*
 gcore.jsdelivr.net/npm/@ywkrlerche/richardwho/*
 gcore.jsdelivr.net/npm/@ywkrlerche/richardwho@*
 gcore.jsdelivr.net/npm/browselucide/*
@@ -3019,6 +3059,8 @@ gcore.jsdelivr.net/npm/eclipse-unblocked/*
 gcore.jsdelivr.net/npm/eclipse-unblocked@*
 gcore.jsdelivr.net/npm/educationate/*
 gcore.jsdelivr.net/npm/educationate@*
+gcore.jsdelivr.net/npm/gn-algebra-static/*
+gcore.jsdelivr.net/npm/gn-algebra-static@*
 gcore.jsdelivr.net/npm/gn-math-dontdmca/*
 gcore.jsdelivr.net/npm/gn-math-dontdmca@*
 gcore.jsdelivr.net/npm/gn-math.github.io-main/*
@@ -3439,6 +3481,10 @@ jsd.liiiu.cn/npm/@dogesploitdev/gnmath-npm/*
 jsd.liiiu.cn/npm/@dogesploitdev/gnmath-npm@*
 jsd.liiiu.cn/npm/@fowntain/*
 jsd.liiiu.cn/npm/@fowntain@*
+jsd.liiiu.cn/npm/@ywkrlerche/mathwizard/*
+jsd.liiiu.cn/npm/@ywkrlerche/mathwizard@*
+jsd.liiiu.cn/npm/@ywkrlerche/richard-games-vault/*
+jsd.liiiu.cn/npm/@ywkrlerche/richard-games-vault@*
 jsd.liiiu.cn/npm/@ywkrlerche/richardwho/*
 jsd.liiiu.cn/npm/@ywkrlerche/richardwho@*
 jsd.liiiu.cn/npm/browselucide/*
@@ -3453,6 +3499,8 @@ jsd.liiiu.cn/npm/eclipse-unblocked/*
 jsd.liiiu.cn/npm/eclipse-unblocked@*
 jsd.liiiu.cn/npm/educationate/*
 jsd.liiiu.cn/npm/educationate@*
+jsd.liiiu.cn/npm/gn-algebra-static/*
+jsd.liiiu.cn/npm/gn-algebra-static@*
 jsd.liiiu.cn/npm/gn-math-dontdmca/*
 jsd.liiiu.cn/npm/gn-math-dontdmca@*
 jsd.liiiu.cn/npm/gn-math.github.io-main/*
@@ -3873,6 +3921,10 @@ jsd.onmicrosoft.cn/npm/@dogesploitdev/gnmath-npm/*
 jsd.onmicrosoft.cn/npm/@dogesploitdev/gnmath-npm@*
 jsd.onmicrosoft.cn/npm/@fowntain/*
 jsd.onmicrosoft.cn/npm/@fowntain@*
+jsd.onmicrosoft.cn/npm/@ywkrlerche/mathwizard/*
+jsd.onmicrosoft.cn/npm/@ywkrlerche/mathwizard@*
+jsd.onmicrosoft.cn/npm/@ywkrlerche/richard-games-vault/*
+jsd.onmicrosoft.cn/npm/@ywkrlerche/richard-games-vault@*
 jsd.onmicrosoft.cn/npm/@ywkrlerche/richardwho/*
 jsd.onmicrosoft.cn/npm/@ywkrlerche/richardwho@*
 jsd.onmicrosoft.cn/npm/browselucide/*
@@ -3887,6 +3939,8 @@ jsd.onmicrosoft.cn/npm/eclipse-unblocked/*
 jsd.onmicrosoft.cn/npm/eclipse-unblocked@*
 jsd.onmicrosoft.cn/npm/educationate/*
 jsd.onmicrosoft.cn/npm/educationate@*
+jsd.onmicrosoft.cn/npm/gn-algebra-static/*
+jsd.onmicrosoft.cn/npm/gn-algebra-static@*
 jsd.onmicrosoft.cn/npm/gn-math-dontdmca/*
 jsd.onmicrosoft.cn/npm/gn-math-dontdmca@*
 jsd.onmicrosoft.cn/npm/gn-math.github.io-main/*
@@ -4307,6 +4361,10 @@ jsdelivr.b-cdn.net/npm/@dogesploitdev/gnmath-npm/*
 jsdelivr.b-cdn.net/npm/@dogesploitdev/gnmath-npm@*
 jsdelivr.b-cdn.net/npm/@fowntain/*
 jsdelivr.b-cdn.net/npm/@fowntain@*
+jsdelivr.b-cdn.net/npm/@ywkrlerche/mathwizard/*
+jsdelivr.b-cdn.net/npm/@ywkrlerche/mathwizard@*
+jsdelivr.b-cdn.net/npm/@ywkrlerche/richard-games-vault/*
+jsdelivr.b-cdn.net/npm/@ywkrlerche/richard-games-vault@*
 jsdelivr.b-cdn.net/npm/@ywkrlerche/richardwho/*
 jsdelivr.b-cdn.net/npm/@ywkrlerche/richardwho@*
 jsdelivr.b-cdn.net/npm/browselucide/*
@@ -4321,6 +4379,8 @@ jsdelivr.b-cdn.net/npm/eclipse-unblocked/*
 jsdelivr.b-cdn.net/npm/eclipse-unblocked@*
 jsdelivr.b-cdn.net/npm/educationate/*
 jsdelivr.b-cdn.net/npm/educationate@*
+jsdelivr.b-cdn.net/npm/gn-algebra-static/*
+jsdelivr.b-cdn.net/npm/gn-algebra-static@*
 jsdelivr.b-cdn.net/npm/gn-math-dontdmca/*
 jsdelivr.b-cdn.net/npm/gn-math-dontdmca@*
 jsdelivr.b-cdn.net/npm/gn-math.github.io-main/*
@@ -4741,6 +4801,10 @@ originfastly.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
 originfastly.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 originfastly.jsdelivr.net/npm/@fowntain/*
 originfastly.jsdelivr.net/npm/@fowntain@*
+originfastly.jsdelivr.net/npm/@ywkrlerche/mathwizard/*
+originfastly.jsdelivr.net/npm/@ywkrlerche/mathwizard@*
+originfastly.jsdelivr.net/npm/@ywkrlerche/richard-games-vault/*
+originfastly.jsdelivr.net/npm/@ywkrlerche/richard-games-vault@*
 originfastly.jsdelivr.net/npm/@ywkrlerche/richardwho/*
 originfastly.jsdelivr.net/npm/@ywkrlerche/richardwho@*
 originfastly.jsdelivr.net/npm/browselucide/*
@@ -4755,6 +4819,8 @@ originfastly.jsdelivr.net/npm/eclipse-unblocked/*
 originfastly.jsdelivr.net/npm/eclipse-unblocked@*
 originfastly.jsdelivr.net/npm/educationate/*
 originfastly.jsdelivr.net/npm/educationate@*
+originfastly.jsdelivr.net/npm/gn-algebra-static/*
+originfastly.jsdelivr.net/npm/gn-algebra-static@*
 originfastly.jsdelivr.net/npm/gn-math-dontdmca/*
 originfastly.jsdelivr.net/npm/gn-math-dontdmca@*
 originfastly.jsdelivr.net/npm/gn-math.github.io-main/*
@@ -5175,6 +5241,10 @@ quantil.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
 quantil.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 quantil.jsdelivr.net/npm/@fowntain/*
 quantil.jsdelivr.net/npm/@fowntain@*
+quantil.jsdelivr.net/npm/@ywkrlerche/mathwizard/*
+quantil.jsdelivr.net/npm/@ywkrlerche/mathwizard@*
+quantil.jsdelivr.net/npm/@ywkrlerche/richard-games-vault/*
+quantil.jsdelivr.net/npm/@ywkrlerche/richard-games-vault@*
 quantil.jsdelivr.net/npm/@ywkrlerche/richardwho/*
 quantil.jsdelivr.net/npm/@ywkrlerche/richardwho@*
 quantil.jsdelivr.net/npm/browselucide/*
@@ -5189,6 +5259,8 @@ quantil.jsdelivr.net/npm/eclipse-unblocked/*
 quantil.jsdelivr.net/npm/eclipse-unblocked@*
 quantil.jsdelivr.net/npm/educationate/*
 quantil.jsdelivr.net/npm/educationate@*
+quantil.jsdelivr.net/npm/gn-algebra-static/*
+quantil.jsdelivr.net/npm/gn-algebra-static@*
 quantil.jsdelivr.net/npm/gn-math-dontdmca/*
 quantil.jsdelivr.net/npm/gn-math-dontdmca@*
 quantil.jsdelivr.net/npm/gn-math.github.io-main/*
@@ -5223,6 +5295,10 @@ raw.esm.sh/@dogesploitdev/gnmath-npm/*
 raw.esm.sh/@dogesploitdev/gnmath-npm@*
 raw.esm.sh/@fowntain/*
 raw.esm.sh/@fowntain@*
+raw.esm.sh/@ywkrlerche/mathwizard/*
+raw.esm.sh/@ywkrlerche/mathwizard@*
+raw.esm.sh/@ywkrlerche/richard-games-vault/*
+raw.esm.sh/@ywkrlerche/richard-games-vault@*
 raw.esm.sh/@ywkrlerche/richardwho/*
 raw.esm.sh/@ywkrlerche/richardwho@*
 raw.esm.sh/browselucide/*
@@ -5430,6 +5506,8 @@ raw.esm.sh/gh/whosrogo/*
 raw.esm.sh/gh/zaapiz/*
 raw.esm.sh/gh/zaka13alt/*
 raw.esm.sh/gh/zanez-arcade-games/*
+raw.esm.sh/gn-algebra-static/*
+raw.esm.sh/gn-algebra-static@*
 raw.esm.sh/gn-math-dontdmca/*
 raw.esm.sh/gn-math-dontdmca@*
 raw.esm.sh/gn-math.github.io-main/*
@@ -6260,6 +6338,10 @@ s4.zstatic.net/npm/@dogesploitdev/gnmath-npm/*
 s4.zstatic.net/npm/@dogesploitdev/gnmath-npm@*
 s4.zstatic.net/npm/@fowntain/*
 s4.zstatic.net/npm/@fowntain@*
+s4.zstatic.net/npm/@ywkrlerche/mathwizard/*
+s4.zstatic.net/npm/@ywkrlerche/mathwizard@*
+s4.zstatic.net/npm/@ywkrlerche/richard-games-vault/*
+s4.zstatic.net/npm/@ywkrlerche/richard-games-vault@*
 s4.zstatic.net/npm/@ywkrlerche/richardwho/*
 s4.zstatic.net/npm/@ywkrlerche/richardwho@*
 s4.zstatic.net/npm/browselucide/*
@@ -6275,6 +6357,8 @@ s4.zstatic.net/npm/eclipse-unblocked@*
 s4.zstatic.net/npm/educationate/*
 s4.zstatic.net/npm/educationate@*
 s4.zstatic.net/npm/edurocks*
+s4.zstatic.net/npm/gn-algebra-static/*
+s4.zstatic.net/npm/gn-algebra-static@*
 s4.zstatic.net/npm/gn-math-dontdmca/*
 s4.zstatic.net/npm/gn-math-dontdmca@*
 s4.zstatic.net/npm/gn-math.github.io-main/*
@@ -6754,6 +6838,10 @@ testingcf.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
 testingcf.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 testingcf.jsdelivr.net/npm/@fowntain/*
 testingcf.jsdelivr.net/npm/@fowntain@*
+testingcf.jsdelivr.net/npm/@ywkrlerche/mathwizard/*
+testingcf.jsdelivr.net/npm/@ywkrlerche/mathwizard@*
+testingcf.jsdelivr.net/npm/@ywkrlerche/richard-games-vault/*
+testingcf.jsdelivr.net/npm/@ywkrlerche/richard-games-vault@*
 testingcf.jsdelivr.net/npm/@ywkrlerche/richardwho/*
 testingcf.jsdelivr.net/npm/@ywkrlerche/richardwho@*
 testingcf.jsdelivr.net/npm/browselucide/*
@@ -6768,6 +6856,8 @@ testingcf.jsdelivr.net/npm/eclipse-unblocked/*
 testingcf.jsdelivr.net/npm/eclipse-unblocked@*
 testingcf.jsdelivr.net/npm/educationate/*
 testingcf.jsdelivr.net/npm/educationate@*
+testingcf.jsdelivr.net/npm/gn-algebra-static/*
+testingcf.jsdelivr.net/npm/gn-algebra-static@*
 testingcf.jsdelivr.net/npm/gn-math-dontdmca/*
 testingcf.jsdelivr.net/npm/gn-math-dontdmca@*
 testingcf.jsdelivr.net/npm/gn-math.github.io-main/*
@@ -6802,6 +6892,10 @@ unpkg-www.us-west-1.workers.dev/@dogesploitdev/gnmath-npm/*
 unpkg-www.us-west-1.workers.dev/@dogesploitdev/gnmath-npm@*
 unpkg-www.us-west-1.workers.dev/@fowntain/*
 unpkg-www.us-west-1.workers.dev/@fowntain@*
+unpkg-www.us-west-1.workers.dev/@ywkrlerche/mathwizard/*
+unpkg-www.us-west-1.workers.dev/@ywkrlerche/mathwizard@*
+unpkg-www.us-west-1.workers.dev/@ywkrlerche/richard-games-vault/*
+unpkg-www.us-west-1.workers.dev/@ywkrlerche/richard-games-vault@*
 unpkg-www.us-west-1.workers.dev/@ywkrlerche/richardwho/*
 unpkg-www.us-west-1.workers.dev/@ywkrlerche/richardwho@*
 unpkg-www.us-west-1.workers.dev/browselucide/*
@@ -6816,6 +6910,8 @@ unpkg-www.us-west-1.workers.dev/eclipse-unblocked/*
 unpkg-www.us-west-1.workers.dev/eclipse-unblocked@*
 unpkg-www.us-west-1.workers.dev/educationate/*
 unpkg-www.us-west-1.workers.dev/educationate@*
+unpkg-www.us-west-1.workers.dev/gn-algebra-static/*
+unpkg-www.us-west-1.workers.dev/gn-algebra-static@*
 unpkg-www.us-west-1.workers.dev/gn-math-dontdmca/*
 unpkg-www.us-west-1.workers.dev/gn-math-dontdmca@*
 unpkg-www.us-west-1.workers.dev/gn-math.github.io-main/*
@@ -6850,6 +6946,10 @@ unpkg.com/@dogesploitdev/gnmath-npm/*
 unpkg.com/@dogesploitdev/gnmath-npm@*
 unpkg.com/@fowntain/*
 unpkg.com/@fowntain@*
+unpkg.com/@ywkrlerche/mathwizard/*
+unpkg.com/@ywkrlerche/mathwizard@*
+unpkg.com/@ywkrlerche/richard-games-vault/*
+unpkg.com/@ywkrlerche/richard-games-vault@*
 unpkg.com/@ywkrlerche/richardwho/*
 unpkg.com/@ywkrlerche/richardwho@*
 unpkg.com/browselucide/*
@@ -6865,6 +6965,8 @@ unpkg.com/eclipse-unblocked@*
 unpkg.com/educationate/*
 unpkg.com/educationate@*
 unpkg.com/edurocks*
+unpkg.com/gn-algebra-static/*
+unpkg.com/gn-algebra-static@*
 unpkg.com/gn-math-dontdmca/*
 unpkg.com/gn-math-dontdmca@*
 unpkg.com/gn-math.github.io-main/*
