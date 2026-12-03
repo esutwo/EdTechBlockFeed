@@ -126,6 +126,7 @@ cipher.ronginbari.com	confirmed	different-servers-than-parent	aggregator:https:/
 cipher.tanenbaumchat.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 classroom.the-game-vault.men	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 clearfacts.vidanimal.ar	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+clerk.marimo.io	pending	different-servers-than-parent	page-script:marimo.io
 clever.com.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 cnameonly.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 company.gamepix.com	confirmed	different-servers-than-parent	github-readme:proyecto26/awesome-jsgames

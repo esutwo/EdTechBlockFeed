@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-03 02:25 UTC  
+Run: 2026-12-03 02:35 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -11,7 +11,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | List entries parsed and normalized | 16,350 |
 | GitHub repository searches | 31 |
 | GitHub repositories examined | 1,847 |
-| README files scanned for links | 37 |
+| README files scanned for links | 11 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,698 |
 | YouTube searches (video descriptions and comments) | 0 |
@@ -24,38 +24,41 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   daily quota exhausted | 0 |
 | npm registry: publishes scanned from the changes feed | 0 |
 |   name hits in the changes feed | 0 |
-|   registry searches (seed words, learned words, maintainers) | 24 |
+|   registry searches (seed words, learned words, maintainers) | 0 |
 |   maintainer accounts expanded | 0 |
-|   packages triaged (packument + file listing) | 300 |
-|   candidates handed to the fingerprint | 181 |
+|   packages triaged (packument + file listing) | 0 |
+|   rejected at triage: listed but no page-like file inside | 0 |
+|   rejected at triage: pages only under test/example/docs | 0 |
+|   rejected at triage: no file listing and not static-shaped | 0 |
+|   candidates handed to the fingerprint | 0 |
 |   already removed by npm (security holding package) | 0 |
-|   decoy words learned from confirmed names | 25 |
+|   decoy words learned from confirmed names | 0 |
 |   changes feed unavailable | 0 |
-| Certificate Transparency queries | 16 |
+| Certificate Transparency queries | 0 |
 | Certificate names examined (last few days only) | 0 |
 |   names matching a keyword or look-alike term | 0 |
-|   certificate-log source unreachable this run (skipped) | 0 |
+|   certificate-log source unreachable this run (skipped) | 1 |
 | CDN owners expanded (repo listings) | 40 |
-| CDN owner repositories listed | 1,248 |
-| CDN entry files found in owner repos | 1,345 |
+| CDN owner repositories listed | 1,048 |
+| CDN entry files found in owner repos | 1,019 |
 | GitHub code searches for loader files | 6 |
 | Loader-candidate files from code search | 470 |
 |   code searches that failed (check CODE_SEARCH_TOKEN) | 1 |
-| Links examined by the filters | 36,316 |
-|   dropped: allowlist | 14,507 |
-|   dropped: known non-game service | 137 |
+| Links examined by the filters | 10,569 |
+|   dropped: allowlist | 1,913 |
+|   dropped: known non-game service | 65 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 8,784 |
-|   dropped: CDN file that isn't a page (js/css/img) | 10 |
+|   dropped: README link with no game/bypass hint | 38 |
+|   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 12 |
 | urlscan.io searches (proxy framework files, page titles) | 0 |
 |   urlscan.io results examined | 0 |
 |   skipped as wildcard-DNS noise | 0 |
 | Repositories listed from watched GitHub orgs | 135 |
-| Script URLs from confirmed pages re-queued for mirror detection | 0 |
+| Script URLs from confirmed pages re-queued for mirror detection | 1 |
 | Game engines (GitHub owners) newly confirmed from page scripts | 0 |
-| Sites with domain-shadowing DNS signals | 105 |
+| Sites with domain-shadowing DNS signals | 1 |
 | Sites re-queued after a fingerprint upgrade | 0 |
 | Links with a CDN path shape on unknown hosts | 0 |
 | Unknown hosts tested for being a new CDN/mirror | 0 |
@@ -74,30 +77,17 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Dead list domains kept out of the feed | 0 |
 |   failing, not yet dropped (need 3 checks over 14 days) | 208 |
 |   came back to life and returned to the feed | 0 |
-| Hostnames resolved for proxy-server detection | 952 |
+| Hostnames resolved for proxy-server detection | 0 |
 |   servers excluded as shared hosting | 22 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 0 |
 |   proxy server IPs held for review | 1 |
-| Live checks performed this run | 1,954 |
+| Live checks performed this run | 1 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
-| cdn | alive | 81 |
-| cdn | dead | 159 |
-| cdn | game | 119 |
-| cdn | loader | 371 |
-| cdn | proxy | 132 |
-| host | alive | 209 |
-| host | dead | 121 |
-| host | game | 601 |
-| host | loader | 15 |
-| host | proxy | 77 |
-| url | alive | 47 |
-| url | dead | 2 |
-| url | game | 18 |
-| url | loader | 2 |
+| host | alive | 1 |
 
 ## Feed output
 
@@ -124,7 +114,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | cdn | rejected | 2,028 |
 | host | confirmed | 1,562 |
 | host | dismissed | 82 |
-| host | pending | 202 |
+| host | pending | 203 |
 | host | rejected | 6,953 |
 | url | confirmed | 87 |
 | url | pending | 18 |
