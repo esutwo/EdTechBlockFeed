@@ -509,12 +509,14 @@ def _ct_postgres(ct: dict, terms: list[str], lookback_days: int) -> dict[str, li
     for attempt in range(int(ct.get("pg_connect_attempts", 4))):
         for addr in addrs or [None]:
             try:
+                # crt.sh fronts Postgres with a pooler that rejects the
+                # 'options' startup parameter, so the timeout is SET after.
                 conn = psycopg.connect(
                     host=host, hostaddr=addr, port=port, dbname="certwatch", user="guest",
-                    connect_timeout=int(ct.get("probe_timeout", 20)),
-                    options=f"-c statement_timeout={int(ct.get('pg_statement_timeout_s', 120)) * 1000}",
-                    autocommit=True,
+                    connect_timeout=int(ct.get("probe_timeout", 20)), autocommit=True,
                 )
+                with conn.cursor() as cur:
+                    cur.execute(f"SET statement_timeout = {int(ct.get('pg_statement_timeout_s', 120)) * 1000}")
                 break
             except Exception as e:  # noqa: BLE001
                 err = e
@@ -1709,6 +1711,7 @@ def write_run_report(stats: dict, entries: dict) -> None:
         ("  packages triaged (packument + file listing)", g("npm_packages_triaged")),
         ("  rejected at triage: listed but no page-like file inside", g("npm_triaged_no_markers")),
         ("  rejected at triage: pages only under test/example/docs", g("npm_triaged_incidental")),
+        ("  rejected at triage: generic word (game, math...) without a static-site shape", g("npm_triaged_generic_word")),
         ("  rejected at triage: no file listing and not static-shaped", g("npm_triaged_unlisted")),
         ("  candidates handed to the fingerprint", g("npm_candidates")),
         ("  already removed by npm (security holding package)", g("npm_already_removed")),

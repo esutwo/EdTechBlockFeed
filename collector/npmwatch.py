@@ -54,6 +54,10 @@ SEED_WORDS = [
 ]
 # Words that never count as evidence on their own, even if confirmed names
 # share them (too common across the registry).
+# Words that are evidence only together with a static-site shape: they are
+# everywhere on the registry (game engines, casino widget libraries, ...).
+GENERIC_WORDS = {"game", "games", "play", "gaming", "math", "maths", "science", "study", "school",
+                 "class", "classroom", "learn", "learning", "quiz", "lesson", "edu", "education"}
 STOP_WORDS = {
     "js", "lib", "core", "utils", "util", "plugin", "react", "vue", "node", "api", "cli",
     "test", "demo", "app", "web", "www", "html", "css", "svg", "index", "site", "page",
@@ -282,6 +286,9 @@ def _triage(cfg: dict, name: str, http_get, log, metrics: dict, words: list[str]
                      (doc.get("readme") or "")[:2000]])
     word = _name_hit(text, words)
     static_like = (files is not None and files <= int(n.get("max_files", 60)) and deps == 0)
+    if word in GENERIC_WORDS and not static_like:
+        metrics["npm_triaged_generic_word"] += 1
+        return None  # 'game' in a library with dependencies: an engine or widget kit
     if not word and not static_like:
         return None
     # File listing from jsDelivr (also primes the CDN cache, harmless).
