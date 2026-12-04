@@ -6723,6 +6723,7 @@ sites.google.com/view/super-ixl-math*
 sites.google.com/view/unblocked-galaxy*
 sites.google.com/view/unblockiverse-gnmath*
 sites.google.com/view/universalunblocking*
+sites.google.com/view/voxel-site*
 sites.google.com/view/websitesabout*
 sites.google.com/view/wolfunblock*
 storage.googleapis.com/canvas-lms*
