@@ -6984,6 +6984,8 @@ newtechportal.com
 newunblockedgames.com
 *.newyearssolitaire.com
 newyearssolitaire.com
+*.newyokosuka.com
+newyokosuka.com
 *.nexkinproblog.com
 nexkinproblog.com
 bull.education.nexvoltepcbd.com
@@ -10634,6 +10636,7 @@ notexistsdev.dev.www.yuzu-1.vpn64.de
 blog.en.yuzu-2.vpn64.de
 shop.dev.en.yuzu-2.vpn64.de
 test.dev.en.yuzu-2.vpn64.de
+store.en.yuzu-2.vpn64.de
 www.en.yuzu-2.vpn64.de
 mvd.yuzu-2.vpn64.de
 www.mvd.yuzu-2.vpn64.de
@@ -13698,6 +13701,7 @@ azgames.io
 backgammonworld.io
 10update.104-243-38-18.backname.io
 5notexistsupdate.104-243-38-18.backname.io
+650update.104-243-38-18.backname.io
 mvd.0dev.update.104-243-38-18.backname.io
 4020dev.update.104-243-38-18.backname.io
 whm.en.update.104-243-38-18.backname.io
