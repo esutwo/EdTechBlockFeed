@@ -1165,6 +1165,7 @@ media.copero.com.ar
 bump.cristiangallo.com.ar
 bale.epsilontravel.com.ar
 strawberryelephant.estudiodborkin.com.ar
+work.geo-sistemas.com.ar
 imperiumao.com.ar
 imperiumgames.com.ar
 able.itlogistics.com.ar
@@ -1672,6 +1673,7 @@ synik.cf
 *.voids.cf
 voids.cf
 unblocker.whitespider.cf
+super.churchofsaintjohn.cfd
 *.poly-track.cfd
 poly-track.cfd
 *.scramupdate.cfd
@@ -2339,6 +2341,7 @@ bullbstlol.s3.dualstack.us-east-1.amazonaws.com
 fklarpers.s3.dualstack.us-east-1.amazonaws.com
 lessonloft.s3.dualstack.us-east-1.amazonaws.com
 mathkit.s3.dualstack.us-east-1.amazonaws.com
+strawberri-261110-p2cvcz.s3.dualstack.us-east-1.amazonaws.com
 fklarpers.s3.us-east-1.amazonaws.com
 lessonloft.s3.us-east-1.amazonaws.com
 mathkit.s3.us-east-1.amazonaws.com
@@ -2348,6 +2351,7 @@ cedarbrook-learnspot-9.s3.us-east-2.amazonaws.com
 copperhill-learndesk-8.s3.us-east-2.amazonaws.com
 goldfield-homework-12.s3.us-east-2.amazonaws.com
 ironwood-classwork-3.s3.us-east-2.amazonaws.com
+lunar-k7q3m9x2.s3.us-east-2.amazonaws.com
 silvergate-classzone-5.s3.us-east-2.amazonaws.com
 balk.amber-cypress.com
 *.ambergames.com
@@ -2399,6 +2403,7 @@ apps4blast.com
 froggerclassic.appspot.com
 google-doodles.appspot.com
 word-search-puzzles.appspot.com
+test.aproposmarine.com
 *.aranhahomem.com
 aranhahomem.com
 *.arbolabc.com
@@ -2802,9 +2807,13 @@ games76-walker.blogspot.com
 gamesgizmo.blogspot.com
 grajzadarmo.blogspot.com
 millseagles.blogspot.com
+proxybyte2u.blogspot.com
 ruby-games.blogspot.com
 run4unblocked.blogspot.com
+skbytesprpxies.blogspot.com
 skeducationyt.blogspot.com
+sklinksblog.blogspot.com
+sktechhh.blogspot.com
 sktechproxies.blogspot.com
 unblockedgames-264.blogspot.com
 unblockedgames-66-hudson.blogspot.com
@@ -3533,6 +3542,7 @@ data4game.com
 databallr.com
 *.dataluxttgames.com
 dataluxttgames.com
+estra.daterchips.com
 *.daybreakgames.com
 daybreakgames.com
 golf.dayplaygames.com
@@ -7455,6 +7465,7 @@ panicbuttongames.com
 panicpit.com
 *.panzerrush.com
 panzerrush.com
+cafe.paobistrospringfield.com
 *.papalouie.com
 papalouie.com
 *.papalouieworld.com
@@ -8031,6 +8042,8 @@ pokebonk.com
 pokedefense.com
 *.pokehoops82.com
 pokehoops82.com
+*.pokelingo.com
+pokelingo.com
 *.pokemonaura.com
 pokemonaura.com
 play.pokemonblazeonline.com
@@ -8524,6 +8537,7 @@ schplay.com
 duck.scienceunblocked.com
 *.scorenga.com
 scorenga.com
+truth.scottbaptist.com
 *.scubadogame.com
 scubadogame.com
 *.seafight.com
@@ -11954,6 +11968,9 @@ g.ubgs.workers.dev
 golf-orbit.unblockedgameswtf.workers.dev
 happy-wheels.unblockedgameswtf.workers.dev
 frontend.viztrrx.workers.dev
+bluewestschool.ytextreem.workers.dev
+irebrookschooldst.ytextreem.workers.dev
+redbrookhillschools.ytextreem.workers.dev
 *.zuzi.dev
 zuzi.dev
 *.games.directory
@@ -13521,6 +13538,7 @@ heardle.info
 itsmart.info
 *.jeuxflash.info
 jeuxflash.info
+work.joe-ac-lawsuit.info
 *.mathdrills.info
 mathdrills.info
 paloalto.oneuniversity.info
@@ -20164,6 +20182,7 @@ d1ljihqku73jk2.cloudfront.net
 d1pgfzxl8xljfg.cloudfront.net
 d1sjxq8pnwjv9j.cloudfront.net
 d1tmbzjih4bfq6.cloudfront.net
+d1ubu4nywcy8no.cloudfront.net
 d1vo9e44ozbmkw.cloudfront.net
 d1wnrmoe2jrw0g.cloudfront.net
 d21u3ic0kp9e91.cloudfront.net
@@ -20923,6 +20942,8 @@ geometrylite.net
 geometrylitepc.net
 *.getawayshootout.net
 getawayshootout.net
+*.ghproxy.net
+ghproxy.net
 *.giochi123.net
 giochi123.net
 games.gmx.net
@@ -22062,6 +22083,7 @@ mvd.www.en.cyberspeedtech.accesscam.org
 notexists7053dev.update.cyberspeedtech.accesscam.org
 notexistsnotexists7053dev.update.cyberspeedtech.accesscam.org
 update.eu.testaaa.drgd.accesscam.org
+update.bdrjfyso.scantemeh23ye32yeh.accesscam.org
 update.uat.dev.scantemeh23ye32yeh.accesscam.org
 dev.update.dev.scantemeh23ye32yeh.accesscam.org
 update.www.henlrjbf.scantemeh23ye32yeh.accesscam.org
@@ -23197,6 +23219,7 @@ triplet.tanenbaumchat.org
 tanktrouble.org
 ill.tantrum.org
 sharpcalculus.tasproject.org
+mizu.tastytaters.org
 *.tasweb.org
 tasweb.org
 babybee.tcogpcal.org
@@ -23644,6 +23667,7 @@ lagged.ro
 molehillempire.ro
 *.myfreezoo.ro
 myfreezoo.ro
+tutor.paulaana.ro
 *.play123.ro
 play123.ro
 bogs.selfasig.ro
