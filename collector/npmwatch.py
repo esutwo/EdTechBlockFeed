@@ -256,7 +256,14 @@ def _maintainers(cfg: dict, state: dict, http_get, log, metrics: dict) -> set[st
             continue
         names = [o.get("package", {}).get("name", "") for o in res.get("objects", [])]
         names = [x for x in names if x]
-        accounts[user].update({"last_expanded": today, "packages": len(names)})
+        total = int(res.get("total") or len(names))
+        accounts[user].update({"last_expanded": today, "packages": total})
+        if total > int(n.get("maintainer_max_packages", 100)):
+            # A company account with hundreds of packages is not a student
+            # operator; expanding it costs hundreds of lookups for nothing.
+            accounts[user]["skipped"] = "too many packages"
+            metrics["npm_maintainers_skipped_large"] += 1
+            continue
         found.update(names)
         metrics["npm_maintainers_expanded"] += 1
     if due:

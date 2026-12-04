@@ -39,3 +39,6 @@ pixi.js
 swagger-api
 mermaid-js
 mermaid
+# 2026-12-04: EveryMatrix is a commercial casino-widget vendor (scoped npm org); its component demos
+# fingerprinted as "games" via the learned word. Gambling is FortiGuard's category, not this feed's.
+@everymatrix

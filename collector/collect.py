@@ -284,7 +284,7 @@ class Candidates:
             if cdn.TEST_PATH.search(ref.file) or cdn.TEST_PATH.search(ref.repo):
                 METRICS["cdn_links_test_fixture"] += 1
                 return
-            if ref.owner.lower() in self.cdn_owner_allow:
+            if owner_allowed(ref.owner, self.cdn_owner_allow):
                 METRICS["cdn_links_allowlisted_owner"] += 1
                 return
             METRICS["cdn_links_candidate"] += 1
@@ -511,12 +511,15 @@ def _ct_postgres(ct: dict, terms: list[str], lookback_days: int) -> dict[str, li
             try:
                 # crt.sh fronts Postgres with a pooler that rejects the
                 # 'options' startup parameter, so the timeout is SET after.
+                # prepare_threshold=None: the pooler is transaction-scoped and
+                # forgets server-side prepared statements between queries.
                 conn = psycopg.connect(
                     host=host, hostaddr=addr, port=port, dbname="certwatch", user="guest",
                     connect_timeout=int(ct.get("probe_timeout", 20)), autocommit=True,
+                    prepare_threshold=None,
                 )
                 with conn.cursor() as cur:
-                    cur.execute(f"SET statement_timeout = {int(ct.get('pg_statement_timeout_s', 120)) * 1000}")
+                    cur.execute(f"SET statement_timeout = {int(ct.get('pg_statement_timeout_s', 240)) * 1000}")
                 break
             except Exception as e:  # noqa: BLE001
                 err = e
@@ -531,10 +534,23 @@ def _ct_postgres(ct: dict, terms: list[str], lookback_days: int) -> dict[str, li
     # The full-text index on identities() is the only fast path; the ILIKE
     # re-check keeps substring semantics (the FTS parser splits on dots and
     # hyphens, so it alone would also match e.g. 'ubg' inside 'club-grand').
+    # Certificate IDs grow monotonically, so a lower bound on ID prunes the
+    # full-text matches to roughly the lookback window before the (unindexed)
+    # notBefore date is evaluated. Over-estimating the daily rate is safe: the
+    # date filter still decides.
+    min_id = 0
+    try:
+        with conn.cursor() as cur:
+            cur.execute("SELECT max(ID) FROM certificate")
+            max_id = int(cur.fetchone()[0] or 0)
+            min_id = max(0, max_id - int(ct.get("pg_ids_per_day", 40_000_000)) * (lookback_days + 1))
+    except Exception as e:  # noqa: BLE001
+        log(f"[ct] max(ID) lookup failed ({str(e)[:80]}); no ID pruning")
     sql = (
         "SELECT ci.name_value, x509_notBefore(ci.certificate)::date "
         "FROM certificate_and_identities ci "
         "WHERE plainto_tsquery('certwatch', %s) @@ identities(ci.certificate) "
+        "  AND ci.ID >= %s "
         "  AND ci.name_value ILIKE %s "
         "  AND ci.name_type IN ('dNSName', 'commonName') "
         "  AND x509_notBefore(ci.certificate) >= now() - make_interval(days => %s) "
@@ -547,8 +563,10 @@ def _ct_postgres(ct: dict, terms: list[str], lookback_days: int) -> dict[str, li
         with conn, conn.cursor() as cur:
             for term in terms:
                 try:
-                    cur.execute(sql, (term, f"%{term}%", lookback_days, limit))
+                    t0 = time.time()
+                    cur.execute(sql, (term, min_id, f"%{term}%", lookback_days, limit))
                     out[term] = [(r[0], r[1]) for r in cur.fetchall()]
+                    log(f"[ct] {term}: {len(out[term])} names in {time.time() - t0:.0f}s")
                 except Exception as e:  # noqa: BLE001
                     failed += 1
                     out[term] = []
@@ -1027,6 +1045,15 @@ def shadow_signals(host: str, platforms: set[str]) -> list[str]:
     return sig
 
 
+def owner_allowed(name: str, owner_allow: set[str]) -> bool:
+    """True if a CDN owner / npm package is on seeds/cdn-owner-allow.txt, by
+    full name or (for a scoped npm package) by its @scope."""
+    n = (name or "").lower()
+    if n in owner_allow:
+        return True
+    return n.startswith("@") and "/" in n and n.split("/", 1)[0] in owner_allow
+
+
 def learn_from_scripts(page: str, scripts: list, state: dict, owner_allow: set[str]) -> None:
     """From a confirmed game/proxy page's script URLs: (1) GitHub owners whose
     code it loads from CDN mirrors (its engine), and (2) every CDN-shaped
@@ -1380,6 +1407,8 @@ def build_cdn_lines(entries: dict, settings: dict, state: dict | None = None,
                 lines.update(cdn.entry_lines("gh", o["name"], r, style=style))
                 repo_level += 1
     for pkg in npm:
+        if owner_allowed(pkg, owner_allow or set()):
+            continue
         lines.update(cdn.entry_lines("npm", pkg, style=style))
     # Owner-level blocks from seeds/cdn-owners-block.txt ("gh <owner>" or
     # "npm <package>") and from engine owners learned from confirmed pages.
@@ -1394,7 +1423,7 @@ def build_cdn_lines(entries: dict, settings: dict, state: dict | None = None,
             extra.add(("gh", r["name"]))
             engines += 1
     for kind, name in extra:
-        if name.lower() in (owner_allow or set()):
+        if owner_allowed(name, owner_allow or set()):
             continue
         lines.update(cdn.entry_lines(kind, name, style=style))
     return lines, {"gh_owners_owner_level": owner_level, "gh_repos_repo_level": repo_level,
@@ -1708,6 +1737,7 @@ def write_run_report(stats: dict, entries: dict) -> None:
         ("  name hits in the changes feed", g("npm_changes_name_hits")),
         ("  registry searches (seed words, learned words, maintainers)", g("npm_searches")),
         ("  maintainer accounts expanded", g("npm_maintainers_expanded")),
+        ("  maintainer accounts skipped (company-sized, >100 packages)", g("npm_maintainers_skipped_large")),
         ("  packages triaged (packument + file listing)", g("npm_packages_triaged")),
         ("  rejected at triage: listed but no page-like file inside", g("npm_triaged_no_markers")),
         ("  rejected at triage: pages only under test/example/docs", g("npm_triaged_incidental")),
