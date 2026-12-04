@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-04 14:19 UTC  
+Run: 2026-12-04 14:26 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -10,8 +10,8 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Curated lists downloaded | 6 |
 | List entries parsed and normalized | 16,350 |
 | GitHub repository searches | 32 |
-| GitHub repositories examined | 1,852 |
-| README files scanned for links | 19 |
+| GitHub repositories examined | 1,853 |
+| README files scanned for links | 10 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,704 |
 | YouTube searches (video descriptions and comments) | 0 |
@@ -26,6 +26,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   name hits in the changes feed | 0 |
 |   registry searches (seed words, learned words, maintainers) | 0 |
 |   maintainer accounts expanded | 0 |
+|   maintainer accounts skipped (company-sized, >100 packages) | 0 |
 |   packages triaged (packument + file listing) | 0 |
 |   rejected at triage: listed but no page-like file inside | 0 |
 |   rejected at triage: pages only under test/example/docs | 0 |
@@ -45,11 +46,11 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | GitHub code searches for loader files | 6 |
 | Loader-candidate files from code search | 570 |
 |   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
-| Links examined by the filters | 9,543 |
-|   dropped: allowlist | 1,768 |
-|   dropped: known non-game service | 57 |
+| Links examined by the filters | 9,538 |
+|   dropped: allowlist | 1,744 |
+|   dropped: known non-game service | 37 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 59 |
+|   dropped: README link with no game/bypass hint | 42 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 10 |
@@ -96,7 +97,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |---|---:|
 | `domains.txt` entries | 24,742 |
 | `domains-priority.txt` entries | 24,742 |
-| `urls.txt` entries | 7,610 |
+| `urls.txt` entries | 7,542 |
 | `proxyips.txt` entries (proxy server IPs) | 35 |
 | CDN owners blocked at owner level | 70 |
 | CDN repos blocked at repo level | 27 |
