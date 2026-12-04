@@ -740,6 +740,7 @@ kill-the-stickman-n97y.vercel.app
 kingssite.vercel.app
 kottbullar-metal.vercel.app
 krunker-game-frontend.vercel.app
+kwazyisntgay.vercel.app
 kyles-game-hub.vercel.app
 launchpad-games-lobby.vercel.app
 lmogolyan-arcade.vercel.app
@@ -8613,6 +8614,7 @@ sickheadgames.com
 *.sigmally.com
 sigmally.com
 adsfree.silkandpepper.com
+githubgames.silkandpepper.com
 *.silvercrk.com
 silvercrk.com
 *.silvergames.com
@@ -10629,6 +10631,7 @@ travian.de
 trollgames.de
 wordpress.dev.yuzu-1.vpn64.de
 www.yuzu-1.vpn64.de
+notexistsdev.dev.www.yuzu-1.vpn64.de
 blog.en.yuzu-2.vpn64.de
 shop.dev.en.yuzu-2.vpn64.de
 www.en.yuzu-2.vpn64.de
@@ -16891,6 +16894,7 @@ rexrobinson82-png.github.io
 reyanshsankhyan.github.io
 rezona-ai.github.io
 rfs-cmd.github.io
+rhs-games.github.io
 richardawe.github.io
 richie99in-prog.github.io
 rickniyosaba-offical.github.io
@@ -16928,6 +16932,7 @@ rose008821312.github.io
 rossygames.github.io
 rotikak6-cpu.github.io
 roundtable84.github.io
+rouxyang.github.io
 rowbaylis8-cmd.github.io
 roxyenne.github.io
 rp-unblockedgames.github.io
@@ -22230,6 +22235,7 @@ buscaminas.org
 cakemania.org
 *.calcsolver.org
 calcsolver.org
+54www.7api.hgkf01001-fukuharakokihakami-sh1.camdvr.org
 mvl.en.uhwhat123.camdvr.org
 yami-kawaii.camdvr.org
 *.candycrush.org
