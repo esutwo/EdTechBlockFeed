@@ -25,3 +25,6 @@ gh frnlol          # 2026-11-24: "fern" proxy/games app (frnlol/frn), loaded by 
 gh Stockable       # 2026-11-26 review: games repos (Backrooms game page, duckmath clone); 21 confirmed game files under this owner
 gh lolration       # 2026-11-26 review: SVG bypass loaders (lolration/svg) and a Minecraft web port (Mojang-hello)
 gh rykcbaoolNEW    # 2026-12-03 review: "duck" repo serves a duckmath games SVG loader disguised as Quizlet; rykcbaoolnew.github.io already blocked
+gh CaptainCSS      # 2026-12-04 review: "i-love-studying-v7" proxy SVG loaders (Cherri, Lucide, Onyx, StudyHub) and the "mossie" loader
+gh debugfr         # 2026-12-04 review: "wurstxb2" repo serves an EaglercraftX (Minecraft) hacked-client build
+gh ioB-ybbolB      # 2026-12-04 review: "NHL27-97" repo serves an EmulatorJS Sega Genesis game page

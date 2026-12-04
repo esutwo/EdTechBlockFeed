@@ -110,3 +110,32 @@ cdn:gh/task4z/classroom-15x/images/f3033a32d3/catclass/logo.svg   # 2026-12-03 r
 cdn:gh/rykcbaoolNEW/duck/duckmath.svg   # 2026-12-03 review: live duckmath games SVG loader (Quizlet-disguised); owner blocked via seeds/cdn-owners-block.txt
 # 2026-12-03 review: kept blocked through seeds/confirmed.txt; listed here so they leave review/held.txt
 aha.game                     # 2026-12-03 review: kept blocked (seeds/confirmed.txt)
+# 2026-12-04 review: lapsed-fingerprint CDN files re-checked by hand; all still live game/proxy files, owners blocked at owner level
+cdn:gh/Bubbergamesites/UBG888/shellshock.html   # 2026-12-04 review: live Shell Shockers page cloaked as classroom.google.com; owner gh Bubbergamesites blocked
+cdn:gh/CaptainCSS/i-love-studying-v7/assets/user files/Cherri Proxy 1.svg   # 2026-12-04 review: live proxy SVG loader; owner gh CaptainCSS blocked
+cdn:gh/CaptainCSS/i-love-studying-v7/assets/user files/Cherri Proxy 4.svg   # 2026-12-04 review: live proxy SVG loader; owner gh CaptainCSS blocked
+cdn:gh/CaptainCSS/i-love-studying-v7/assets/user files/Lucide Proxy 1.svg   # 2026-12-04 review: live proxy SVG loader; owner gh CaptainCSS blocked
+cdn:gh/CaptainCSS/i-love-studying-v7/assets/user files/Lucide Proxy 5.svg   # 2026-12-04 review: live proxy SVG loader; owner gh CaptainCSS blocked
+cdn:gh/CaptainCSS/i-love-studying-v7/assets/user files/Lucide Proxy 8.svg   # 2026-12-04 review: live proxy SVG loader; owner gh CaptainCSS blocked
+cdn:gh/CaptainCSS/i-love-studying-v7/assets/user files/Onyx Proxy 1.svg   # 2026-12-04 review: live proxy SVG loader; owner gh CaptainCSS blocked
+cdn:gh/CaptainCSS/i-love-studying-v7/assets/user files/Onyx Proxy 2.svg   # 2026-12-04 review: live proxy SVG loader; owner gh CaptainCSS blocked
+cdn:gh/CaptainCSS/i-love-studying-v7/assets/user files/StudyHub Proxy 4.svg   # 2026-12-04 review: live proxy SVG loader; owner gh CaptainCSS blocked
+cdn:gh/CaptainCSS/i-love-studying-v7/assets/user files/StudyHub Proxy 6.svg   # 2026-12-04 review: live proxy SVG loader; owner gh CaptainCSS blocked
+cdn:gh/CaptainCSS/i-love-studying-v7/assets/user files/StudyHub Proxy 9.svg   # 2026-12-04 review: live proxy SVG loader; owner gh CaptainCSS blocked
+cdn:gh/CaptainCSS/mossie-singlefile/MossieLoader.svg   # 2026-12-04 review: live proxy SVG loader; owner gh CaptainCSS blocked
+cdn:gh/ParrrotVR/tbw-web/index.svg   # 2026-12-04 review: live SVG proxy loader; owner gh ParrrotVR blocked
+cdn:gh/PrismDev3/chalkle/docs/dominium.svg   # 2026-12-04 review: live SVG proxy loader; owner gh PrismDev3 blocked
+cdn:gh/PrismDev3/chalkle/docs/truffled.svg   # 2026-12-04 review: live SVG proxy loader; owner gh PrismDev3 blocked
+cdn:gh/c3p0r2d2luke/lla/s/cloud/260521.svg   # 2026-12-04 review: live CloudMoon SVG loader; owner gh c3p0r2d2luke blocked
+cdn:gh/c3p0r2d2luke/lla/s/cloud/go-260813.svg   # 2026-12-04 review: live CloudMoon SVG loader; owner gh c3p0r2d2luke blocked
+cdn:gh/c3p0r2d2luke/lla/s/cloud/main-260813.svg   # 2026-12-04 review: live CloudMoon SVG loader; owner gh c3p0r2d2luke blocked
+cdn:gh/c3p0r2d2luke/lla/s/cloud/play-260430.svg   # 2026-12-04 review: live CloudMoon SVG loader; owner gh c3p0r2d2luke blocked
+cdn:gh/c3p0r2d2luke/lla/s/cloud/play-260813.svg   # 2026-12-04 review: live CloudMoon SVG loader; owner gh c3p0r2d2luke blocked
+cdn:gh/debugfr/wurstxb2/WurstX_b2_1.8_WASM-GC_Offline_Download.html   # 2026-12-04 review: live EaglercraftX page; owner gh debugfr blocked
+cdn:gh/ioB-ybbolB/NHL27-97/index.html   # 2026-12-04 review: live EmulatorJS game page; owner gh ioB-ybbolB blocked
+cdn:gh/task4z/classroom-15x/images/0cee898f7c/catclass-cloak/logo.svg   # 2026-12-04 review: live catclass loader; owner gh task4z blocked
+cdn:gh/task4z/classroom-15x/images/12bc42d9dd/catclass-cloak/logo.svg   # 2026-12-04 review: live catclass loader; owner gh task4z blocked
+cdn:gh/task4z/classroom-15x/images/2519f8477c/catclass-cloak/logo.svg   # 2026-12-04 review: live catclass loader; owner gh task4z blocked
+cdn:gh/task4z/classroom-15x/images/5e92be0bca/catclass-cloak/logo.svg   # 2026-12-04 review: live catclass loader; owner gh task4z blocked
+cdn:gh/task4z/classroom-15x/images/dffa0a806c/catclass-cloak/logo.svg   # 2026-12-04 review: live catclass loader; owner gh task4z blocked
+wuzhixing12.github.io        # 2026-12-04 review: kept blocked (seeds/confirmed.txt)

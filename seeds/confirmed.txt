@@ -106,3 +106,6 @@ d2e69ruz364kme.cloudfront.net      # 2026-12-03 review: same "fern" bypass app a
 ski.becker.foo                     # 2026-12-03 review: SkiFree multiplayer browser game (CNAME to a fly.dev game app)
 # 2026-12-03 review: blocked sites whose fingerprint lapsed, re-checked by hand
 aha.game                           # 2026-12-03 review: "AHA Games" casual game portal (2000+ games, Play Now)
+inkbrowser.dpdns.org               # 2026-12-04 review: "Ink" unblocked-games site (Retro Bowl, Subway Surfers) with a streamed browser
+jade-gnome-ccc5ad.netlify.app      # 2026-12-04 review: "PlayDeck" bypass-list launcher; service worker, embeds cloud-gaming and game sites in frames
+wuzhixing12.github.io              # 2026-12-04 review: "offline-minigames" collection of ~80 browser games; fingerprint lapsed
