@@ -100,3 +100,4 @@ linodeobjects.com                  # 2026-12-02: Linode Object Storage; <bucket>
 digitaloceanspaces.com             # 2026-12-02: DigitalOcean Spaces; <bucket>.<region>.digitaloceanspaces.com
 blob.core.windows.net              # 2026-12-02: Azure Blob static sites; <account>.blob.core.windows.net
 r2.dev                             # 2026-12-02: Cloudflare R2 public buckets; pub-<id>.r2.dev
+dpdns.org                          # 2026-12-04 review: free dynamic-DNS subdomains (DigitalPlat); <name>.dpdns.org
