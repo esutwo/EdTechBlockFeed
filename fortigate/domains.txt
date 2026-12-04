@@ -268,6 +268,7 @@ idle-breakout.netlify.app
 idlegambling.netlify.app
 iogames.netlify.app
 italian-brainrot-game.netlify.app
+jade-gnome-ccc5ad.netlify.app
 jigsaw-puzzle-game.netlify.app
 jogos-online.netlify.app
 juegos-gratis.netlify.app
@@ -22350,6 +22351,7 @@ doodlejump.org
 doodlejump2.org
 *.dordlegame.org
 dordlegame.org
+inkbrowser.dpdns.org
 *.drawthehill.org
 drawthehill.org
 *.dreadheadparkour.org
