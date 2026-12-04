@@ -133,3 +133,5 @@ gofund.me
 # 2026-12-03: GameMaker (game engine used in CS/game-design classes; engine site, not a games portal). Confirmed on weak markers only ('games', '2048') via a README mention -> redirect
 *.gamemaker.io
 *.yoyogames.com
+# 2026-12-04: Nitro Type (typing-practice game with teacher/classroom accounts; curriculum tool). Reported as a false positive; carried by the josuha and nuneze54 lists (and the retired dkorunic/gjohnpaull)
+*.nitrotype.com
