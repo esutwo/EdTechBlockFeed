@@ -7023,8 +7023,6 @@ nitrado.com
 nitrome.com
 *.nitroplayer.com
 nitroplayer.com
-*.nitrotype.com
-nitrotype.com
 *.nixcapegames.com
 nixcapegames.com
 alas.noamank.com
