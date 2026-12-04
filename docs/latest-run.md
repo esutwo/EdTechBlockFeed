@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-04 13:35 UTC  
+Run: 2026-12-04 14:19 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -10,8 +10,8 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Curated lists downloaded | 6 |
 | List entries parsed and normalized | 16,350 |
 | GitHub repository searches | 32 |
-| GitHub repositories examined | 1,851 |
-| README files scanned for links | 9 |
+| GitHub repositories examined | 1,852 |
+| README files scanned for links | 19 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,704 |
 | YouTube searches (video descriptions and comments) | 0 |
@@ -43,13 +43,13 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | CDN owner repositories listed | 0 |
 | CDN entry files found in owner repos | 0 |
 | GitHub code searches for loader files | 6 |
-| Loader-candidate files from code search | 569 |
+| Loader-candidate files from code search | 570 |
 |   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
-| Links examined by the filters | 9,373 |
-|   dropped: allowlist | 1,740 |
-|   dropped: known non-game service | 32 |
+| Links examined by the filters | 9,543 |
+|   dropped: allowlist | 1,768 |
+|   dropped: known non-game service | 57 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 38 |
+|   dropped: README link with no game/bypass hint | 59 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 10 |
@@ -82,12 +82,13 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   servers excluded as shared hosting | 3 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 4 |
 |   proxy server IPs held for review | 0 |
-| Live checks performed this run | 0 |
+| Live checks performed this run | 2 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
+| host | alive | 2 |
 
 ## Feed output
 
@@ -114,7 +115,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | cdn | rejected | 2,082 |
 | host | confirmed | 1,597 |
 | host | dismissed | 96 |
-| host | pending | 69 |
+| host | pending | 71 |
 | host | rejected | 7,136 |
 | url | confirmed | 89 |
 | url | pending | 2 |
