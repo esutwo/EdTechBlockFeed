@@ -8,3 +8,9 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+cdn:gh/fidgetsetc/birdmath/ub/.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/fidgetsetc/birdmath/ub/.svg	HTTP 403
+cdn:gh/fidgetsetc/symmetrical-octo-parakeet/index.html	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/fidgetsetc/symmetrical-octo-parakeet@main/index.html	https://cdn.jsdelivr.net/gh/fidgetsetc/symmetrical-octo-parakeet@main/index.html HTTP 200 title=''
+cdn:gh/rainS-IM/adminnnnn/index.html	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/rainS-IM/adminnnnn@main/index.html	https://cdn.jsdelivr.net/gh/rainS-IM/adminnnnn@main/index.html HTTP 200 title=''
+cdn:gh/vibec3der/scramjet/rewriter/native/flamegraph.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/vibec3der/scramjet@main/rewriter/native/flamegraph.svg	https://cdn.jsdelivr.net/gh/vibec3der/scramjet@main/rewriter/native/flamegraph.svg HTTP 200 title=''
+minigamedaily.com	2026-11-28	blocked, but the game fingerprint no longer matches	https://minigamedaily.com/krillion-unlimited	https://minigamedaily.com/krillion-unlimited HTTP 200 title='Krillion Unlimited: the Practice Mode, Explained'
+super3t.aggiovato.dev	2026-11-28	blocked, but the game fingerprint no longer matches	https://super3t.aggiovato.dev	https://super3t.aggiovato.dev HTTP 200 title='Super 3T'

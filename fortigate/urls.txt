@@ -172,6 +172,8 @@ cdn.esm.sh/gh/lolration/*
 cdn.esm.sh/gh/lucideproxy/svg/*
 cdn.esm.sh/gh/lucideproxy/svg@*
 cdn.esm.sh/gh/lyte3075/*
+cdn.esm.sh/gh/mathelearnertime/flowerosbuilder/*
+cdn.esm.sh/gh/mathelearnertime/flowerosbuilder@*
 cdn.esm.sh/gh/mathissofun137/*
 cdn.esm.sh/gh/mathstudyportal/*
 cdn.esm.sh/gh/meghal86/*
@@ -413,6 +415,8 @@ cdn.githubraw.com/lolration/*
 cdn.githubraw.com/lucideproxy/svg/*
 cdn.githubraw.com/lucideproxy/svg@*
 cdn.githubraw.com/lyte3075/*
+cdn.githubraw.com/mathelearnertime/flowerosbuilder/*
+cdn.githubraw.com/mathelearnertime/flowerosbuilder@*
 cdn.githubraw.com/mathissofun137/*
 cdn.githubraw.com/mathstudyportal/*
 cdn.githubraw.com/meghal86/*
@@ -609,6 +613,8 @@ cdn.jsdelivr.net/combine/gh/lolration/*
 cdn.jsdelivr.net/combine/gh/lucideproxy/svg/*
 cdn.jsdelivr.net/combine/gh/lucideproxy/svg@*
 cdn.jsdelivr.net/combine/gh/lyte3075/*
+cdn.jsdelivr.net/combine/gh/mathelearnertime/flowerosbuilder/*
+cdn.jsdelivr.net/combine/gh/mathelearnertime/flowerosbuilder@*
 cdn.jsdelivr.net/combine/gh/mathissofun137/*
 cdn.jsdelivr.net/combine/gh/mathstudyportal/*
 cdn.jsdelivr.net/combine/gh/meghal86/*
@@ -804,6 +810,8 @@ cdn.jsdelivr.net/gh/lolration/*
 cdn.jsdelivr.net/gh/lucideproxy/svg/*
 cdn.jsdelivr.net/gh/lucideproxy/svg@*
 cdn.jsdelivr.net/gh/lyte3075/*
+cdn.jsdelivr.net/gh/mathelearnertime/flowerosbuilder/*
+cdn.jsdelivr.net/gh/mathelearnertime/flowerosbuilder@*
 cdn.jsdelivr.net/gh/mathissofun137/*
 cdn.jsdelivr.net/gh/mathstudyportal/*
 cdn.jsdelivr.net/gh/meghal86/*
@@ -1083,6 +1091,8 @@ cdn.jsdmirror.com/combine/gh/lolration/*
 cdn.jsdmirror.com/combine/gh/lucideproxy/svg/*
 cdn.jsdmirror.com/combine/gh/lucideproxy/svg@*
 cdn.jsdmirror.com/combine/gh/lyte3075/*
+cdn.jsdmirror.com/combine/gh/mathelearnertime/flowerosbuilder/*
+cdn.jsdmirror.com/combine/gh/mathelearnertime/flowerosbuilder@*
 cdn.jsdmirror.com/combine/gh/mathissofun137/*
 cdn.jsdmirror.com/combine/gh/mathstudyportal/*
 cdn.jsdmirror.com/combine/gh/meghal86/*
@@ -1278,6 +1288,8 @@ cdn.jsdmirror.com/gh/lolration/*
 cdn.jsdmirror.com/gh/lucideproxy/svg/*
 cdn.jsdmirror.com/gh/lucideproxy/svg@*
 cdn.jsdmirror.com/gh/lyte3075/*
+cdn.jsdmirror.com/gh/mathelearnertime/flowerosbuilder/*
+cdn.jsdmirror.com/gh/mathelearnertime/flowerosbuilder@*
 cdn.jsdmirror.com/gh/mathissofun137/*
 cdn.jsdmirror.com/gh/mathstudyportal/*
 cdn.jsdmirror.com/gh/meghal86/*
@@ -1555,6 +1567,8 @@ cdn.statically.io/gh/lolration/*
 cdn.statically.io/gh/lucideproxy/svg/*
 cdn.statically.io/gh/lucideproxy/svg@*
 cdn.statically.io/gh/lyte3075/*
+cdn.statically.io/gh/mathelearnertime/flowerosbuilder/*
+cdn.statically.io/gh/mathelearnertime/flowerosbuilder@*
 cdn.statically.io/gh/mathissofun137/*
 cdn.statically.io/gh/mathstudyportal/*
 cdn.statically.io/gh/meghal86/*
@@ -1750,6 +1764,8 @@ cdn.staticdelivr.com/combine/gh/lolration/*
 cdn.staticdelivr.com/combine/gh/lucideproxy/svg/*
 cdn.staticdelivr.com/combine/gh/lucideproxy/svg@*
 cdn.staticdelivr.com/combine/gh/lyte3075/*
+cdn.staticdelivr.com/combine/gh/mathelearnertime/flowerosbuilder/*
+cdn.staticdelivr.com/combine/gh/mathelearnertime/flowerosbuilder@*
 cdn.staticdelivr.com/combine/gh/mathissofun137/*
 cdn.staticdelivr.com/combine/gh/mathstudyportal/*
 cdn.staticdelivr.com/combine/gh/meghal86/*
@@ -1945,6 +1961,8 @@ cdn.staticdelivr.com/gh/lolration/*
 cdn.staticdelivr.com/gh/lucideproxy/svg/*
 cdn.staticdelivr.com/gh/lucideproxy/svg@*
 cdn.staticdelivr.com/gh/lyte3075/*
+cdn.staticdelivr.com/gh/mathelearnertime/flowerosbuilder/*
+cdn.staticdelivr.com/gh/mathelearnertime/flowerosbuilder@*
 cdn.staticdelivr.com/gh/mathissofun137/*
 cdn.staticdelivr.com/gh/mathstudyportal/*
 cdn.staticdelivr.com/gh/meghal86/*
@@ -2264,6 +2282,8 @@ esm.sh/gh/lolration/*
 esm.sh/gh/lucideproxy/svg/*
 esm.sh/gh/lucideproxy/svg@*
 esm.sh/gh/lyte3075/*
+esm.sh/gh/mathelearnertime/flowerosbuilder/*
+esm.sh/gh/mathelearnertime/flowerosbuilder@*
 esm.sh/gh/mathissofun137/*
 esm.sh/gh/mathstudyportal/*
 esm.sh/gh/meghal86/*
@@ -2506,6 +2526,8 @@ fastly.jsdelivr.net/combine/gh/lolration/*
 fastly.jsdelivr.net/combine/gh/lucideproxy/svg/*
 fastly.jsdelivr.net/combine/gh/lucideproxy/svg@*
 fastly.jsdelivr.net/combine/gh/lyte3075/*
+fastly.jsdelivr.net/combine/gh/mathelearnertime/flowerosbuilder/*
+fastly.jsdelivr.net/combine/gh/mathelearnertime/flowerosbuilder@*
 fastly.jsdelivr.net/combine/gh/mathissofun137/*
 fastly.jsdelivr.net/combine/gh/mathstudyportal/*
 fastly.jsdelivr.net/combine/gh/meghal86/*
@@ -2701,6 +2723,8 @@ fastly.jsdelivr.net/gh/lolration/*
 fastly.jsdelivr.net/gh/lucideproxy/svg/*
 fastly.jsdelivr.net/gh/lucideproxy/svg@*
 fastly.jsdelivr.net/gh/lyte3075/*
+fastly.jsdelivr.net/gh/mathelearnertime/flowerosbuilder/*
+fastly.jsdelivr.net/gh/mathelearnertime/flowerosbuilder@*
 fastly.jsdelivr.net/gh/mathissofun137/*
 fastly.jsdelivr.net/gh/mathstudyportal/*
 fastly.jsdelivr.net/gh/meghal86/*
@@ -2978,6 +3002,8 @@ gcore.jsdelivr.net/combine/gh/lolration/*
 gcore.jsdelivr.net/combine/gh/lucideproxy/svg/*
 gcore.jsdelivr.net/combine/gh/lucideproxy/svg@*
 gcore.jsdelivr.net/combine/gh/lyte3075/*
+gcore.jsdelivr.net/combine/gh/mathelearnertime/flowerosbuilder/*
+gcore.jsdelivr.net/combine/gh/mathelearnertime/flowerosbuilder@*
 gcore.jsdelivr.net/combine/gh/mathissofun137/*
 gcore.jsdelivr.net/combine/gh/mathstudyportal/*
 gcore.jsdelivr.net/combine/gh/meghal86/*
@@ -3173,6 +3199,8 @@ gcore.jsdelivr.net/gh/lolration/*
 gcore.jsdelivr.net/gh/lucideproxy/svg/*
 gcore.jsdelivr.net/gh/lucideproxy/svg@*
 gcore.jsdelivr.net/gh/lyte3075/*
+gcore.jsdelivr.net/gh/mathelearnertime/flowerosbuilder/*
+gcore.jsdelivr.net/gh/mathelearnertime/flowerosbuilder@*
 gcore.jsdelivr.net/gh/mathissofun137/*
 gcore.jsdelivr.net/gh/mathstudyportal/*
 gcore.jsdelivr.net/gh/meghal86/*
@@ -3450,6 +3478,8 @@ jsd.liiiu.cn/combine/gh/lolration/*
 jsd.liiiu.cn/combine/gh/lucideproxy/svg/*
 jsd.liiiu.cn/combine/gh/lucideproxy/svg@*
 jsd.liiiu.cn/combine/gh/lyte3075/*
+jsd.liiiu.cn/combine/gh/mathelearnertime/flowerosbuilder/*
+jsd.liiiu.cn/combine/gh/mathelearnertime/flowerosbuilder@*
 jsd.liiiu.cn/combine/gh/mathissofun137/*
 jsd.liiiu.cn/combine/gh/mathstudyportal/*
 jsd.liiiu.cn/combine/gh/meghal86/*
@@ -3645,6 +3675,8 @@ jsd.liiiu.cn/gh/lolration/*
 jsd.liiiu.cn/gh/lucideproxy/svg/*
 jsd.liiiu.cn/gh/lucideproxy/svg@*
 jsd.liiiu.cn/gh/lyte3075/*
+jsd.liiiu.cn/gh/mathelearnertime/flowerosbuilder/*
+jsd.liiiu.cn/gh/mathelearnertime/flowerosbuilder@*
 jsd.liiiu.cn/gh/mathissofun137/*
 jsd.liiiu.cn/gh/mathstudyportal/*
 jsd.liiiu.cn/gh/meghal86/*
@@ -3922,6 +3954,8 @@ jsd.onmicrosoft.cn/combine/gh/lolration/*
 jsd.onmicrosoft.cn/combine/gh/lucideproxy/svg/*
 jsd.onmicrosoft.cn/combine/gh/lucideproxy/svg@*
 jsd.onmicrosoft.cn/combine/gh/lyte3075/*
+jsd.onmicrosoft.cn/combine/gh/mathelearnertime/flowerosbuilder/*
+jsd.onmicrosoft.cn/combine/gh/mathelearnertime/flowerosbuilder@*
 jsd.onmicrosoft.cn/combine/gh/mathissofun137/*
 jsd.onmicrosoft.cn/combine/gh/mathstudyportal/*
 jsd.onmicrosoft.cn/combine/gh/meghal86/*
@@ -4117,6 +4151,8 @@ jsd.onmicrosoft.cn/gh/lolration/*
 jsd.onmicrosoft.cn/gh/lucideproxy/svg/*
 jsd.onmicrosoft.cn/gh/lucideproxy/svg@*
 jsd.onmicrosoft.cn/gh/lyte3075/*
+jsd.onmicrosoft.cn/gh/mathelearnertime/flowerosbuilder/*
+jsd.onmicrosoft.cn/gh/mathelearnertime/flowerosbuilder@*
 jsd.onmicrosoft.cn/gh/mathissofun137/*
 jsd.onmicrosoft.cn/gh/mathstudyportal/*
 jsd.onmicrosoft.cn/gh/meghal86/*
@@ -4394,6 +4430,8 @@ jsdelivr.b-cdn.net/combine/gh/lolration/*
 jsdelivr.b-cdn.net/combine/gh/lucideproxy/svg/*
 jsdelivr.b-cdn.net/combine/gh/lucideproxy/svg@*
 jsdelivr.b-cdn.net/combine/gh/lyte3075/*
+jsdelivr.b-cdn.net/combine/gh/mathelearnertime/flowerosbuilder/*
+jsdelivr.b-cdn.net/combine/gh/mathelearnertime/flowerosbuilder@*
 jsdelivr.b-cdn.net/combine/gh/mathissofun137/*
 jsdelivr.b-cdn.net/combine/gh/mathstudyportal/*
 jsdelivr.b-cdn.net/combine/gh/meghal86/*
@@ -4589,6 +4627,8 @@ jsdelivr.b-cdn.net/gh/lolration/*
 jsdelivr.b-cdn.net/gh/lucideproxy/svg/*
 jsdelivr.b-cdn.net/gh/lucideproxy/svg@*
 jsdelivr.b-cdn.net/gh/lyte3075/*
+jsdelivr.b-cdn.net/gh/mathelearnertime/flowerosbuilder/*
+jsdelivr.b-cdn.net/gh/mathelearnertime/flowerosbuilder@*
 jsdelivr.b-cdn.net/gh/mathissofun137/*
 jsdelivr.b-cdn.net/gh/mathstudyportal/*
 jsdelivr.b-cdn.net/gh/meghal86/*
@@ -4866,6 +4906,8 @@ originfastly.jsdelivr.net/combine/gh/lolration/*
 originfastly.jsdelivr.net/combine/gh/lucideproxy/svg/*
 originfastly.jsdelivr.net/combine/gh/lucideproxy/svg@*
 originfastly.jsdelivr.net/combine/gh/lyte3075/*
+originfastly.jsdelivr.net/combine/gh/mathelearnertime/flowerosbuilder/*
+originfastly.jsdelivr.net/combine/gh/mathelearnertime/flowerosbuilder@*
 originfastly.jsdelivr.net/combine/gh/mathissofun137/*
 originfastly.jsdelivr.net/combine/gh/mathstudyportal/*
 originfastly.jsdelivr.net/combine/gh/meghal86/*
@@ -5061,6 +5103,8 @@ originfastly.jsdelivr.net/gh/lolration/*
 originfastly.jsdelivr.net/gh/lucideproxy/svg/*
 originfastly.jsdelivr.net/gh/lucideproxy/svg@*
 originfastly.jsdelivr.net/gh/lyte3075/*
+originfastly.jsdelivr.net/gh/mathelearnertime/flowerosbuilder/*
+originfastly.jsdelivr.net/gh/mathelearnertime/flowerosbuilder@*
 originfastly.jsdelivr.net/gh/mathissofun137/*
 originfastly.jsdelivr.net/gh/mathstudyportal/*
 originfastly.jsdelivr.net/gh/meghal86/*
@@ -5338,6 +5382,8 @@ quantil.jsdelivr.net/combine/gh/lolration/*
 quantil.jsdelivr.net/combine/gh/lucideproxy/svg/*
 quantil.jsdelivr.net/combine/gh/lucideproxy/svg@*
 quantil.jsdelivr.net/combine/gh/lyte3075/*
+quantil.jsdelivr.net/combine/gh/mathelearnertime/flowerosbuilder/*
+quantil.jsdelivr.net/combine/gh/mathelearnertime/flowerosbuilder@*
 quantil.jsdelivr.net/combine/gh/mathissofun137/*
 quantil.jsdelivr.net/combine/gh/mathstudyportal/*
 quantil.jsdelivr.net/combine/gh/meghal86/*
@@ -5533,6 +5579,8 @@ quantil.jsdelivr.net/gh/lolration/*
 quantil.jsdelivr.net/gh/lucideproxy/svg/*
 quantil.jsdelivr.net/gh/lucideproxy/svg@*
 quantil.jsdelivr.net/gh/lyte3075/*
+quantil.jsdelivr.net/gh/mathelearnertime/flowerosbuilder/*
+quantil.jsdelivr.net/gh/mathelearnertime/flowerosbuilder@*
 quantil.jsdelivr.net/gh/mathissofun137/*
 quantil.jsdelivr.net/gh/mathstudyportal/*
 quantil.jsdelivr.net/gh/meghal86/*
@@ -5846,6 +5894,8 @@ raw.esm.sh/gh/lolration/*
 raw.esm.sh/gh/lucideproxy/svg/*
 raw.esm.sh/gh/lucideproxy/svg@*
 raw.esm.sh/gh/lyte3075/*
+raw.esm.sh/gh/mathelearnertime/flowerosbuilder/*
+raw.esm.sh/gh/mathelearnertime/flowerosbuilder@*
 raw.esm.sh/gh/mathissofun137/*
 raw.esm.sh/gh/mathstudyportal/*
 raw.esm.sh/gh/meghal86/*
@@ -6089,6 +6139,8 @@ raw.githack.com/lolration/svg*
 raw.githack.com/lucideproxy/svg/*
 raw.githack.com/lucideproxy/svg@*
 raw.githack.com/lyte3075/*
+raw.githack.com/mathelearnertime/flowerosbuilder/*
+raw.githack.com/mathelearnertime/flowerosbuilder@*
 raw.githack.com/mathissofun137/*
 raw.githack.com/mathstudyportal/*
 raw.githack.com/meghal86/*
@@ -6286,6 +6338,8 @@ rawcdn.githack.com/lolration/*
 rawcdn.githack.com/lucideproxy/svg/*
 rawcdn.githack.com/lucideproxy/svg@*
 rawcdn.githack.com/lyte3075/*
+rawcdn.githack.com/mathelearnertime/flowerosbuilder/*
+rawcdn.githack.com/mathelearnertime/flowerosbuilder@*
 rawcdn.githack.com/mathissofun137/*
 rawcdn.githack.com/mathstudyportal/*
 rawcdn.githack.com/meghal86/*
@@ -6502,6 +6556,8 @@ s4.zstatic.net/combine/gh/lolration/*
 s4.zstatic.net/combine/gh/lucideproxy/svg/*
 s4.zstatic.net/combine/gh/lucideproxy/svg@*
 s4.zstatic.net/combine/gh/lyte3075/*
+s4.zstatic.net/combine/gh/mathelearnertime/flowerosbuilder/*
+s4.zstatic.net/combine/gh/mathelearnertime/flowerosbuilder@*
 s4.zstatic.net/combine/gh/mathissofun137/*
 s4.zstatic.net/combine/gh/mathstudyportal/*
 s4.zstatic.net/combine/gh/meghal86/*
@@ -6697,6 +6753,8 @@ s4.zstatic.net/gh/lolration/*
 s4.zstatic.net/gh/lucideproxy/svg/*
 s4.zstatic.net/gh/lucideproxy/svg@*
 s4.zstatic.net/gh/lyte3075/*
+s4.zstatic.net/gh/mathelearnertime/flowerosbuilder/*
+s4.zstatic.net/gh/mathelearnertime/flowerosbuilder@*
 s4.zstatic.net/gh/mathissofun137/*
 s4.zstatic.net/gh/mathstudyportal/*
 s4.zstatic.net/gh/meghal86/*
@@ -7036,6 +7094,8 @@ testingcf.jsdelivr.net/combine/gh/lolration/*
 testingcf.jsdelivr.net/combine/gh/lucideproxy/svg/*
 testingcf.jsdelivr.net/combine/gh/lucideproxy/svg@*
 testingcf.jsdelivr.net/combine/gh/lyte3075/*
+testingcf.jsdelivr.net/combine/gh/mathelearnertime/flowerosbuilder/*
+testingcf.jsdelivr.net/combine/gh/mathelearnertime/flowerosbuilder@*
 testingcf.jsdelivr.net/combine/gh/mathissofun137/*
 testingcf.jsdelivr.net/combine/gh/mathstudyportal/*
 testingcf.jsdelivr.net/combine/gh/meghal86/*
@@ -7231,6 +7291,8 @@ testingcf.jsdelivr.net/gh/lolration/*
 testingcf.jsdelivr.net/gh/lucideproxy/svg/*
 testingcf.jsdelivr.net/gh/lucideproxy/svg@*
 testingcf.jsdelivr.net/gh/lyte3075/*
+testingcf.jsdelivr.net/gh/mathelearnertime/flowerosbuilder/*
+testingcf.jsdelivr.net/gh/mathelearnertime/flowerosbuilder@*
 testingcf.jsdelivr.net/gh/mathissofun137/*
 testingcf.jsdelivr.net/gh/mathstudyportal/*
 testingcf.jsdelivr.net/gh/meghal86/*

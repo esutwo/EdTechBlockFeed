@@ -1120,6 +1120,7 @@ strikeforceheroes.web.app
 super-jumper-game.web.app
 superliquidsoccer.web.app
 supersmashflash.web.app
+survival-io-game-2f9e4.web.app
 survivoridlerun.web.app
 templerun.web.app
 tennismasters.web.app
@@ -7556,6 +7557,8 @@ pialidegames.com
 piccologame.com
 *.pickaxesimulatorcalculator.com
 pickaxesimulatorcalculator.com
+*.picomu.com
+picomu.com
 q3.pieter.com
 *.pikpok.com
 pikpok.com
