@@ -9811,6 +9811,8 @@ universityequality.com
 unlimitedwebgames.com
 *.unload-games.com
 unload-games.com
+*.unlockedgameswtf.com
+unlockedgameswtf.com
 *.uno-online.com
 uno-online.com
 *.unoonlineio.com
@@ -10661,10 +10663,12 @@ www.en.yuzu-2.vpn64.de
 mvd.yuzu-2.vpn64.de
 www.mvd.yuzu-2.vpn64.de
 dev.nwww.yuzu-2.vpn64.de
+old.en.a.yuzu-4.vpn64.de
 test.e.yuzu-4.vpn64.de
 update.en.mw.yuzu-4.vpn64.de
 mvl.mw.yuzu-4.vpn64.de
 en.www.mw.yuzu-4.vpn64.de
+www.nmw.yuzu-4.vpn64.de
 wp.nmyjjas.yuzu-4.vpn64.de
 rxjeve.yuzu-4.vpn64.de
 whm.dev.rxjeve.yuzu-4.vpn64.de
@@ -13471,6 +13475,7 @@ the-west.hu
 poly2.benlaunches.icu
 watch.benlaunches.icu
 hba2335.adiwarna.id
+games.mjyoke1111.biz.id
 *.calcsolver.id
 calcsolver.id
 crazygames.co.id
