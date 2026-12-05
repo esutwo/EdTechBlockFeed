@@ -186,6 +186,7 @@ frog.hpsschools.org	confirmed	different-servers-than-parent	aggregator:https://r
 fsdoifasfiao.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 full.boxathome.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 fyxogsit.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+game-collection.moip.ai.kr	pending	cname->teamprotofelix.github.io	github:teamprotofelix/Games_Collection
 games.abdullahbinfahad.info	confirmed	cname->abdullahbinfahad.github.io	github:abdullahbinfahad/Online-Fun-Games
 games.mickykharbanda.com	pending	cname->micky-games.pages.dev,different-servers-than-parent	aggregator:https://raw.githubusercontent.com/Carter54git/Ult
 games.mynewwish.com	confirmed	different-servers-than-parent	github:MyNewWish/games

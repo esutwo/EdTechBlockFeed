@@ -6790,6 +6790,8 @@ monkeymart-unblocked.com
 monkeymartfree.com
 *.monkeymarthub.com
 monkeymarthub.com
+*.monsterplayhub.com
+monsterplayhub.com
 *.moonshotdailygame.com
 moonshotdailygame.com
 marccraft.mooo.com
@@ -15277,6 +15279,7 @@ dakotamaccree2.github.io
 daksh23gupta10.github.io
 daltonmaulik-hue.github.io
 damemegod.github.io
+damonrosshutchins-boop.github.io
 damons639-wq.github.io
 daniel-hanrahan-tools-and-games.github.io
 danielde8.github.io
@@ -16460,6 +16463,7 @@ monkey-mart-games.github.io
 monkey3three.github.io
 monkeymagix123.github.io
 monkeymart-online.github.io
+monsterminister.github.io
 monstertruckdestroyer.github.io
 monstertruckvszombie.github.io
 mookistewkewl.github.io
@@ -23958,6 +23962,8 @@ racinglimits.surge.sh
 ragdollarchers.surge.sh
 rooftopsnipers.surge.sh
 sandspiel.surge.sh
+seuss-arcade-hub.surge.sh
+seuss-arcade-mirror.surge.sh
 slope-2.surge.sh
 snowrider3d.surge.sh
 sprunki.surge.sh
