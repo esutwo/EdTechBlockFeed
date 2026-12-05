@@ -5518,6 +5518,7 @@ helmetroyale.com
 herdgamesonline.com
 *.hero-wars.com
 hero-wars.com
+hardle.herokuapp.com
 *.herozerogame.com
 herozerogame.com
 *.hexxagon.com
@@ -6569,6 +6570,8 @@ mathevolve.com
 mathgames.com
 *.mathgptpro.com
 mathgptpro.com
+*.mathler.com
+mathler.com
 *.mathplayzone.com
 mathplayzone.com
 *.mathsspot.com

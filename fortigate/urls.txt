@@ -54,8 +54,7 @@ cdn.esm.sh/gh/DRAWSVG/drawsvg-editor/*
 cdn.esm.sh/gh/DRAWSVG/drawsvg-editor@*
 cdn.esm.sh/gh/Darkdragonzxs/*
 cdn.esm.sh/gh/Eraclio28/*
-cdn.esm.sh/gh/Firemon303Real/proxyfox-xjggx/*
-cdn.esm.sh/gh/Firemon303Real/proxyfox-xjggx@*
+cdn.esm.sh/gh/Firemon303Real/*
 cdn.esm.sh/gh/Flamed-Games/*
 cdn.esm.sh/gh/GrilledCheeseHub/*
 cdn.esm.sh/gh/Humid-Mouse48/*
@@ -72,8 +71,7 @@ cdn.esm.sh/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.esm.sh/gh/Lyte3075/*
 cdn.esm.sh/gh/MRVAPORWAVE25/*
 cdn.esm.sh/gh/Mr-Calvin-Math-Class/*
-cdn.esm.sh/gh/MrARK27/opium/*
-cdn.esm.sh/gh/MrARK27/opium@*
+cdn.esm.sh/gh/MrARK27/*
 cdn.esm.sh/gh/Mtreasur0133-bit/autorepo1/*
 cdn.esm.sh/gh/Mtreasur0133-bit/autorepo1@*
 cdn.esm.sh/gh/N3rdy3333/*
@@ -140,8 +138,7 @@ cdn.esm.sh/gh/eraclio28/*
 cdn.esm.sh/gh/erlindasantos0102-spec/hohogames/*
 cdn.esm.sh/gh/erlindasantos0102-spec/hohogames@*
 cdn.esm.sh/gh/fidgetsetc/*
-cdn.esm.sh/gh/firemon303real/proxyfox-xjggx/*
-cdn.esm.sh/gh/firemon303real/proxyfox-xjggx@*
+cdn.esm.sh/gh/firemon303real/*
 cdn.esm.sh/gh/flamed-games/*
 cdn.esm.sh/gh/fozogt-jpg/*
 cdn.esm.sh/gh/frnlol/*
@@ -185,8 +182,7 @@ cdn.esm.sh/gh/meghal86/*
 cdn.esm.sh/gh/modbender/skill-library-mcp/*
 cdn.esm.sh/gh/modbender/skill-library-mcp@*
 cdn.esm.sh/gh/mr-calvin-math-class/*
-cdn.esm.sh/gh/mrark27/opium/*
-cdn.esm.sh/gh/mrark27/opium@*
+cdn.esm.sh/gh/mrark27/*
 cdn.esm.sh/gh/mrproxyman/*
 cdn.esm.sh/gh/mrvaporwave25/*
 cdn.esm.sh/gh/mtreasur0133-bit/autorepo1/*
@@ -304,8 +300,7 @@ cdn.githubraw.com/DRAWSVG/drawsvg-editor/*
 cdn.githubraw.com/DRAWSVG/drawsvg-editor@*
 cdn.githubraw.com/Darkdragonzxs/*
 cdn.githubraw.com/Eraclio28/*
-cdn.githubraw.com/Firemon303Real/proxyfox-xjggx/*
-cdn.githubraw.com/Firemon303Real/proxyfox-xjggx@*
+cdn.githubraw.com/Firemon303Real/*
 cdn.githubraw.com/Flamed-Games/*
 cdn.githubraw.com/GrilledCheeseHub/*
 cdn.githubraw.com/Humid-Mouse48/*
@@ -322,8 +317,7 @@ cdn.githubraw.com/Kernel8901/ai-agent-skills-classification@*
 cdn.githubraw.com/Lyte3075/*
 cdn.githubraw.com/MRVAPORWAVE25/*
 cdn.githubraw.com/Mr-Calvin-Math-Class/*
-cdn.githubraw.com/MrARK27/opium/*
-cdn.githubraw.com/MrARK27/opium@*
+cdn.githubraw.com/MrARK27/*
 cdn.githubraw.com/Mtreasur0133-bit/autorepo1/*
 cdn.githubraw.com/Mtreasur0133-bit/autorepo1@*
 cdn.githubraw.com/N3rdy3333/*
@@ -390,8 +384,7 @@ cdn.githubraw.com/eraclio28/*
 cdn.githubraw.com/erlindasantos0102-spec/hohogames/*
 cdn.githubraw.com/erlindasantos0102-spec/hohogames@*
 cdn.githubraw.com/fidgetsetc/*
-cdn.githubraw.com/firemon303real/proxyfox-xjggx/*
-cdn.githubraw.com/firemon303real/proxyfox-xjggx@*
+cdn.githubraw.com/firemon303real/*
 cdn.githubraw.com/flamed-games/*
 cdn.githubraw.com/fozogt-jpg/*
 cdn.githubraw.com/frnlol/*
@@ -435,8 +428,7 @@ cdn.githubraw.com/meghal86/*
 cdn.githubraw.com/modbender/skill-library-mcp/*
 cdn.githubraw.com/modbender/skill-library-mcp@*
 cdn.githubraw.com/mr-calvin-math-class/*
-cdn.githubraw.com/mrark27/opium/*
-cdn.githubraw.com/mrark27/opium@*
+cdn.githubraw.com/mrark27/*
 cdn.githubraw.com/mrproxyman/*
 cdn.githubraw.com/mrvaporwave25/*
 cdn.githubraw.com/mtreasur0133-bit/autorepo1/*
@@ -509,8 +501,7 @@ cdn.jsdelivr.net/combine/gh/DRAWSVG/drawsvg-editor/*
 cdn.jsdelivr.net/combine/gh/DRAWSVG/drawsvg-editor@*
 cdn.jsdelivr.net/combine/gh/Darkdragonzxs/*
 cdn.jsdelivr.net/combine/gh/Eraclio28/*
-cdn.jsdelivr.net/combine/gh/Firemon303Real/proxyfox-xjggx/*
-cdn.jsdelivr.net/combine/gh/Firemon303Real/proxyfox-xjggx@*
+cdn.jsdelivr.net/combine/gh/Firemon303Real/*
 cdn.jsdelivr.net/combine/gh/Flamed-Games/*
 cdn.jsdelivr.net/combine/gh/GrilledCheeseHub/*
 cdn.jsdelivr.net/combine/gh/Humid-Mouse48/*
@@ -527,8 +518,7 @@ cdn.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.jsdelivr.net/combine/gh/Lyte3075/*
 cdn.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
 cdn.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
-cdn.jsdelivr.net/combine/gh/MrARK27/opium/*
-cdn.jsdelivr.net/combine/gh/MrARK27/opium@*
+cdn.jsdelivr.net/combine/gh/MrARK27/*
 cdn.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1/*
 cdn.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1@*
 cdn.jsdelivr.net/combine/gh/N3rdy3333/*
@@ -595,8 +585,7 @@ cdn.jsdelivr.net/combine/gh/eraclio28/*
 cdn.jsdelivr.net/combine/gh/erlindasantos0102-spec/hohogames/*
 cdn.jsdelivr.net/combine/gh/erlindasantos0102-spec/hohogames@*
 cdn.jsdelivr.net/combine/gh/fidgetsetc/*
-cdn.jsdelivr.net/combine/gh/firemon303real/proxyfox-xjggx/*
-cdn.jsdelivr.net/combine/gh/firemon303real/proxyfox-xjggx@*
+cdn.jsdelivr.net/combine/gh/firemon303real/*
 cdn.jsdelivr.net/combine/gh/flamed-games/*
 cdn.jsdelivr.net/combine/gh/fozogt-jpg/*
 cdn.jsdelivr.net/combine/gh/frnlol/*
@@ -640,8 +629,7 @@ cdn.jsdelivr.net/combine/gh/meghal86/*
 cdn.jsdelivr.net/combine/gh/modbender/skill-library-mcp/*
 cdn.jsdelivr.net/combine/gh/modbender/skill-library-mcp@*
 cdn.jsdelivr.net/combine/gh/mr-calvin-math-class/*
-cdn.jsdelivr.net/combine/gh/mrark27/opium/*
-cdn.jsdelivr.net/combine/gh/mrark27/opium@*
+cdn.jsdelivr.net/combine/gh/mrark27/*
 cdn.jsdelivr.net/combine/gh/mrproxyman/*
 cdn.jsdelivr.net/combine/gh/mrvaporwave25/*
 cdn.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1/*
@@ -713,8 +701,7 @@ cdn.jsdelivr.net/gh/DRAWSVG/drawsvg-editor/*
 cdn.jsdelivr.net/gh/DRAWSVG/drawsvg-editor@*
 cdn.jsdelivr.net/gh/Darkdragonzxs/*
 cdn.jsdelivr.net/gh/Eraclio28/*
-cdn.jsdelivr.net/gh/Firemon303Real/proxyfox-xjggx/*
-cdn.jsdelivr.net/gh/Firemon303Real/proxyfox-xjggx@*
+cdn.jsdelivr.net/gh/Firemon303Real/*
 cdn.jsdelivr.net/gh/Flamed-Games/*
 cdn.jsdelivr.net/gh/GrilledCheeseHub/*
 cdn.jsdelivr.net/gh/Humid-Mouse48/*
@@ -731,8 +718,7 @@ cdn.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.jsdelivr.net/gh/Lyte3075/*
 cdn.jsdelivr.net/gh/MRVAPORWAVE25/*
 cdn.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
-cdn.jsdelivr.net/gh/MrARK27/opium/*
-cdn.jsdelivr.net/gh/MrARK27/opium@*
+cdn.jsdelivr.net/gh/MrARK27/*
 cdn.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1/*
 cdn.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1@*
 cdn.jsdelivr.net/gh/N3rdy3333/*
@@ -799,8 +785,7 @@ cdn.jsdelivr.net/gh/eraclio28/*
 cdn.jsdelivr.net/gh/erlindasantos0102-spec/hohogames/*
 cdn.jsdelivr.net/gh/erlindasantos0102-spec/hohogames@*
 cdn.jsdelivr.net/gh/fidgetsetc/*
-cdn.jsdelivr.net/gh/firemon303real/proxyfox-xjggx/*
-cdn.jsdelivr.net/gh/firemon303real/proxyfox-xjggx@*
+cdn.jsdelivr.net/gh/firemon303real/*
 cdn.jsdelivr.net/gh/flamed-games/*
 cdn.jsdelivr.net/gh/fozogt-jpg/*
 cdn.jsdelivr.net/gh/frnlol/*
@@ -844,8 +829,7 @@ cdn.jsdelivr.net/gh/meghal86/*
 cdn.jsdelivr.net/gh/modbender/skill-library-mcp/*
 cdn.jsdelivr.net/gh/modbender/skill-library-mcp@*
 cdn.jsdelivr.net/gh/mr-calvin-math-class/*
-cdn.jsdelivr.net/gh/mrark27/opium/*
-cdn.jsdelivr.net/gh/mrark27/opium@*
+cdn.jsdelivr.net/gh/mrark27/*
 cdn.jsdelivr.net/gh/mrproxyman/*
 cdn.jsdelivr.net/gh/mrvaporwave25/*
 cdn.jsdelivr.net/gh/mtreasur0133-bit/autorepo1/*
@@ -1001,8 +985,7 @@ cdn.jsdmirror.com/combine/gh/DRAWSVG/drawsvg-editor/*
 cdn.jsdmirror.com/combine/gh/DRAWSVG/drawsvg-editor@*
 cdn.jsdmirror.com/combine/gh/Darkdragonzxs/*
 cdn.jsdmirror.com/combine/gh/Eraclio28/*
-cdn.jsdmirror.com/combine/gh/Firemon303Real/proxyfox-xjggx/*
-cdn.jsdmirror.com/combine/gh/Firemon303Real/proxyfox-xjggx@*
+cdn.jsdmirror.com/combine/gh/Firemon303Real/*
 cdn.jsdmirror.com/combine/gh/Flamed-Games/*
 cdn.jsdmirror.com/combine/gh/GrilledCheeseHub/*
 cdn.jsdmirror.com/combine/gh/Humid-Mouse48/*
@@ -1019,8 +1002,7 @@ cdn.jsdmirror.com/combine/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.jsdmirror.com/combine/gh/Lyte3075/*
 cdn.jsdmirror.com/combine/gh/MRVAPORWAVE25/*
 cdn.jsdmirror.com/combine/gh/Mr-Calvin-Math-Class/*
-cdn.jsdmirror.com/combine/gh/MrARK27/opium/*
-cdn.jsdmirror.com/combine/gh/MrARK27/opium@*
+cdn.jsdmirror.com/combine/gh/MrARK27/*
 cdn.jsdmirror.com/combine/gh/Mtreasur0133-bit/autorepo1/*
 cdn.jsdmirror.com/combine/gh/Mtreasur0133-bit/autorepo1@*
 cdn.jsdmirror.com/combine/gh/N3rdy3333/*
@@ -1087,8 +1069,7 @@ cdn.jsdmirror.com/combine/gh/eraclio28/*
 cdn.jsdmirror.com/combine/gh/erlindasantos0102-spec/hohogames/*
 cdn.jsdmirror.com/combine/gh/erlindasantos0102-spec/hohogames@*
 cdn.jsdmirror.com/combine/gh/fidgetsetc/*
-cdn.jsdmirror.com/combine/gh/firemon303real/proxyfox-xjggx/*
-cdn.jsdmirror.com/combine/gh/firemon303real/proxyfox-xjggx@*
+cdn.jsdmirror.com/combine/gh/firemon303real/*
 cdn.jsdmirror.com/combine/gh/flamed-games/*
 cdn.jsdmirror.com/combine/gh/fozogt-jpg/*
 cdn.jsdmirror.com/combine/gh/frnlol/*
@@ -1132,8 +1113,7 @@ cdn.jsdmirror.com/combine/gh/meghal86/*
 cdn.jsdmirror.com/combine/gh/modbender/skill-library-mcp/*
 cdn.jsdmirror.com/combine/gh/modbender/skill-library-mcp@*
 cdn.jsdmirror.com/combine/gh/mr-calvin-math-class/*
-cdn.jsdmirror.com/combine/gh/mrark27/opium/*
-cdn.jsdmirror.com/combine/gh/mrark27/opium@*
+cdn.jsdmirror.com/combine/gh/mrark27/*
 cdn.jsdmirror.com/combine/gh/mrproxyman/*
 cdn.jsdmirror.com/combine/gh/mrvaporwave25/*
 cdn.jsdmirror.com/combine/gh/mtreasur0133-bit/autorepo1/*
@@ -1205,8 +1185,7 @@ cdn.jsdmirror.com/gh/DRAWSVG/drawsvg-editor/*
 cdn.jsdmirror.com/gh/DRAWSVG/drawsvg-editor@*
 cdn.jsdmirror.com/gh/Darkdragonzxs/*
 cdn.jsdmirror.com/gh/Eraclio28/*
-cdn.jsdmirror.com/gh/Firemon303Real/proxyfox-xjggx/*
-cdn.jsdmirror.com/gh/Firemon303Real/proxyfox-xjggx@*
+cdn.jsdmirror.com/gh/Firemon303Real/*
 cdn.jsdmirror.com/gh/Flamed-Games/*
 cdn.jsdmirror.com/gh/GrilledCheeseHub/*
 cdn.jsdmirror.com/gh/Humid-Mouse48/*
@@ -1223,8 +1202,7 @@ cdn.jsdmirror.com/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.jsdmirror.com/gh/Lyte3075/*
 cdn.jsdmirror.com/gh/MRVAPORWAVE25/*
 cdn.jsdmirror.com/gh/Mr-Calvin-Math-Class/*
-cdn.jsdmirror.com/gh/MrARK27/opium/*
-cdn.jsdmirror.com/gh/MrARK27/opium@*
+cdn.jsdmirror.com/gh/MrARK27/*
 cdn.jsdmirror.com/gh/Mtreasur0133-bit/autorepo1/*
 cdn.jsdmirror.com/gh/Mtreasur0133-bit/autorepo1@*
 cdn.jsdmirror.com/gh/N3rdy3333/*
@@ -1291,8 +1269,7 @@ cdn.jsdmirror.com/gh/eraclio28/*
 cdn.jsdmirror.com/gh/erlindasantos0102-spec/hohogames/*
 cdn.jsdmirror.com/gh/erlindasantos0102-spec/hohogames@*
 cdn.jsdmirror.com/gh/fidgetsetc/*
-cdn.jsdmirror.com/gh/firemon303real/proxyfox-xjggx/*
-cdn.jsdmirror.com/gh/firemon303real/proxyfox-xjggx@*
+cdn.jsdmirror.com/gh/firemon303real/*
 cdn.jsdmirror.com/gh/flamed-games/*
 cdn.jsdmirror.com/gh/fozogt-jpg/*
 cdn.jsdmirror.com/gh/frnlol/*
@@ -1336,8 +1313,7 @@ cdn.jsdmirror.com/gh/meghal86/*
 cdn.jsdmirror.com/gh/modbender/skill-library-mcp/*
 cdn.jsdmirror.com/gh/modbender/skill-library-mcp@*
 cdn.jsdmirror.com/gh/mr-calvin-math-class/*
-cdn.jsdmirror.com/gh/mrark27/opium/*
-cdn.jsdmirror.com/gh/mrark27/opium@*
+cdn.jsdmirror.com/gh/mrark27/*
 cdn.jsdmirror.com/gh/mrproxyman/*
 cdn.jsdmirror.com/gh/mrvaporwave25/*
 cdn.jsdmirror.com/gh/mtreasur0133-bit/autorepo1/*
@@ -1491,8 +1467,7 @@ cdn.statically.io/gh/DRAWSVG/drawsvg-editor/*
 cdn.statically.io/gh/DRAWSVG/drawsvg-editor@*
 cdn.statically.io/gh/Darkdragonzxs/*
 cdn.statically.io/gh/Eraclio28/*
-cdn.statically.io/gh/Firemon303Real/proxyfox-xjggx/*
-cdn.statically.io/gh/Firemon303Real/proxyfox-xjggx@*
+cdn.statically.io/gh/Firemon303Real/*
 cdn.statically.io/gh/Flamed-Games/*
 cdn.statically.io/gh/GrilledCheeseHub/*
 cdn.statically.io/gh/Humid-Mouse48/*
@@ -1509,8 +1484,7 @@ cdn.statically.io/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.statically.io/gh/Lyte3075/*
 cdn.statically.io/gh/MRVAPORWAVE25/*
 cdn.statically.io/gh/Mr-Calvin-Math-Class/*
-cdn.statically.io/gh/MrARK27/opium/*
-cdn.statically.io/gh/MrARK27/opium@*
+cdn.statically.io/gh/MrARK27/*
 cdn.statically.io/gh/Mtreasur0133-bit/autorepo1/*
 cdn.statically.io/gh/Mtreasur0133-bit/autorepo1@*
 cdn.statically.io/gh/N3rdy3333/*
@@ -1577,8 +1551,7 @@ cdn.statically.io/gh/eraclio28/*
 cdn.statically.io/gh/erlindasantos0102-spec/hohogames/*
 cdn.statically.io/gh/erlindasantos0102-spec/hohogames@*
 cdn.statically.io/gh/fidgetsetc/*
-cdn.statically.io/gh/firemon303real/proxyfox-xjggx/*
-cdn.statically.io/gh/firemon303real/proxyfox-xjggx@*
+cdn.statically.io/gh/firemon303real/*
 cdn.statically.io/gh/flamed-games/*
 cdn.statically.io/gh/fozogt-jpg/*
 cdn.statically.io/gh/frnlol/*
@@ -1622,8 +1595,7 @@ cdn.statically.io/gh/meghal86/*
 cdn.statically.io/gh/modbender/skill-library-mcp/*
 cdn.statically.io/gh/modbender/skill-library-mcp@*
 cdn.statically.io/gh/mr-calvin-math-class/*
-cdn.statically.io/gh/mrark27/opium/*
-cdn.statically.io/gh/mrark27/opium@*
+cdn.statically.io/gh/mrark27/*
 cdn.statically.io/gh/mrproxyman/*
 cdn.statically.io/gh/mrvaporwave25/*
 cdn.statically.io/gh/mtreasur0133-bit/autorepo1/*
@@ -1695,8 +1667,7 @@ cdn.staticdelivr.com/combine/gh/DRAWSVG/drawsvg-editor/*
 cdn.staticdelivr.com/combine/gh/DRAWSVG/drawsvg-editor@*
 cdn.staticdelivr.com/combine/gh/Darkdragonzxs/*
 cdn.staticdelivr.com/combine/gh/Eraclio28/*
-cdn.staticdelivr.com/combine/gh/Firemon303Real/proxyfox-xjggx/*
-cdn.staticdelivr.com/combine/gh/Firemon303Real/proxyfox-xjggx@*
+cdn.staticdelivr.com/combine/gh/Firemon303Real/*
 cdn.staticdelivr.com/combine/gh/Flamed-Games/*
 cdn.staticdelivr.com/combine/gh/GrilledCheeseHub/*
 cdn.staticdelivr.com/combine/gh/Humid-Mouse48/*
@@ -1713,8 +1684,7 @@ cdn.staticdelivr.com/combine/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.staticdelivr.com/combine/gh/Lyte3075/*
 cdn.staticdelivr.com/combine/gh/MRVAPORWAVE25/*
 cdn.staticdelivr.com/combine/gh/Mr-Calvin-Math-Class/*
-cdn.staticdelivr.com/combine/gh/MrARK27/opium/*
-cdn.staticdelivr.com/combine/gh/MrARK27/opium@*
+cdn.staticdelivr.com/combine/gh/MrARK27/*
 cdn.staticdelivr.com/combine/gh/Mtreasur0133-bit/autorepo1/*
 cdn.staticdelivr.com/combine/gh/Mtreasur0133-bit/autorepo1@*
 cdn.staticdelivr.com/combine/gh/N3rdy3333/*
@@ -1781,8 +1751,7 @@ cdn.staticdelivr.com/combine/gh/eraclio28/*
 cdn.staticdelivr.com/combine/gh/erlindasantos0102-spec/hohogames/*
 cdn.staticdelivr.com/combine/gh/erlindasantos0102-spec/hohogames@*
 cdn.staticdelivr.com/combine/gh/fidgetsetc/*
-cdn.staticdelivr.com/combine/gh/firemon303real/proxyfox-xjggx/*
-cdn.staticdelivr.com/combine/gh/firemon303real/proxyfox-xjggx@*
+cdn.staticdelivr.com/combine/gh/firemon303real/*
 cdn.staticdelivr.com/combine/gh/flamed-games/*
 cdn.staticdelivr.com/combine/gh/fozogt-jpg/*
 cdn.staticdelivr.com/combine/gh/frnlol/*
@@ -1826,8 +1795,7 @@ cdn.staticdelivr.com/combine/gh/meghal86/*
 cdn.staticdelivr.com/combine/gh/modbender/skill-library-mcp/*
 cdn.staticdelivr.com/combine/gh/modbender/skill-library-mcp@*
 cdn.staticdelivr.com/combine/gh/mr-calvin-math-class/*
-cdn.staticdelivr.com/combine/gh/mrark27/opium/*
-cdn.staticdelivr.com/combine/gh/mrark27/opium@*
+cdn.staticdelivr.com/combine/gh/mrark27/*
 cdn.staticdelivr.com/combine/gh/mrproxyman/*
 cdn.staticdelivr.com/combine/gh/mrvaporwave25/*
 cdn.staticdelivr.com/combine/gh/mtreasur0133-bit/autorepo1/*
@@ -1899,8 +1867,7 @@ cdn.staticdelivr.com/gh/DRAWSVG/drawsvg-editor/*
 cdn.staticdelivr.com/gh/DRAWSVG/drawsvg-editor@*
 cdn.staticdelivr.com/gh/Darkdragonzxs/*
 cdn.staticdelivr.com/gh/Eraclio28/*
-cdn.staticdelivr.com/gh/Firemon303Real/proxyfox-xjggx/*
-cdn.staticdelivr.com/gh/Firemon303Real/proxyfox-xjggx@*
+cdn.staticdelivr.com/gh/Firemon303Real/*
 cdn.staticdelivr.com/gh/Flamed-Games/*
 cdn.staticdelivr.com/gh/GrilledCheeseHub/*
 cdn.staticdelivr.com/gh/Humid-Mouse48/*
@@ -1917,8 +1884,7 @@ cdn.staticdelivr.com/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.staticdelivr.com/gh/Lyte3075/*
 cdn.staticdelivr.com/gh/MRVAPORWAVE25/*
 cdn.staticdelivr.com/gh/Mr-Calvin-Math-Class/*
-cdn.staticdelivr.com/gh/MrARK27/opium/*
-cdn.staticdelivr.com/gh/MrARK27/opium@*
+cdn.staticdelivr.com/gh/MrARK27/*
 cdn.staticdelivr.com/gh/Mtreasur0133-bit/autorepo1/*
 cdn.staticdelivr.com/gh/Mtreasur0133-bit/autorepo1@*
 cdn.staticdelivr.com/gh/N3rdy3333/*
@@ -1985,8 +1951,7 @@ cdn.staticdelivr.com/gh/eraclio28/*
 cdn.staticdelivr.com/gh/erlindasantos0102-spec/hohogames/*
 cdn.staticdelivr.com/gh/erlindasantos0102-spec/hohogames@*
 cdn.staticdelivr.com/gh/fidgetsetc/*
-cdn.staticdelivr.com/gh/firemon303real/proxyfox-xjggx/*
-cdn.staticdelivr.com/gh/firemon303real/proxyfox-xjggx@*
+cdn.staticdelivr.com/gh/firemon303real/*
 cdn.staticdelivr.com/gh/flamed-games/*
 cdn.staticdelivr.com/gh/fozogt-jpg/*
 cdn.staticdelivr.com/gh/frnlol/*
@@ -2030,8 +1995,7 @@ cdn.staticdelivr.com/gh/meghal86/*
 cdn.staticdelivr.com/gh/modbender/skill-library-mcp/*
 cdn.staticdelivr.com/gh/modbender/skill-library-mcp@*
 cdn.staticdelivr.com/gh/mr-calvin-math-class/*
-cdn.staticdelivr.com/gh/mrark27/opium/*
-cdn.staticdelivr.com/gh/mrark27/opium@*
+cdn.staticdelivr.com/gh/mrark27/*
 cdn.staticdelivr.com/gh/mrproxyman/*
 cdn.staticdelivr.com/gh/mrvaporwave25/*
 cdn.staticdelivr.com/gh/mtreasur0133-bit/autorepo1/*
@@ -2227,8 +2191,7 @@ esm.sh/gh/DRAWSVG/drawsvg-editor/*
 esm.sh/gh/DRAWSVG/drawsvg-editor@*
 esm.sh/gh/Darkdragonzxs/*
 esm.sh/gh/Eraclio28/*
-esm.sh/gh/Firemon303Real/proxyfox-xjggx/*
-esm.sh/gh/Firemon303Real/proxyfox-xjggx@*
+esm.sh/gh/Firemon303Real/*
 esm.sh/gh/Flamed-Games/*
 esm.sh/gh/GrilledCheeseHub/*
 esm.sh/gh/Humid-Mouse48/*
@@ -2245,8 +2208,7 @@ esm.sh/gh/Kernel8901/ai-agent-skills-classification@*
 esm.sh/gh/Lyte3075/*
 esm.sh/gh/MRVAPORWAVE25/*
 esm.sh/gh/Mr-Calvin-Math-Class/*
-esm.sh/gh/MrARK27/opium/*
-esm.sh/gh/MrARK27/opium@*
+esm.sh/gh/MrARK27/*
 esm.sh/gh/Mtreasur0133-bit/autorepo1/*
 esm.sh/gh/Mtreasur0133-bit/autorepo1@*
 esm.sh/gh/N3rdy3333/*
@@ -2313,8 +2275,7 @@ esm.sh/gh/eraclio28/*
 esm.sh/gh/erlindasantos0102-spec/hohogames/*
 esm.sh/gh/erlindasantos0102-spec/hohogames@*
 esm.sh/gh/fidgetsetc/*
-esm.sh/gh/firemon303real/proxyfox-xjggx/*
-esm.sh/gh/firemon303real/proxyfox-xjggx@*
+esm.sh/gh/firemon303real/*
 esm.sh/gh/flamed-games/*
 esm.sh/gh/fozogt-jpg/*
 esm.sh/gh/frnlol/*
@@ -2358,8 +2319,7 @@ esm.sh/gh/meghal86/*
 esm.sh/gh/modbender/skill-library-mcp/*
 esm.sh/gh/modbender/skill-library-mcp@*
 esm.sh/gh/mr-calvin-math-class/*
-esm.sh/gh/mrark27/opium/*
-esm.sh/gh/mrark27/opium@*
+esm.sh/gh/mrark27/*
 esm.sh/gh/mrproxyman/*
 esm.sh/gh/mrvaporwave25/*
 esm.sh/gh/mtreasur0133-bit/autorepo1/*
@@ -2478,8 +2438,7 @@ fastly.jsdelivr.net/combine/gh/DRAWSVG/drawsvg-editor/*
 fastly.jsdelivr.net/combine/gh/DRAWSVG/drawsvg-editor@*
 fastly.jsdelivr.net/combine/gh/Darkdragonzxs/*
 fastly.jsdelivr.net/combine/gh/Eraclio28/*
-fastly.jsdelivr.net/combine/gh/Firemon303Real/proxyfox-xjggx/*
-fastly.jsdelivr.net/combine/gh/Firemon303Real/proxyfox-xjggx@*
+fastly.jsdelivr.net/combine/gh/Firemon303Real/*
 fastly.jsdelivr.net/combine/gh/Flamed-Games/*
 fastly.jsdelivr.net/combine/gh/GrilledCheeseHub/*
 fastly.jsdelivr.net/combine/gh/Humid-Mouse48/*
@@ -2496,8 +2455,7 @@ fastly.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification@*
 fastly.jsdelivr.net/combine/gh/Lyte3075/*
 fastly.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
 fastly.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
-fastly.jsdelivr.net/combine/gh/MrARK27/opium/*
-fastly.jsdelivr.net/combine/gh/MrARK27/opium@*
+fastly.jsdelivr.net/combine/gh/MrARK27/*
 fastly.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1/*
 fastly.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1@*
 fastly.jsdelivr.net/combine/gh/N3rdy3333/*
@@ -2564,8 +2522,7 @@ fastly.jsdelivr.net/combine/gh/eraclio28/*
 fastly.jsdelivr.net/combine/gh/erlindasantos0102-spec/hohogames/*
 fastly.jsdelivr.net/combine/gh/erlindasantos0102-spec/hohogames@*
 fastly.jsdelivr.net/combine/gh/fidgetsetc/*
-fastly.jsdelivr.net/combine/gh/firemon303real/proxyfox-xjggx/*
-fastly.jsdelivr.net/combine/gh/firemon303real/proxyfox-xjggx@*
+fastly.jsdelivr.net/combine/gh/firemon303real/*
 fastly.jsdelivr.net/combine/gh/flamed-games/*
 fastly.jsdelivr.net/combine/gh/fozogt-jpg/*
 fastly.jsdelivr.net/combine/gh/frnlol/*
@@ -2609,8 +2566,7 @@ fastly.jsdelivr.net/combine/gh/meghal86/*
 fastly.jsdelivr.net/combine/gh/modbender/skill-library-mcp/*
 fastly.jsdelivr.net/combine/gh/modbender/skill-library-mcp@*
 fastly.jsdelivr.net/combine/gh/mr-calvin-math-class/*
-fastly.jsdelivr.net/combine/gh/mrark27/opium/*
-fastly.jsdelivr.net/combine/gh/mrark27/opium@*
+fastly.jsdelivr.net/combine/gh/mrark27/*
 fastly.jsdelivr.net/combine/gh/mrproxyman/*
 fastly.jsdelivr.net/combine/gh/mrvaporwave25/*
 fastly.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1/*
@@ -2682,8 +2638,7 @@ fastly.jsdelivr.net/gh/DRAWSVG/drawsvg-editor/*
 fastly.jsdelivr.net/gh/DRAWSVG/drawsvg-editor@*
 fastly.jsdelivr.net/gh/Darkdragonzxs/*
 fastly.jsdelivr.net/gh/Eraclio28/*
-fastly.jsdelivr.net/gh/Firemon303Real/proxyfox-xjggx/*
-fastly.jsdelivr.net/gh/Firemon303Real/proxyfox-xjggx@*
+fastly.jsdelivr.net/gh/Firemon303Real/*
 fastly.jsdelivr.net/gh/Flamed-Games/*
 fastly.jsdelivr.net/gh/GrilledCheeseHub/*
 fastly.jsdelivr.net/gh/Humid-Mouse48/*
@@ -2700,8 +2655,7 @@ fastly.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification@*
 fastly.jsdelivr.net/gh/Lyte3075/*
 fastly.jsdelivr.net/gh/MRVAPORWAVE25/*
 fastly.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
-fastly.jsdelivr.net/gh/MrARK27/opium/*
-fastly.jsdelivr.net/gh/MrARK27/opium@*
+fastly.jsdelivr.net/gh/MrARK27/*
 fastly.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1/*
 fastly.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1@*
 fastly.jsdelivr.net/gh/N3rdy3333/*
@@ -2768,8 +2722,7 @@ fastly.jsdelivr.net/gh/eraclio28/*
 fastly.jsdelivr.net/gh/erlindasantos0102-spec/hohogames/*
 fastly.jsdelivr.net/gh/erlindasantos0102-spec/hohogames@*
 fastly.jsdelivr.net/gh/fidgetsetc/*
-fastly.jsdelivr.net/gh/firemon303real/proxyfox-xjggx/*
-fastly.jsdelivr.net/gh/firemon303real/proxyfox-xjggx@*
+fastly.jsdelivr.net/gh/firemon303real/*
 fastly.jsdelivr.net/gh/flamed-games/*
 fastly.jsdelivr.net/gh/fozogt-jpg/*
 fastly.jsdelivr.net/gh/frnlol/*
@@ -2813,8 +2766,7 @@ fastly.jsdelivr.net/gh/meghal86/*
 fastly.jsdelivr.net/gh/modbender/skill-library-mcp/*
 fastly.jsdelivr.net/gh/modbender/skill-library-mcp@*
 fastly.jsdelivr.net/gh/mr-calvin-math-class/*
-fastly.jsdelivr.net/gh/mrark27/opium/*
-fastly.jsdelivr.net/gh/mrark27/opium@*
+fastly.jsdelivr.net/gh/mrark27/*
 fastly.jsdelivr.net/gh/mrproxyman/*
 fastly.jsdelivr.net/gh/mrvaporwave25/*
 fastly.jsdelivr.net/gh/mtreasur0133-bit/autorepo1/*
@@ -2968,8 +2920,7 @@ gcore.jsdelivr.net/combine/gh/DRAWSVG/drawsvg-editor/*
 gcore.jsdelivr.net/combine/gh/DRAWSVG/drawsvg-editor@*
 gcore.jsdelivr.net/combine/gh/Darkdragonzxs/*
 gcore.jsdelivr.net/combine/gh/Eraclio28/*
-gcore.jsdelivr.net/combine/gh/Firemon303Real/proxyfox-xjggx/*
-gcore.jsdelivr.net/combine/gh/Firemon303Real/proxyfox-xjggx@*
+gcore.jsdelivr.net/combine/gh/Firemon303Real/*
 gcore.jsdelivr.net/combine/gh/Flamed-Games/*
 gcore.jsdelivr.net/combine/gh/GrilledCheeseHub/*
 gcore.jsdelivr.net/combine/gh/Humid-Mouse48/*
@@ -2986,8 +2937,7 @@ gcore.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification@*
 gcore.jsdelivr.net/combine/gh/Lyte3075/*
 gcore.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
 gcore.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
-gcore.jsdelivr.net/combine/gh/MrARK27/opium/*
-gcore.jsdelivr.net/combine/gh/MrARK27/opium@*
+gcore.jsdelivr.net/combine/gh/MrARK27/*
 gcore.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1/*
 gcore.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1@*
 gcore.jsdelivr.net/combine/gh/N3rdy3333/*
@@ -3054,8 +3004,7 @@ gcore.jsdelivr.net/combine/gh/eraclio28/*
 gcore.jsdelivr.net/combine/gh/erlindasantos0102-spec/hohogames/*
 gcore.jsdelivr.net/combine/gh/erlindasantos0102-spec/hohogames@*
 gcore.jsdelivr.net/combine/gh/fidgetsetc/*
-gcore.jsdelivr.net/combine/gh/firemon303real/proxyfox-xjggx/*
-gcore.jsdelivr.net/combine/gh/firemon303real/proxyfox-xjggx@*
+gcore.jsdelivr.net/combine/gh/firemon303real/*
 gcore.jsdelivr.net/combine/gh/flamed-games/*
 gcore.jsdelivr.net/combine/gh/fozogt-jpg/*
 gcore.jsdelivr.net/combine/gh/frnlol/*
@@ -3099,8 +3048,7 @@ gcore.jsdelivr.net/combine/gh/meghal86/*
 gcore.jsdelivr.net/combine/gh/modbender/skill-library-mcp/*
 gcore.jsdelivr.net/combine/gh/modbender/skill-library-mcp@*
 gcore.jsdelivr.net/combine/gh/mr-calvin-math-class/*
-gcore.jsdelivr.net/combine/gh/mrark27/opium/*
-gcore.jsdelivr.net/combine/gh/mrark27/opium@*
+gcore.jsdelivr.net/combine/gh/mrark27/*
 gcore.jsdelivr.net/combine/gh/mrproxyman/*
 gcore.jsdelivr.net/combine/gh/mrvaporwave25/*
 gcore.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1/*
@@ -3172,8 +3120,7 @@ gcore.jsdelivr.net/gh/DRAWSVG/drawsvg-editor/*
 gcore.jsdelivr.net/gh/DRAWSVG/drawsvg-editor@*
 gcore.jsdelivr.net/gh/Darkdragonzxs/*
 gcore.jsdelivr.net/gh/Eraclio28/*
-gcore.jsdelivr.net/gh/Firemon303Real/proxyfox-xjggx/*
-gcore.jsdelivr.net/gh/Firemon303Real/proxyfox-xjggx@*
+gcore.jsdelivr.net/gh/Firemon303Real/*
 gcore.jsdelivr.net/gh/Flamed-Games/*
 gcore.jsdelivr.net/gh/GrilledCheeseHub/*
 gcore.jsdelivr.net/gh/Humid-Mouse48/*
@@ -3190,8 +3137,7 @@ gcore.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification@*
 gcore.jsdelivr.net/gh/Lyte3075/*
 gcore.jsdelivr.net/gh/MRVAPORWAVE25/*
 gcore.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
-gcore.jsdelivr.net/gh/MrARK27/opium/*
-gcore.jsdelivr.net/gh/MrARK27/opium@*
+gcore.jsdelivr.net/gh/MrARK27/*
 gcore.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1/*
 gcore.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1@*
 gcore.jsdelivr.net/gh/N3rdy3333/*
@@ -3258,8 +3204,7 @@ gcore.jsdelivr.net/gh/eraclio28/*
 gcore.jsdelivr.net/gh/erlindasantos0102-spec/hohogames/*
 gcore.jsdelivr.net/gh/erlindasantos0102-spec/hohogames@*
 gcore.jsdelivr.net/gh/fidgetsetc/*
-gcore.jsdelivr.net/gh/firemon303real/proxyfox-xjggx/*
-gcore.jsdelivr.net/gh/firemon303real/proxyfox-xjggx@*
+gcore.jsdelivr.net/gh/firemon303real/*
 gcore.jsdelivr.net/gh/flamed-games/*
 gcore.jsdelivr.net/gh/fozogt-jpg/*
 gcore.jsdelivr.net/gh/frnlol/*
@@ -3303,8 +3248,7 @@ gcore.jsdelivr.net/gh/meghal86/*
 gcore.jsdelivr.net/gh/modbender/skill-library-mcp/*
 gcore.jsdelivr.net/gh/modbender/skill-library-mcp@*
 gcore.jsdelivr.net/gh/mr-calvin-math-class/*
-gcore.jsdelivr.net/gh/mrark27/opium/*
-gcore.jsdelivr.net/gh/mrark27/opium@*
+gcore.jsdelivr.net/gh/mrark27/*
 gcore.jsdelivr.net/gh/mrproxyman/*
 gcore.jsdelivr.net/gh/mrvaporwave25/*
 gcore.jsdelivr.net/gh/mtreasur0133-bit/autorepo1/*
@@ -3458,8 +3402,7 @@ jsd.liiiu.cn/combine/gh/DRAWSVG/drawsvg-editor/*
 jsd.liiiu.cn/combine/gh/DRAWSVG/drawsvg-editor@*
 jsd.liiiu.cn/combine/gh/Darkdragonzxs/*
 jsd.liiiu.cn/combine/gh/Eraclio28/*
-jsd.liiiu.cn/combine/gh/Firemon303Real/proxyfox-xjggx/*
-jsd.liiiu.cn/combine/gh/Firemon303Real/proxyfox-xjggx@*
+jsd.liiiu.cn/combine/gh/Firemon303Real/*
 jsd.liiiu.cn/combine/gh/Flamed-Games/*
 jsd.liiiu.cn/combine/gh/GrilledCheeseHub/*
 jsd.liiiu.cn/combine/gh/Humid-Mouse48/*
@@ -3476,8 +3419,7 @@ jsd.liiiu.cn/combine/gh/Kernel8901/ai-agent-skills-classification@*
 jsd.liiiu.cn/combine/gh/Lyte3075/*
 jsd.liiiu.cn/combine/gh/MRVAPORWAVE25/*
 jsd.liiiu.cn/combine/gh/Mr-Calvin-Math-Class/*
-jsd.liiiu.cn/combine/gh/MrARK27/opium/*
-jsd.liiiu.cn/combine/gh/MrARK27/opium@*
+jsd.liiiu.cn/combine/gh/MrARK27/*
 jsd.liiiu.cn/combine/gh/Mtreasur0133-bit/autorepo1/*
 jsd.liiiu.cn/combine/gh/Mtreasur0133-bit/autorepo1@*
 jsd.liiiu.cn/combine/gh/N3rdy3333/*
@@ -3544,8 +3486,7 @@ jsd.liiiu.cn/combine/gh/eraclio28/*
 jsd.liiiu.cn/combine/gh/erlindasantos0102-spec/hohogames/*
 jsd.liiiu.cn/combine/gh/erlindasantos0102-spec/hohogames@*
 jsd.liiiu.cn/combine/gh/fidgetsetc/*
-jsd.liiiu.cn/combine/gh/firemon303real/proxyfox-xjggx/*
-jsd.liiiu.cn/combine/gh/firemon303real/proxyfox-xjggx@*
+jsd.liiiu.cn/combine/gh/firemon303real/*
 jsd.liiiu.cn/combine/gh/flamed-games/*
 jsd.liiiu.cn/combine/gh/fozogt-jpg/*
 jsd.liiiu.cn/combine/gh/frnlol/*
@@ -3589,8 +3530,7 @@ jsd.liiiu.cn/combine/gh/meghal86/*
 jsd.liiiu.cn/combine/gh/modbender/skill-library-mcp/*
 jsd.liiiu.cn/combine/gh/modbender/skill-library-mcp@*
 jsd.liiiu.cn/combine/gh/mr-calvin-math-class/*
-jsd.liiiu.cn/combine/gh/mrark27/opium/*
-jsd.liiiu.cn/combine/gh/mrark27/opium@*
+jsd.liiiu.cn/combine/gh/mrark27/*
 jsd.liiiu.cn/combine/gh/mrproxyman/*
 jsd.liiiu.cn/combine/gh/mrvaporwave25/*
 jsd.liiiu.cn/combine/gh/mtreasur0133-bit/autorepo1/*
@@ -3662,8 +3602,7 @@ jsd.liiiu.cn/gh/DRAWSVG/drawsvg-editor/*
 jsd.liiiu.cn/gh/DRAWSVG/drawsvg-editor@*
 jsd.liiiu.cn/gh/Darkdragonzxs/*
 jsd.liiiu.cn/gh/Eraclio28/*
-jsd.liiiu.cn/gh/Firemon303Real/proxyfox-xjggx/*
-jsd.liiiu.cn/gh/Firemon303Real/proxyfox-xjggx@*
+jsd.liiiu.cn/gh/Firemon303Real/*
 jsd.liiiu.cn/gh/Flamed-Games/*
 jsd.liiiu.cn/gh/GrilledCheeseHub/*
 jsd.liiiu.cn/gh/Humid-Mouse48/*
@@ -3680,8 +3619,7 @@ jsd.liiiu.cn/gh/Kernel8901/ai-agent-skills-classification@*
 jsd.liiiu.cn/gh/Lyte3075/*
 jsd.liiiu.cn/gh/MRVAPORWAVE25/*
 jsd.liiiu.cn/gh/Mr-Calvin-Math-Class/*
-jsd.liiiu.cn/gh/MrARK27/opium/*
-jsd.liiiu.cn/gh/MrARK27/opium@*
+jsd.liiiu.cn/gh/MrARK27/*
 jsd.liiiu.cn/gh/Mtreasur0133-bit/autorepo1/*
 jsd.liiiu.cn/gh/Mtreasur0133-bit/autorepo1@*
 jsd.liiiu.cn/gh/N3rdy3333/*
@@ -3748,8 +3686,7 @@ jsd.liiiu.cn/gh/eraclio28/*
 jsd.liiiu.cn/gh/erlindasantos0102-spec/hohogames/*
 jsd.liiiu.cn/gh/erlindasantos0102-spec/hohogames@*
 jsd.liiiu.cn/gh/fidgetsetc/*
-jsd.liiiu.cn/gh/firemon303real/proxyfox-xjggx/*
-jsd.liiiu.cn/gh/firemon303real/proxyfox-xjggx@*
+jsd.liiiu.cn/gh/firemon303real/*
 jsd.liiiu.cn/gh/flamed-games/*
 jsd.liiiu.cn/gh/fozogt-jpg/*
 jsd.liiiu.cn/gh/frnlol/*
@@ -3793,8 +3730,7 @@ jsd.liiiu.cn/gh/meghal86/*
 jsd.liiiu.cn/gh/modbender/skill-library-mcp/*
 jsd.liiiu.cn/gh/modbender/skill-library-mcp@*
 jsd.liiiu.cn/gh/mr-calvin-math-class/*
-jsd.liiiu.cn/gh/mrark27/opium/*
-jsd.liiiu.cn/gh/mrark27/opium@*
+jsd.liiiu.cn/gh/mrark27/*
 jsd.liiiu.cn/gh/mrproxyman/*
 jsd.liiiu.cn/gh/mrvaporwave25/*
 jsd.liiiu.cn/gh/mtreasur0133-bit/autorepo1/*
@@ -3948,8 +3884,7 @@ jsd.onmicrosoft.cn/combine/gh/DRAWSVG/drawsvg-editor/*
 jsd.onmicrosoft.cn/combine/gh/DRAWSVG/drawsvg-editor@*
 jsd.onmicrosoft.cn/combine/gh/Darkdragonzxs/*
 jsd.onmicrosoft.cn/combine/gh/Eraclio28/*
-jsd.onmicrosoft.cn/combine/gh/Firemon303Real/proxyfox-xjggx/*
-jsd.onmicrosoft.cn/combine/gh/Firemon303Real/proxyfox-xjggx@*
+jsd.onmicrosoft.cn/combine/gh/Firemon303Real/*
 jsd.onmicrosoft.cn/combine/gh/Flamed-Games/*
 jsd.onmicrosoft.cn/combine/gh/GrilledCheeseHub/*
 jsd.onmicrosoft.cn/combine/gh/Humid-Mouse48/*
@@ -3966,8 +3901,7 @@ jsd.onmicrosoft.cn/combine/gh/Kernel8901/ai-agent-skills-classification@*
 jsd.onmicrosoft.cn/combine/gh/Lyte3075/*
 jsd.onmicrosoft.cn/combine/gh/MRVAPORWAVE25/*
 jsd.onmicrosoft.cn/combine/gh/Mr-Calvin-Math-Class/*
-jsd.onmicrosoft.cn/combine/gh/MrARK27/opium/*
-jsd.onmicrosoft.cn/combine/gh/MrARK27/opium@*
+jsd.onmicrosoft.cn/combine/gh/MrARK27/*
 jsd.onmicrosoft.cn/combine/gh/Mtreasur0133-bit/autorepo1/*
 jsd.onmicrosoft.cn/combine/gh/Mtreasur0133-bit/autorepo1@*
 jsd.onmicrosoft.cn/combine/gh/N3rdy3333/*
@@ -4034,8 +3968,7 @@ jsd.onmicrosoft.cn/combine/gh/eraclio28/*
 jsd.onmicrosoft.cn/combine/gh/erlindasantos0102-spec/hohogames/*
 jsd.onmicrosoft.cn/combine/gh/erlindasantos0102-spec/hohogames@*
 jsd.onmicrosoft.cn/combine/gh/fidgetsetc/*
-jsd.onmicrosoft.cn/combine/gh/firemon303real/proxyfox-xjggx/*
-jsd.onmicrosoft.cn/combine/gh/firemon303real/proxyfox-xjggx@*
+jsd.onmicrosoft.cn/combine/gh/firemon303real/*
 jsd.onmicrosoft.cn/combine/gh/flamed-games/*
 jsd.onmicrosoft.cn/combine/gh/fozogt-jpg/*
 jsd.onmicrosoft.cn/combine/gh/frnlol/*
@@ -4079,8 +4012,7 @@ jsd.onmicrosoft.cn/combine/gh/meghal86/*
 jsd.onmicrosoft.cn/combine/gh/modbender/skill-library-mcp/*
 jsd.onmicrosoft.cn/combine/gh/modbender/skill-library-mcp@*
 jsd.onmicrosoft.cn/combine/gh/mr-calvin-math-class/*
-jsd.onmicrosoft.cn/combine/gh/mrark27/opium/*
-jsd.onmicrosoft.cn/combine/gh/mrark27/opium@*
+jsd.onmicrosoft.cn/combine/gh/mrark27/*
 jsd.onmicrosoft.cn/combine/gh/mrproxyman/*
 jsd.onmicrosoft.cn/combine/gh/mrvaporwave25/*
 jsd.onmicrosoft.cn/combine/gh/mtreasur0133-bit/autorepo1/*
@@ -4152,8 +4084,7 @@ jsd.onmicrosoft.cn/gh/DRAWSVG/drawsvg-editor/*
 jsd.onmicrosoft.cn/gh/DRAWSVG/drawsvg-editor@*
 jsd.onmicrosoft.cn/gh/Darkdragonzxs/*
 jsd.onmicrosoft.cn/gh/Eraclio28/*
-jsd.onmicrosoft.cn/gh/Firemon303Real/proxyfox-xjggx/*
-jsd.onmicrosoft.cn/gh/Firemon303Real/proxyfox-xjggx@*
+jsd.onmicrosoft.cn/gh/Firemon303Real/*
 jsd.onmicrosoft.cn/gh/Flamed-Games/*
 jsd.onmicrosoft.cn/gh/GrilledCheeseHub/*
 jsd.onmicrosoft.cn/gh/Humid-Mouse48/*
@@ -4170,8 +4101,7 @@ jsd.onmicrosoft.cn/gh/Kernel8901/ai-agent-skills-classification@*
 jsd.onmicrosoft.cn/gh/Lyte3075/*
 jsd.onmicrosoft.cn/gh/MRVAPORWAVE25/*
 jsd.onmicrosoft.cn/gh/Mr-Calvin-Math-Class/*
-jsd.onmicrosoft.cn/gh/MrARK27/opium/*
-jsd.onmicrosoft.cn/gh/MrARK27/opium@*
+jsd.onmicrosoft.cn/gh/MrARK27/*
 jsd.onmicrosoft.cn/gh/Mtreasur0133-bit/autorepo1/*
 jsd.onmicrosoft.cn/gh/Mtreasur0133-bit/autorepo1@*
 jsd.onmicrosoft.cn/gh/N3rdy3333/*
@@ -4238,8 +4168,7 @@ jsd.onmicrosoft.cn/gh/eraclio28/*
 jsd.onmicrosoft.cn/gh/erlindasantos0102-spec/hohogames/*
 jsd.onmicrosoft.cn/gh/erlindasantos0102-spec/hohogames@*
 jsd.onmicrosoft.cn/gh/fidgetsetc/*
-jsd.onmicrosoft.cn/gh/firemon303real/proxyfox-xjggx/*
-jsd.onmicrosoft.cn/gh/firemon303real/proxyfox-xjggx@*
+jsd.onmicrosoft.cn/gh/firemon303real/*
 jsd.onmicrosoft.cn/gh/flamed-games/*
 jsd.onmicrosoft.cn/gh/fozogt-jpg/*
 jsd.onmicrosoft.cn/gh/frnlol/*
@@ -4283,8 +4212,7 @@ jsd.onmicrosoft.cn/gh/meghal86/*
 jsd.onmicrosoft.cn/gh/modbender/skill-library-mcp/*
 jsd.onmicrosoft.cn/gh/modbender/skill-library-mcp@*
 jsd.onmicrosoft.cn/gh/mr-calvin-math-class/*
-jsd.onmicrosoft.cn/gh/mrark27/opium/*
-jsd.onmicrosoft.cn/gh/mrark27/opium@*
+jsd.onmicrosoft.cn/gh/mrark27/*
 jsd.onmicrosoft.cn/gh/mrproxyman/*
 jsd.onmicrosoft.cn/gh/mrvaporwave25/*
 jsd.onmicrosoft.cn/gh/mtreasur0133-bit/autorepo1/*
@@ -4438,8 +4366,7 @@ jsdelivr.b-cdn.net/combine/gh/DRAWSVG/drawsvg-editor/*
 jsdelivr.b-cdn.net/combine/gh/DRAWSVG/drawsvg-editor@*
 jsdelivr.b-cdn.net/combine/gh/Darkdragonzxs/*
 jsdelivr.b-cdn.net/combine/gh/Eraclio28/*
-jsdelivr.b-cdn.net/combine/gh/Firemon303Real/proxyfox-xjggx/*
-jsdelivr.b-cdn.net/combine/gh/Firemon303Real/proxyfox-xjggx@*
+jsdelivr.b-cdn.net/combine/gh/Firemon303Real/*
 jsdelivr.b-cdn.net/combine/gh/Flamed-Games/*
 jsdelivr.b-cdn.net/combine/gh/GrilledCheeseHub/*
 jsdelivr.b-cdn.net/combine/gh/Humid-Mouse48/*
@@ -4456,8 +4383,7 @@ jsdelivr.b-cdn.net/combine/gh/Kernel8901/ai-agent-skills-classification@*
 jsdelivr.b-cdn.net/combine/gh/Lyte3075/*
 jsdelivr.b-cdn.net/combine/gh/MRVAPORWAVE25/*
 jsdelivr.b-cdn.net/combine/gh/Mr-Calvin-Math-Class/*
-jsdelivr.b-cdn.net/combine/gh/MrARK27/opium/*
-jsdelivr.b-cdn.net/combine/gh/MrARK27/opium@*
+jsdelivr.b-cdn.net/combine/gh/MrARK27/*
 jsdelivr.b-cdn.net/combine/gh/Mtreasur0133-bit/autorepo1/*
 jsdelivr.b-cdn.net/combine/gh/Mtreasur0133-bit/autorepo1@*
 jsdelivr.b-cdn.net/combine/gh/N3rdy3333/*
@@ -4524,8 +4450,7 @@ jsdelivr.b-cdn.net/combine/gh/eraclio28/*
 jsdelivr.b-cdn.net/combine/gh/erlindasantos0102-spec/hohogames/*
 jsdelivr.b-cdn.net/combine/gh/erlindasantos0102-spec/hohogames@*
 jsdelivr.b-cdn.net/combine/gh/fidgetsetc/*
-jsdelivr.b-cdn.net/combine/gh/firemon303real/proxyfox-xjggx/*
-jsdelivr.b-cdn.net/combine/gh/firemon303real/proxyfox-xjggx@*
+jsdelivr.b-cdn.net/combine/gh/firemon303real/*
 jsdelivr.b-cdn.net/combine/gh/flamed-games/*
 jsdelivr.b-cdn.net/combine/gh/fozogt-jpg/*
 jsdelivr.b-cdn.net/combine/gh/frnlol/*
@@ -4569,8 +4494,7 @@ jsdelivr.b-cdn.net/combine/gh/meghal86/*
 jsdelivr.b-cdn.net/combine/gh/modbender/skill-library-mcp/*
 jsdelivr.b-cdn.net/combine/gh/modbender/skill-library-mcp@*
 jsdelivr.b-cdn.net/combine/gh/mr-calvin-math-class/*
-jsdelivr.b-cdn.net/combine/gh/mrark27/opium/*
-jsdelivr.b-cdn.net/combine/gh/mrark27/opium@*
+jsdelivr.b-cdn.net/combine/gh/mrark27/*
 jsdelivr.b-cdn.net/combine/gh/mrproxyman/*
 jsdelivr.b-cdn.net/combine/gh/mrvaporwave25/*
 jsdelivr.b-cdn.net/combine/gh/mtreasur0133-bit/autorepo1/*
@@ -4642,8 +4566,7 @@ jsdelivr.b-cdn.net/gh/DRAWSVG/drawsvg-editor/*
 jsdelivr.b-cdn.net/gh/DRAWSVG/drawsvg-editor@*
 jsdelivr.b-cdn.net/gh/Darkdragonzxs/*
 jsdelivr.b-cdn.net/gh/Eraclio28/*
-jsdelivr.b-cdn.net/gh/Firemon303Real/proxyfox-xjggx/*
-jsdelivr.b-cdn.net/gh/Firemon303Real/proxyfox-xjggx@*
+jsdelivr.b-cdn.net/gh/Firemon303Real/*
 jsdelivr.b-cdn.net/gh/Flamed-Games/*
 jsdelivr.b-cdn.net/gh/GrilledCheeseHub/*
 jsdelivr.b-cdn.net/gh/Humid-Mouse48/*
@@ -4660,8 +4583,7 @@ jsdelivr.b-cdn.net/gh/Kernel8901/ai-agent-skills-classification@*
 jsdelivr.b-cdn.net/gh/Lyte3075/*
 jsdelivr.b-cdn.net/gh/MRVAPORWAVE25/*
 jsdelivr.b-cdn.net/gh/Mr-Calvin-Math-Class/*
-jsdelivr.b-cdn.net/gh/MrARK27/opium/*
-jsdelivr.b-cdn.net/gh/MrARK27/opium@*
+jsdelivr.b-cdn.net/gh/MrARK27/*
 jsdelivr.b-cdn.net/gh/Mtreasur0133-bit/autorepo1/*
 jsdelivr.b-cdn.net/gh/Mtreasur0133-bit/autorepo1@*
 jsdelivr.b-cdn.net/gh/N3rdy3333/*
@@ -4728,8 +4650,7 @@ jsdelivr.b-cdn.net/gh/eraclio28/*
 jsdelivr.b-cdn.net/gh/erlindasantos0102-spec/hohogames/*
 jsdelivr.b-cdn.net/gh/erlindasantos0102-spec/hohogames@*
 jsdelivr.b-cdn.net/gh/fidgetsetc/*
-jsdelivr.b-cdn.net/gh/firemon303real/proxyfox-xjggx/*
-jsdelivr.b-cdn.net/gh/firemon303real/proxyfox-xjggx@*
+jsdelivr.b-cdn.net/gh/firemon303real/*
 jsdelivr.b-cdn.net/gh/flamed-games/*
 jsdelivr.b-cdn.net/gh/fozogt-jpg/*
 jsdelivr.b-cdn.net/gh/frnlol/*
@@ -4773,8 +4694,7 @@ jsdelivr.b-cdn.net/gh/meghal86/*
 jsdelivr.b-cdn.net/gh/modbender/skill-library-mcp/*
 jsdelivr.b-cdn.net/gh/modbender/skill-library-mcp@*
 jsdelivr.b-cdn.net/gh/mr-calvin-math-class/*
-jsdelivr.b-cdn.net/gh/mrark27/opium/*
-jsdelivr.b-cdn.net/gh/mrark27/opium@*
+jsdelivr.b-cdn.net/gh/mrark27/*
 jsdelivr.b-cdn.net/gh/mrproxyman/*
 jsdelivr.b-cdn.net/gh/mrvaporwave25/*
 jsdelivr.b-cdn.net/gh/mtreasur0133-bit/autorepo1/*
@@ -4928,8 +4848,7 @@ originfastly.jsdelivr.net/combine/gh/DRAWSVG/drawsvg-editor/*
 originfastly.jsdelivr.net/combine/gh/DRAWSVG/drawsvg-editor@*
 originfastly.jsdelivr.net/combine/gh/Darkdragonzxs/*
 originfastly.jsdelivr.net/combine/gh/Eraclio28/*
-originfastly.jsdelivr.net/combine/gh/Firemon303Real/proxyfox-xjggx/*
-originfastly.jsdelivr.net/combine/gh/Firemon303Real/proxyfox-xjggx@*
+originfastly.jsdelivr.net/combine/gh/Firemon303Real/*
 originfastly.jsdelivr.net/combine/gh/Flamed-Games/*
 originfastly.jsdelivr.net/combine/gh/GrilledCheeseHub/*
 originfastly.jsdelivr.net/combine/gh/Humid-Mouse48/*
@@ -4946,8 +4865,7 @@ originfastly.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification@*
 originfastly.jsdelivr.net/combine/gh/Lyte3075/*
 originfastly.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
 originfastly.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
-originfastly.jsdelivr.net/combine/gh/MrARK27/opium/*
-originfastly.jsdelivr.net/combine/gh/MrARK27/opium@*
+originfastly.jsdelivr.net/combine/gh/MrARK27/*
 originfastly.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1/*
 originfastly.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1@*
 originfastly.jsdelivr.net/combine/gh/N3rdy3333/*
@@ -5014,8 +4932,7 @@ originfastly.jsdelivr.net/combine/gh/eraclio28/*
 originfastly.jsdelivr.net/combine/gh/erlindasantos0102-spec/hohogames/*
 originfastly.jsdelivr.net/combine/gh/erlindasantos0102-spec/hohogames@*
 originfastly.jsdelivr.net/combine/gh/fidgetsetc/*
-originfastly.jsdelivr.net/combine/gh/firemon303real/proxyfox-xjggx/*
-originfastly.jsdelivr.net/combine/gh/firemon303real/proxyfox-xjggx@*
+originfastly.jsdelivr.net/combine/gh/firemon303real/*
 originfastly.jsdelivr.net/combine/gh/flamed-games/*
 originfastly.jsdelivr.net/combine/gh/fozogt-jpg/*
 originfastly.jsdelivr.net/combine/gh/frnlol/*
@@ -5059,8 +4976,7 @@ originfastly.jsdelivr.net/combine/gh/meghal86/*
 originfastly.jsdelivr.net/combine/gh/modbender/skill-library-mcp/*
 originfastly.jsdelivr.net/combine/gh/modbender/skill-library-mcp@*
 originfastly.jsdelivr.net/combine/gh/mr-calvin-math-class/*
-originfastly.jsdelivr.net/combine/gh/mrark27/opium/*
-originfastly.jsdelivr.net/combine/gh/mrark27/opium@*
+originfastly.jsdelivr.net/combine/gh/mrark27/*
 originfastly.jsdelivr.net/combine/gh/mrproxyman/*
 originfastly.jsdelivr.net/combine/gh/mrvaporwave25/*
 originfastly.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1/*
@@ -5132,8 +5048,7 @@ originfastly.jsdelivr.net/gh/DRAWSVG/drawsvg-editor/*
 originfastly.jsdelivr.net/gh/DRAWSVG/drawsvg-editor@*
 originfastly.jsdelivr.net/gh/Darkdragonzxs/*
 originfastly.jsdelivr.net/gh/Eraclio28/*
-originfastly.jsdelivr.net/gh/Firemon303Real/proxyfox-xjggx/*
-originfastly.jsdelivr.net/gh/Firemon303Real/proxyfox-xjggx@*
+originfastly.jsdelivr.net/gh/Firemon303Real/*
 originfastly.jsdelivr.net/gh/Flamed-Games/*
 originfastly.jsdelivr.net/gh/GrilledCheeseHub/*
 originfastly.jsdelivr.net/gh/Humid-Mouse48/*
@@ -5150,8 +5065,7 @@ originfastly.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification@*
 originfastly.jsdelivr.net/gh/Lyte3075/*
 originfastly.jsdelivr.net/gh/MRVAPORWAVE25/*
 originfastly.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
-originfastly.jsdelivr.net/gh/MrARK27/opium/*
-originfastly.jsdelivr.net/gh/MrARK27/opium@*
+originfastly.jsdelivr.net/gh/MrARK27/*
 originfastly.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1/*
 originfastly.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1@*
 originfastly.jsdelivr.net/gh/N3rdy3333/*
@@ -5218,8 +5132,7 @@ originfastly.jsdelivr.net/gh/eraclio28/*
 originfastly.jsdelivr.net/gh/erlindasantos0102-spec/hohogames/*
 originfastly.jsdelivr.net/gh/erlindasantos0102-spec/hohogames@*
 originfastly.jsdelivr.net/gh/fidgetsetc/*
-originfastly.jsdelivr.net/gh/firemon303real/proxyfox-xjggx/*
-originfastly.jsdelivr.net/gh/firemon303real/proxyfox-xjggx@*
+originfastly.jsdelivr.net/gh/firemon303real/*
 originfastly.jsdelivr.net/gh/flamed-games/*
 originfastly.jsdelivr.net/gh/fozogt-jpg/*
 originfastly.jsdelivr.net/gh/frnlol/*
@@ -5263,8 +5176,7 @@ originfastly.jsdelivr.net/gh/meghal86/*
 originfastly.jsdelivr.net/gh/modbender/skill-library-mcp/*
 originfastly.jsdelivr.net/gh/modbender/skill-library-mcp@*
 originfastly.jsdelivr.net/gh/mr-calvin-math-class/*
-originfastly.jsdelivr.net/gh/mrark27/opium/*
-originfastly.jsdelivr.net/gh/mrark27/opium@*
+originfastly.jsdelivr.net/gh/mrark27/*
 originfastly.jsdelivr.net/gh/mrproxyman/*
 originfastly.jsdelivr.net/gh/mrvaporwave25/*
 originfastly.jsdelivr.net/gh/mtreasur0133-bit/autorepo1/*
@@ -5418,8 +5330,7 @@ quantil.jsdelivr.net/combine/gh/DRAWSVG/drawsvg-editor/*
 quantil.jsdelivr.net/combine/gh/DRAWSVG/drawsvg-editor@*
 quantil.jsdelivr.net/combine/gh/Darkdragonzxs/*
 quantil.jsdelivr.net/combine/gh/Eraclio28/*
-quantil.jsdelivr.net/combine/gh/Firemon303Real/proxyfox-xjggx/*
-quantil.jsdelivr.net/combine/gh/Firemon303Real/proxyfox-xjggx@*
+quantil.jsdelivr.net/combine/gh/Firemon303Real/*
 quantil.jsdelivr.net/combine/gh/Flamed-Games/*
 quantil.jsdelivr.net/combine/gh/GrilledCheeseHub/*
 quantil.jsdelivr.net/combine/gh/Humid-Mouse48/*
@@ -5436,8 +5347,7 @@ quantil.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification@*
 quantil.jsdelivr.net/combine/gh/Lyte3075/*
 quantil.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
 quantil.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
-quantil.jsdelivr.net/combine/gh/MrARK27/opium/*
-quantil.jsdelivr.net/combine/gh/MrARK27/opium@*
+quantil.jsdelivr.net/combine/gh/MrARK27/*
 quantil.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1/*
 quantil.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1@*
 quantil.jsdelivr.net/combine/gh/N3rdy3333/*
@@ -5504,8 +5414,7 @@ quantil.jsdelivr.net/combine/gh/eraclio28/*
 quantil.jsdelivr.net/combine/gh/erlindasantos0102-spec/hohogames/*
 quantil.jsdelivr.net/combine/gh/erlindasantos0102-spec/hohogames@*
 quantil.jsdelivr.net/combine/gh/fidgetsetc/*
-quantil.jsdelivr.net/combine/gh/firemon303real/proxyfox-xjggx/*
-quantil.jsdelivr.net/combine/gh/firemon303real/proxyfox-xjggx@*
+quantil.jsdelivr.net/combine/gh/firemon303real/*
 quantil.jsdelivr.net/combine/gh/flamed-games/*
 quantil.jsdelivr.net/combine/gh/fozogt-jpg/*
 quantil.jsdelivr.net/combine/gh/frnlol/*
@@ -5549,8 +5458,7 @@ quantil.jsdelivr.net/combine/gh/meghal86/*
 quantil.jsdelivr.net/combine/gh/modbender/skill-library-mcp/*
 quantil.jsdelivr.net/combine/gh/modbender/skill-library-mcp@*
 quantil.jsdelivr.net/combine/gh/mr-calvin-math-class/*
-quantil.jsdelivr.net/combine/gh/mrark27/opium/*
-quantil.jsdelivr.net/combine/gh/mrark27/opium@*
+quantil.jsdelivr.net/combine/gh/mrark27/*
 quantil.jsdelivr.net/combine/gh/mrproxyman/*
 quantil.jsdelivr.net/combine/gh/mrvaporwave25/*
 quantil.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1/*
@@ -5622,8 +5530,7 @@ quantil.jsdelivr.net/gh/DRAWSVG/drawsvg-editor/*
 quantil.jsdelivr.net/gh/DRAWSVG/drawsvg-editor@*
 quantil.jsdelivr.net/gh/Darkdragonzxs/*
 quantil.jsdelivr.net/gh/Eraclio28/*
-quantil.jsdelivr.net/gh/Firemon303Real/proxyfox-xjggx/*
-quantil.jsdelivr.net/gh/Firemon303Real/proxyfox-xjggx@*
+quantil.jsdelivr.net/gh/Firemon303Real/*
 quantil.jsdelivr.net/gh/Flamed-Games/*
 quantil.jsdelivr.net/gh/GrilledCheeseHub/*
 quantil.jsdelivr.net/gh/Humid-Mouse48/*
@@ -5640,8 +5547,7 @@ quantil.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification@*
 quantil.jsdelivr.net/gh/Lyte3075/*
 quantil.jsdelivr.net/gh/MRVAPORWAVE25/*
 quantil.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
-quantil.jsdelivr.net/gh/MrARK27/opium/*
-quantil.jsdelivr.net/gh/MrARK27/opium@*
+quantil.jsdelivr.net/gh/MrARK27/*
 quantil.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1/*
 quantil.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1@*
 quantil.jsdelivr.net/gh/N3rdy3333/*
@@ -5708,8 +5614,7 @@ quantil.jsdelivr.net/gh/eraclio28/*
 quantil.jsdelivr.net/gh/erlindasantos0102-spec/hohogames/*
 quantil.jsdelivr.net/gh/erlindasantos0102-spec/hohogames@*
 quantil.jsdelivr.net/gh/fidgetsetc/*
-quantil.jsdelivr.net/gh/firemon303real/proxyfox-xjggx/*
-quantil.jsdelivr.net/gh/firemon303real/proxyfox-xjggx@*
+quantil.jsdelivr.net/gh/firemon303real/*
 quantil.jsdelivr.net/gh/flamed-games/*
 quantil.jsdelivr.net/gh/fozogt-jpg/*
 quantil.jsdelivr.net/gh/frnlol/*
@@ -5753,8 +5658,7 @@ quantil.jsdelivr.net/gh/meghal86/*
 quantil.jsdelivr.net/gh/modbender/skill-library-mcp/*
 quantil.jsdelivr.net/gh/modbender/skill-library-mcp@*
 quantil.jsdelivr.net/gh/mr-calvin-math-class/*
-quantil.jsdelivr.net/gh/mrark27/opium/*
-quantil.jsdelivr.net/gh/mrark27/opium@*
+quantil.jsdelivr.net/gh/mrark27/*
 quantil.jsdelivr.net/gh/mrproxyman/*
 quantil.jsdelivr.net/gh/mrvaporwave25/*
 quantil.jsdelivr.net/gh/mtreasur0133-bit/autorepo1/*
@@ -5944,8 +5848,7 @@ raw.esm.sh/gh/DRAWSVG/drawsvg-editor/*
 raw.esm.sh/gh/DRAWSVG/drawsvg-editor@*
 raw.esm.sh/gh/Darkdragonzxs/*
 raw.esm.sh/gh/Eraclio28/*
-raw.esm.sh/gh/Firemon303Real/proxyfox-xjggx/*
-raw.esm.sh/gh/Firemon303Real/proxyfox-xjggx@*
+raw.esm.sh/gh/Firemon303Real/*
 raw.esm.sh/gh/Flamed-Games/*
 raw.esm.sh/gh/GrilledCheeseHub/*
 raw.esm.sh/gh/Humid-Mouse48/*
@@ -5962,8 +5865,7 @@ raw.esm.sh/gh/Kernel8901/ai-agent-skills-classification@*
 raw.esm.sh/gh/Lyte3075/*
 raw.esm.sh/gh/MRVAPORWAVE25/*
 raw.esm.sh/gh/Mr-Calvin-Math-Class/*
-raw.esm.sh/gh/MrARK27/opium/*
-raw.esm.sh/gh/MrARK27/opium@*
+raw.esm.sh/gh/MrARK27/*
 raw.esm.sh/gh/Mtreasur0133-bit/autorepo1/*
 raw.esm.sh/gh/Mtreasur0133-bit/autorepo1@*
 raw.esm.sh/gh/N3rdy3333/*
@@ -6030,8 +5932,7 @@ raw.esm.sh/gh/eraclio28/*
 raw.esm.sh/gh/erlindasantos0102-spec/hohogames/*
 raw.esm.sh/gh/erlindasantos0102-spec/hohogames@*
 raw.esm.sh/gh/fidgetsetc/*
-raw.esm.sh/gh/firemon303real/proxyfox-xjggx/*
-raw.esm.sh/gh/firemon303real/proxyfox-xjggx@*
+raw.esm.sh/gh/firemon303real/*
 raw.esm.sh/gh/flamed-games/*
 raw.esm.sh/gh/fozogt-jpg/*
 raw.esm.sh/gh/frnlol/*
@@ -6075,8 +5976,7 @@ raw.esm.sh/gh/meghal86/*
 raw.esm.sh/gh/modbender/skill-library-mcp/*
 raw.esm.sh/gh/modbender/skill-library-mcp@*
 raw.esm.sh/gh/mr-calvin-math-class/*
-raw.esm.sh/gh/mrark27/opium/*
-raw.esm.sh/gh/mrark27/opium@*
+raw.esm.sh/gh/mrark27/*
 raw.esm.sh/gh/mrproxyman/*
 raw.esm.sh/gh/mrvaporwave25/*
 raw.esm.sh/gh/mtreasur0133-bit/autorepo1/*
@@ -6194,8 +6094,7 @@ raw.githack.com/DRAWSVG/drawsvg-editor/*
 raw.githack.com/DRAWSVG/drawsvg-editor@*
 raw.githack.com/Darkdragonzxs/*
 raw.githack.com/Eraclio28/*
-raw.githack.com/Firemon303Real/proxyfox-xjggx/*
-raw.githack.com/Firemon303Real/proxyfox-xjggx@*
+raw.githack.com/Firemon303Real/*
 raw.githack.com/Flamed-Games/*
 raw.githack.com/GrilledCheeseHub/*
 raw.githack.com/Humid-Mouse48/*
@@ -6213,8 +6112,7 @@ raw.githack.com/Kernel8901/ai-agent-skills-classification@*
 raw.githack.com/Lyte3075/*
 raw.githack.com/MRVAPORWAVE25/*
 raw.githack.com/Mr-Calvin-Math-Class/*
-raw.githack.com/MrARK27/opium/*
-raw.githack.com/MrARK27/opium@*
+raw.githack.com/MrARK27/*
 raw.githack.com/Mtreasur0133-bit/autorepo1/*
 raw.githack.com/Mtreasur0133-bit/autorepo1@*
 raw.githack.com/N3rdy3333/*
@@ -6281,8 +6179,7 @@ raw.githack.com/eraclio28/*
 raw.githack.com/erlindasantos0102-spec/hohogames/*
 raw.githack.com/erlindasantos0102-spec/hohogames@*
 raw.githack.com/fidgetsetc/*
-raw.githack.com/firemon303real/proxyfox-xjggx/*
-raw.githack.com/firemon303real/proxyfox-xjggx@*
+raw.githack.com/firemon303real/*
 raw.githack.com/flamed-games/*
 raw.githack.com/fozogt-jpg/*
 raw.githack.com/frnlol/*
@@ -6327,8 +6224,7 @@ raw.githack.com/meghal86/*
 raw.githack.com/modbender/skill-library-mcp/*
 raw.githack.com/modbender/skill-library-mcp@*
 raw.githack.com/mr-calvin-math-class/*
-raw.githack.com/mrark27/opium/*
-raw.githack.com/mrark27/opium@*
+raw.githack.com/mrark27/*
 raw.githack.com/mrproxyman/*
 raw.githack.com/mrvaporwave25/*
 raw.githack.com/mtreasur0133-bit/autorepo1/*
@@ -6402,8 +6298,7 @@ rawcdn.githack.com/DRAWSVG/drawsvg-editor/*
 rawcdn.githack.com/DRAWSVG/drawsvg-editor@*
 rawcdn.githack.com/Darkdragonzxs/*
 rawcdn.githack.com/Eraclio28/*
-rawcdn.githack.com/Firemon303Real/proxyfox-xjggx/*
-rawcdn.githack.com/Firemon303Real/proxyfox-xjggx@*
+rawcdn.githack.com/Firemon303Real/*
 rawcdn.githack.com/Flamed-Games/*
 rawcdn.githack.com/GrilledCheeseHub/*
 rawcdn.githack.com/Humid-Mouse48/*
@@ -6420,8 +6315,7 @@ rawcdn.githack.com/Kernel8901/ai-agent-skills-classification@*
 rawcdn.githack.com/Lyte3075/*
 rawcdn.githack.com/MRVAPORWAVE25/*
 rawcdn.githack.com/Mr-Calvin-Math-Class/*
-rawcdn.githack.com/MrARK27/opium/*
-rawcdn.githack.com/MrARK27/opium@*
+rawcdn.githack.com/MrARK27/*
 rawcdn.githack.com/Mtreasur0133-bit/autorepo1/*
 rawcdn.githack.com/Mtreasur0133-bit/autorepo1@*
 rawcdn.githack.com/N3rdy3333/*
@@ -6488,8 +6382,7 @@ rawcdn.githack.com/eraclio28/*
 rawcdn.githack.com/erlindasantos0102-spec/hohogames/*
 rawcdn.githack.com/erlindasantos0102-spec/hohogames@*
 rawcdn.githack.com/fidgetsetc/*
-rawcdn.githack.com/firemon303real/proxyfox-xjggx/*
-rawcdn.githack.com/firemon303real/proxyfox-xjggx@*
+rawcdn.githack.com/firemon303real/*
 rawcdn.githack.com/flamed-games/*
 rawcdn.githack.com/fozogt-jpg/*
 rawcdn.githack.com/frnlol/*
@@ -6533,8 +6426,7 @@ rawcdn.githack.com/meghal86/*
 rawcdn.githack.com/modbender/skill-library-mcp/*
 rawcdn.githack.com/modbender/skill-library-mcp@*
 rawcdn.githack.com/mr-calvin-math-class/*
-rawcdn.githack.com/mrark27/opium/*
-rawcdn.githack.com/mrark27/opium@*
+rawcdn.githack.com/mrark27/*
 rawcdn.githack.com/mrproxyman/*
 rawcdn.githack.com/mrvaporwave25/*
 rawcdn.githack.com/mtreasur0133-bit/autorepo1/*
@@ -6627,8 +6519,7 @@ s4.zstatic.net/combine/gh/DRAWSVG/drawsvg-editor/*
 s4.zstatic.net/combine/gh/DRAWSVG/drawsvg-editor@*
 s4.zstatic.net/combine/gh/Darkdragonzxs/*
 s4.zstatic.net/combine/gh/Eraclio28/*
-s4.zstatic.net/combine/gh/Firemon303Real/proxyfox-xjggx/*
-s4.zstatic.net/combine/gh/Firemon303Real/proxyfox-xjggx@*
+s4.zstatic.net/combine/gh/Firemon303Real/*
 s4.zstatic.net/combine/gh/Flamed-Games/*
 s4.zstatic.net/combine/gh/GrilledCheeseHub/*
 s4.zstatic.net/combine/gh/Humid-Mouse48/*
@@ -6645,8 +6536,7 @@ s4.zstatic.net/combine/gh/Kernel8901/ai-agent-skills-classification@*
 s4.zstatic.net/combine/gh/Lyte3075/*
 s4.zstatic.net/combine/gh/MRVAPORWAVE25/*
 s4.zstatic.net/combine/gh/Mr-Calvin-Math-Class/*
-s4.zstatic.net/combine/gh/MrARK27/opium/*
-s4.zstatic.net/combine/gh/MrARK27/opium@*
+s4.zstatic.net/combine/gh/MrARK27/*
 s4.zstatic.net/combine/gh/Mtreasur0133-bit/autorepo1/*
 s4.zstatic.net/combine/gh/Mtreasur0133-bit/autorepo1@*
 s4.zstatic.net/combine/gh/N3rdy3333/*
@@ -6713,8 +6603,7 @@ s4.zstatic.net/combine/gh/eraclio28/*
 s4.zstatic.net/combine/gh/erlindasantos0102-spec/hohogames/*
 s4.zstatic.net/combine/gh/erlindasantos0102-spec/hohogames@*
 s4.zstatic.net/combine/gh/fidgetsetc/*
-s4.zstatic.net/combine/gh/firemon303real/proxyfox-xjggx/*
-s4.zstatic.net/combine/gh/firemon303real/proxyfox-xjggx@*
+s4.zstatic.net/combine/gh/firemon303real/*
 s4.zstatic.net/combine/gh/flamed-games/*
 s4.zstatic.net/combine/gh/fozogt-jpg/*
 s4.zstatic.net/combine/gh/frnlol/*
@@ -6758,8 +6647,7 @@ s4.zstatic.net/combine/gh/meghal86/*
 s4.zstatic.net/combine/gh/modbender/skill-library-mcp/*
 s4.zstatic.net/combine/gh/modbender/skill-library-mcp@*
 s4.zstatic.net/combine/gh/mr-calvin-math-class/*
-s4.zstatic.net/combine/gh/mrark27/opium/*
-s4.zstatic.net/combine/gh/mrark27/opium@*
+s4.zstatic.net/combine/gh/mrark27/*
 s4.zstatic.net/combine/gh/mrproxyman/*
 s4.zstatic.net/combine/gh/mrvaporwave25/*
 s4.zstatic.net/combine/gh/mtreasur0133-bit/autorepo1/*
@@ -6831,8 +6719,7 @@ s4.zstatic.net/gh/DRAWSVG/drawsvg-editor/*
 s4.zstatic.net/gh/DRAWSVG/drawsvg-editor@*
 s4.zstatic.net/gh/Darkdragonzxs/*
 s4.zstatic.net/gh/Eraclio28/*
-s4.zstatic.net/gh/Firemon303Real/proxyfox-xjggx/*
-s4.zstatic.net/gh/Firemon303Real/proxyfox-xjggx@*
+s4.zstatic.net/gh/Firemon303Real/*
 s4.zstatic.net/gh/Flamed-Games/*
 s4.zstatic.net/gh/GrilledCheeseHub/*
 s4.zstatic.net/gh/Humid-Mouse48/*
@@ -6849,8 +6736,7 @@ s4.zstatic.net/gh/Kernel8901/ai-agent-skills-classification@*
 s4.zstatic.net/gh/Lyte3075/*
 s4.zstatic.net/gh/MRVAPORWAVE25/*
 s4.zstatic.net/gh/Mr-Calvin-Math-Class/*
-s4.zstatic.net/gh/MrARK27/opium/*
-s4.zstatic.net/gh/MrARK27/opium@*
+s4.zstatic.net/gh/MrARK27/*
 s4.zstatic.net/gh/Mtreasur0133-bit/autorepo1/*
 s4.zstatic.net/gh/Mtreasur0133-bit/autorepo1@*
 s4.zstatic.net/gh/N3rdy3333/*
@@ -6917,8 +6803,7 @@ s4.zstatic.net/gh/eraclio28/*
 s4.zstatic.net/gh/erlindasantos0102-spec/hohogames/*
 s4.zstatic.net/gh/erlindasantos0102-spec/hohogames@*
 s4.zstatic.net/gh/fidgetsetc/*
-s4.zstatic.net/gh/firemon303real/proxyfox-xjggx/*
-s4.zstatic.net/gh/firemon303real/proxyfox-xjggx@*
+s4.zstatic.net/gh/firemon303real/*
 s4.zstatic.net/gh/flamed-games/*
 s4.zstatic.net/gh/fozogt-jpg/*
 s4.zstatic.net/gh/frnlol/*
@@ -6962,8 +6847,7 @@ s4.zstatic.net/gh/meghal86/*
 s4.zstatic.net/gh/modbender/skill-library-mcp/*
 s4.zstatic.net/gh/modbender/skill-library-mcp@*
 s4.zstatic.net/gh/mr-calvin-math-class/*
-s4.zstatic.net/gh/mrark27/opium/*
-s4.zstatic.net/gh/mrark27/opium@*
+s4.zstatic.net/gh/mrark27/*
 s4.zstatic.net/gh/mrproxyman/*
 s4.zstatic.net/gh/mrvaporwave25/*
 s4.zstatic.net/gh/mtreasur0133-bit/autorepo1/*
@@ -7179,8 +7063,7 @@ testingcf.jsdelivr.net/combine/gh/DRAWSVG/drawsvg-editor/*
 testingcf.jsdelivr.net/combine/gh/DRAWSVG/drawsvg-editor@*
 testingcf.jsdelivr.net/combine/gh/Darkdragonzxs/*
 testingcf.jsdelivr.net/combine/gh/Eraclio28/*
-testingcf.jsdelivr.net/combine/gh/Firemon303Real/proxyfox-xjggx/*
-testingcf.jsdelivr.net/combine/gh/Firemon303Real/proxyfox-xjggx@*
+testingcf.jsdelivr.net/combine/gh/Firemon303Real/*
 testingcf.jsdelivr.net/combine/gh/Flamed-Games/*
 testingcf.jsdelivr.net/combine/gh/GrilledCheeseHub/*
 testingcf.jsdelivr.net/combine/gh/Humid-Mouse48/*
@@ -7197,8 +7080,7 @@ testingcf.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification@*
 testingcf.jsdelivr.net/combine/gh/Lyte3075/*
 testingcf.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
 testingcf.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
-testingcf.jsdelivr.net/combine/gh/MrARK27/opium/*
-testingcf.jsdelivr.net/combine/gh/MrARK27/opium@*
+testingcf.jsdelivr.net/combine/gh/MrARK27/*
 testingcf.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1/*
 testingcf.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1@*
 testingcf.jsdelivr.net/combine/gh/N3rdy3333/*
@@ -7265,8 +7147,7 @@ testingcf.jsdelivr.net/combine/gh/eraclio28/*
 testingcf.jsdelivr.net/combine/gh/erlindasantos0102-spec/hohogames/*
 testingcf.jsdelivr.net/combine/gh/erlindasantos0102-spec/hohogames@*
 testingcf.jsdelivr.net/combine/gh/fidgetsetc/*
-testingcf.jsdelivr.net/combine/gh/firemon303real/proxyfox-xjggx/*
-testingcf.jsdelivr.net/combine/gh/firemon303real/proxyfox-xjggx@*
+testingcf.jsdelivr.net/combine/gh/firemon303real/*
 testingcf.jsdelivr.net/combine/gh/flamed-games/*
 testingcf.jsdelivr.net/combine/gh/fozogt-jpg/*
 testingcf.jsdelivr.net/combine/gh/frnlol/*
@@ -7310,8 +7191,7 @@ testingcf.jsdelivr.net/combine/gh/meghal86/*
 testingcf.jsdelivr.net/combine/gh/modbender/skill-library-mcp/*
 testingcf.jsdelivr.net/combine/gh/modbender/skill-library-mcp@*
 testingcf.jsdelivr.net/combine/gh/mr-calvin-math-class/*
-testingcf.jsdelivr.net/combine/gh/mrark27/opium/*
-testingcf.jsdelivr.net/combine/gh/mrark27/opium@*
+testingcf.jsdelivr.net/combine/gh/mrark27/*
 testingcf.jsdelivr.net/combine/gh/mrproxyman/*
 testingcf.jsdelivr.net/combine/gh/mrvaporwave25/*
 testingcf.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1/*
@@ -7383,8 +7263,7 @@ testingcf.jsdelivr.net/gh/DRAWSVG/drawsvg-editor/*
 testingcf.jsdelivr.net/gh/DRAWSVG/drawsvg-editor@*
 testingcf.jsdelivr.net/gh/Darkdragonzxs/*
 testingcf.jsdelivr.net/gh/Eraclio28/*
-testingcf.jsdelivr.net/gh/Firemon303Real/proxyfox-xjggx/*
-testingcf.jsdelivr.net/gh/Firemon303Real/proxyfox-xjggx@*
+testingcf.jsdelivr.net/gh/Firemon303Real/*
 testingcf.jsdelivr.net/gh/Flamed-Games/*
 testingcf.jsdelivr.net/gh/GrilledCheeseHub/*
 testingcf.jsdelivr.net/gh/Humid-Mouse48/*
@@ -7401,8 +7280,7 @@ testingcf.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification@*
 testingcf.jsdelivr.net/gh/Lyte3075/*
 testingcf.jsdelivr.net/gh/MRVAPORWAVE25/*
 testingcf.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
-testingcf.jsdelivr.net/gh/MrARK27/opium/*
-testingcf.jsdelivr.net/gh/MrARK27/opium@*
+testingcf.jsdelivr.net/gh/MrARK27/*
 testingcf.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1/*
 testingcf.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1@*
 testingcf.jsdelivr.net/gh/N3rdy3333/*
@@ -7469,8 +7347,7 @@ testingcf.jsdelivr.net/gh/eraclio28/*
 testingcf.jsdelivr.net/gh/erlindasantos0102-spec/hohogames/*
 testingcf.jsdelivr.net/gh/erlindasantos0102-spec/hohogames@*
 testingcf.jsdelivr.net/gh/fidgetsetc/*
-testingcf.jsdelivr.net/gh/firemon303real/proxyfox-xjggx/*
-testingcf.jsdelivr.net/gh/firemon303real/proxyfox-xjggx@*
+testingcf.jsdelivr.net/gh/firemon303real/*
 testingcf.jsdelivr.net/gh/flamed-games/*
 testingcf.jsdelivr.net/gh/fozogt-jpg/*
 testingcf.jsdelivr.net/gh/frnlol/*
@@ -7514,8 +7391,7 @@ testingcf.jsdelivr.net/gh/meghal86/*
 testingcf.jsdelivr.net/gh/modbender/skill-library-mcp/*
 testingcf.jsdelivr.net/gh/modbender/skill-library-mcp@*
 testingcf.jsdelivr.net/gh/mr-calvin-math-class/*
-testingcf.jsdelivr.net/gh/mrark27/opium/*
-testingcf.jsdelivr.net/gh/mrark27/opium@*
+testingcf.jsdelivr.net/gh/mrark27/*
 testingcf.jsdelivr.net/gh/mrproxyman/*
 testingcf.jsdelivr.net/gh/mrvaporwave25/*
 testingcf.jsdelivr.net/gh/mtreasur0133-bit/autorepo1/*
