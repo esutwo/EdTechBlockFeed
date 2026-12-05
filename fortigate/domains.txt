@@ -306,6 +306,7 @@ piggygame.netlify.app
 pixelarena.netlify.app
 playdmv.netlify.app
 playing-hub.netlify.app
+playmap.netlify.app
 playscondosgame.netlify.app
 poki-games-online.netlify.app
 prigames.netlify.app
@@ -1348,6 +1349,7 @@ clickjogos.com.br
 *.crazygames.com.br
 crazygames.com.br
 airs.crisdantas.com.br
+flver.customiseta.com.br
 games.daredevs.com.br
 *.drifthunters.com.br
 drifthunters.com.br
@@ -1742,6 +1744,7 @@ beni.loscantarostemuco.cl
 buff.loscantarostemuco.cl
 *.minijuegos.cl
 minijuegos.cl
+flver.montanalibre.cl
 ford.setto.cl
 adds.vaizer.cl
 h3206dd.wechchile.cl
@@ -2346,6 +2349,7 @@ lessonloft.s3.dualstack.us-east-1.amazonaws.com
 mathkit.s3.dualstack.us-east-1.amazonaws.com
 strawberri-261110-p2cvcz.s3.dualstack.us-east-1.amazonaws.com
 fklarpers.s3.us-east-1.amazonaws.com
+ilybull.s3.us-east-1.amazonaws.com
 lessonloft.s3.us-east-1.amazonaws.com
 mathkit.s3.us-east-1.amazonaws.com
 strawberri-261110-p2cvcz.s3.us-east-1.amazonaws.com
@@ -3697,6 +3701,7 @@ doublewordle.com
 douyu.com
 *.downandoutgames.com
 downandoutgames.com
+idk-w.dpdenton.com
 *.dragonawaken.com
 dragonawaken.com
 *.dragonsprophetthegame.com
@@ -5712,6 +5717,7 @@ infinitecraftonline.com
 infinitecraftunblocked.com
 *.infiplay.com
 infiplay.com
+api.infocommthailand.com
 *.ingamejob.com
 ingamejob.com
 *.inkwellgames.com
@@ -5860,6 +5866,7 @@ jigsawpuzzleweb.com
 jigzone.com
 *.jiogames.com
 jiogames.com
+musicschool.jms-audioware.com
 arcade.joacod.com
 *.jobagames.com
 jobagames.com
@@ -6893,6 +6900,7 @@ myglobalgames.com
 myinstants.com
 *.mymoneyrain.com
 mymoneyrain.com
+games.mynewwish.com
 *.myplaycity.com
 myplaycity.com
 *.mypokii.com
@@ -8566,6 +8574,8 @@ selfstudybrain.com
 semantle.com
 *.serbestgames.com
 serbestgames.com
+*.serpentinegame.com
+serpentinegame.com
 *.sesamo.com
 sesamo.com
 *.sfbgames.com
@@ -9457,6 +9467,8 @@ tides-mbca-miler.com
 tiermaker.com
 *.tiermakerpro.com
 tiermakerpro.com
+*.tilelord.com
+tilelord.com
 arena.timeprooflabs.com
 *.tiny-arcade.com
 tiny-arcade.com
@@ -9844,6 +9856,7 @@ vampiregenesis.com
 games.vanshul.com
 *.vaporum-game.com
 vaporum-game.com
+flver.vdthe.com
 *.veckio.com
 veckio.com
 *.veckiogame.com
@@ -10639,6 +10652,7 @@ notexistsdev.dev.www.yuzu-1.vpn64.de
 blog.en.yuzu-2.vpn64.de
 shop.dev.en.yuzu-2.vpn64.de
 test.dev.en.yuzu-2.vpn64.de
+m.en.yuzu-2.vpn64.de
 store.en.yuzu-2.vpn64.de
 www.en.yuzu-2.vpn64.de
 mvd.yuzu-2.vpn64.de
@@ -10647,6 +10661,7 @@ dev.nwww.yuzu-2.vpn64.de
 test.e.yuzu-4.vpn64.de
 update.en.mw.yuzu-4.vpn64.de
 mvl.mw.yuzu-4.vpn64.de
+en.www.mw.yuzu-4.vpn64.de
 wp.nmyjjas.yuzu-4.vpn64.de
 rxjeve.yuzu-4.vpn64.de
 whm.dev.rxjeve.yuzu-4.vpn64.de
@@ -13468,6 +13483,7 @@ athyx.kutakutik.or.id
 *.starsgames.id
 starsgames.id
 click.unusida.id
+example.panel.web.id
 studyready.zone.id
 *.geometrydash.ie
 geometrydash.ie
@@ -16495,6 +16511,7 @@ mutualstand2187.github.io
 my-arcade-game.github.io
 my-unblocked-games.github.io
 mynameisyou-cmyk.github.io
+mynewwish.github.io
 mysocksaregone-dev.github.io
 mz544.github.io
 n33lbudh1raja.github.io
@@ -19523,6 +19540,7 @@ thegame.jp
 wowgirls.jp
 *.po.ki
 po.ki
+flver.nutra-it.co.kr
 *.fireboyandwatergirl.kr
 fireboyandwatergirl.kr
 *.lagged.kr
@@ -20327,6 +20345,8 @@ eaglercraft.net
 *.eaglercraftx.net
 eaglercraftx.net
 hsar.steampowered.com.edgesuite.net
+*.edumain.net
+edumain.net
 *.eggycarunblocked.net
 eggycarunblocked.net
 *.egirlgames.net
@@ -22084,6 +22104,7 @@ update.en.we.bebanndakorou-scandj.accesscam.org
 update.ww.bebanndakorou-scandj.accesscam.org
 5update.beta.wwwapp.bebanndakorou-scandj.accesscam.org
 update.wwwwwportal.bebanndakorou-scandj.accesscam.org
+210dev.cyberspeedtech.accesscam.org
 9update.staging.cloudfart.cyberspeedtech.accesscam.org
 mvd.www.en.cyberspeedtech.accesscam.org
 4notexists7053dev.update.cyberspeedtech.accesscam.org
@@ -22096,11 +22117,13 @@ mvd.www.en.cyberspeedtech.accesscam.org
 98765dnotexists7053dev.update.cyberspeedtech.accesscam.org
 notexists7053dev.update.cyberspeedtech.accesscam.org
 notexistsnotexists7053dev.update.cyberspeedtech.accesscam.org
+dev.www.kokokokokokokokokokokkoookok.drgd.accesscam.org
 update.eu.testaaa.drgd.accesscam.org
 update.bdrjfyso.scantemeh23ye32yeh.accesscam.org
 update.uat.dev.scantemeh23ye32yeh.accesscam.org
 dev.update.dev.scantemeh23ye32yeh.accesscam.org
 update.www.henlrjbf.scantemeh23ye32yeh.accesscam.org
+dev.test.scantemeh23ye32yeh.accesscam.org
 *.agariogame.org
 agariogame.org
 *.agarioonline.org
@@ -22255,6 +22278,7 @@ capybaraclicker2.org
 carrot-craft.org
 *.catmario.org
 catmario.org
+stopchangingbyod.cfcentral.org
 *.chess.org
 chess.org
 *.chess-online.org
@@ -22861,6 +22885,7 @@ motox3mgame.org
 motox3munblocked.org
 *.murdermysterygame.org
 murdermysterygame.org
+bull.myapl.org
 *.mygamesonline.org
 mygamesonline.org
 *.mymcserver.org
@@ -22879,6 +22904,7 @@ nealfun.org
 eaglercraftub.neocities.org
 niksid09.neocities.org
 slopegamefree.neocities.org
+un-block-tms.neocities.org
 play.neverball.org
 *.newkidsgames.org
 newkidsgames.org
@@ -22903,6 +22929,7 @@ onlineescaperoom.org
 onlinepuzzles.org
 *.openprocessing.org
 openprocessing.org
+api.ortellsgrandal.org
 *.ottergames.org
 ottergames.org
 *.outred.org
@@ -23109,6 +23136,7 @@ slopegameonline.org
 slopeio.org
 *.slopeunblocked.org
 slopeunblocked.org
+district.slusdedu.org
 *.smash-karts.org
 smash-karts.org
 *.smashkarts.org
@@ -23786,6 +23814,7 @@ nyxlearning.rezn.ru
 sadowajaimperija.ru
 *.solo-mahjong.ru
 solo-mahjong.ru
+flver.spboootransauto.ru
 baby.stocktester.ru
 *.titotu.ru
 titotu.ru
@@ -23883,8 +23912,12 @@ sparklygames.lgbt.sh
 15.204.247.166.my.local-ip.sh
 51.222.206.184.my.local-ip.sh
 1v1-lol.surge.sh
+2faa0732c5b3.surge.sh
+372109a37129.surge.sh
+50135a22807b.surge.sh
 60366a19ed6c.surge.sh
 77082d89b226.surge.sh
+8e2f07de3878.surge.sh
 9aa67f1e0362.surge.sh
 9f02c543aec5.surge.sh
 a89b788b48e0.surge.sh
