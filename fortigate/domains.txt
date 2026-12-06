@@ -5793,6 +5793,8 @@ itchiogame.com
 itscalcsolver.com
 *.itsyourturn.com
 itsyourturn.com
+*.ivigames.com
+ivigames.com
 *.iwin.com
 iwin.com
 *.iwoodpecker.com
