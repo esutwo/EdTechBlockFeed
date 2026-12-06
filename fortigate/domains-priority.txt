@@ -55,6 +55,8 @@ teleplay.ai
 bubble.am
 *.2minutedrillgame.app
 2minutedrillgame.app
+*.apateon.app
+apateon.app
 *.base44.app
 base44.app
 *.basketballstars.app
@@ -388,6 +390,7 @@ pagamerican.app
 partygamehub.app
 *.playeggs.app
 playeggs.app
+web.pocketparty.app
 *.pokerogue.app
 pokerogue.app
 *.poki-games.app
@@ -442,6 +445,8 @@ superuser.app
 tankgames.app
 *.taparcade.app
 taparcade.app
+*.teambridge.app
+teambridge.app
 *.tinyfishing.app
 tinyfishing.app
 *.totallyscience.app
@@ -755,6 +760,7 @@ maruwa-drive.vercel.app
 masons1v1.vercel.app
 math-class.vercel.app
 math-lessons.vercel.app
+mathdefenders.vercel.app
 merge-conflict-drab.vercel.app
 merge-fellas.vercel.app
 mergefellas.vercel.app
@@ -1760,6 +1766,8 @@ galaxy.click
 googoogagaclickerunblocked.click
 *.monkeymartunblocked.click
 monkeymartunblocked.click
+*.ubg98github.click
+ubg98github.click
 *.unblockgame.cloud
 unblockgame.cloud
 *.180sx.club
@@ -7532,6 +7540,8 @@ ultramathtech.parcomunica.com
 parkourblock3d.com
 *.partidago.com
 partidago.com
+*.partyroomgames.com
+partyroomgames.com
 *.passandplaygames.com
 passandplaygames.com
 *.passion-industry-game.com
@@ -8013,6 +8023,8 @@ playvry.com
 playwendgame.com
 *.playwithanyone.com
 playwithanyone.com
+*.playwithbuddies.com
+playwithbuddies.com
 *.playwithyourmind.com
 playwithyourmind.com
 *.playwolfstudios.com
@@ -9883,6 +9895,8 @@ velgames.com
 vemtk.com
 *.vertigo-games.com
 vertigo-games.com
+*.veryboringgames.com
+veryboringgames.com
 *.veselaferma.com
 veselaferma.com
 *.vex-game.com
@@ -10675,6 +10689,7 @@ www.en.yuzu-2.vpn64.de
 mvd.yuzu-2.vpn64.de
 www.mvd.yuzu-2.vpn64.de
 dev.nwww.yuzu-2.vpn64.de
+en.a.yuzu-4.vpn64.de
 old.en.a.yuzu-4.vpn64.de
 test.e.yuzu-4.vpn64.de
 whm.dev.mw.yuzu-4.vpn64.de
@@ -10727,6 +10742,7 @@ bitter-crimson-jnwxtvpw-dpw89vzjtfss.edgeone.dev
 burning-tomato-697ahxlo-dp57vgbi7wwf.edgeone.dev
 classhubtestingupdate-dp850j3oou5p.edgeone.dev
 classhubtestingupdate-dpwvz6mtljhw.edgeone.dev
+clevrymath123-dpd9tlekclgn.edgeone.dev
 coding-calculators-31415-dp6qxx0el5du.edgeone.dev
 coding-calculators-dpthuc2gsp8f.edgeone.dev
 coding-calculators-dpvhmysy5bsf.edgeone.dev
@@ -10739,6 +10755,7 @@ fkbfklhhjjhjfhjgb-dp2vsrot4npc.edgeone.dev
 furious-emerald-xgix1jfd-dpfr1dwftli0.edgeone.dev
 ggggggggggjsfdxioyhzhyhupiybg-dp3esrne343m.edgeone.dev
 given-lavender-wrbdpf3u-dpcijfpasa2m.edgeone.dev
+lecky-movies-dprj2augruvv.edgeone.dev
 lecky-os123-dpa74iyw8mib.edgeone.dev
 mathpractice-hub42-dpgqz5e1ax8f.edgeone.dev
 medieval-white-8cfmyend-dp8ibdquu1we.edgeone.dev
@@ -13131,6 +13148,8 @@ superliquidsoccer.games
 sz.games
 *.thndr.games
 thndr.games
+*.time-to-play.games
+time-to-play.games
 *.tomb.games
 tomb.games
 *.top20.games
@@ -13995,6 +14014,8 @@ bloxgames.io
 bluesky-labelers.io
 *.boardbattle.io
 boardbattle.io
+*.boardgames.io
+boardgames.io
 *.bombcrypto.io
 bombcrypto.io
 *.bombhopper.io
@@ -15596,6 +15617,7 @@ fengzhou2520-debug.github.io
 finiking.github.io
 finndafish28.github.io
 fiorellaps.github.io
+fire-beast.github.io
 fireboy-and-watergirl-game.github.io
 fireboy-and-watergirlunblocked.github.io
 fireboy-watergirl-10x.github.io
@@ -16808,6 +16830,7 @@ polyyuu.github.io
 poppyplaytimegames.github.io
 poppytime.github.io
 populardoodlegames.github.io
+prasenjit2010.github.io
 prateek121.github.io
 predadorbr.github.io
 premiumunblockedgames.github.io
@@ -22777,6 +22800,8 @@ idolsofash.org
 imperialhero.org
 *.imperiaonline.org
 imperiaonline.org
+*.impostergames.org
+impostergames.org
 *.inpages.org
 inpages.org
 *.iogamesio.org
@@ -24341,6 +24366,8 @@ cricketgames.tv
 gamerhub.tv
 *.medal.tv
 medal.tv
+*.partyjam.tv
+partyjam.tv
 *.spellen.tv
 spellen.tv
 *.sprunki.tv
