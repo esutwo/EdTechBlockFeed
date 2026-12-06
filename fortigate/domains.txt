@@ -10345,6 +10345,8 @@ zynga.com
 zyngagames.com
 *.zyngapoker.com
 zyngapoker.com
+*.agx.cool
+agx.cool
 *.nddb.coop
 nddb.coop
 akin.1337.cx
@@ -16314,6 +16316,7 @@ lr007gitray.github.io
 lthebob.github.io
 luanpereiradias-commits.github.io
 luarzin13.github.io
+lucasforza.github.io
 lucasohdev.github.io
 lucholg1604-web.github.io
 lucideds-school.github.io
