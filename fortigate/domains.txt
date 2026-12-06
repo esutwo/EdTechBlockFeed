@@ -9173,6 +9173,8 @@ bind.strongson.com
 boat.strongson.com
 *.struckd.com
 struckd.com
+*.stubhall.com
+stubhall.com
 *.studyfetch.com
 studyfetch.com
 duck.studymenes.com
@@ -16078,6 +16080,7 @@ jimmysaulgoodman.github.io
 jippiegames.github.io
 jjminecraftguy.github.io
 jjsmithok.github.io
+jkmcfi.github.io
 jkosixtyfour.github.io
 jkwestin.github.io
 jman1593.github.io
