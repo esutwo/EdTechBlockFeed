@@ -1290,6 +1290,8 @@ geometry.best
 iogames.best
 *.shellshockers.best
 shellshockers.best
+*.splash.best
+splash.best
 *.yolk.best
 yolk.best
 *.cartoonnetwork.bg
@@ -3826,6 +3828,7 @@ earntodie.com
 earntodiegames.com
 *.easegame.com
 easegame.com
+poteito-shadow.easterndns.com
 *.eastsidegames.com
 eastsidegames.com
 *.eastwardgame.com
@@ -22140,6 +22143,7 @@ update.bdrjfyso.scantemeh23ye32yeh.accesscam.org
 update.uat.dev.scantemeh23ye32yeh.accesscam.org
 dev.update.dev.scantemeh23ye32yeh.accesscam.org
 update.www.henlrjbf.scantemeh23ye32yeh.accesscam.org
+update.irguqcsm.scantemeh23ye32yeh.accesscam.org
 dev.test.scantemeh23ye32yeh.accesscam.org
 *.agariogame.org
 agariogame.org
@@ -22919,6 +22923,7 @@ neal-fun.org
 *.nealfun.org
 nealfun.org
 eaglercraftub.neocities.org
+mizipi.neocities.org
 niksid09.neocities.org
 slopegamefree.neocities.org
 un-block-tms.neocities.org
@@ -23435,6 +23440,7 @@ zombsroyaleio.org
 2048.ovh
 *.messcraft.ovh
 messcraft.ovh
+dev.xcsvsadmin.au.104-243-38-18.plesk.page
 update.ea.104-243-38-18.plesk.page
 mvd.update.ea.104-243-38-18.plesk.page
 support.www.u.104-243-38-18.plesk.page
@@ -24064,6 +24070,7 @@ nfsmwested.lauta.site
 vh-prod-math-class-main-6f638f-09230ec8.livemy.site
 *.mathcaculator.site
 mathcaculator.site
+qponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
 *.neator.site
 neator.site
 *.nfsunderground2.site
