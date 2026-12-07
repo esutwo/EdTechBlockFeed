@@ -109,3 +109,15 @@ aha.game                           # 2026-12-03 review: "AHA Games" casual game 
 inkbrowser.dpdns.org               # 2026-12-04 review: "Ink" unblocked-games site (Retro Bowl, Subway Surfers) with a streamed browser
 jade-gnome-ccc5ad.netlify.app      # 2026-12-04 review: "PlayDeck" bypass-list launcher; service worker, embeds cloud-gaming and game sites in frames
 wuzhixing12.github.io              # 2026-12-04 review: "offline-minigames" collection of ~80 browser games; fingerprint lapsed
+# 2026-12-07 review
+dgdpxrbgp4v67.cloudfront.net       # 2026-12-07 review: "fern" bypass app (from a bypass list); service-worker shell loading from unrelated mirror domains, same as d29nzunukwpbhb.cloudfront.net
+games.mickykharbanda.com           # 2026-12-07 review: personal browser-games subdomain (Cricket 07, Ashes Cricket 2009), CNAME to a pages.dev game app
+# 2026-12-07 review: blocked sites whose fingerprint lapsed, re-checked by hand
+astraunblockedgames.github.io      # 2026-12-07 review: "Astra Unblocked Games" game portal (exclusive and categorised games)
+gta6minigames.com                  # 2026-12-07 review: fan-made GTA browser mini games arcade (Play Heat Run)
+minigamedaily.com                  # 2026-12-07 review: daily browser game site (Krillion, Farflung; unlimited and 1v1 modes)
+pioneers.game                      # 2026-12-07 review: free multiplayer Catan-style board game
+pixel-game-tycoon.pages.dev        # 2026-12-07 review: "Pixel Game Tycoon" browser game
+super3t.aggiovato.dev              # 2026-12-07 review: two-player board games vs computer or online (Super 3T, Ship Sink)
+vending-machine.alto-games.com     # 2026-12-07 review: 3D "throw the vending machine" browser game from a game portal
+woogles.io                         # 2026-12-07 review: online multiplayer word/board game site
