@@ -303,6 +303,7 @@ paloalto.oneuniversity.info	confirmed	different-servers-than-parent	aggregator:h
 partners.gamepix.com	confirmed	different-servers-than-parent	redirect:company.gamepix.com
 pcroomsir.art-motel.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 pharma.gameanything.cc	pending	different-servers-than-parent	github-readme:HKUDS/Game-Anything
+play.f2touch.com	pending	cname->imbaner.github.io	github-readme:no7z/awesome-rebuilt-games
 play.jiogames.com	confirmed	different-servers-than-parent	github-readme:Playgama/bridge-unity
 play.lakera.ai	confirmed	different-servers-than-parent	github-readme:nilveryboring/awesome-ai-browser-games
 play.mint.gg	confirmed	different-servers-than-parent	github:mintdotgg/mint-playground
