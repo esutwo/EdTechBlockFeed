@@ -7411,6 +7411,8 @@ zero0001.onrender.com
 zoology.onrender.com
 *.openhtml5games.com
 openhtml5games.com
+*.openwebarcade.com
+openwebarcade.com
 *.opium-games.com
 opium-games.com
 *.oppsgo.com
@@ -10817,6 +10819,7 @@ monoxide.dev
 *.oddisbest.dev
 oddisbest.dev
 071616-com-games.pages.dev
+100-games.pages.dev
 1990-arcade.pages.dev
 1v1-lol-unblocked.pages.dev
 1v1-lol-unblocked-games.pages.dev
