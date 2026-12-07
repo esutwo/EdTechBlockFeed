@@ -6669,6 +6669,7 @@ meyagames.com
 mglgamez.com
 *.michaelxing.com
 michaelxing.com
+games.mickykharbanda.com
 *.microsoftcasualgames.com
 microsoftcasualgames.com
 *.midnight-mafia.com
@@ -20306,6 +20307,7 @@ d3mapax0c3izpi.cloudfront.net
 d3qubjunifc70f.cloudfront.net
 d3u0ui99s4kkgt.cloudfront.net
 dbdb8oq1j5mbu.cloudfront.net
+dgdpxrbgp4v67.cloudfront.net
 dj334tuxfntx2.cloudfront.net
 dnrweqffuwjtx.cloudfront.net
 dosl6rc74a8u6.cloudfront.net

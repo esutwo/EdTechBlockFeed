@@ -191,7 +191,6 @@ fsdoifasfiao.educationlearningcollege.lovestoblog.com	confirmed	different-server
 full.boxathome.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 fyxogsit.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 games.abdullahbinfahad.info	confirmed	cname->abdullahbinfahad.github.io	github:abdullahbinfahad/Online-Fun-Games
-games.mickykharbanda.com	pending	cname->micky-games.pages.dev,different-servers-than-parent	aggregator:https://raw.githubusercontent.com/Carter54git/Ult
 games.mynewwish.com	confirmed	different-servers-than-parent	github:MyNewWish/games
 games.okhten.com	confirmed	different-servers-than-parent	github-readme:NikaGeospatial/awesome-office-gg
 games.wyf0931.cn	confirmed	cname->oma-games.pages.dev,different-servers-than-parent	github-readme:wyf0931/games
