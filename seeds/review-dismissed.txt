@@ -139,3 +139,18 @@ cdn:gh/task4z/classroom-15x/images/2519f8477c/catclass-cloak/logo.svg   # 2026-1
 cdn:gh/task4z/classroom-15x/images/5e92be0bca/catclass-cloak/logo.svg   # 2026-12-04 review: live catclass loader; owner gh task4z blocked
 cdn:gh/task4z/classroom-15x/images/dffa0a806c/catclass-cloak/logo.svg   # 2026-12-04 review: live catclass loader; owner gh task4z blocked
 wuzhixing12.github.io        # 2026-12-04 review: kept blocked (seeds/confirmed.txt)
+# 2026-12-07 review: lapsed CDN files whose owner is already blocked at owner level (cdn.jsdelivr.net/gh/<owner>/* in urls.txt)
+cdn:gh/blunts294/scramjet/packages/core/rewriter/native/flamegraph.svg   # 2026-12-07 review: Scramjet build asset; owner gh blunts294 blocked
+cdn:gh/fidgetsetc/birdmath/ub/.svg   # 2026-12-07 review: file gone (403); owner gh fidgetsetc blocked
+cdn:gh/fidgetsetc/symmetrical-octo-parakeet/index.html   # 2026-12-07 review: owner gh fidgetsetc blocked
+cdn:gh/rainS-IM/adminnnnn/index.html   # 2026-12-07 review: owner gh rainS-IM blocked
+cdn:gh/vibec3der/scramjet/rewriter/native/flamegraph.svg   # 2026-12-07 review: Scramjet build asset; owner gh vibec3der blocked
+# 2026-12-07 review: blocked sites whose fingerprint lapsed; kept blocked via seeds/confirmed.txt
+astraunblockedgames.github.io      # 2026-12-07 review: kept blocked (seeds/confirmed.txt)
+gta6minigames.com                  # 2026-12-07 review: kept blocked (seeds/confirmed.txt)
+minigamedaily.com                  # 2026-12-07 review: kept blocked (seeds/confirmed.txt)
+pioneers.game                      # 2026-12-07 review: kept blocked (seeds/confirmed.txt)
+pixel-game-tycoon.pages.dev        # 2026-12-07 review: kept blocked (seeds/confirmed.txt)
+super3t.aggiovato.dev              # 2026-12-07 review: kept blocked (seeds/confirmed.txt)
+vending-machine.alto-games.com     # 2026-12-07 review: kept blocked (seeds/confirmed.txt)
+woogles.io                         # 2026-12-07 review: kept blocked (seeds/confirmed.txt)
