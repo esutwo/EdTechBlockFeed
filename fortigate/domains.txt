@@ -57,6 +57,8 @@ bubble.am
 2minutedrillgame.app
 *.apateon.app
 apateon.app
+*.arcadiagames.app
+arcadiagames.app
 *.base44.app
 base44.app
 *.basketballstars.app
@@ -10682,6 +10684,7 @@ travian.de
 *.trollgames.de
 trollgames.de
 wordpress.dev.yuzu-1.vpn64.de
+www.en.yuzu-1.vpn64.de
 www.yuzu-1.vpn64.de
 notexistsdev.dev.www.yuzu-1.vpn64.de
 shop.dev.www.yuzu-1.vpn64.de
@@ -20250,6 +20253,7 @@ carsoccer.net
 *.cartoongames.net
 cartoongames.net
 vlr6ys2rs0tnh3mt.en.zx2lom.casacam.net
+kp.zx2lom.casacam.net
 *.centurygames.net
 centurygames.net
 *.chess-online.net
@@ -22163,6 +22167,7 @@ math.canvas-lms.22web.org
 67clicker.org
 games.aarp.org
 update.dev.ci.bebanndakorou-scandj.accesscam.org
+update.dihuyekl.bebanndakorou-scandj.accesscam.org
 dev.login.bebanndakorou-scandj.accesscam.org
 api.www.login.bebanndakorou-scandj.accesscam.org
 2update.poc-cicd.bebanndakorou-scandj.accesscam.org
