@@ -1768,6 +1768,7 @@ googoogagaclickerunblocked.click
 monkeymartunblocked.click
 *.ubg98github.click
 ubg98github.click
+webvpn.newzoe.cloud
 *.unblockgame.cloud
 unblockgame.cloud
 *.180sx.club
@@ -10695,6 +10696,7 @@ www.mvd.yuzu-2.vpn64.de
 dev.nwww.yuzu-2.vpn64.de
 en.a.yuzu-4.vpn64.de
 old.en.a.yuzu-4.vpn64.de
+notexistswordpress.da.yuzu-4.vpn64.de
 test.e.yuzu-4.vpn64.de
 whm.dev.mw.yuzu-4.vpn64.de
 update.en.mw.yuzu-4.vpn64.de
@@ -10704,6 +10706,7 @@ www.nmw.yuzu-4.vpn64.de
 wp.nmyjjas.yuzu-4.vpn64.de
 rxjeve.yuzu-4.vpn64.de
 whm.dev.rxjeve.yuzu-4.vpn64.de
+whm.uwqmdau.yuzu-4.vpn64.de
 cbuohhfopapp.we.yuzu-4.vpn64.de
 086update.cbuohhfopapp.we.yuzu-4.vpn64.de
 notexistswww.dev.we.yuzu-4.vpn64.de
@@ -10746,6 +10749,7 @@ bitter-crimson-jnwxtvpw-dpw89vzjtfss.edgeone.dev
 burning-tomato-697ahxlo-dp57vgbi7wwf.edgeone.dev
 classhubtestingupdate-dp850j3oou5p.edgeone.dev
 classhubtestingupdate-dpwvz6mtljhw.edgeone.dev
+classroomhelp-dpdu5iyua8hg.edgeone.dev
 clevrymath123-dpd9tlekclgn.edgeone.dev
 coding-calculators-31415-dp6qxx0el5du.edgeone.dev
 coding-calculators-dpthuc2gsp8f.edgeone.dev
@@ -16693,6 +16697,7 @@ opengames-dev.github.io
 opensourcegames01.github.io
 openzot.github.io
 opgamescreactor.github.io
+opgamescreator.github.io
 opivankristovi.github.io
 oqureqzz.github.io
 oriera26.github.io
@@ -20244,6 +20249,7 @@ cargamesunblocked.net
 carsoccer.net
 *.cartoongames.net
 cartoongames.net
+vlr6ys2rs0tnh3mt.en.zx2lom.casacam.net
 *.centurygames.net
 centurygames.net
 *.chess-online.net
@@ -20273,6 +20279,7 @@ d1ljihqku73jk2.cloudfront.net
 d1pgfzxl8xljfg.cloudfront.net
 d1sjxq8pnwjv9j.cloudfront.net
 d1tmbzjih4bfq6.cloudfront.net
+d1tpxtk5zfdapv.cloudfront.net
 d1ubu4nywcy8no.cloudfront.net
 d1vo9e44ozbmkw.cloudfront.net
 d1wnrmoe2jrw0g.cloudfront.net
@@ -22167,6 +22174,7 @@ update.wwwwwportal.bebanndakorou-scandj.accesscam.org
 210dev.cyberspeedtech.accesscam.org
 9update.staging.cloudfart.cyberspeedtech.accesscam.org
 mvd.www.en.cyberspeedtech.accesscam.org
+0notexistsdev.update.cyberspeedtech.accesscam.org
 4notexists7053dev.update.cyberspeedtech.accesscam.org
 5dnotexists7053dev.update.cyberspeedtech.accesscam.org
 65dnotexists7053dev.update.cyberspeedtech.accesscam.org
