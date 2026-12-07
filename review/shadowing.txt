@@ -146,6 +146,7 @@ dev.nwww.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filenam
 dev.test.scantemeh23ye32yeh.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.update.dev.scantemeh23ye32yeh.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.www.kokokokokokokokokokokkoookok.drgd.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+dev.www.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.xwsqagwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 developer.playgama.com	confirmed	different-servers-than-parent	github-readme:Playgama/bridge-unity
 dgzfgfyfz.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -167,6 +168,7 @@ ela.next-education-learning.sbs	confirmed	different-servers-than-parent	aggregat
 en.a.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 en.we.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 en.www.mw.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+en.www.update.104-243-38-18.backname.io	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 engagesirok.art-motel.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 english.next-education-learning.online	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 english.rusticrivergear.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -303,7 +305,7 @@ paloalto.oneuniversity.info	confirmed	different-servers-than-parent	aggregator:h
 partners.gamepix.com	confirmed	different-servers-than-parent	redirect:company.gamepix.com
 pcroomsir.art-motel.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 pharma.gameanything.cc	pending	different-servers-than-parent	github-readme:HKUDS/Game-Anything
-play.f2touch.com	pending	cname->imbaner.github.io	github-readme:no7z/awesome-rebuilt-games
+play.f2touch.com	pending	cname->imbaner.github.io	aggregator:https://raw.githubusercontent.com/Carter54git/Ult
 play.jiogames.com	confirmed	different-servers-than-parent	github-readme:Playgama/bridge-unity
 play.lakera.ai	confirmed	different-servers-than-parent	github-readme:nilveryboring/awesome-ai-browser-games
 play.mint.gg	confirmed	different-servers-than-parent	github:mintdotgg/mint-playground
@@ -318,6 +320,7 @@ rawrwoariapwriaw.educationlearningcollege.lovestoblog.com	confirmed	different-se
 reaction.gameanything.cc	pending	different-servers-than-parent	github-readme:HKUDS/Game-Anything
 readinglog-107-172-75-192.xip.lhjmmc.cn	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 readisfun.localization.ee	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+recoverboard.pebkac.me	pending	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/Carter54git/Ult
 rollingsky.3kh0.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/Carter54git/Ult
 rxjeve.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 school-tt.contratoslab.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -415,6 +418,7 @@ voya.worldmicroscope.com	confirmed	different-servers-than-parent	aggregator:http
 vps.15-204-116-29.my.local-ip.co	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 vrdtesucksatfortnite.clicademia.com	confirmed	different-servers-than-parent	youtube:26zKZ7pqrFs
 vu0f9yd9.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+w.afba2694552b4a73.2ww63sh5zc1fkxwt.website123.giize.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 weather.gameanything.cc	pending	different-servers-than-parent	github-readme:HKUDS/Game-Anything
 web.pocketparty.app	confirmed	cname->pocket-party-dev.web.app	github-readme:drewbitt/browser-game-night
 wee.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -425,6 +429,7 @@ whm.70532dev.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	
 whm.dev.mw.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 whm.dev.rxjeve.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 whm.en.update.104-243-38-18.backname.io	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+whm.rxjevwww.e.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 whm.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 whm.uwqmdau.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 wordpress.dev.yuzu-1.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -448,9 +453,9 @@ zlami.unibutton.com	confirmed	different-servers-than-parent	aggregator:https://r
 
 # Parent domains with 3+ discovered subdomains in the last 14 days:
 # parent	subdomains	examples
-vpn64.de	35	086update.cbuohhfopapp.we.yuzu-4.vpn64.de blog.en.yuzu-2.vpn64.de cbuohhfopapp.we.yuzu-4.vpn64.de dev.nwww.yuzu-2.vpn64.de dev.xwsqagwwea.yuzu-4.vpn64.de
+vpn64.de	37	086update.cbuohhfopapp.we.yuzu-4.vpn64.de blog.en.yuzu-2.vpn64.de cbuohhfopapp.we.yuzu-4.vpn64.de dev.nwww.yuzu-2.vpn64.de dev.www.yuzu-4.vpn64.de
 accesscam.org	34	0notexistsdev.update.cyberspeedtech.accesscam.org 210dev.cyberspeedtech.accesscam.org 2update.poc-cicd.bebanndakorou-scandj.accesscam.org 3staging.7053dev.update.cyberspeedtech.accesscam.org 4notexists7053dev.update.cyberspeedtech.accesscam.org
-backname.io	10	10update.104-243-38-18.backname.io 4020dev.update.104-243-38-18.backname.io 5notexistsupdate.104-243-38-18.backname.io 650update.104-243-38-18.backname.io dauafwww.update.www.104-243-38-18.backname.io
+backname.io	11	10update.104-243-38-18.backname.io 4020dev.update.104-243-38-18.backname.io 5notexistsupdate.104-243-38-18.backname.io 650update.104-243-38-18.backname.io dauafwww.update.www.104-243-38-18.backname.io
 loseyourip.com	10	2dev.update.asdf.loseyourip.com 54370532dev.update.asdf.loseyourip.com 66042dev.update.asdf.loseyourip.com m05atbkv40hy1g6y.update.asdf.loseyourip.com mvd.370532dev.update.asdf.loseyourip.com
 syn-ack.eu	5	flver.syn-ack.eu kite.syn-ack.eu qasar.syn-ack.eu studyhub.syn-ack.eu sumi.syn-ack.eu
 g2g.asia	5	goguardian.g2g.asia goguardian2.g2g.asia goguardian3.g2g.asia goguardian4.g2g.asia goguardian5.g2g.asia

@@ -5250,6 +5250,7 @@ ghosttowngames.com
 game.giantshaft.com
 *.gigamesh.com
 gigamesh.com
+w.afba2694552b4a73.2ww63sh5zc1fkxwt.website123.giize.com
 play.gilect.com
 *.gillgame.com
 gillgame.com
@@ -10703,6 +10704,7 @@ dev.nwww.yuzu-2.vpn64.de
 en.a.yuzu-4.vpn64.de
 old.en.a.yuzu-4.vpn64.de
 notexistswordpress.da.yuzu-4.vpn64.de
+whm.rxjevwww.e.yuzu-4.vpn64.de
 test.e.yuzu-4.vpn64.de
 whm.dev.mw.yuzu-4.vpn64.de
 update.en.mw.yuzu-4.vpn64.de
@@ -10719,6 +10721,7 @@ notexistswww.dev.we.yuzu-4.vpn64.de
 en.we.yuzu-4.vpn64.de
 notexistsdev.we.yuzu-4.vpn64.de
 nwww.we.yuzu-4.vpn64.de
+dev.www.yuzu-4.vpn64.de
 old.en.wwwea.yuzu-4.vpn64.de
 dev.xwsqagwwea.yuzu-4.vpn64.de
 *.warofdragons.de
@@ -13783,6 +13786,7 @@ mvd.0dev.update.104-243-38-18.backname.io
 whm.en.update.104-243-38-18.backname.io
 uxsocen.update.104-243-38-18.backname.io
 www.update.104-243-38-18.backname.io
+en.www.update.104-243-38-18.backname.io
 z0yc0nkgtwf913s2.update.104-243-38-18.backname.io
 dauafwww.update.www.104-243-38-18.backname.io
 *.backroomsgame.io
@@ -19870,6 +19874,8 @@ emuparadise.me
 fgn.me
 *.fireboyandwatergirl.me
 fireboyandwatergirl.me
+*.freeproxy.me
+freeproxy.me
 *.fridaynightfunkin.me
 fridaynightfunkin.me
 *.funkin.me
@@ -21848,6 +21854,8 @@ bloxdunblocked.online
 boardgamextreme.online
 *.bollgames.online
 bollgames.online
+*.boxgames.online
+boxgames.online
 *.boxingrandom.online
 boxingrandom.online
 *.bridgerace.online
@@ -23501,7 +23509,9 @@ zombsroyaleio.org
 2048.ovh
 *.messcraft.ovh
 messcraft.ovh
+whm.as.104-243-38-18.plesk.page
 dev.xcsvsadmin.au.104-243-38-18.plesk.page
+whm.dev.ea.104-243-38-18.plesk.page
 update.ea.104-243-38-18.plesk.page
 mvd.update.ea.104-243-38-18.plesk.page
 support.www.u.104-243-38-18.plesk.page
