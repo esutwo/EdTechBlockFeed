@@ -16,6 +16,7 @@
 51.222.206.184.xip.lhjmmc.cn	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 54370532dev.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 54www.7api.hgkf01001-fukuharakokihakami-sh1.camdvr.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+54www.notexistswww.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 5dnotexists7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 5notexistsupdate.104-243-38-18.backname.io	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 5update.beta.wwwapp.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -172,7 +173,6 @@ estra.daterchips.com	confirmed	different-servers-than-parent	youtube:mya3dlVGafU
 fablelist.000ooo.ooo	confirmed	cname->fengyiqicoder.github.io	github:fengyiqicoder/awesome-fable-5.2
 family.touchgrassnow.org	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 felt.cthulhu.li	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-fern-bull.janroe.org	pending	different-servers-than-parent	youtube:AqAjpSn37r8
 flver.customiseta.com.br	confirmed	different-servers-than-parent	youtube:nNusmTT5wSk
 flver.montanalibre.cl	confirmed	different-servers-than-parent	youtube:nNusmTT5wSk
 flver.spboootransauto.ru	confirmed	different-servers-than-parent	youtube:jICi4jkSSzE
@@ -189,7 +189,6 @@ frog.hpsschools.org	confirmed	different-servers-than-parent	aggregator:https://r
 fsdoifasfiao.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 full.boxathome.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 fyxogsit.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-game-collection.moip.ai.kr	pending	cname->teamprotofelix.github.io	github:teamprotofelix/Games_Collection
 games.abdullahbinfahad.info	confirmed	cname->abdullahbinfahad.github.io	github:abdullahbinfahad/Online-Fun-Games
 games.mickykharbanda.com	pending	cname->micky-games.pages.dev,different-servers-than-parent	aggregator:https://raw.githubusercontent.com/Carter54git/Ult
 games.mynewwish.com	confirmed	different-servers-than-parent	github:MyNewWish/games
@@ -294,7 +293,6 @@ ogdoh.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https:
 oksirtkhmm.srivaishnavam.org.au	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 old.en.a.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 old.en.wwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
-opm168.cyberninja.ie	pending	different-servers-than-parent	youtube:u1wni4sErDQ
 opuslist.000ooo.ooo	confirmed	cname->fengyiqicoder.github.io	github:fengyiqicoder/awesome-opus-5.5
 orbit.gameanything.cc	pending	different-servers-than-parent	github-readme:HKUDS/Game-Anything
 otra-vez.haigmed.com	confirmed	different-servers-than-parent	youtube:4S2ONHpA2HM
@@ -332,7 +330,6 @@ science.cthulhu.li	confirmed	different-servers-than-parent	aggregator:https://ra
 scramjet.mercurywork.shop	confirmed	cname->mercuryworkshop.github.io,different-servers-than-parent	github:MercuryWorkshop/scramjet
 scubaaflowworks.invisiblephotography.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 securly.com.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-self-aware.3s2p.com	pending	different-servers-than-parent	youtube:AqAjpSn37r8
 self.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 shadow.nana.dragonauth.me	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 shop.dev.en.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -402,6 +399,7 @@ update.ww.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-pa
 update.www.henlrjbf.scantemeh23ye32yeh.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.www.status.v2202211108857209545.megasrv.de	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 update.wwwwwportal.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+update.wwwwww.wwwnkins.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 use.dyndns.berlin	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 uxsocen.update.104-243-38-18.backname.io	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 vdrtes.clicademia.com	confirmed	different-servers-than-parent	youtube:26zKZ7pqrFs
@@ -444,7 +442,7 @@ zlami.unibutton.com	confirmed	different-servers-than-parent	aggregator:https://r
 # Parent domains with 3+ discovered subdomains in the last 14 days:
 # parent	subdomains	examples
 vpn64.de	32	086update.cbuohhfopapp.we.yuzu-4.vpn64.de blog.en.yuzu-2.vpn64.de cbuohhfopapp.we.yuzu-4.vpn64.de dev.nwww.yuzu-2.vpn64.de dev.xwsqagwwea.yuzu-4.vpn64.de
-accesscam.org	32	210dev.cyberspeedtech.accesscam.org 2update.poc-cicd.bebanndakorou-scandj.accesscam.org 3staging.7053dev.update.cyberspeedtech.accesscam.org 4notexists7053dev.update.cyberspeedtech.accesscam.org 54www.notexistswww.update.cyberspeedtech.accesscam.org
+accesscam.org	31	210dev.cyberspeedtech.accesscam.org 2update.poc-cicd.bebanndakorou-scandj.accesscam.org 3staging.7053dev.update.cyberspeedtech.accesscam.org 4notexists7053dev.update.cyberspeedtech.accesscam.org 54www.notexistswww.update.cyberspeedtech.accesscam.org
 backname.io	10	10update.104-243-38-18.backname.io 4020dev.update.104-243-38-18.backname.io 5notexistsupdate.104-243-38-18.backname.io 650update.104-243-38-18.backname.io dauafwww.update.www.104-243-38-18.backname.io
 loseyourip.com	10	2dev.update.asdf.loseyourip.com 54370532dev.update.asdf.loseyourip.com 66042dev.update.asdf.loseyourip.com m05atbkv40hy1g6y.update.asdf.loseyourip.com mvd.370532dev.update.asdf.loseyourip.com
 syn-ack.eu	5	flver.syn-ack.eu kite.syn-ack.eu qasar.syn-ack.eu studyhub.syn-ack.eu sumi.syn-ack.eu

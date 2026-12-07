@@ -2,6 +2,8 @@ api.tuplantaforma.com
 bulsobk.s3.amazonaws.com/index.svg*
 bulsobk.s3.amazonaws.com/math.html*
 caddyprep.s3.amazonaws.com
+cdn.esm.sh/@dogesploitdev/browserjs-standalone/*
+cdn.esm.sh/@dogesploitdev/browserjs-standalone@*
 cdn.esm.sh/@dogesploitdev/gnmath-npm/*
 cdn.esm.sh/@dogesploitdev/gnmath-npm@*
 cdn.esm.sh/@foundry-play/sdk/*
@@ -32,6 +34,8 @@ cdn.esm.sh/desmosiscool/*
 cdn.esm.sh/desmosiscool@*
 cdn.esm.sh/desmosisnotcool/*
 cdn.esm.sh/desmosisnotcool@*
+cdn.esm.sh/dogesploitdev-browserjs-launcher/*
+cdn.esm.sh/dogesploitdev-browserjs-launcher@*
 cdn.esm.sh/doyourwork/*
 cdn.esm.sh/doyourwork@*
 cdn.esm.sh/eclipse-proxy/*
@@ -899,6 +903,8 @@ cdn.jsdelivr.net.cn/gh/whosrogo/*
 cdn.jsdelivr.net.cn/gh/zaapiz/*
 cdn.jsdelivr.net.cn/gh/zaka13alt/*
 cdn.jsdelivr.net.cn/gh/zanez-arcade-games/*
+cdn.jsdelivr.net.cn/npm/@dogesploitdev/browserjs-standalone/*
+cdn.jsdelivr.net.cn/npm/@dogesploitdev/browserjs-standalone@*
 cdn.jsdelivr.net.cn/npm/@dogesploitdev/gnmath-npm/*
 cdn.jsdelivr.net.cn/npm/@dogesploitdev/gnmath-npm@*
 cdn.jsdelivr.net.cn/npm/@foundry-play/sdk/*
@@ -929,6 +935,8 @@ cdn.jsdelivr.net.cn/npm/desmosiscool/*
 cdn.jsdelivr.net.cn/npm/desmosiscool@*
 cdn.jsdelivr.net.cn/npm/desmosisnotcool/*
 cdn.jsdelivr.net.cn/npm/desmosisnotcool@*
+cdn.jsdelivr.net.cn/npm/dogesploitdev-browserjs-launcher/*
+cdn.jsdelivr.net.cn/npm/dogesploitdev-browserjs-launcher@*
 cdn.jsdelivr.net.cn/npm/doyourwork/*
 cdn.jsdelivr.net.cn/npm/doyourwork@*
 cdn.jsdelivr.net.cn/npm/eclipse-proxy/*
@@ -1391,6 +1399,8 @@ cdn.jsdelivr.net/gh/whosrogo/*
 cdn.jsdelivr.net/gh/zaapiz/*
 cdn.jsdelivr.net/gh/zaka13alt/*
 cdn.jsdelivr.net/gh/zanez-arcade-games/*
+cdn.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
+cdn.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
 cdn.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
 cdn.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 cdn.jsdelivr.net/npm/@foundry-play/sdk/*
@@ -1421,6 +1431,8 @@ cdn.jsdelivr.net/npm/desmosiscool/*
 cdn.jsdelivr.net/npm/desmosiscool@*
 cdn.jsdelivr.net/npm/desmosisnotcool/*
 cdn.jsdelivr.net/npm/desmosisnotcool@*
+cdn.jsdelivr.net/npm/dogesploitdev-browserjs-launcher/*
+cdn.jsdelivr.net/npm/dogesploitdev-browserjs-launcher@*
 cdn.jsdelivr.net/npm/doyourwork/*
 cdn.jsdelivr.net/npm/doyourwork@*
 cdn.jsdelivr.net/npm/eclipse-proxy/*
@@ -1885,6 +1897,8 @@ cdn.jsdmirror.com/gh/whosrogo/*
 cdn.jsdmirror.com/gh/zaapiz/*
 cdn.jsdmirror.com/gh/zaka13alt/*
 cdn.jsdmirror.com/gh/zanez-arcade-games/*
+cdn.jsdmirror.com/npm/@dogesploitdev/browserjs-standalone/*
+cdn.jsdmirror.com/npm/@dogesploitdev/browserjs-standalone@*
 cdn.jsdmirror.com/npm/@dogesploitdev/gnmath-npm/*
 cdn.jsdmirror.com/npm/@dogesploitdev/gnmath-npm@*
 cdn.jsdmirror.com/npm/@foundry-play/sdk/*
@@ -1915,6 +1929,8 @@ cdn.jsdmirror.com/npm/desmosiscool/*
 cdn.jsdmirror.com/npm/desmosiscool@*
 cdn.jsdmirror.com/npm/desmosisnotcool/*
 cdn.jsdmirror.com/npm/desmosisnotcool@*
+cdn.jsdmirror.com/npm/dogesploitdev-browserjs-launcher/*
+cdn.jsdmirror.com/npm/dogesploitdev-browserjs-launcher@*
 cdn.jsdmirror.com/npm/doyourwork/*
 cdn.jsdmirror.com/npm/doyourwork@*
 cdn.jsdmirror.com/npm/eclipse-proxy/*
@@ -2579,6 +2595,8 @@ cdn.staticdelivr.com/gh/whosrogo/*
 cdn.staticdelivr.com/gh/zaapiz/*
 cdn.staticdelivr.com/gh/zaka13alt/*
 cdn.staticdelivr.com/gh/zanez-arcade-games/*
+cdn.staticdelivr.com/npm/@dogesploitdev/browserjs-standalone/*
+cdn.staticdelivr.com/npm/@dogesploitdev/browserjs-standalone@*
 cdn.staticdelivr.com/npm/@dogesploitdev/gnmath-npm/*
 cdn.staticdelivr.com/npm/@dogesploitdev/gnmath-npm@*
 cdn.staticdelivr.com/npm/@foundry-play/sdk/*
@@ -2609,6 +2627,8 @@ cdn.staticdelivr.com/npm/desmosiscool/*
 cdn.staticdelivr.com/npm/desmosiscool@*
 cdn.staticdelivr.com/npm/desmosisnotcool/*
 cdn.staticdelivr.com/npm/desmosisnotcool@*
+cdn.staticdelivr.com/npm/dogesploitdev-browserjs-launcher/*
+cdn.staticdelivr.com/npm/dogesploitdev-browserjs-launcher@*
 cdn.staticdelivr.com/npm/doyourwork/*
 cdn.staticdelivr.com/npm/doyourwork@*
 cdn.staticdelivr.com/npm/eclipse-proxy/*
@@ -3071,6 +3091,8 @@ code.webcache.cn/gh/whosrogo/*
 code.webcache.cn/gh/zaapiz/*
 code.webcache.cn/gh/zaka13alt/*
 code.webcache.cn/gh/zanez-arcade-games/*
+code.webcache.cn/npm/@dogesploitdev/browserjs-standalone/*
+code.webcache.cn/npm/@dogesploitdev/browserjs-standalone@*
 code.webcache.cn/npm/@dogesploitdev/gnmath-npm/*
 code.webcache.cn/npm/@dogesploitdev/gnmath-npm@*
 code.webcache.cn/npm/@foundry-play/sdk/*
@@ -3101,6 +3123,8 @@ code.webcache.cn/npm/desmosiscool/*
 code.webcache.cn/npm/desmosiscool@*
 code.webcache.cn/npm/desmosisnotcool/*
 code.webcache.cn/npm/desmosisnotcool@*
+code.webcache.cn/npm/dogesploitdev-browserjs-launcher/*
+code.webcache.cn/npm/dogesploitdev-browserjs-launcher@*
 code.webcache.cn/npm/doyourwork/*
 code.webcache.cn/npm/doyourwork@*
 code.webcache.cn/npm/eclipse-proxy/*
@@ -3164,6 +3188,8 @@ codehs.com/sandbox/id/html-ZhExDL*
 codehs.com/uploads/033846bd276f79816d02dc24efd7ee2c*
 codehs.com/uploads/0b54c1966feda9db6885a632dcd9031a*
 codehs.com/uploads/edf989a37aad2e8e728ece9cf58a778a*
+esm.sh/@dogesploitdev/browserjs-standalone/*
+esm.sh/@dogesploitdev/browserjs-standalone@*
 esm.sh/@dogesploitdev/gnmath-npm/*
 esm.sh/@dogesploitdev/gnmath-npm@*
 esm.sh/@foundry-play/sdk/*
@@ -3194,6 +3220,8 @@ esm.sh/desmosiscool/*
 esm.sh/desmosiscool@*
 esm.sh/desmosisnotcool/*
 esm.sh/desmosisnotcool@*
+esm.sh/dogesploitdev-browserjs-launcher/*
+esm.sh/dogesploitdev-browserjs-launcher@*
 esm.sh/doyourwork/*
 esm.sh/doyourwork@*
 esm.sh/eclipse-proxy/*
@@ -3860,6 +3888,8 @@ fastly.jsdelivr.net/gh/whosrogo/*
 fastly.jsdelivr.net/gh/zaapiz/*
 fastly.jsdelivr.net/gh/zaka13alt/*
 fastly.jsdelivr.net/gh/zanez-arcade-games/*
+fastly.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
+fastly.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
 fastly.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
 fastly.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 fastly.jsdelivr.net/npm/@foundry-play/sdk/*
@@ -3890,6 +3920,8 @@ fastly.jsdelivr.net/npm/desmosiscool/*
 fastly.jsdelivr.net/npm/desmosiscool@*
 fastly.jsdelivr.net/npm/desmosisnotcool/*
 fastly.jsdelivr.net/npm/desmosisnotcool@*
+fastly.jsdelivr.net/npm/dogesploitdev-browserjs-launcher/*
+fastly.jsdelivr.net/npm/dogesploitdev-browserjs-launcher@*
 fastly.jsdelivr.net/npm/doyourwork/*
 fastly.jsdelivr.net/npm/doyourwork@*
 fastly.jsdelivr.net/npm/eclipse-proxy/*
@@ -4352,6 +4384,8 @@ gcore.jsdelivr.net/gh/whosrogo/*
 gcore.jsdelivr.net/gh/zaapiz/*
 gcore.jsdelivr.net/gh/zaka13alt/*
 gcore.jsdelivr.net/gh/zanez-arcade-games/*
+gcore.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
+gcore.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
 gcore.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
 gcore.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 gcore.jsdelivr.net/npm/@foundry-play/sdk/*
@@ -4382,6 +4416,8 @@ gcore.jsdelivr.net/npm/desmosiscool/*
 gcore.jsdelivr.net/npm/desmosiscool@*
 gcore.jsdelivr.net/npm/desmosisnotcool/*
 gcore.jsdelivr.net/npm/desmosisnotcool@*
+gcore.jsdelivr.net/npm/dogesploitdev-browserjs-launcher/*
+gcore.jsdelivr.net/npm/dogesploitdev-browserjs-launcher@*
 gcore.jsdelivr.net/npm/doyourwork/*
 gcore.jsdelivr.net/npm/doyourwork@*
 gcore.jsdelivr.net/npm/eclipse-proxy/*
@@ -4844,6 +4880,8 @@ jsd.liiiu.cn/gh/whosrogo/*
 jsd.liiiu.cn/gh/zaapiz/*
 jsd.liiiu.cn/gh/zaka13alt/*
 jsd.liiiu.cn/gh/zanez-arcade-games/*
+jsd.liiiu.cn/npm/@dogesploitdev/browserjs-standalone/*
+jsd.liiiu.cn/npm/@dogesploitdev/browserjs-standalone@*
 jsd.liiiu.cn/npm/@dogesploitdev/gnmath-npm/*
 jsd.liiiu.cn/npm/@dogesploitdev/gnmath-npm@*
 jsd.liiiu.cn/npm/@foundry-play/sdk/*
@@ -4874,6 +4912,8 @@ jsd.liiiu.cn/npm/desmosiscool/*
 jsd.liiiu.cn/npm/desmosiscool@*
 jsd.liiiu.cn/npm/desmosisnotcool/*
 jsd.liiiu.cn/npm/desmosisnotcool@*
+jsd.liiiu.cn/npm/dogesploitdev-browserjs-launcher/*
+jsd.liiiu.cn/npm/dogesploitdev-browserjs-launcher@*
 jsd.liiiu.cn/npm/doyourwork/*
 jsd.liiiu.cn/npm/doyourwork@*
 jsd.liiiu.cn/npm/eclipse-proxy/*
@@ -5336,6 +5376,8 @@ jsd.onmicrosoft.cn/gh/whosrogo/*
 jsd.onmicrosoft.cn/gh/zaapiz/*
 jsd.onmicrosoft.cn/gh/zaka13alt/*
 jsd.onmicrosoft.cn/gh/zanez-arcade-games/*
+jsd.onmicrosoft.cn/npm/@dogesploitdev/browserjs-standalone/*
+jsd.onmicrosoft.cn/npm/@dogesploitdev/browserjs-standalone@*
 jsd.onmicrosoft.cn/npm/@dogesploitdev/gnmath-npm/*
 jsd.onmicrosoft.cn/npm/@dogesploitdev/gnmath-npm@*
 jsd.onmicrosoft.cn/npm/@foundry-play/sdk/*
@@ -5366,6 +5408,8 @@ jsd.onmicrosoft.cn/npm/desmosiscool/*
 jsd.onmicrosoft.cn/npm/desmosiscool@*
 jsd.onmicrosoft.cn/npm/desmosisnotcool/*
 jsd.onmicrosoft.cn/npm/desmosisnotcool@*
+jsd.onmicrosoft.cn/npm/dogesploitdev-browserjs-launcher/*
+jsd.onmicrosoft.cn/npm/dogesploitdev-browserjs-launcher@*
 jsd.onmicrosoft.cn/npm/doyourwork/*
 jsd.onmicrosoft.cn/npm/doyourwork@*
 jsd.onmicrosoft.cn/npm/eclipse-proxy/*
@@ -5828,6 +5872,8 @@ jsd.yizex.cn/gh/whosrogo/*
 jsd.yizex.cn/gh/zaapiz/*
 jsd.yizex.cn/gh/zaka13alt/*
 jsd.yizex.cn/gh/zanez-arcade-games/*
+jsd.yizex.cn/npm/@dogesploitdev/browserjs-standalone/*
+jsd.yizex.cn/npm/@dogesploitdev/browserjs-standalone@*
 jsd.yizex.cn/npm/@dogesploitdev/gnmath-npm/*
 jsd.yizex.cn/npm/@dogesploitdev/gnmath-npm@*
 jsd.yizex.cn/npm/@foundry-play/sdk/*
@@ -5858,6 +5904,8 @@ jsd.yizex.cn/npm/desmosiscool/*
 jsd.yizex.cn/npm/desmosiscool@*
 jsd.yizex.cn/npm/desmosisnotcool/*
 jsd.yizex.cn/npm/desmosisnotcool@*
+jsd.yizex.cn/npm/dogesploitdev-browserjs-launcher/*
+jsd.yizex.cn/npm/dogesploitdev-browserjs-launcher@*
 jsd.yizex.cn/npm/doyourwork/*
 jsd.yizex.cn/npm/doyourwork@*
 jsd.yizex.cn/npm/eclipse-proxy/*
@@ -6320,6 +6368,8 @@ jsdelivr.b-cdn.net/gh/whosrogo/*
 jsdelivr.b-cdn.net/gh/zaapiz/*
 jsdelivr.b-cdn.net/gh/zaka13alt/*
 jsdelivr.b-cdn.net/gh/zanez-arcade-games/*
+jsdelivr.b-cdn.net/npm/@dogesploitdev/browserjs-standalone/*
+jsdelivr.b-cdn.net/npm/@dogesploitdev/browserjs-standalone@*
 jsdelivr.b-cdn.net/npm/@dogesploitdev/gnmath-npm/*
 jsdelivr.b-cdn.net/npm/@dogesploitdev/gnmath-npm@*
 jsdelivr.b-cdn.net/npm/@foundry-play/sdk/*
@@ -6350,6 +6400,8 @@ jsdelivr.b-cdn.net/npm/desmosiscool/*
 jsdelivr.b-cdn.net/npm/desmosiscool@*
 jsdelivr.b-cdn.net/npm/desmosisnotcool/*
 jsdelivr.b-cdn.net/npm/desmosisnotcool@*
+jsdelivr.b-cdn.net/npm/dogesploitdev-browserjs-launcher/*
+jsdelivr.b-cdn.net/npm/dogesploitdev-browserjs-launcher@*
 jsdelivr.b-cdn.net/npm/doyourwork/*
 jsdelivr.b-cdn.net/npm/doyourwork@*
 jsdelivr.b-cdn.net/npm/eclipse-proxy/*
@@ -6812,6 +6864,8 @@ originfastly.jsdelivr.net/gh/whosrogo/*
 originfastly.jsdelivr.net/gh/zaapiz/*
 originfastly.jsdelivr.net/gh/zaka13alt/*
 originfastly.jsdelivr.net/gh/zanez-arcade-games/*
+originfastly.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
+originfastly.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
 originfastly.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
 originfastly.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 originfastly.jsdelivr.net/npm/@foundry-play/sdk/*
@@ -6842,6 +6896,8 @@ originfastly.jsdelivr.net/npm/desmosiscool/*
 originfastly.jsdelivr.net/npm/desmosiscool@*
 originfastly.jsdelivr.net/npm/desmosisnotcool/*
 originfastly.jsdelivr.net/npm/desmosisnotcool@*
+originfastly.jsdelivr.net/npm/dogesploitdev-browserjs-launcher/*
+originfastly.jsdelivr.net/npm/dogesploitdev-browserjs-launcher@*
 originfastly.jsdelivr.net/npm/doyourwork/*
 originfastly.jsdelivr.net/npm/doyourwork@*
 originfastly.jsdelivr.net/npm/eclipse-proxy/*
@@ -7304,6 +7360,8 @@ quantil.jsdelivr.net/gh/whosrogo/*
 quantil.jsdelivr.net/gh/zaapiz/*
 quantil.jsdelivr.net/gh/zaka13alt/*
 quantil.jsdelivr.net/gh/zanez-arcade-games/*
+quantil.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
+quantil.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
 quantil.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
 quantil.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 quantil.jsdelivr.net/npm/@foundry-play/sdk/*
@@ -7334,6 +7392,8 @@ quantil.jsdelivr.net/npm/desmosiscool/*
 quantil.jsdelivr.net/npm/desmosiscool@*
 quantil.jsdelivr.net/npm/desmosisnotcool/*
 quantil.jsdelivr.net/npm/desmosisnotcool@*
+quantil.jsdelivr.net/npm/dogesploitdev-browserjs-launcher/*
+quantil.jsdelivr.net/npm/dogesploitdev-browserjs-launcher@*
 quantil.jsdelivr.net/npm/doyourwork/*
 quantil.jsdelivr.net/npm/doyourwork@*
 quantil.jsdelivr.net/npm/eclipse-proxy/*
@@ -7392,6 +7452,8 @@ quantil.jsdelivr.net/npm/whyureadingthis/*
 quantil.jsdelivr.net/npm/whyureadingthis@*
 quantil.jsdelivr.net/npm/youareabadapple/*
 quantil.jsdelivr.net/npm/youareabadapple@*
+raw.esm.sh/@dogesploitdev/browserjs-standalone/*
+raw.esm.sh/@dogesploitdev/browserjs-standalone@*
 raw.esm.sh/@dogesploitdev/gnmath-npm/*
 raw.esm.sh/@dogesploitdev/gnmath-npm@*
 raw.esm.sh/@foundry-play/sdk/*
@@ -7422,6 +7484,8 @@ raw.esm.sh/desmosiscool/*
 raw.esm.sh/desmosiscool@*
 raw.esm.sh/desmosisnotcool/*
 raw.esm.sh/desmosisnotcool@*
+raw.esm.sh/dogesploitdev-browserjs-launcher/*
+raw.esm.sh/dogesploitdev-browserjs-launcher@*
 raw.esm.sh/doyourwork/*
 raw.esm.sh/doyourwork@*
 raw.esm.sh/eclipse-proxy/*
@@ -8515,6 +8579,8 @@ s4.zstatic.net/gh/whosrogo/*
 s4.zstatic.net/gh/zaapiz/*
 s4.zstatic.net/gh/zaka13alt/*
 s4.zstatic.net/gh/zanez-arcade-games/*
+s4.zstatic.net/npm/@dogesploitdev/browserjs-standalone/*
+s4.zstatic.net/npm/@dogesploitdev/browserjs-standalone@*
 s4.zstatic.net/npm/@dogesploitdev/gnmath-npm/*
 s4.zstatic.net/npm/@dogesploitdev/gnmath-npm@*
 s4.zstatic.net/npm/@foundry-play/sdk/*
@@ -8545,6 +8611,8 @@ s4.zstatic.net/npm/desmosiscool/*
 s4.zstatic.net/npm/desmosiscool@*
 s4.zstatic.net/npm/desmosisnotcool/*
 s4.zstatic.net/npm/desmosisnotcool@*
+s4.zstatic.net/npm/dogesploitdev-browserjs-launcher/*
+s4.zstatic.net/npm/dogesploitdev-browserjs-launcher@*
 s4.zstatic.net/npm/doyourwork/*
 s4.zstatic.net/npm/doyourwork@*
 s4.zstatic.net/npm/eclipse-proxy/*
@@ -9069,6 +9137,8 @@ testingcf.jsdelivr.net/gh/whosrogo/*
 testingcf.jsdelivr.net/gh/zaapiz/*
 testingcf.jsdelivr.net/gh/zaka13alt/*
 testingcf.jsdelivr.net/gh/zanez-arcade-games/*
+testingcf.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
+testingcf.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
 testingcf.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
 testingcf.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 testingcf.jsdelivr.net/npm/@foundry-play/sdk/*
@@ -9099,6 +9169,8 @@ testingcf.jsdelivr.net/npm/desmosiscool/*
 testingcf.jsdelivr.net/npm/desmosiscool@*
 testingcf.jsdelivr.net/npm/desmosisnotcool/*
 testingcf.jsdelivr.net/npm/desmosisnotcool@*
+testingcf.jsdelivr.net/npm/dogesploitdev-browserjs-launcher/*
+testingcf.jsdelivr.net/npm/dogesploitdev-browserjs-launcher@*
 testingcf.jsdelivr.net/npm/doyourwork/*
 testingcf.jsdelivr.net/npm/doyourwork@*
 testingcf.jsdelivr.net/npm/eclipse-proxy/*
@@ -9157,6 +9229,8 @@ testingcf.jsdelivr.net/npm/whyureadingthis/*
 testingcf.jsdelivr.net/npm/whyureadingthis@*
 testingcf.jsdelivr.net/npm/youareabadapple/*
 testingcf.jsdelivr.net/npm/youareabadapple@*
+unpkg-www.us-west-1.workers.dev/@dogesploitdev/browserjs-standalone/*
+unpkg-www.us-west-1.workers.dev/@dogesploitdev/browserjs-standalone@*
 unpkg-www.us-west-1.workers.dev/@dogesploitdev/gnmath-npm/*
 unpkg-www.us-west-1.workers.dev/@dogesploitdev/gnmath-npm@*
 unpkg-www.us-west-1.workers.dev/@foundry-play/sdk/*
@@ -9187,6 +9261,8 @@ unpkg-www.us-west-1.workers.dev/desmosiscool/*
 unpkg-www.us-west-1.workers.dev/desmosiscool@*
 unpkg-www.us-west-1.workers.dev/desmosisnotcool/*
 unpkg-www.us-west-1.workers.dev/desmosisnotcool@*
+unpkg-www.us-west-1.workers.dev/dogesploitdev-browserjs-launcher/*
+unpkg-www.us-west-1.workers.dev/dogesploitdev-browserjs-launcher@*
 unpkg-www.us-west-1.workers.dev/doyourwork/*
 unpkg-www.us-west-1.workers.dev/doyourwork@*
 unpkg-www.us-west-1.workers.dev/eclipse-proxy/*
@@ -9245,6 +9321,8 @@ unpkg-www.us-west-1.workers.dev/whyureadingthis/*
 unpkg-www.us-west-1.workers.dev/whyureadingthis@*
 unpkg-www.us-west-1.workers.dev/youareabadapple/*
 unpkg-www.us-west-1.workers.dev/youareabadapple@*
+unpkg.com/@dogesploitdev/browserjs-standalone/*
+unpkg.com/@dogesploitdev/browserjs-standalone@*
 unpkg.com/@dogesploitdev/gnmath-npm/*
 unpkg.com/@dogesploitdev/gnmath-npm@*
 unpkg.com/@foundry-play/sdk/*
@@ -9275,6 +9353,8 @@ unpkg.com/desmosiscool/*
 unpkg.com/desmosiscool@*
 unpkg.com/desmosisnotcool/*
 unpkg.com/desmosisnotcool@*
+unpkg.com/dogesploitdev-browserjs-launcher/*
+unpkg.com/dogesploitdev-browserjs-launcher@*
 unpkg.com/doyourwork/*
 unpkg.com/doyourwork@*
 unpkg.com/eclipse-proxy/*
