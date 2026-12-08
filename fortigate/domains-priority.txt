@@ -3943,6 +3943,7 @@ ezclasswork.com
 ezpzunblockedgames.com
 *.f2pg.com
 f2pg.com
+play.f2touch.com
 *.fallenlondon.com
 fallenlondon.com
 *.fallguys.com
@@ -13213,7 +13214,8 @@ mapban.gg
 micdrop.gg
 *.miniscript.gg
 miniscript.gg
-play.mint.gg
+*.mint.gg
+mint.gg
 *.monkeymart.gg
 monkeymart.gg
 *.now.gg
@@ -13542,8 +13544,6 @@ eaglercraft.42web.io
 911games.io
 *.99games.io
 99games.io
-*.aaif.io
-aaif.io
 *.abcya.io
 abcya.io
 *.aceofblocks.io
@@ -20117,6 +20117,7 @@ d3mapax0c3izpi.cloudfront.net
 d3qubjunifc70f.cloudfront.net
 d3u0ui99s4kkgt.cloudfront.net
 dbdb8oq1j5mbu.cloudfront.net
+dg09bbdka95md.cloudfront.net
 dgdpxrbgp4v67.cloudfront.net
 dj334tuxfntx2.cloudfront.net
 dnrweqffuwjtx.cloudfront.net

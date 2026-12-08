@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-08 13:05 UTC  
+Run: 2026-12-08 13:40 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -10,8 +10,8 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Curated lists downloaded | 6 |
 | List entries parsed and normalized | 16,350 |
 | GitHub repository searches | 32 |
-| GitHub repositories examined | 1,921 |
-| README files scanned for links | 13 |
+| GitHub repositories examined | 1,922 |
+| README files scanned for links | 23 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,743 |
 | YouTube searches (video descriptions and comments) | 0 |
@@ -36,21 +36,21 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   already removed by npm (security holding package) | 0 |
 |   decoy words learned from confirmed names | 0 |
 |   changes feed unavailable | 0 |
-| Certificate Transparency queries | 16 |
+| Certificate Transparency queries | 0 |
 | Certificate names examined (last few days only) | 0 |
 |   names matching a keyword or look-alike term | 0 |
-|   certificate-log source unreachable this run (skipped) | 0 |
+|   certificate-log source unreachable this run (skipped) | 1 |
 | CDN owners expanded (repo listings) | 3 |
 | CDN owner repositories listed | 0 |
 | CDN entry files found in owner repos | 0 |
 | GitHub code searches for loader files | 6 |
-| Loader-candidate files from code search | 570 |
+| Loader-candidate files from code search | 571 |
 |   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
-| Links examined by the filters | 10,709 |
-|   dropped: allowlist | 1,767 |
-|   dropped: known non-game service | 50 |
+| Links examined by the filters | 10,038 |
+|   dropped: allowlist | 1,852 |
+|   dropped: known non-game service | 56 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 994 |
+|   dropped: README link with no game/bypass hint | 93 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 10 |
@@ -79,7 +79,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Dead list domains kept out of the feed | 179 |
 |   failing, not yet dropped (need 3 checks over 14 days) | 66 |
 |   came back to life and returned to the feed | 0 |
-| Hostnames resolved for proxy-server detection | 0 |
+| Hostnames resolved for proxy-server detection | 1 |
 |   servers excluded as shared hosting | 17 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 0 |
 |   proxy server IPs held for review | 0 |
@@ -89,34 +89,34 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 
 | Entry type | Result | Count |
 |---|---|---:|
-| host | alive | 1 |
+| host | game | 1 |
 
 ## Feed output
 
 | Item | Count |
 |---|---:|
-| `domains.txt` entries | 24,628 |
-| `domains-priority.txt` entries | 24,628 |
-| `urls.txt` entries | 9,460 |
+| `domains.txt` entries | 24,629 |
+| `domains-priority.txt` entries | 24,629 |
+| `urls.txt` entries | 9,958 |
 | `proxyips.txt` entries (proxy server IPs) | 37 |
 | CDN owners blocked at owner level | 75 |
 | CDN repos blocked at repo level | 27 |
 | npm packages blocked | 46 |
 | Game engines blocked at owner level (learned + seeded) | 25 |
-| CDN mirror hosts covered | 24 |
-| Waiting for a human decision (`review/held.txt`) | 5 |
+| CDN mirror hosts covered | 25 |
+| Waiting for a human decision (`review/held.txt`) | 0 |
 
 ## Tracked discoveries
 
 | Entry type | Status | Count |
 |---|---|---:|
-| cdn | confirmed | 1,858 |
-| cdn | dismissed | 55 |
+| cdn | confirmed | 1,857 |
+| cdn | dismissed | 56 |
 | cdn | pending | 16 |
 | cdn | rejected | 2,490 |
-| host | confirmed | 1,744 |
-| host | dismissed | 110 |
-| host | pending | 74 |
+| host | confirmed | 1,743 |
+| host | dismissed | 114 |
+| host | pending | 72 |
 | host | rejected | 7,359 |
 | url | confirmed | 92 |
 | url | pending | 11 |
