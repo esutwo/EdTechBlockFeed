@@ -8,3 +8,7 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+aaif.io	2026-12-01	blocked, but the game fingerprint no longer matches	https://aaif.io/	https://aaif.io/ HTTP 200 title='Agentic AI Foundation (AAIF) - Open Standards for Agentic AI'
+cdn:gh/Bubbergamesites/Cobalt/COBALT.html	2026-12-01	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/Bubbergamesites/Cobalt@main/COBALT.html	https://cdn.jsdelivr.net/gh/Bubbergamesites/Cobalt@main/COBALT.html HTTP 200 title=''
+g.ubgs.workers.dev	2026-12-01	blocked, but the game fingerprint no longer matches	https://g.ubgs.workers.dev/	https://g.ubgs.workers.dev/ HTTP 200 title=''
+play.f2touch.com	2026-12-07	possible domain shadowing (cname->imbaner.github.io), no fingerprint yet	https://play.f2touch.com/	https://play.f2touch.com/ HTTP 200 title='F2 Touch'
