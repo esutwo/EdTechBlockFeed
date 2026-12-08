@@ -8206,7 +8206,10 @@ s3.amazonaws.com/strawberri-261110-p2cvcz*
 s3.amazonaws.com/strawberrii*
 s3.amazonaws.com/strawbloom*
 s3.amazonaws.com/studyorbit*
+s3.amazonaws.com/superbull*
+s3.dualstack.us-east-1.amazonaws.com/superbull*
 s3.us-east-1.amazonaws.com/studyorbit*
+s3.us-east-1.amazonaws.com/superbull*
 s4.zstatic.net/combine/gh/2hz4kjwbr5-ux/*
 s4.zstatic.net/combine/gh/619amandagaiser-del/*
 s4.zstatic.net/combine/gh/AetherGamesOfficial/*

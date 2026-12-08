@@ -1695,6 +1695,7 @@ ttmath.contratoslab.cl
 math-school.dila.cl
 thg-ms.dila.cl
 tung-school.dila.cl
+flvr.donadescuentos.cl
 bums.edificare.cl
 bell.espinosa.cl
 no.explomillacura.cl
@@ -2289,26 +2290,32 @@ algebranotebook.s3.amazonaws.com
 atlasgeography.s3.amazonaws.com
 biologyworkbook.s3.amazonaws.com
 chemistryworkshop.s3.amazonaws.com
+cleverlearning.s3.amazonaws.com
 fklarpers.s3.amazonaws.com
 lessonloft.s3.amazonaws.com
 lichgames.s3.amazonaws.com
 mathkit.s3.amazonaws.com
 notehaven.s3.amazonaws.com
+opiumbest.s3.amazonaws.com
 quillstudy.s3.amazonaws.com
+strawberri-261207-0dev11.s3.amazonaws.com
 strawbloom.s3.amazonaws.com
 studyorbit.s3.amazonaws.com
 sumimath.s3.amazonaws.com
+superbull.s3.amazonaws.com
 unblocked-games.s3.amazonaws.com
 bullbstlol.s3.dualstack.us-east-1.amazonaws.com
 fklarpers.s3.dualstack.us-east-1.amazonaws.com
 lessonloft.s3.dualstack.us-east-1.amazonaws.com
 mathkit.s3.dualstack.us-east-1.amazonaws.com
 strawberri-261110-p2cvcz.s3.dualstack.us-east-1.amazonaws.com
+superbull.s3.dualstack.us-east-1.amazonaws.com
 fklarpers.s3.us-east-1.amazonaws.com
 ilybull.s3.us-east-1.amazonaws.com
 lessonloft.s3.us-east-1.amazonaws.com
 mathkit.s3.us-east-1.amazonaws.com
 strawberri-261110-p2cvcz.s3.us-east-1.amazonaws.com
+superbull.s3.us-east-1.amazonaws.com
 bluehaven-studyhub-6.s3.us-east-2.amazonaws.com
 cedarbrook-learnspot-9.s3.us-east-2.amazonaws.com
 copperhill-learndesk-8.s3.us-east-2.amazonaws.com
@@ -2771,6 +2778,7 @@ run4unblocked.blogspot.com
 skbytesprpxies.blogspot.com
 skeducationyt.blogspot.com
 sklinksblog.blogspot.com
+sklinksvip.blogspot.com
 sktechhh.blogspot.com
 sktechproxies.blogspot.com
 unblockedgames-264.blogspot.com
@@ -4241,6 +4249,7 @@ footballbrosunblocked.com
 forgeofempires.com
 *.forgotten-hill.com
 forgotten-hill.com
+l.formandotec.com
 *.fortcade.com
 fortcade.com
 *.fortmath.com
@@ -5428,6 +5437,8 @@ hazargames.com
 hazmobfps.com
 *.hcemobile.com
 hcemobile.com
+flvr.hciledcloud.com
+qasar.hciledcloud.com
 *.hdgames.com
 hdgames.com
 *.headlesschickengames.com
@@ -6192,6 +6203,7 @@ lablockedgames.com
 afro.ladatap.com
 *.lagged.com
 lagged.com
+notblocked.languageandthought.com
 *.lanplays.com
 lanplays.com
 *.lantanagames.com
@@ -7901,6 +7913,8 @@ playstrandsnyt.com
 playstunts.com
 *.playsuikagame.com
 playsuikagame.com
+*.playsumbreak.com
+playsumbreak.com
 *.playszgames.com
 playszgames.com
 *.playtak.com
@@ -8521,6 +8535,7 @@ sfbgames.com
 sgc-game.com
 *.shadowbanradar.com
 shadowbanradar.com
+x5kzw0j7k1.shadowsushi.com
 *.shareitgames.com
 shareitgames.com
 *.sharkpie.com
@@ -9487,6 +9502,9 @@ towngameh5.com
 townscaper-game.com
 *.toytheater.com
 toytheater.com
+appeal.tozsugianto.com
+eta.tozsugianto.com
+jzxgm.tozsugianto.com
 *.traderie.com
 traderie.com
 *.transformice.com
@@ -16523,6 +16541,7 @@ opensourcegames01.github.io
 openzot.github.io
 opgamescreactor.github.io
 opgamescreator.github.io
+opiumbest.github.io
 opivankristovi.github.io
 oqureqzz.github.io
 oriera26.github.io
@@ -16975,6 +16994,7 @@ sigand13.github.io
 sigmagames69.github.io
 sigmaligmagyats-rgb.github.io
 sigmalogan67-bot.github.io
+sigmapedophil123-lgtm.github.io
 sigmapoopyman69.github.io
 sigmarizzler12.github.io
 sigmatiger.github.io
@@ -20072,6 +20092,7 @@ d1vo9e44ozbmkw.cloudfront.net
 d1wnrmoe2jrw0g.cloudfront.net
 d21u3ic0kp9e91.cloudfront.net
 d239rcypmdrr3x.cloudfront.net
+d24elk6869ngmz.cloudfront.net
 d294gk6z3w9l13.cloudfront.net
 d29nzunukwpbhb.cloudfront.net
 d2e69ruz364kme.cloudfront.net
@@ -22920,6 +22941,7 @@ roblox-unblocked.org
 robloxunblocked.org
 *.robtopgames.org
 robtopgames.org
+meoww.rockinghameducationalfoundation.org
 *.rollingball.org
 rollingball.org
 *.run3.org
@@ -24034,6 +24056,7 @@ eaglercraft.tools
 1wwni.top
 *.backgammon.top
 backgammon.top
+duck.bestmath.top
 webmc.bestwutong.top
 *.browsergames.top
 browsergames.top
@@ -24575,6 +24598,7 @@ voxiom.xyz
 zvlabs.xyz
 dreams.night.int.yt
 bestspark.freshmilk.co.za
+flvr.mydreamworld.co.za
 abrakadabra.roader247assist.co.za
 *.boardgames.zone
 boardgames.zone
