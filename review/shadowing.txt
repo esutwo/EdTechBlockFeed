@@ -203,6 +203,7 @@ games.abdullahbinfahad.info	confirmed	cname->abdullahbinfahad.github.io	github:a
 games.mynewwish.com	confirmed	different-servers-than-parent	github:MyNewWish/games
 games.okhten.com	confirmed	different-servers-than-parent	github-readme:NikaGeospatial/awesome-office-gg
 games.wyf0931.cn	confirmed	cname->oma-games.pages.dev,different-servers-than-parent	github-readme:wyf0931/games
+gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 gclassroom.storage.googleapis.com	pending	different-servers-than-parent	youtube:G5OEb1P0lhs
 gfufgf.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 gfufgfgth.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -291,6 +292,7 @@ notexistsdev.dev.www.yuzu-1.vpn64.de	confirmed	different-servers-than-parent	url
 notexistsdev.we.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 notexistsen.backend.v2202211108857209545.megasrv.de	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 notexistsnotexists7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+notexistsshop.dev.en.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 notexistsupdate.update.ygtumdwc.scantemeh23ye32yeh.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 notexistswordpress.da.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 notexistswww.dev.we.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -413,6 +415,7 @@ update.uat.dev.scantemeh23ye32yeh.accesscam.org	confirmed	different-servers-than
 update.ww.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.www.henlrjbf.scantemeh23ye32yeh.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.www.status.v2202211108857209545.megasrv.de	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
+update.wwwe.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.wwwwwportal.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.wwwwww.wwwnkins.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 use.dyndns.berlin	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -463,8 +466,8 @@ zlami.unibutton.com	confirmed	different-servers-than-parent	aggregator:https://r
 
 # Parent domains with 3+ discovered subdomains in the last 14 days:
 # parent	subdomains	examples
-vpn64.de	42	086update.cbuohhfopapp.we.yuzu-4.vpn64.de blog.da.yuzu-4.vpn64.de blog.en.yuzu-2.vpn64.de cbuohhfopapp.we.yuzu-4.vpn64.de dev.nwww.yuzu-2.vpn64.de
-accesscam.org	35	0notexistsdev.update.cyberspeedtech.accesscam.org 210dev.cyberspeedtech.accesscam.org 2update.poc-cicd.bebanndakorou-scandj.accesscam.org 3staging.7053dev.update.cyberspeedtech.accesscam.org 4notexists7053dev.update.cyberspeedtech.accesscam.org
+vpn64.de	43	086update.cbuohhfopapp.we.yuzu-4.vpn64.de blog.da.yuzu-4.vpn64.de blog.en.yuzu-2.vpn64.de cbuohhfopapp.we.yuzu-4.vpn64.de dev.nwww.yuzu-2.vpn64.de
+accesscam.org	36	0notexistsdev.update.cyberspeedtech.accesscam.org 210dev.cyberspeedtech.accesscam.org 2update.poc-cicd.bebanndakorou-scandj.accesscam.org 3staging.7053dev.update.cyberspeedtech.accesscam.org 4notexists7053dev.update.cyberspeedtech.accesscam.org
 backname.io	12	10update.104-243-38-18.backname.io 4020dev.update.104-243-38-18.backname.io 5notexistsupdate.104-243-38-18.backname.io 650update.104-243-38-18.backname.io dauafwww.update.www.104-243-38-18.backname.io
 loseyourip.com	12	1ubbzwi4r4ntvxfv.www.don3hi3docaakabm.asdf.loseyourip.com 2dev.update.asdf.loseyourip.com 54370532dev.update.asdf.loseyourip.com 66042dev.update.asdf.loseyourip.com blog.don3hi3docaakabm.en.asdf.loseyourip.com
 syn-ack.eu	5	flver.syn-ack.eu kite.syn-ack.eu qasar.syn-ack.eu studyhub.syn-ack.eu sumi.syn-ack.eu
@@ -474,4 +477,5 @@ camdvr.org	3	54www.7api.hgkf01001-fukuharakokihakami-sh1.camdvr.org notexistscap
 tozsugianto.com	3	appeal.tozsugianto.com eta.tozsugianto.com jzxgm.tozsugianto.com
 com.np	3	bull.bkartgallery.com.np hefuf.drbijaytamang.com.np lol.rajendra-ghimire.com.np
 urrutia.us	3	flver.urrutia.us kite.urrutia.us qasar.urrutia.us
+nanashi.site	3	gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site llm.gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site qponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
 urdunva.com	3	studyhub.urdunva.com sumi.urdunva.com voya.urdunva.com

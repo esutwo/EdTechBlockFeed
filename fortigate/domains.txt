@@ -1451,6 +1451,7 @@ tb.caeland.ca
 gamesfree.ca
 *.knightsoft.ca
 knightsoft.ca
+guestlist.mridulmerges.ca
 *.puzzlemaster.ca
 puzzlemaster.ca
 *.puzzles.ca
@@ -10607,6 +10608,7 @@ www.yuzu-1.vpn64.de
 notexistsdev.dev.www.yuzu-1.vpn64.de
 shop.dev.www.yuzu-1.vpn64.de
 blog.en.yuzu-2.vpn64.de
+notexistsshop.dev.en.yuzu-2.vpn64.de
 shop.dev.en.yuzu-2.vpn64.de
 test.dev.en.yuzu-2.vpn64.de
 m.en.yuzu-2.vpn64.de
@@ -16711,6 +16713,7 @@ progamerx4458.github.io
 project-hgg.github.io
 project-jason-duval.github.io
 project-nelsonreborn.github.io
+promptpages.github.io
 prosdong20-dot.github.io
 protik-developer.github.io
 proxiious.github.io
@@ -21969,6 +21972,7 @@ api.www.login.bebanndakorou-scandj.accesscam.org
 update.en.we.bebanndakorou-scandj.accesscam.org
 update.ww.bebanndakorou-scandj.accesscam.org
 5update.beta.wwwapp.bebanndakorou-scandj.accesscam.org
+update.wwwe.bebanndakorou-scandj.accesscam.org
 update.wwwwww.wwwnkins.bebanndakorou-scandj.accesscam.org
 update.wwwwwportal.bebanndakorou-scandj.accesscam.org
 whm.097update.cyberspeedtech.accesscam.org
@@ -23917,6 +23921,7 @@ mka.lauta.site
 nfsmwested.lauta.site
 vh-prod-math-class-main-6f638f-09230ec8.livemy.site
 qponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
+gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
 *.neator.site
 neator.site
 *.nfsunderground2.site
