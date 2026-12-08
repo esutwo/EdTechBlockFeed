@@ -121,3 +121,6 @@ pixel-game-tycoon.pages.dev        # 2026-12-07 review: "Pixel Game Tycoon" brow
 super3t.aggiovato.dev              # 2026-12-07 review: two-player board games vs computer or online (Super 3T, Ship Sink)
 vending-machine.alto-games.com     # 2026-12-07 review: 3D "throw the vending machine" browser game from a game portal
 woogles.io                         # 2026-12-07 review: online multiplayer word/board game site
+dg09bbdka95md.cloudfront.net       # 2026-12-08 review: "fern" bypass app (from a bypass list); service-worker shell loading from unrelated mirror domains, same as d29nzunukwpbhb.cloudfront.net
+g.ubgs.workers.dev                 # 2026-12-08 review: unblocked-games portal (searchable game grid from a games manifest, with a "proxy" tab)
+play.f2touch.com                   # 2026-12-08 review: "F2 Touch" browser port of Fallout 2 (dedicated game site on the game's own domain)

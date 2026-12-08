@@ -154,3 +154,7 @@ pixel-game-tycoon.pages.dev        # 2026-12-07 review: kept blocked (seeds/conf
 super3t.aggiovato.dev              # 2026-12-07 review: kept blocked (seeds/confirmed.txt)
 vending-machine.alto-games.com     # 2026-12-07 review: kept blocked (seeds/confirmed.txt)
 woogles.io                         # 2026-12-07 review: kept blocked (seeds/confirmed.txt)
+# 2026-12-08 review
+aaif.io                            # 2026-12-08 review: Agentic AI Foundation (Linux Foundation) organisation site, not a game site
+cdn:gh/Bubbergamesites/Cobalt/COBALT.html   # 2026-12-08 review: live "Cobalt" games/proxy launcher page; owner gh Bubbergamesites already blocked at owner level
+g.ubgs.workers.dev                 # 2026-12-08 review: kept blocked (seeds/confirmed.txt)

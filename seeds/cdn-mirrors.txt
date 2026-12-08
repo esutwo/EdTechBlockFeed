@@ -40,3 +40,7 @@ cdn.jsdelivr.net.cn                jsdelivr   # 2026-12-07 review: jsDelivr mirr
 code.webcache.cn                   jsdelivr   # 2026-12-07 review: jsDelivr mirror; served a loader byte-identical to cdn.jsdelivr.net (issue #35)
 jsd.yizex.cn                       jsdelivr   # 2026-12-07 review: jsDelivr mirror; /gh and /npm files byte-identical to cdn.jsdelivr.net (issue #36)
 jsd.nmmsl.top                      ignore     # 2026-12-07 review: Vercel deployment disabled (402), not a working mirror
+# 2026-12-08 review of review/new-cdns.txt
+jsd.cdn.zzko.cn                    jsdelivr   # 2026-12-08 review: jsDelivr mirror alias; forwards /gh paths unchanged to cdn.jsdmirror.com (already a listed mirror)
+jsd.proxy.aks.moe                  ignore     # 2026-12-08 review: returns 404 for /gh files and has an invalid certificate; not a working mirror
+clerk.www.playsumbreak.com         ignore     # 2026-12-08 review: Clerk sign-in API proxy (serves Clerk's own script), not a file mirror; parent domain already blocked
