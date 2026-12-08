@@ -760,6 +760,7 @@ maruwa-drive.vercel.app
 masons1v1.vercel.app
 math-class.vercel.app
 math-lessons.vercel.app
+mathclass-pi.vercel.app
 mathdefenders.vercel.app
 merge-conflict-drab.vercel.app
 merge-fellas.vercel.app
@@ -10586,6 +10587,7 @@ blog.en.yuzu-2.vpn64.de
 shop.dev.en.yuzu-2.vpn64.de
 test.dev.en.yuzu-2.vpn64.de
 m.en.yuzu-2.vpn64.de
+shop.en.yuzu-2.vpn64.de
 store.en.yuzu-2.vpn64.de
 www.en.yuzu-2.vpn64.de
 mvd.yuzu-2.vpn64.de
@@ -10593,6 +10595,7 @@ www.mvd.yuzu-2.vpn64.de
 dev.nwww.yuzu-2.vpn64.de
 en.a.yuzu-4.vpn64.de
 old.en.a.yuzu-4.vpn64.de
+blog.da.yuzu-4.vpn64.de
 notexistswordpress.da.yuzu-4.vpn64.de
 whm.rxjevwww.e.yuzu-4.vpn64.de
 test.e.yuzu-4.vpn64.de
@@ -21938,14 +21941,17 @@ update.ww.bebanndakorou-scandj.accesscam.org
 5update.beta.wwwapp.bebanndakorou-scandj.accesscam.org
 update.wwwwww.wwwnkins.bebanndakorou-scandj.accesscam.org
 update.wwwwwportal.bebanndakorou-scandj.accesscam.org
+whm.097update.cyberspeedtech.accesscam.org
 210dev.cyberspeedtech.accesscam.org
 9update.staging.cloudfart.cyberspeedtech.accesscam.org
 mvd.www.en.cyberspeedtech.accesscam.org
 0notexistsdev.update.cyberspeedtech.accesscam.org
+6www.10notexistswww.update.cyberspeedtech.accesscam.org
 4notexists7053dev.update.cyberspeedtech.accesscam.org
 5dnotexists7053dev.update.cyberspeedtech.accesscam.org
 65dnotexists7053dev.update.cyberspeedtech.accesscam.org
 3staging.7053dev.update.cyberspeedtech.accesscam.org
+staging.7053dev.update.cyberspeedtech.accesscam.org
 765dnotexists7053dev.update.cyberspeedtech.accesscam.org
 83dev.update.cyberspeedtech.accesscam.org
 8765dnotexists7053dev.update.cyberspeedtech.accesscam.org
@@ -21985,6 +21991,7 @@ amberfolio.org
 amonggame.org
 *.angrybirdsgame.org
 angrybirdsgame.org
+jet.applesecurity.org
 *.asmallworldcup.org
 asmallworldcup.org
 abbe.astraltech.org

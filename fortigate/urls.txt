@@ -276,6 +276,8 @@ cdn.esm.sh/rogerfunmath/*
 cdn.esm.sh/rogerfunmath@*
 cdn.esm.sh/rogermathgames/*
 cdn.esm.sh/rogermathgames@*
+cdn.esm.sh/rykbrowser45/*
+cdn.esm.sh/rykbrowser45@*
 cdn.esm.sh/safezone-vault-arcade/*
 cdn.esm.sh/safezone-vault-arcade@*
 cdn.esm.sh/scramjet-static/*
@@ -975,6 +977,8 @@ cdn.jsdelivr.net.cn/npm/rogerfunmath/*
 cdn.jsdelivr.net.cn/npm/rogerfunmath@*
 cdn.jsdelivr.net.cn/npm/rogermathgames/*
 cdn.jsdelivr.net.cn/npm/rogermathgames@*
+cdn.jsdelivr.net.cn/npm/rykbrowser45/*
+cdn.jsdelivr.net.cn/npm/rykbrowser45@*
 cdn.jsdelivr.net.cn/npm/safezone-vault-arcade/*
 cdn.jsdelivr.net.cn/npm/safezone-vault-arcade@*
 cdn.jsdelivr.net.cn/npm/scramjet-static/*
@@ -1473,6 +1477,8 @@ cdn.jsdelivr.net/npm/rogerfunmath/*
 cdn.jsdelivr.net/npm/rogerfunmath@*
 cdn.jsdelivr.net/npm/rogermathgames/*
 cdn.jsdelivr.net/npm/rogermathgames@*
+cdn.jsdelivr.net/npm/rykbrowser45/*
+cdn.jsdelivr.net/npm/rykbrowser45@*
 cdn.jsdelivr.net/npm/safezone-vault-arcade/*
 cdn.jsdelivr.net/npm/safezone-vault-arcade@*
 cdn.jsdelivr.net/npm/scramjet-static/*
@@ -1969,6 +1975,8 @@ cdn.jsdmirror.com/npm/rogerfunmath/*
 cdn.jsdmirror.com/npm/rogerfunmath@*
 cdn.jsdmirror.com/npm/rogermathgames/*
 cdn.jsdmirror.com/npm/rogermathgames@*
+cdn.jsdmirror.com/npm/rykbrowser45/*
+cdn.jsdmirror.com/npm/rykbrowser45@*
 cdn.jsdmirror.com/npm/safezone-vault-arcade/*
 cdn.jsdmirror.com/npm/safezone-vault-arcade@*
 cdn.jsdmirror.com/npm/scramjet-static/*
@@ -2667,6 +2675,8 @@ cdn.staticdelivr.com/npm/rogerfunmath/*
 cdn.staticdelivr.com/npm/rogerfunmath@*
 cdn.staticdelivr.com/npm/rogermathgames/*
 cdn.staticdelivr.com/npm/rogermathgames@*
+cdn.staticdelivr.com/npm/rykbrowser45/*
+cdn.staticdelivr.com/npm/rykbrowser45@*
 cdn.staticdelivr.com/npm/safezone-vault-arcade/*
 cdn.staticdelivr.com/npm/safezone-vault-arcade@*
 cdn.staticdelivr.com/npm/scramjet-static/*
@@ -3163,6 +3173,8 @@ code.webcache.cn/npm/rogerfunmath/*
 code.webcache.cn/npm/rogerfunmath@*
 code.webcache.cn/npm/rogermathgames/*
 code.webcache.cn/npm/rogermathgames@*
+code.webcache.cn/npm/rykbrowser45/*
+code.webcache.cn/npm/rykbrowser45@*
 code.webcache.cn/npm/safezone-vault-arcade/*
 code.webcache.cn/npm/safezone-vault-arcade@*
 code.webcache.cn/npm/scramjet-static/*
@@ -3463,6 +3475,8 @@ esm.sh/rogerfunmath/*
 esm.sh/rogerfunmath@*
 esm.sh/rogermathgames/*
 esm.sh/rogermathgames@*
+esm.sh/rykbrowser45/*
+esm.sh/rykbrowser45@*
 esm.sh/safezone-vault-arcade/*
 esm.sh/safezone-vault-arcade@*
 esm.sh/scramjet-static/*
@@ -3960,6 +3974,8 @@ fastly.jsdelivr.net/npm/rogerfunmath/*
 fastly.jsdelivr.net/npm/rogerfunmath@*
 fastly.jsdelivr.net/npm/rogermathgames/*
 fastly.jsdelivr.net/npm/rogermathgames@*
+fastly.jsdelivr.net/npm/rykbrowser45/*
+fastly.jsdelivr.net/npm/rykbrowser45@*
 fastly.jsdelivr.net/npm/safezone-vault-arcade/*
 fastly.jsdelivr.net/npm/safezone-vault-arcade@*
 fastly.jsdelivr.net/npm/scramjet-static/*
@@ -4456,6 +4472,8 @@ gcore.jsdelivr.net/npm/rogerfunmath/*
 gcore.jsdelivr.net/npm/rogerfunmath@*
 gcore.jsdelivr.net/npm/rogermathgames/*
 gcore.jsdelivr.net/npm/rogermathgames@*
+gcore.jsdelivr.net/npm/rykbrowser45/*
+gcore.jsdelivr.net/npm/rykbrowser45@*
 gcore.jsdelivr.net/npm/safezone-vault-arcade/*
 gcore.jsdelivr.net/npm/safezone-vault-arcade@*
 gcore.jsdelivr.net/npm/scramjet-static/*
@@ -4952,6 +4970,8 @@ jsd.liiiu.cn/npm/rogerfunmath/*
 jsd.liiiu.cn/npm/rogerfunmath@*
 jsd.liiiu.cn/npm/rogermathgames/*
 jsd.liiiu.cn/npm/rogermathgames@*
+jsd.liiiu.cn/npm/rykbrowser45/*
+jsd.liiiu.cn/npm/rykbrowser45@*
 jsd.liiiu.cn/npm/safezone-vault-arcade/*
 jsd.liiiu.cn/npm/safezone-vault-arcade@*
 jsd.liiiu.cn/npm/scramjet-static/*
@@ -5448,6 +5468,8 @@ jsd.onmicrosoft.cn/npm/rogerfunmath/*
 jsd.onmicrosoft.cn/npm/rogerfunmath@*
 jsd.onmicrosoft.cn/npm/rogermathgames/*
 jsd.onmicrosoft.cn/npm/rogermathgames@*
+jsd.onmicrosoft.cn/npm/rykbrowser45/*
+jsd.onmicrosoft.cn/npm/rykbrowser45@*
 jsd.onmicrosoft.cn/npm/safezone-vault-arcade/*
 jsd.onmicrosoft.cn/npm/safezone-vault-arcade@*
 jsd.onmicrosoft.cn/npm/scramjet-static/*
@@ -5944,6 +5966,8 @@ jsd.yizex.cn/npm/rogerfunmath/*
 jsd.yizex.cn/npm/rogerfunmath@*
 jsd.yizex.cn/npm/rogermathgames/*
 jsd.yizex.cn/npm/rogermathgames@*
+jsd.yizex.cn/npm/rykbrowser45/*
+jsd.yizex.cn/npm/rykbrowser45@*
 jsd.yizex.cn/npm/safezone-vault-arcade/*
 jsd.yizex.cn/npm/safezone-vault-arcade@*
 jsd.yizex.cn/npm/scramjet-static/*
@@ -6440,6 +6464,8 @@ jsdelivr.b-cdn.net/npm/rogerfunmath/*
 jsdelivr.b-cdn.net/npm/rogerfunmath@*
 jsdelivr.b-cdn.net/npm/rogermathgames/*
 jsdelivr.b-cdn.net/npm/rogermathgames@*
+jsdelivr.b-cdn.net/npm/rykbrowser45/*
+jsdelivr.b-cdn.net/npm/rykbrowser45@*
 jsdelivr.b-cdn.net/npm/safezone-vault-arcade/*
 jsdelivr.b-cdn.net/npm/safezone-vault-arcade@*
 jsdelivr.b-cdn.net/npm/scramjet-static/*
@@ -6936,6 +6962,8 @@ originfastly.jsdelivr.net/npm/rogerfunmath/*
 originfastly.jsdelivr.net/npm/rogerfunmath@*
 originfastly.jsdelivr.net/npm/rogermathgames/*
 originfastly.jsdelivr.net/npm/rogermathgames@*
+originfastly.jsdelivr.net/npm/rykbrowser45/*
+originfastly.jsdelivr.net/npm/rykbrowser45@*
 originfastly.jsdelivr.net/npm/safezone-vault-arcade/*
 originfastly.jsdelivr.net/npm/safezone-vault-arcade@*
 originfastly.jsdelivr.net/npm/scramjet-static/*
@@ -7432,6 +7460,8 @@ quantil.jsdelivr.net/npm/rogerfunmath/*
 quantil.jsdelivr.net/npm/rogerfunmath@*
 quantil.jsdelivr.net/npm/rogermathgames/*
 quantil.jsdelivr.net/npm/rogermathgames@*
+quantil.jsdelivr.net/npm/rykbrowser45/*
+quantil.jsdelivr.net/npm/rykbrowser45@*
 quantil.jsdelivr.net/npm/safezone-vault-arcade/*
 quantil.jsdelivr.net/npm/safezone-vault-arcade@*
 quantil.jsdelivr.net/npm/scramjet-static/*
@@ -7726,6 +7756,8 @@ raw.esm.sh/rogerfunmath/*
 raw.esm.sh/rogerfunmath@*
 raw.esm.sh/rogermathgames/*
 raw.esm.sh/rogermathgames@*
+raw.esm.sh/rykbrowser45/*
+raw.esm.sh/rykbrowser45@*
 raw.esm.sh/safezone-vault-arcade/*
 raw.esm.sh/safezone-vault-arcade@*
 raw.esm.sh/scramjet-static/*
@@ -8652,6 +8684,8 @@ s4.zstatic.net/npm/rogerfunmath/*
 s4.zstatic.net/npm/rogerfunmath@*
 s4.zstatic.net/npm/rogermathgames/*
 s4.zstatic.net/npm/rogermathgames@*
+s4.zstatic.net/npm/rykbrowser45/*
+s4.zstatic.net/npm/rykbrowser45@*
 s4.zstatic.net/npm/safezone-vault-arcade/*
 s4.zstatic.net/npm/safezone-vault-arcade@*
 s4.zstatic.net/npm/scramjet-static/*
@@ -9209,6 +9243,8 @@ testingcf.jsdelivr.net/npm/rogerfunmath/*
 testingcf.jsdelivr.net/npm/rogerfunmath@*
 testingcf.jsdelivr.net/npm/rogermathgames/*
 testingcf.jsdelivr.net/npm/rogermathgames@*
+testingcf.jsdelivr.net/npm/rykbrowser45/*
+testingcf.jsdelivr.net/npm/rykbrowser45@*
 testingcf.jsdelivr.net/npm/safezone-vault-arcade/*
 testingcf.jsdelivr.net/npm/safezone-vault-arcade@*
 testingcf.jsdelivr.net/npm/scramjet-static/*
@@ -9301,6 +9337,8 @@ unpkg-www.us-west-1.workers.dev/rogerfunmath/*
 unpkg-www.us-west-1.workers.dev/rogerfunmath@*
 unpkg-www.us-west-1.workers.dev/rogermathgames/*
 unpkg-www.us-west-1.workers.dev/rogermathgames@*
+unpkg-www.us-west-1.workers.dev/rykbrowser45/*
+unpkg-www.us-west-1.workers.dev/rykbrowser45@*
 unpkg-www.us-west-1.workers.dev/safezone-vault-arcade/*
 unpkg-www.us-west-1.workers.dev/safezone-vault-arcade@*
 unpkg-www.us-west-1.workers.dev/scramjet-static/*
@@ -9394,6 +9432,8 @@ unpkg.com/rogerfunmath/*
 unpkg.com/rogerfunmath@*
 unpkg.com/rogermathgames/*
 unpkg.com/rogermathgames@*
+unpkg.com/rykbrowser45/*
+unpkg.com/rykbrowser45@*
 unpkg.com/safezone-vault-arcade/*
 unpkg.com/safezone-vault-arcade@*
 unpkg.com/scramjet-static/*
