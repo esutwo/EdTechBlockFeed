@@ -1648,9 +1648,6 @@ unblocked-games.cc
 velara.cc
 *.yogames.cc
 yogames.cc
-*.b5q8vxvxvd.cf
-b5q8vxvxvd.cf
-help.discoveryeducation.cf
 super.churchofsaintjohn.cfd
 *.poly-track.cfd
 poly-track.cfd
@@ -2363,8 +2360,6 @@ answerharbor.com
 antitudegames.com
 *.antiwordle.com
 antiwordle.com
-*.antzio.com
-antzio.com
 *.apkblade.com
 apkblade.com
 *.aplusmartialarts-templehills.com
@@ -2844,8 +2839,6 @@ bojanke.com
 bolavermelha.com
 *.bolitaroja.com
 bolitaroja.com
-*.bollygame.com
-bollygame.com
 *.bombitjogos.com
 bombitjogos.com
 *.bombitjuegos.com
@@ -10037,7 +10030,6 @@ hookedln.wixsite.com
 stock95633.wixsite.com
 *.wizardcards.com
 wizardcards.com
-unlock.wmeluna.com
 *.wobbly-lifeplay.com
 wobbly-lifeplay.com
 *.wobblylifegame.com
@@ -12578,8 +12570,6 @@ retrobowlgames.fun
 scaleminiatures.fun
 *.skibidigames.fun
 skibidigames.fun
-*.slope.fun
-slope.fun
 *.smz.fun
 smz.fun
 *.snakegame.fun
@@ -12608,7 +12598,6 @@ webmc.fun
 zonapvp.fun
 *.solitaire.fyi
 solitaire.fyi
-whydidntigetmod.s1monwork.ga
 *.aha.game
 aha.game
 *.allout.game
@@ -13070,8 +13059,6 @@ tyroneunblocked.games
 unblocked66.games
 *.unblockedgames.games
 unblockedgames.games
-*.unblockedhaven.games
-unblockedhaven.games
 *.unload.games
 unload.games
 *.upgames.games
@@ -13284,7 +13271,6 @@ solitaire.gold
 *.doodles.goog
 doodles.goog
 skool-world.translate.goog
-bgs.shockwave.gq
 *.browser-games.gr
 browser-games.gr
 *.farmerama.gr
@@ -13423,8 +13409,6 @@ education.despla.in
 doxplay.in
 *.eaglercraft.in
 eaglercraft.in
-*.fandejuegos.in
-fandejuegos.in
 *.gamenation.in
 gamenation.in
 *.gamepoint.in
@@ -13950,8 +13934,6 @@ cardsagainstformality.io
 cargamesfree.io
 *.cartoongames.io
 cartoongames.io
-*.castlesiege.io
-castlesiege.io
 *.castlesnft.io
 castlesnft.io
 *.catgame.io
@@ -15673,6 +15655,7 @@ godup233-hash.github.io
 goflogames.github.io
 gogluejf.github.io
 gogoat35.github.io
+gojoyuji1234567-cmyk.github.io
 golforbitunblocked.github.io
 gonzheus-prog.github.io
 goobusgh.github.io
@@ -18125,8 +18108,6 @@ gladihoppers.io
 globlegame.io
 *.gobattle.io
 gobattle.io
-*.goblinwar.io
-goblinwar.io
 *.gogamego.io
 gogamego.io
 *.gokarts.io
@@ -18165,8 +18146,6 @@ grow-agarden.io
 growden.io
 *.gulper.io
 gulper.io
-*.gunbomb.io
-gunbomb.io
 *.gunbox.io
 gunbox.io
 *.hazmobfps.io
@@ -19619,8 +19598,6 @@ rpc.lol
 skool.lol
 *.slopegame.lol
 slopegame.lol
-*.snakebus.lol
-snakebus.lol
 *.speedgames.lol
 speedgames.lol
 *.suikagame.lol
@@ -21564,8 +21541,6 @@ minesweeper.one
 monkeymart.one
 *.narrow.one
 narrow.one
-*.pizzaedition.one
-pizzaedition.one
 *.slay.one
 slay.one
 guildmaster.yht.one
@@ -21630,8 +21605,6 @@ basketballstars.online
 basketballstarsunblocked.online
 *.beakogames.online
 beakogames.online
-*.blockblast.online
-blockblast.online
 *.blockblastgame.online
 blockblastgame.online
 *.blockblastunblocked.online
@@ -24041,8 +24014,6 @@ gamepoint.tech
 scrambled.tech
 *.yolk.tech
 yolk.tech
-*.smallfeet.tk
-smallfeet.tk
 *.crazygames.to
 crazygames.to
 *.crimsonsyndicate.to
