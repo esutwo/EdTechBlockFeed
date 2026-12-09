@@ -135,3 +135,5 @@ gofund.me
 *.yoyogames.com
 # 2026-12-04: Nitro Type (typing-practice game with teacher/classroom accounts; curriculum tool). Reported as a false positive; carried by the josuha and nuneze54 lists (and the retired dkorunic/gjohnpaull)
 *.nitrotype.com
+# 2026-12-09: chess.com (removed at the district's request; chess is allowed for students). Listed by the curated game lists.
+*.chess.com
