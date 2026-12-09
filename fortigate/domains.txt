@@ -2486,6 +2486,7 @@ astroempires.com
 atariage.com
 *.atkgames.com
 atkgames.com
+poemspractice.atlconsultings.com
 *.atmegame.com
 atmegame.com
 *.atmhtml5games.com
@@ -3248,6 +3249,7 @@ clickspeedtester.com
 clickspersecond.com
 *.clickvibegame.com
 clickvibegame.com
+nurse.cliftsol.com
 *.cloudfrontgames.com
 cloudfrontgames.com
 *.cloudimperiumgames.com
@@ -3626,6 +3628,7 @@ doppsclass.com
 doquizzes.com
 *.dorfstern.com
 dorfstern.com
+batch.doriswel.com
 *.dosbox.com
 dosbox.com
 *.dosgamesonline.com
@@ -3708,6 +3711,7 @@ drivemad-unblocked.com
 drop-the-cat.com
 *.drunkrobotgames.com
 drunkrobotgames.com
+free.drzags.com
 *.dualplayergames.com
 dualplayergames.com
 *.dubdoo.com
@@ -5705,6 +5709,7 @@ ioground.com
 iplay.com
 *.iqgamehub.com
 iqgamehub.com
+reviewscience.irispermuyaforkontheroad.com
 *.ironhelmet.com
 ironhelmet.com
 *.ironrealms.com
@@ -7419,6 +7424,7 @@ paixnidia.com
 panicbuttongames.com
 *.panicpit.com
 panicpit.com
+activenotebook.pantaleonsoft.com
 *.panzerrush.com
 panzerrush.com
 cafe.paobistrospringfield.com
@@ -10242,6 +10248,7 @@ zihit.com
 zillakgames.com
 *.zipgameunlimited.com
 zipgameunlimited.com
+masterenglish.zmengames.com
 *.znkgames.com
 znkgames.com
 *.zokigames.com
@@ -10622,6 +10629,7 @@ whm.dev.mw.yuzu-4.vpn64.de
 update.en.mw.yuzu-4.vpn64.de
 mvl.mw.yuzu-4.vpn64.de
 en.www.mw.yuzu-4.vpn64.de
+nmw.yuzu-4.vpn64.de
 www.nmw.yuzu-4.vpn64.de
 wp.nmyjjas.yuzu-4.vpn64.de
 rxjeve.yuzu-4.vpn64.de
@@ -10764,6 +10772,7 @@ adlessgamescf.pages.dev
 advertise-roblox-games-discord.pages.dev
 advertising-game-center-2024.pages.dev
 agar-io-unblocked.pages.dev
+agar-io-unblocked-games-google-sites.pages.dev
 agario.pages.dev
 agario-unblocked.pages.dev
 agentsox-games.pages.dev
@@ -11780,6 +11789,7 @@ th08-web.pages.dev
 tharun-9772.pages.dev
 tharun-9772-gaming.pages.dev
 tharun-9772gaming.pages.dev
+tharun-math-lab.pages.dev
 tharun9772-gaming.pages.dev
 the-drift-boss.pages.dev
 the-math.pages.dev
@@ -13611,6 +13621,7 @@ backgammonworld.io
 10update.104-243-38-18.backname.io
 5notexistsupdate.104-243-38-18.backname.io
 650update.104-243-38-18.backname.io
+0dev.update.104-243-38-18.backname.io
 mvd.0dev.update.104-243-38-18.backname.io
 4020dev.update.104-243-38-18.backname.io
 whm.dev.update.104-243-38-18.backname.io
@@ -13618,6 +13629,7 @@ whm.en.update.104-243-38-18.backname.io
 uxsocen.update.104-243-38-18.backname.io
 www.update.104-243-38-18.backname.io
 en.www.update.104-243-38-18.backname.io
+whm.www.update.104-243-38-18.backname.io
 z0yc0nkgtwf913s2.update.104-243-38-18.backname.io
 dauafwww.update.www.104-243-38-18.backname.io
 *.backroomsgame.io
@@ -14516,6 +14528,7 @@ geometryvibes.io
 900-unblocked-games.github.io
 900344599-bit.github.io
 979031-star.github.io
+995465698756624895295rizz.github.io
 9kh0.github.io
 a-australian.github.io
 a25adataftaf.github.io
@@ -20094,13 +20107,16 @@ d2nz5cnyijiuet.cloudfront.net
 d2vf22km7u4b9e.cloudfront.net
 d2xwcv6le5oreh.cloudfront.net
 d322cqt584bo4o.cloudfront.net
+d33hpawf66ez1i.cloudfront.net
 d36l8uvdr9o0bm.cloudfront.net
+d3803b01c4c5b5.cloudfront.net
 d39syz90mj03qm.cloudfront.net
 d3b4yo2b5lbfy.cloudfront.net
 d3mapax0c3izpi.cloudfront.net
 d3qubjunifc70f.cloudfront.net
 d3u0ui99s4kkgt.cloudfront.net
 dbdb8oq1j5mbu.cloudfront.net
+dcxxzja60hx3x.cloudfront.net
 dg09bbdka95md.cloudfront.net
 dgdpxrbgp4v67.cloudfront.net
 dj334tuxfntx2.cloudfront.net
@@ -21634,6 +21650,8 @@ buckshotroulette.online
 bulletforce.online
 *.calcsolve.online
 calcsolve.online
+*.calcsolved.online
+calcsolved.online
 *.calculatorforyou.online
 calculatorforyou.online
 *.chessgames.online
@@ -21971,12 +21989,14 @@ notexistsnotexists7053dev.update.cyberspeedtech.accesscam.org
 54www.notexistswww.update.cyberspeedtech.accesscam.org
 dev.www.kokokokokokokokokokokkoookok.drgd.accesscam.org
 update.eu.testaaa.drgd.accesscam.org
+dev.update.axekqshr.scantemeh23ye32yeh.accesscam.org
 update.bdrjfyso.scantemeh23ye32yeh.accesscam.org
 update.uat.dev.scantemeh23ye32yeh.accesscam.org
 dev.update.dev.scantemeh23ye32yeh.accesscam.org
 7053whm.en.scantemeh23ye32yeh.accesscam.org
 update.www.henlrjbf.scantemeh23ye32yeh.accesscam.org
 update.irguqcsm.scantemeh23ye32yeh.accesscam.org
+notexistsanotexistswhm.update.rynglqtv.scantemeh23ye32yeh.accesscam.org
 dev.test.scantemeh23ye32yeh.accesscam.org
 notexistsupdate.update.ygtumdwc.scantemeh23ye32yeh.accesscam.org
 *.agariogame.org
@@ -22237,6 +22257,19 @@ doodlejump2.org
 *.dordlegame.org
 dordlegame.org
 inkbrowser.dpdns.org
+a.inkbrowser.dpdns.org
+b.inkbrowser.dpdns.org
+c.inkbrowser.dpdns.org
+d.inkbrowser.dpdns.org
+e.inkbrowser.dpdns.org
+f.inkbrowser.dpdns.org
+g.inkbrowser.dpdns.org
+h.inkbrowser.dpdns.org
+i.inkbrowser.dpdns.org
+j.inkbrowser.dpdns.org
+k.inkbrowser.dpdns.org
+l.inkbrowser.dpdns.org
+open.inkbrowser.dpdns.org
 *.drawthehill.org
 drawthehill.org
 *.dreadheadparkour.org
@@ -22647,6 +22680,7 @@ kingdomrush.org
 kinggames.org
 *.kirkaio.org
 kirkaio.org
+scholarastronomyprep.kissipo.org
 *.kiwiclicker.org
 kiwiclicker.org
 *.kiz10.org
@@ -22665,6 +22699,7 @@ krunkergame.org
 kurnik.org
 rb3hwx4r.lakehillpreschool.org
 arcs.largent.org
+giving.learn-turbo.org
 *.lichess.org
 lichess.org
 *.line-rider.org
@@ -22694,10 +22729,12 @@ mahjongonline.org
 *.mariogame.org
 mariogame.org
 calculus.mathlife.org
+duck.mathlife.org
 *.mcphq.org
 mcphq.org
 *.melonplaygroundgame.org
 melonplaygroundgame.org
+fare.mentzer.org
 *.merge-fellas.org
 merge-fellas.org
 *.mergefellasonline.org
@@ -23952,6 +23989,7 @@ peeloffyour.skin
 napplet.soy
 *.arthis.space
 arthis.space
+chem.blitzlearning.space
 *.buildz.space
 buildz.space
 *.catclass.space
@@ -24017,6 +24055,7 @@ gamepoint.tech
 scrambled.tech
 *.yolk.tech
 yolk.tech
+entrance.epind.tk
 *.crazygames.to
 crazygames.to
 *.crimsonsyndicate.to

@@ -8,5 +8,6 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+d3j9h66py48dt2.cloudfront.net	2026-12-09	stalled bypass-list site with registers a service worker	https://d3j9h66py48dt2.cloudfront.net	https://d3j9h66py48dt2.cloudfront.net HTTP 200 title='fern'
 frogfrog.b-cdn.net	2026-12-02	blocked, but the game fingerprint no longer matches	https://frogfrog.b-cdn.net	HTTP 403
 larp.asia	2026-12-02	blocked, but the game fingerprint no longer matches	https://larp.asia	https://larp.asia HTTP 200 title='KindPath — Student Kindness &amp; Peer Support'
