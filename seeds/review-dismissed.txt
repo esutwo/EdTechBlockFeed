@@ -158,3 +158,6 @@ woogles.io                         # 2026-12-07 review: kept blocked (seeds/conf
 aaif.io                            # 2026-12-08 review: Agentic AI Foundation (Linux Foundation) organisation site, not a game site
 cdn:gh/Bubbergamesites/Cobalt/COBALT.html   # 2026-12-08 review: live "Cobalt" games/proxy launcher page; owner gh Bubbergamesites already blocked at owner level
 g.ubgs.workers.dev                 # 2026-12-08 review: kept blocked (seeds/confirmed.txt)
+# 2026-12-09 review: blocked sites whose fingerprint lapsed; kept blocked via seeds/confirmed.txt
+frogfrog.b-cdn.net                 # 2026-12-09 review: kept blocked (seeds/confirmed.txt)
+larp.asia                          # 2026-12-09 review: kept blocked (seeds/confirmed.txt)
