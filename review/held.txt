@@ -8,3 +8,4 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+lum.livive.net	2026-12-09	possible domain shadowing (cname->jpeckenpaugh.github.io), no fingerprint yet	https://lum.livive.net/	https://lum.livive.net/ HTTP 200 title='Lumentera — Rust/WASM Spike'
