@@ -3093,8 +3093,6 @@ checkergames.com
 checkersclub.com
 *.cherrypopgames.com
 cherrypopgames.com
-*.chess.com
-chess.com
 *.chess-advisor.com
 chess-advisor.com
 *.chess-mail.com
@@ -10229,6 +10227,8 @@ zebombagames.com
 zelgirl.com
 *.zempie.com
 zempie.com
+*.zernio.com
+zernio.com
 game.zerodayclock.com
 *.zeroplaygames.com
 zeroplaygames.com
@@ -14631,6 +14631,7 @@ amongusland.github.io
 amongusunblocked.github.io
 amosyang123.github.io
 amphibiandev.github.io
+anapier26.github.io
 andrebenny123.github.io
 andrelug.github.io
 andremorata.github.io
@@ -16680,6 +16681,7 @@ polyyuu.github.io
 poppyplaytimegames.github.io
 poppytime.github.io
 populardoodlegames.github.io
+portlandhodl.github.io
 prasenjit2010.github.io
 prateek121.github.io
 predadorbr.github.io
@@ -16899,6 +16901,7 @@ saiuttejr.github.io
 saiyangonzalez01.github.io
 sakibhtml323-source.github.io
 saksamuel21-blip.github.io
+saku-network.github.io
 saladbarcodes.github.io
 saltsb40.github.io
 samimustafadev.github.io
