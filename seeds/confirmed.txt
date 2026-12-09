@@ -124,3 +124,6 @@ woogles.io                         # 2026-12-07 review: online multiplayer word/
 dg09bbdka95md.cloudfront.net       # 2026-12-08 review: "fern" bypass app (from a bypass list); service-worker shell loading from unrelated mirror domains, same as d29nzunukwpbhb.cloudfront.net
 g.ubgs.workers.dev                 # 2026-12-08 review: unblocked-games portal (searchable game grid from a games manifest, with a "proxy" tab)
 play.f2touch.com                   # 2026-12-08 review: "F2 Touch" browser port of Fallout 2 (dedicated game site on the game's own domain)
+d3j9h66py48dt2.cloudfront.net      # 2026-12-09 review: "fern" bypass app (from a bypass list); service-worker shell loading from unrelated mirror domains, same as d29nzunukwpbhb.cloudfront.net
+frogfrog.b-cdn.net                 # 2026-12-09 review: bypass site from a YouTube bypass video (was cloaked as "IXL"); Bunny zone now suspended, kept blocked in case it is re-enabled
+larp.asia                          # 2026-12-09 review: disguised bypass site; rotating fake education decoys ("KindPath", "ScholarGrid") behind a bot-check script that reloads into hidden content

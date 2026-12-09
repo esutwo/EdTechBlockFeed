@@ -44,3 +44,4 @@ jsd.nmmsl.top                      ignore     # 2026-12-07 review: Vercel deploy
 jsd.cdn.zzko.cn                    jsdelivr   # 2026-12-08 review: jsDelivr mirror alias; forwards /gh paths unchanged to cdn.jsdmirror.com (already a listed mirror)
 jsd.proxy.aks.moe                  ignore     # 2026-12-08 review: returns 404 for /gh files and has an invalid certificate; not a working mirror
 clerk.www.playsumbreak.com         ignore     # 2026-12-08 review: Clerk sign-in API proxy (serves Clerk's own script), not a file mirror; parent domain already blocked
+clerk.mint.gg                      ignore     # 2026-12-09 review: Clerk sign-in API proxy for mint.gg (serves Clerk's own script), not a file mirror
