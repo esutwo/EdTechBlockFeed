@@ -306,7 +306,6 @@ llm.gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.sit
 login.360technologies.ca	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 losangeles.rezn.ru	confirmed	different-servers-than-parent	youtube:DrMkd4tf-Io
 lpirl68qlb.72745.com	confirmed	different-servers-than-parent	youtube:4hxVmGem9IQ
-lum.livive.net	pending	cname->jpeckenpaugh.github.io	aggregator:https://raw.githubusercontent.com/Carter54git/Ult
 m.en.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 m05atbkv40hy1g6y.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 makes.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm

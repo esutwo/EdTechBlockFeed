@@ -13,8 +13,6 @@ play.afl
 airbotix.ai
 *.arcadelab.ai
 arcadelab.ai
-*.automatio.ai
-automatio.ai
 *.beacons.ai
 beacons.ai
 *.doodleduel.ai
@@ -2310,6 +2308,7 @@ studyorbit.s3.amazonaws.com
 sumimath.s3.amazonaws.com
 superbull.s3.amazonaws.com
 unblocked-games.s3.amazonaws.com
+fern-261203-fequiy.s3-us-west-1.amazonaws.com
 bullbstlol.s3.dualstack.us-east-1.amazonaws.com
 fklarpers.s3.dualstack.us-east-1.amazonaws.com
 lessonloft.s3.dualstack.us-east-1.amazonaws.com
@@ -6982,6 +6981,8 @@ nidhogggame.com
 db.nightbinder.com
 *.nihogames.com
 nihogames.com
+*.nikitaberger.com
+nikitaberger.com
 *.ninjagojuegos.com
 ninjagojuegos.com
 *.ninjagospielen.com
@@ -16505,6 +16506,7 @@ nightwaveyt.github.io
 nikageospatial.github.io
 nikeuser47.github.io
 nikitaboyarkin.github.io
+nikityyy.github.io
 niklas-h1y.github.io
 nintendoboi2.github.io
 nintendoboi22.github.io
@@ -20143,6 +20145,7 @@ d2nz5cnyijiuet.cloudfront.net
 d2vf22km7u4b9e.cloudfront.net
 d2xwcv6le5oreh.cloudfront.net
 d322cqt584bo4o.cloudfront.net
+d32ios4n4x92rk.cloudfront.net
 d33hpawf66ez1i.cloudfront.net
 d36l8uvdr9o0bm.cloudfront.net
 d3803b01c4c5b5.cloudfront.net
@@ -21021,6 +21024,7 @@ leveldevil.net
 lifeskillsprogram.net
 *.listamc.net
 listamc.net
+lum.livive.net
 *.lolgames.net
 lolgames.net
 *.lovemaniac.net

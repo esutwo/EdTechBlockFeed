@@ -4,8 +4,6 @@ bulsobk.s3.amazonaws.com/math.html*
 caddyprep.s3.amazonaws.com
 cdn.esm.sh/@dogesploitdev/browserjs-standalone/*
 cdn.esm.sh/@dogesploitdev/browserjs-standalone@*
-cdn.esm.sh/@dogesploitdev/gnmath-npm/*
-cdn.esm.sh/@dogesploitdev/gnmath-npm@*
 cdn.esm.sh/@foundry-play/sdk/*
 cdn.esm.sh/@foundry-play/sdk@*
 cdn.esm.sh/@fowntain/*
@@ -923,8 +921,6 @@ cdn.jsdelivr.net.cn/gh/zaka13alt/*
 cdn.jsdelivr.net.cn/gh/zanez-arcade-games/*
 cdn.jsdelivr.net.cn/npm/@dogesploitdev/browserjs-standalone/*
 cdn.jsdelivr.net.cn/npm/@dogesploitdev/browserjs-standalone@*
-cdn.jsdelivr.net.cn/npm/@dogesploitdev/gnmath-npm/*
-cdn.jsdelivr.net.cn/npm/@dogesploitdev/gnmath-npm@*
 cdn.jsdelivr.net.cn/npm/@foundry-play/sdk/*
 cdn.jsdelivr.net.cn/npm/@foundry-play/sdk@*
 cdn.jsdelivr.net.cn/npm/@fowntain/*
@@ -1429,8 +1425,6 @@ cdn.jsdelivr.net/gh/zaka13alt/*
 cdn.jsdelivr.net/gh/zanez-arcade-games/*
 cdn.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
 cdn.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
-cdn.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
-cdn.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 cdn.jsdelivr.net/npm/@foundry-play/sdk/*
 cdn.jsdelivr.net/npm/@foundry-play/sdk@*
 cdn.jsdelivr.net/npm/@fowntain/*
@@ -1937,8 +1931,6 @@ cdn.jsdmirror.com/gh/zaka13alt/*
 cdn.jsdmirror.com/gh/zanez-arcade-games/*
 cdn.jsdmirror.com/npm/@dogesploitdev/browserjs-standalone/*
 cdn.jsdmirror.com/npm/@dogesploitdev/browserjs-standalone@*
-cdn.jsdmirror.com/npm/@dogesploitdev/gnmath-npm/*
-cdn.jsdmirror.com/npm/@dogesploitdev/gnmath-npm@*
 cdn.jsdmirror.com/npm/@foundry-play/sdk/*
 cdn.jsdmirror.com/npm/@foundry-play/sdk@*
 cdn.jsdmirror.com/npm/@fowntain/*
@@ -2649,8 +2641,6 @@ cdn.staticdelivr.com/gh/zaka13alt/*
 cdn.staticdelivr.com/gh/zanez-arcade-games/*
 cdn.staticdelivr.com/npm/@dogesploitdev/browserjs-standalone/*
 cdn.staticdelivr.com/npm/@dogesploitdev/browserjs-standalone@*
-cdn.staticdelivr.com/npm/@dogesploitdev/gnmath-npm/*
-cdn.staticdelivr.com/npm/@dogesploitdev/gnmath-npm@*
 cdn.staticdelivr.com/npm/@foundry-play/sdk/*
 cdn.staticdelivr.com/npm/@foundry-play/sdk@*
 cdn.staticdelivr.com/npm/@fowntain/*
@@ -3155,8 +3145,6 @@ code.webcache.cn/gh/zaka13alt/*
 code.webcache.cn/gh/zanez-arcade-games/*
 code.webcache.cn/npm/@dogesploitdev/browserjs-standalone/*
 code.webcache.cn/npm/@dogesploitdev/browserjs-standalone@*
-code.webcache.cn/npm/@dogesploitdev/gnmath-npm/*
-code.webcache.cn/npm/@dogesploitdev/gnmath-npm@*
 code.webcache.cn/npm/@foundry-play/sdk/*
 code.webcache.cn/npm/@foundry-play/sdk@*
 code.webcache.cn/npm/@fowntain/*
@@ -3254,8 +3242,6 @@ codehs.com/uploads/0b54c1966feda9db6885a632dcd9031a*
 codehs.com/uploads/edf989a37aad2e8e728ece9cf58a778a*
 esm.sh/@dogesploitdev/browserjs-standalone/*
 esm.sh/@dogesploitdev/browserjs-standalone@*
-esm.sh/@dogesploitdev/gnmath-npm/*
-esm.sh/@dogesploitdev/gnmath-npm@*
 esm.sh/@foundry-play/sdk/*
 esm.sh/@foundry-play/sdk@*
 esm.sh/@fowntain/*
@@ -3968,8 +3954,6 @@ fastly.jsdelivr.net/gh/zaka13alt/*
 fastly.jsdelivr.net/gh/zanez-arcade-games/*
 fastly.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
 fastly.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
-fastly.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
-fastly.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 fastly.jsdelivr.net/npm/@foundry-play/sdk/*
 fastly.jsdelivr.net/npm/@foundry-play/sdk@*
 fastly.jsdelivr.net/npm/@fowntain/*
@@ -4474,8 +4458,6 @@ gcore.jsdelivr.net/gh/zaka13alt/*
 gcore.jsdelivr.net/gh/zanez-arcade-games/*
 gcore.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
 gcore.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
-gcore.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
-gcore.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 gcore.jsdelivr.net/npm/@foundry-play/sdk/*
 gcore.jsdelivr.net/npm/@foundry-play/sdk@*
 gcore.jsdelivr.net/npm/@fowntain/*
@@ -4980,8 +4962,6 @@ jsd.cdn.zzko.cn/gh/zaka13alt/*
 jsd.cdn.zzko.cn/gh/zanez-arcade-games/*
 jsd.cdn.zzko.cn/npm/@dogesploitdev/browserjs-standalone/*
 jsd.cdn.zzko.cn/npm/@dogesploitdev/browserjs-standalone@*
-jsd.cdn.zzko.cn/npm/@dogesploitdev/gnmath-npm/*
-jsd.cdn.zzko.cn/npm/@dogesploitdev/gnmath-npm@*
 jsd.cdn.zzko.cn/npm/@foundry-play/sdk/*
 jsd.cdn.zzko.cn/npm/@foundry-play/sdk@*
 jsd.cdn.zzko.cn/npm/@fowntain/*
@@ -5486,8 +5466,6 @@ jsd.liiiu.cn/gh/zaka13alt/*
 jsd.liiiu.cn/gh/zanez-arcade-games/*
 jsd.liiiu.cn/npm/@dogesploitdev/browserjs-standalone/*
 jsd.liiiu.cn/npm/@dogesploitdev/browserjs-standalone@*
-jsd.liiiu.cn/npm/@dogesploitdev/gnmath-npm/*
-jsd.liiiu.cn/npm/@dogesploitdev/gnmath-npm@*
 jsd.liiiu.cn/npm/@foundry-play/sdk/*
 jsd.liiiu.cn/npm/@foundry-play/sdk@*
 jsd.liiiu.cn/npm/@fowntain/*
@@ -5992,8 +5970,6 @@ jsd.onmicrosoft.cn/gh/zaka13alt/*
 jsd.onmicrosoft.cn/gh/zanez-arcade-games/*
 jsd.onmicrosoft.cn/npm/@dogesploitdev/browserjs-standalone/*
 jsd.onmicrosoft.cn/npm/@dogesploitdev/browserjs-standalone@*
-jsd.onmicrosoft.cn/npm/@dogesploitdev/gnmath-npm/*
-jsd.onmicrosoft.cn/npm/@dogesploitdev/gnmath-npm@*
 jsd.onmicrosoft.cn/npm/@foundry-play/sdk/*
 jsd.onmicrosoft.cn/npm/@foundry-play/sdk@*
 jsd.onmicrosoft.cn/npm/@fowntain/*
@@ -6498,8 +6474,6 @@ jsd.yizex.cn/gh/zaka13alt/*
 jsd.yizex.cn/gh/zanez-arcade-games/*
 jsd.yizex.cn/npm/@dogesploitdev/browserjs-standalone/*
 jsd.yizex.cn/npm/@dogesploitdev/browserjs-standalone@*
-jsd.yizex.cn/npm/@dogesploitdev/gnmath-npm/*
-jsd.yizex.cn/npm/@dogesploitdev/gnmath-npm@*
 jsd.yizex.cn/npm/@foundry-play/sdk/*
 jsd.yizex.cn/npm/@foundry-play/sdk@*
 jsd.yizex.cn/npm/@fowntain/*
@@ -7004,8 +6978,6 @@ jsdelivr.b-cdn.net/gh/zaka13alt/*
 jsdelivr.b-cdn.net/gh/zanez-arcade-games/*
 jsdelivr.b-cdn.net/npm/@dogesploitdev/browserjs-standalone/*
 jsdelivr.b-cdn.net/npm/@dogesploitdev/browserjs-standalone@*
-jsdelivr.b-cdn.net/npm/@dogesploitdev/gnmath-npm/*
-jsdelivr.b-cdn.net/npm/@dogesploitdev/gnmath-npm@*
 jsdelivr.b-cdn.net/npm/@foundry-play/sdk/*
 jsdelivr.b-cdn.net/npm/@foundry-play/sdk@*
 jsdelivr.b-cdn.net/npm/@fowntain/*
@@ -7510,8 +7482,6 @@ originfastly.jsdelivr.net/gh/zaka13alt/*
 originfastly.jsdelivr.net/gh/zanez-arcade-games/*
 originfastly.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
 originfastly.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
-originfastly.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
-originfastly.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 originfastly.jsdelivr.net/npm/@foundry-play/sdk/*
 originfastly.jsdelivr.net/npm/@foundry-play/sdk@*
 originfastly.jsdelivr.net/npm/@fowntain/*
@@ -8016,8 +7986,6 @@ quantil.jsdelivr.net/gh/zaka13alt/*
 quantil.jsdelivr.net/gh/zanez-arcade-games/*
 quantil.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
 quantil.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
-quantil.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
-quantil.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 quantil.jsdelivr.net/npm/@foundry-play/sdk/*
 quantil.jsdelivr.net/npm/@foundry-play/sdk@*
 quantil.jsdelivr.net/npm/@fowntain/*
@@ -8110,8 +8078,6 @@ quantil.jsdelivr.net/npm/youareabadapple/*
 quantil.jsdelivr.net/npm/youareabadapple@*
 raw.esm.sh/@dogesploitdev/browserjs-standalone/*
 raw.esm.sh/@dogesploitdev/browserjs-standalone@*
-raw.esm.sh/@dogesploitdev/gnmath-npm/*
-raw.esm.sh/@dogesploitdev/gnmath-npm@*
 raw.esm.sh/@foundry-play/sdk/*
 raw.esm.sh/@foundry-play/sdk@*
 raw.esm.sh/@fowntain/*
@@ -9264,8 +9230,6 @@ s4.zstatic.net/gh/zaka13alt/*
 s4.zstatic.net/gh/zanez-arcade-games/*
 s4.zstatic.net/npm/@dogesploitdev/browserjs-standalone/*
 s4.zstatic.net/npm/@dogesploitdev/browserjs-standalone@*
-s4.zstatic.net/npm/@dogesploitdev/gnmath-npm/*
-s4.zstatic.net/npm/@dogesploitdev/gnmath-npm@*
 s4.zstatic.net/npm/@foundry-play/sdk/*
 s4.zstatic.net/npm/@foundry-play/sdk@*
 s4.zstatic.net/npm/@fowntain/*
@@ -9832,8 +9796,6 @@ testingcf.jsdelivr.net/gh/zaka13alt/*
 testingcf.jsdelivr.net/gh/zanez-arcade-games/*
 testingcf.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
 testingcf.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
-testingcf.jsdelivr.net/npm/@dogesploitdev/gnmath-npm/*
-testingcf.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@*
 testingcf.jsdelivr.net/npm/@foundry-play/sdk/*
 testingcf.jsdelivr.net/npm/@foundry-play/sdk@*
 testingcf.jsdelivr.net/npm/@fowntain/*
@@ -9926,8 +9888,6 @@ testingcf.jsdelivr.net/npm/youareabadapple/*
 testingcf.jsdelivr.net/npm/youareabadapple@*
 unpkg-www.us-west-1.workers.dev/@dogesploitdev/browserjs-standalone/*
 unpkg-www.us-west-1.workers.dev/@dogesploitdev/browserjs-standalone@*
-unpkg-www.us-west-1.workers.dev/@dogesploitdev/gnmath-npm/*
-unpkg-www.us-west-1.workers.dev/@dogesploitdev/gnmath-npm@*
 unpkg-www.us-west-1.workers.dev/@foundry-play/sdk/*
 unpkg-www.us-west-1.workers.dev/@foundry-play/sdk@*
 unpkg-www.us-west-1.workers.dev/@fowntain/*
@@ -10020,8 +9980,6 @@ unpkg-www.us-west-1.workers.dev/youareabadapple/*
 unpkg-www.us-west-1.workers.dev/youareabadapple@*
 unpkg.com/@dogesploitdev/browserjs-standalone/*
 unpkg.com/@dogesploitdev/browserjs-standalone@*
-unpkg.com/@dogesploitdev/gnmath-npm/*
-unpkg.com/@dogesploitdev/gnmath-npm@*
 unpkg.com/@foundry-play/sdk/*
 unpkg.com/@foundry-play/sdk@*
 unpkg.com/@fowntain/*
