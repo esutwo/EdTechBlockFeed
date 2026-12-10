@@ -8,4 +8,10 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+automatio.ai	2026-11-19	blocked, but the game fingerprint no longer matches	https://automatio.ai	Automatio'
+cdn:gh/task4z/classroom-15x/images/008f38d1da/catclass/logo.svg	2026-11-19	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/task4z/classroom-15x/images/008f38d1da/catclass/logo.svg	HTTP 403
+cdn:npm/@dogesploitdev/gnmath-npm/index.html	2026-12-03	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@1.0.1/index.html	https://cdn.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@1.0.1/index.html HTTP 200 title=''
+dailyorbs.com	2026-11-19	blocked, but the game fingerprint no longer matches	https://dailyorbs.com/?utm_source=bestdaily.games&utm_medium=referral	https://dailyorbs.com/?utm_source=bestdaily.games&utm_medium=referral HTTP 200 title='Daily Orbs'
+dr-ge-laoshi.global.ssl.fastly.net	2026-11-19	blocked, but the game fingerprint no longer matches	https://dr-ge-laoshi.global.ssl.fastly.net	HTTP 503
 lum.livive.net	2026-12-09	possible domain shadowing (cname->jpeckenpaugh.github.io), no fingerprint yet	https://lum.livive.net/	https://lum.livive.net/ HTTP 200 title='Lumentera — Rust/WASM Spike'
+playobsidian.com	2026-11-19	blocked, but the game fingerprint no longer matches	https://playobsidian.com/	https://playobsidian.com/ HTTP 200 title=''

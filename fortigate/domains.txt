@@ -10648,6 +10648,7 @@ nwww.we.yuzu-4.vpn64.de
 dev.www.yuzu-4.vpn64.de
 wwwea.yuzu-4.vpn64.de
 old.en.wwwea.yuzu-4.vpn64.de
+whm.wwwea.yuzu-4.vpn64.de
 dev.xwsqagwwea.yuzu-4.vpn64.de
 *.warofdragons.de
 warofdragons.de
@@ -12921,6 +12922,8 @@ meowdoku.games
 minijuegos.games
 *.minix.games
 minix.games
+*.mixel.games
+mixel.games
 deephook.mobx.games
 *.motox3m.games
 motox3m.games
@@ -14666,6 +14669,7 @@ animeshlabs.github.io
 aniruddhaadak80.github.io
 anjos22-el.github.io
 anmo130130-web.github.io
+anomixer.github.io
 anonymousbirb5100.github.io
 antarttycoon.github.io
 antebm.github.io
@@ -15037,6 +15041,7 @@ chemonbigchum.github.io
 cherianjoseph-cpu.github.io
 chickingod1yt.github.io
 chill-guyclicker.github.io
+chimithechango.github.io
 chinachingchongballs-a11y.github.io
 chinny-studios.github.io
 chizl33.github.io
@@ -20654,6 +20659,7 @@ pacman.global.ssl.fastly.net
 papers.global.ssl.fastly.net
 petezahgame29.global.ssl.fastly.net
 petezahgames.global.ssl.fastly.net
+petezahhelper.global.ssl.fastly.net
 petezahisback.global.ssl.fastly.net
 petezahismyking.global.ssl.fastly.net
 phantoms.global.ssl.fastly.net
@@ -21568,6 +21574,8 @@ minesweeper.one
 monkeymart.one
 *.narrow.one
 narrow.one
+*.pizzaedition.one
+pizzaedition.one
 *.slay.one
 slay.one
 guildmaster.yht.one
@@ -21995,6 +22003,7 @@ staging.7053dev.update.cyberspeedtech.accesscam.org
 notexists7053dev.update.cyberspeedtech.accesscam.org
 notexistsnotexists7053dev.update.cyberspeedtech.accesscam.org
 54www.notexistswww.update.cyberspeedtech.accesscam.org
+update.admin.0003.drgd.accesscam.org
 dev.www.kokokokokokokokokokokkoookok.drgd.accesscam.org
 update.eu.testaaa.drgd.accesscam.org
 dev.update.axekqshr.scantemeh23ye32yeh.accesscam.org
@@ -23322,6 +23331,7 @@ dev.xcsvsadmin.au.104-243-38-18.plesk.page
 whm.dev.ea.104-243-38-18.plesk.page
 whm.en.ea.104-243-38-18.plesk.page
 update.ea.104-243-38-18.plesk.page
+en.update.ea.104-243-38-18.plesk.page
 mvd.update.ea.104-243-38-18.plesk.page
 support.www.u.104-243-38-18.plesk.page
 15-204-247-166.plesk.page
@@ -23943,6 +23953,7 @@ nfsmwested.lauta.site
 vh-prod-math-class-main-6f638f-09230ec8.livemy.site
 qponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
 gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
+llm.gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
 *.neator.site
 neator.site
 *.nfsunderground2.site
