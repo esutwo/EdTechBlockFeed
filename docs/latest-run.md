@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-10 16:16 UTC  
+Run: 2026-12-10 17:03 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -10,10 +10,10 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Curated lists downloaded | 6 |
 | List entries parsed and normalized | 16,350 |
 | GitHub repository searches | 32 |
-| GitHub repositories examined | 1,948 |
-| README files scanned for links | 51 |
+| GitHub repositories examined | 1,949 |
+| README files scanned for links | 34 |
 | Student link-list pages scanned | 8 |
-| Links harvested from link lists | 6,744 |
+| Links harvested from link lists | 6,750 |
 | YouTube searches (video descriptions and comments) | 0 |
 |   videos examined | 0 |
 |   videos relevant (bypass wording in title/description) | 0 |
@@ -22,45 +22,45 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   API quota units used (free tier: 10,000/day) | 0 |
 |   skipped: YOUTUBE_API_KEY not set | 0 |
 |   daily quota exhausted | 0 |
-| npm registry: publishes scanned from the changes feed | 13,944 |
-|   name hits in the changes feed | 170 |
-|   registry searches (seed words, learned words, maintainers) | 21 |
+| npm registry: publishes scanned from the changes feed | 0 |
+|   name hits in the changes feed | 0 |
+|   registry searches (seed words, learned words, maintainers) | 0 |
 |   maintainer accounts expanded | 0 |
 |   maintainer accounts skipped (company-sized, >100 packages) | 0 |
-|   packages triaged (packument + file listing) | 32 |
-|   rejected at triage: listed but no page-like file inside | 30 |
+|   packages triaged (packument + file listing) | 0 |
+|   rejected at triage: listed but no page-like file inside | 0 |
 |   rejected at triage: pages only under test/example/docs | 0 |
-|   rejected at triage: generic word (game, math...) without a static-site shape | 2 |
+|   rejected at triage: generic word (game, math...) without a static-site shape | 0 |
 |   rejected at triage: no file listing and not static-shaped | 0 |
 |   candidates handed to the fingerprint | 0 |
 |   already removed by npm (security holding package) | 0 |
-|   decoy words learned from confirmed names | 35 |
+|   decoy words learned from confirmed names | 0 |
 |   changes feed unavailable | 0 |
-| Certificate Transparency queries | 16 |
+| Certificate Transparency queries | 0 |
 | Certificate names examined (last few days only) | 0 |
 |   names matching a keyword or look-alike term | 0 |
-|   certificate-log source unreachable this run (skipped) | 0 |
+|   certificate-log source unreachable this run (skipped) | 1 |
 | CDN owners expanded (repo listings) | 3 |
 | CDN owner repositories listed | 0 |
 | CDN entry files found in owner repos | 0 |
 | GitHub code searches for loader files | 6 |
-| Loader-candidate files from code search | 471 |
-|   code searches that failed (check CODE_SEARCH_TOKEN) | 1 |
-| Links examined by the filters | 35,527 |
-|   dropped: allowlist | 18,134 |
-|   dropped: known non-game service | 497 |
-|   dropped: bare hosting-platform domain | 2 |
-|   dropped: README link with no game/bypass hint | 7,689 |
+| Loader-candidate files from code search | 571 |
+|   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
+| Links examined by the filters | 10,601 |
+|   dropped: allowlist | 2,058 |
+|   dropped: known non-game service | 71 |
+|   dropped: bare hosting-platform domain | 1 |
+|   dropped: README link with no game/bypass hint | 164 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
-|   dropped: CDN file in a test/fixture folder | 9 |
-| urlscan.io searches (proxy framework files, page titles) | 5 |
-|   urlscan.io results examined | 307 |
-|   skipped as wildcard-DNS noise | 215 |
+|   dropped: CDN file in a test/fixture folder | 10 |
+| urlscan.io searches (proxy framework files, page titles) | 0 |
+|   urlscan.io results examined | 0 |
+|   skipped as wildcard-DNS noise | 0 |
 | Repositories listed from watched GitHub orgs | 135 |
 | Script URLs from confirmed pages re-queued for mirror detection | 0 |
 | Game engines (GitHub owners) newly confirmed from page scripts | 0 |
-| Sites with domain-shadowing DNS signals | 4 |
+| Sites with domain-shadowing DNS signals | 0 |
 | Sites re-queued after a fingerprint upgrade | 0 |
 | Links with a CDN path shape on unknown hosts | 0 |
 | Unknown hosts tested for being a new CDN/mirror | 0 |
@@ -79,26 +79,26 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Dead list domains kept out of the feed | 196 |
 |   failing, not yet dropped (need 3 checks over 14 days) | 56 |
 |   came back to life and returned to the feed | 0 |
-| Hostnames resolved for proxy-server detection | 3 |
+| Hostnames resolved for proxy-server detection | 0 |
 |   servers excluded as shared hosting | 6 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 1 |
 |   proxy server IPs held for review | 0 |
-| Live checks performed this run | 8 |
+| Live checks performed this run | 6 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
-| host | alive | 3 |
-| host | dead | 2 |
-| host | proxy | 3 |
+| host | alive | 4 |
+| host | dead | 1 |
+| host | game | 1 |
 
 ## Feed output
 
 | Item | Count |
 |---|---:|
-| `domains.txt` entries | 24,710 |
-| `domains-priority.txt` entries | 24,710 |
+| `domains.txt` entries | 24,711 |
+| `domains-priority.txt` entries | 24,711 |
 | `urls.txt` entries | 10,074 |
 | `proxyips.txt` entries (proxy server IPs) | 38 |
 | CDN owners blocked at owner level | 76 |
@@ -116,9 +116,9 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | cdn | dismissed | 58 |
 | cdn | pending | 40 |
 | cdn | rejected | 2,508 |
-| host | confirmed | 1,849 |
+| host | confirmed | 1,850 |
 | host | dismissed | 124 |
-| host | pending | 88 |
+| host | pending | 93 |
 | host | rejected | 7,439 |
 | url | confirmed | 94 |
 | url | pending | 18 |
