@@ -11,7 +11,9 @@
 automatio.ai	2026-11-19	blocked, but the game fingerprint no longer matches	https://automatio.ai	Automatio'
 cdn:gh/task4z/classroom-15x/images/008f38d1da/catclass/logo.svg	2026-11-19	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/task4z/classroom-15x/images/008f38d1da/catclass/logo.svg	HTTP 403
 cdn:npm/@dogesploitdev/gnmath-npm/index.html	2026-12-03	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@1.0.1/index.html	https://cdn.jsdelivr.net/npm/@dogesploitdev/gnmath-npm@1.0.1/index.html HTTP 200 title=''
+d32ios4n4x92rk.cloudfront.net	2026-12-10	stalled bypass-list site with registers a service worker	https://d32ios4n4x92rk.cloudfront.net	https://d32ios4n4x92rk.cloudfront.net HTTP 200 title='fern'
 dailyorbs.com	2026-11-19	blocked, but the game fingerprint no longer matches	https://dailyorbs.com/?utm_source=bestdaily.games&utm_medium=referral	https://dailyorbs.com/?utm_source=bestdaily.games&utm_medium=referral HTTP 200 title='Daily Orbs'
 dr-ge-laoshi.global.ssl.fastly.net	2026-11-19	blocked, but the game fingerprint no longer matches	https://dr-ge-laoshi.global.ssl.fastly.net	HTTP 503
+fern-261203-fequiy.s3-us-west-1.amazonaws.com	2026-12-10	stalled bypass-list site with registers a service worker	https://fern-261203-fequiy.s3-us-west-1.amazonaws.com/index.html	https://fern-261203-fequiy.s3-us-west-1.amazonaws.com/index.html HTTP 200 title='fern'
 lum.livive.net	2026-12-09	possible domain shadowing (cname->jpeckenpaugh.github.io), no fingerprint yet	https://lum.livive.net/	https://lum.livive.net/ HTTP 200 title='Lumentera — Rust/WASM Spike'
 playobsidian.com	2026-11-19	blocked, but the game fingerprint no longer matches	https://playobsidian.com/	https://playobsidian.com/ HTTP 200 title=''

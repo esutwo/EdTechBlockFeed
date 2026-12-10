@@ -2147,6 +2147,9 @@ szhong.4399.com
 6xgames.com
 *.6zar.com
 6zar.com
+dvv8mouqp2.72745.com
+lhwwvliajg.72745.com
+lpirl68qlb.72745.com
 cdn.mileweb.cs.steampowered.com.8686c.com
 *.888tragamonedas.com
 888tragamonedas.com
@@ -2290,11 +2293,13 @@ amazinggamesnetwork.com
 algebranotebook.s3.amazonaws.com
 atlasgeography.s3.amazonaws.com
 biologyworkbook.s3.amazonaws.com
+cedarprep.s3.amazonaws.com
 chemistryworkshop.s3.amazonaws.com
 cleverlearning.s3.amazonaws.com
 fklarpers.s3.amazonaws.com
 lessonloft.s3.amazonaws.com
 lichgames.s3.amazonaws.com
+maplelearn.s3.amazonaws.com
 mathkit.s3.amazonaws.com
 notehaven.s3.amazonaws.com
 opiumbest.s3.amazonaws.com
@@ -2308,13 +2313,16 @@ unblocked-games.s3.amazonaws.com
 bullbstlol.s3.dualstack.us-east-1.amazonaws.com
 fklarpers.s3.dualstack.us-east-1.amazonaws.com
 lessonloft.s3.dualstack.us-east-1.amazonaws.com
+maplelearn.s3.dualstack.us-east-1.amazonaws.com
 mathkit.s3.dualstack.us-east-1.amazonaws.com
 strawberri-261110-p2cvcz.s3.dualstack.us-east-1.amazonaws.com
 superbull.s3.dualstack.us-east-1.amazonaws.com
 fklarpers.s3.us-east-1.amazonaws.com
 ilybull.s3.us-east-1.amazonaws.com
 lessonloft.s3.us-east-1.amazonaws.com
+maplelearn.s3.us-east-1.amazonaws.com
 mathkit.s3.us-east-1.amazonaws.com
+schoolwork5.s3.us-east-1.amazonaws.com
 strawberri-261110-p2cvcz.s3.us-east-1.amazonaws.com
 superbull.s3.us-east-1.amazonaws.com
 bluehaven-studyhub-6.s3.us-east-2.amazonaws.com
@@ -2324,6 +2332,7 @@ goldfield-homework-12.s3.us-east-2.amazonaws.com
 ironwood-classwork-3.s3.us-east-2.amazonaws.com
 lunar-k7q3m9x2.s3.us-east-2.amazonaws.com
 silvergate-classzone-5.s3.us-east-2.amazonaws.com
+strawberri-261207-0dev11.s3.us-west-1.amazonaws.com
 balk.amber-cypress.com
 *.ambergames.com
 ambergames.com
@@ -3751,6 +3760,7 @@ dvadi.com
 dynetisgames.com
 *.dzrotgame.com
 dzrotgame.com
+j4lm55jgca.e1racecar.com
 *.ea.com
 ea.com
 *.eaglecraft.com
@@ -8043,6 +8053,7 @@ pokigamesonline.com
 pokiigame.com
 *.pokugames.com
 pokugames.com
+eejezys7ha.polariband.com
 *.polshiftcore-center.com
 polshiftcore-center.com
 *.poly-track-game.com
@@ -10031,6 +10042,8 @@ wintersolitaire.com
 winwilder.com
 *.winzygame.com
 winzygame.com
+*.wirekaz.com
+wirekaz.com
 abnormaldesigns0.wixsite.com
 hookedln.wixsite.com
 stock95633.wixsite.com
@@ -17791,6 +17804,7 @@ yuki-uchida.github.io
 yummyfiles.github.io
 yustellargamesstudio.github.io
 yusufefeakman.github.io
+yusufrq.github.io
 yvi7693.github.io
 zacharyceiley-jpg.github.io
 zachmarcarian-stack.github.io
@@ -18513,6 +18527,8 @@ ninja.io
 *.ninjas.io
 ninjas.io
 74.208.202.111.nip.io
+lt-algebra0l2go.157-173-199-182.nip.io
+lt-elaggf7i.157-173-199-182.nip.io
 *.nitroclash.io
 nitroclash.io
 arcade.nitsuah.io
@@ -18981,6 +18997,9 @@ sprunkionline.io
 sprunkiretake.io
 *.sprunkygames.io
 sprunkygames.io
+lt-algebra0l2go.157-173-199-182.sslip.io
+lt-elaggf7i.157-173-199-182.sslip.io
+lt-ssx53ar.157-173-199-182.sslip.io
 *.stabfish.io
 stabfish.io
 *.stabfish2.io
@@ -20098,11 +20117,13 @@ classroom15x.net
 classroom20x.net
 d11jzht7mj96rr.cloudfront.net
 d139khpwsw1rlp.cloudfront.net
+d1ayloh2acu2ga.cloudfront.net
 d1b37nav7ubkpu.cloudfront.net
 d1b8zsan60tues.cloudfront.net
 d1imv5hmyw4kfp.cloudfront.net
 d1ljihqku73jk2.cloudfront.net
 d1pgfzxl8xljfg.cloudfront.net
+d1rfp96tsy4brs.cloudfront.net
 d1sjxq8pnwjv9j.cloudfront.net
 d1tmbzjih4bfq6.cloudfront.net
 d1tpxtk5zfdapv.cloudfront.net
@@ -22283,6 +22304,8 @@ doodlejump.org
 doodlejump2.org
 *.dordlegame.org
 dordlegame.org
+lt-algebra0l2go.157-173-199-182.ip.educationfr.dpdns.org
+lt-algebranz8pg.157-173-199-182.ip.educationfr.dpdns.org
 inkbrowser.dpdns.org
 a.inkbrowser.dpdns.org
 b.inkbrowser.dpdns.org
@@ -24125,6 +24148,8 @@ clickfunax.top
 coregamebase.top
 *.duckcraft.top
 duckcraft.top
+*.duckmath.top
+duckmath.top
 *.eaglercraft.top
 eaglercraft.top
 edudash.edu-spark.top

@@ -108,6 +108,8 @@ cdn.esm.sh/gh/TwiLabs/*
 cdn.esm.sh/gh/Zaapiz/*
 cdn.esm.sh/gh/Zanez-Arcade-Games/*
 cdn.esm.sh/gh/achroma-ubg/*
+cdn.esm.sh/gh/achroma-ubg/svg/*
+cdn.esm.sh/gh/achroma-ubg/svg@*
 cdn.esm.sh/gh/aethergamesofficial/*
 cdn.esm.sh/gh/allegedcarrot4/Project-Unstable/*
 cdn.esm.sh/gh/allegedcarrot4/Project-Unstable@*
@@ -362,6 +364,8 @@ cdn.githubraw.com/TwiLabs/*
 cdn.githubraw.com/Zaapiz/*
 cdn.githubraw.com/Zanez-Arcade-Games/*
 cdn.githubraw.com/achroma-ubg/*
+cdn.githubraw.com/achroma-ubg/svg/*
+cdn.githubraw.com/achroma-ubg/svg@*
 cdn.githubraw.com/aethergamesofficial/*
 cdn.githubraw.com/allegedcarrot4/Project-Unstable/*
 cdn.githubraw.com/allegedcarrot4/Project-Unstable@*
@@ -567,6 +571,8 @@ cdn.jsdelivr.net.cn/combine/gh/TwiLabs/*
 cdn.jsdelivr.net.cn/combine/gh/Zaapiz/*
 cdn.jsdelivr.net.cn/combine/gh/Zanez-Arcade-Games/*
 cdn.jsdelivr.net.cn/combine/gh/achroma-ubg/*
+cdn.jsdelivr.net.cn/combine/gh/achroma-ubg/svg/*
+cdn.jsdelivr.net.cn/combine/gh/achroma-ubg/svg@*
 cdn.jsdelivr.net.cn/combine/gh/aethergamesofficial/*
 cdn.jsdelivr.net.cn/combine/gh/allegedcarrot4/Project-Unstable/*
 cdn.jsdelivr.net.cn/combine/gh/allegedcarrot4/Project-Unstable@*
@@ -771,6 +777,8 @@ cdn.jsdelivr.net.cn/gh/TwiLabs/*
 cdn.jsdelivr.net.cn/gh/Zaapiz/*
 cdn.jsdelivr.net.cn/gh/Zanez-Arcade-Games/*
 cdn.jsdelivr.net.cn/gh/achroma-ubg/*
+cdn.jsdelivr.net.cn/gh/achroma-ubg/svg/*
+cdn.jsdelivr.net.cn/gh/achroma-ubg/svg@*
 cdn.jsdelivr.net.cn/gh/aethergamesofficial/*
 cdn.jsdelivr.net.cn/gh/allegedcarrot4/Project-Unstable/*
 cdn.jsdelivr.net.cn/gh/allegedcarrot4/Project-Unstable@*
@@ -1069,6 +1077,8 @@ cdn.jsdelivr.net/combine/gh/TwiLabs/*
 cdn.jsdelivr.net/combine/gh/Zaapiz/*
 cdn.jsdelivr.net/combine/gh/Zanez-Arcade-Games/*
 cdn.jsdelivr.net/combine/gh/achroma-ubg/*
+cdn.jsdelivr.net/combine/gh/achroma-ubg/svg/*
+cdn.jsdelivr.net/combine/gh/achroma-ubg/svg@*
 cdn.jsdelivr.net/combine/gh/aethergamesofficial/*
 cdn.jsdelivr.net/combine/gh/allegedcarrot4/Project-Unstable/*
 cdn.jsdelivr.net/combine/gh/allegedcarrot4/Project-Unstable@*
@@ -1273,6 +1283,8 @@ cdn.jsdelivr.net/gh/TwiLabs/*
 cdn.jsdelivr.net/gh/Zaapiz/*
 cdn.jsdelivr.net/gh/Zanez-Arcade-Games/*
 cdn.jsdelivr.net/gh/achroma-ubg/*
+cdn.jsdelivr.net/gh/achroma-ubg/svg/*
+cdn.jsdelivr.net/gh/achroma-ubg/svg@*
 cdn.jsdelivr.net/gh/aethergamesofficial/*
 cdn.jsdelivr.net/gh/allegedcarrot4/Project-Unstable/*
 cdn.jsdelivr.net/gh/allegedcarrot4/Project-Unstable@*
@@ -1573,6 +1585,8 @@ cdn.jsdmirror.com/combine/gh/TwiLabs/*
 cdn.jsdmirror.com/combine/gh/Zaapiz/*
 cdn.jsdmirror.com/combine/gh/Zanez-Arcade-Games/*
 cdn.jsdmirror.com/combine/gh/achroma-ubg/*
+cdn.jsdmirror.com/combine/gh/achroma-ubg/svg/*
+cdn.jsdmirror.com/combine/gh/achroma-ubg/svg@*
 cdn.jsdmirror.com/combine/gh/aethergamesofficial/*
 cdn.jsdmirror.com/combine/gh/allegedcarrot4/Project-Unstable/*
 cdn.jsdmirror.com/combine/gh/allegedcarrot4/Project-Unstable@*
@@ -1777,6 +1791,8 @@ cdn.jsdmirror.com/gh/TwiLabs/*
 cdn.jsdmirror.com/gh/Zaapiz/*
 cdn.jsdmirror.com/gh/Zanez-Arcade-Games/*
 cdn.jsdmirror.com/gh/achroma-ubg/*
+cdn.jsdmirror.com/gh/achroma-ubg/svg/*
+cdn.jsdmirror.com/gh/achroma-ubg/svg@*
 cdn.jsdmirror.com/gh/aethergamesofficial/*
 cdn.jsdmirror.com/gh/allegedcarrot4/Project-Unstable/*
 cdn.jsdmirror.com/gh/allegedcarrot4/Project-Unstable@*
@@ -2075,6 +2091,8 @@ cdn.statically.io/gh/TwiLabs/*
 cdn.statically.io/gh/Zaapiz/*
 cdn.statically.io/gh/Zanez-Arcade-Games/*
 cdn.statically.io/gh/achroma-ubg/*
+cdn.statically.io/gh/achroma-ubg/svg/*
+cdn.statically.io/gh/achroma-ubg/svg@*
 cdn.statically.io/gh/aethergamesofficial/*
 cdn.statically.io/gh/allegedcarrot4/Project-Unstable/*
 cdn.statically.io/gh/allegedcarrot4/Project-Unstable@*
@@ -2279,6 +2297,8 @@ cdn.staticdelivr.com/combine/gh/TwiLabs/*
 cdn.staticdelivr.com/combine/gh/Zaapiz/*
 cdn.staticdelivr.com/combine/gh/Zanez-Arcade-Games/*
 cdn.staticdelivr.com/combine/gh/achroma-ubg/*
+cdn.staticdelivr.com/combine/gh/achroma-ubg/svg/*
+cdn.staticdelivr.com/combine/gh/achroma-ubg/svg@*
 cdn.staticdelivr.com/combine/gh/aethergamesofficial/*
 cdn.staticdelivr.com/combine/gh/allegedcarrot4/Project-Unstable/*
 cdn.staticdelivr.com/combine/gh/allegedcarrot4/Project-Unstable@*
@@ -2483,6 +2503,8 @@ cdn.staticdelivr.com/gh/TwiLabs/*
 cdn.staticdelivr.com/gh/Zaapiz/*
 cdn.staticdelivr.com/gh/Zanez-Arcade-Games/*
 cdn.staticdelivr.com/gh/achroma-ubg/*
+cdn.staticdelivr.com/gh/achroma-ubg/svg/*
+cdn.staticdelivr.com/gh/achroma-ubg/svg@*
 cdn.staticdelivr.com/gh/aethergamesofficial/*
 cdn.staticdelivr.com/gh/allegedcarrot4/Project-Unstable/*
 cdn.staticdelivr.com/gh/allegedcarrot4/Project-Unstable@*
@@ -2781,6 +2803,8 @@ code.webcache.cn/combine/gh/TwiLabs/*
 code.webcache.cn/combine/gh/Zaapiz/*
 code.webcache.cn/combine/gh/Zanez-Arcade-Games/*
 code.webcache.cn/combine/gh/achroma-ubg/*
+code.webcache.cn/combine/gh/achroma-ubg/svg/*
+code.webcache.cn/combine/gh/achroma-ubg/svg@*
 code.webcache.cn/combine/gh/aethergamesofficial/*
 code.webcache.cn/combine/gh/allegedcarrot4/Project-Unstable/*
 code.webcache.cn/combine/gh/allegedcarrot4/Project-Unstable@*
@@ -2985,6 +3009,8 @@ code.webcache.cn/gh/TwiLabs/*
 code.webcache.cn/gh/Zaapiz/*
 code.webcache.cn/gh/Zanez-Arcade-Games/*
 code.webcache.cn/gh/achroma-ubg/*
+code.webcache.cn/gh/achroma-ubg/svg/*
+code.webcache.cn/gh/achroma-ubg/svg@*
 code.webcache.cn/gh/aethergamesofficial/*
 code.webcache.cn/gh/allegedcarrot4/Project-Unstable/*
 code.webcache.cn/gh/allegedcarrot4/Project-Unstable@*
@@ -3333,6 +3359,8 @@ esm.sh/gh/TwiLabs/*
 esm.sh/gh/Zaapiz/*
 esm.sh/gh/Zanez-Arcade-Games/*
 esm.sh/gh/achroma-ubg/*
+esm.sh/gh/achroma-ubg/svg/*
+esm.sh/gh/achroma-ubg/svg@*
 esm.sh/gh/aethergamesofficial/*
 esm.sh/gh/allegedcarrot4/Project-Unstable/*
 esm.sh/gh/allegedcarrot4/Project-Unstable@*
@@ -3588,6 +3616,8 @@ fastly.jsdelivr.net/combine/gh/TwiLabs/*
 fastly.jsdelivr.net/combine/gh/Zaapiz/*
 fastly.jsdelivr.net/combine/gh/Zanez-Arcade-Games/*
 fastly.jsdelivr.net/combine/gh/achroma-ubg/*
+fastly.jsdelivr.net/combine/gh/achroma-ubg/svg/*
+fastly.jsdelivr.net/combine/gh/achroma-ubg/svg@*
 fastly.jsdelivr.net/combine/gh/aethergamesofficial/*
 fastly.jsdelivr.net/combine/gh/allegedcarrot4/Project-Unstable/*
 fastly.jsdelivr.net/combine/gh/allegedcarrot4/Project-Unstable@*
@@ -3792,6 +3822,8 @@ fastly.jsdelivr.net/gh/TwiLabs/*
 fastly.jsdelivr.net/gh/Zaapiz/*
 fastly.jsdelivr.net/gh/Zanez-Arcade-Games/*
 fastly.jsdelivr.net/gh/achroma-ubg/*
+fastly.jsdelivr.net/gh/achroma-ubg/svg/*
+fastly.jsdelivr.net/gh/achroma-ubg/svg@*
 fastly.jsdelivr.net/gh/aethergamesofficial/*
 fastly.jsdelivr.net/gh/allegedcarrot4/Project-Unstable/*
 fastly.jsdelivr.net/gh/allegedcarrot4/Project-Unstable@*
@@ -4090,6 +4122,8 @@ gcore.jsdelivr.net/combine/gh/TwiLabs/*
 gcore.jsdelivr.net/combine/gh/Zaapiz/*
 gcore.jsdelivr.net/combine/gh/Zanez-Arcade-Games/*
 gcore.jsdelivr.net/combine/gh/achroma-ubg/*
+gcore.jsdelivr.net/combine/gh/achroma-ubg/svg/*
+gcore.jsdelivr.net/combine/gh/achroma-ubg/svg@*
 gcore.jsdelivr.net/combine/gh/aethergamesofficial/*
 gcore.jsdelivr.net/combine/gh/allegedcarrot4/Project-Unstable/*
 gcore.jsdelivr.net/combine/gh/allegedcarrot4/Project-Unstable@*
@@ -4294,6 +4328,8 @@ gcore.jsdelivr.net/gh/TwiLabs/*
 gcore.jsdelivr.net/gh/Zaapiz/*
 gcore.jsdelivr.net/gh/Zanez-Arcade-Games/*
 gcore.jsdelivr.net/gh/achroma-ubg/*
+gcore.jsdelivr.net/gh/achroma-ubg/svg/*
+gcore.jsdelivr.net/gh/achroma-ubg/svg@*
 gcore.jsdelivr.net/gh/aethergamesofficial/*
 gcore.jsdelivr.net/gh/allegedcarrot4/Project-Unstable/*
 gcore.jsdelivr.net/gh/allegedcarrot4/Project-Unstable@*
@@ -4592,6 +4628,8 @@ jsd.cdn.zzko.cn/combine/gh/TwiLabs/*
 jsd.cdn.zzko.cn/combine/gh/Zaapiz/*
 jsd.cdn.zzko.cn/combine/gh/Zanez-Arcade-Games/*
 jsd.cdn.zzko.cn/combine/gh/achroma-ubg/*
+jsd.cdn.zzko.cn/combine/gh/achroma-ubg/svg/*
+jsd.cdn.zzko.cn/combine/gh/achroma-ubg/svg@*
 jsd.cdn.zzko.cn/combine/gh/aethergamesofficial/*
 jsd.cdn.zzko.cn/combine/gh/allegedcarrot4/Project-Unstable/*
 jsd.cdn.zzko.cn/combine/gh/allegedcarrot4/Project-Unstable@*
@@ -4796,6 +4834,8 @@ jsd.cdn.zzko.cn/gh/TwiLabs/*
 jsd.cdn.zzko.cn/gh/Zaapiz/*
 jsd.cdn.zzko.cn/gh/Zanez-Arcade-Games/*
 jsd.cdn.zzko.cn/gh/achroma-ubg/*
+jsd.cdn.zzko.cn/gh/achroma-ubg/svg/*
+jsd.cdn.zzko.cn/gh/achroma-ubg/svg@*
 jsd.cdn.zzko.cn/gh/aethergamesofficial/*
 jsd.cdn.zzko.cn/gh/allegedcarrot4/Project-Unstable/*
 jsd.cdn.zzko.cn/gh/allegedcarrot4/Project-Unstable@*
@@ -5094,6 +5134,8 @@ jsd.liiiu.cn/combine/gh/TwiLabs/*
 jsd.liiiu.cn/combine/gh/Zaapiz/*
 jsd.liiiu.cn/combine/gh/Zanez-Arcade-Games/*
 jsd.liiiu.cn/combine/gh/achroma-ubg/*
+jsd.liiiu.cn/combine/gh/achroma-ubg/svg/*
+jsd.liiiu.cn/combine/gh/achroma-ubg/svg@*
 jsd.liiiu.cn/combine/gh/aethergamesofficial/*
 jsd.liiiu.cn/combine/gh/allegedcarrot4/Project-Unstable/*
 jsd.liiiu.cn/combine/gh/allegedcarrot4/Project-Unstable@*
@@ -5298,6 +5340,8 @@ jsd.liiiu.cn/gh/TwiLabs/*
 jsd.liiiu.cn/gh/Zaapiz/*
 jsd.liiiu.cn/gh/Zanez-Arcade-Games/*
 jsd.liiiu.cn/gh/achroma-ubg/*
+jsd.liiiu.cn/gh/achroma-ubg/svg/*
+jsd.liiiu.cn/gh/achroma-ubg/svg@*
 jsd.liiiu.cn/gh/aethergamesofficial/*
 jsd.liiiu.cn/gh/allegedcarrot4/Project-Unstable/*
 jsd.liiiu.cn/gh/allegedcarrot4/Project-Unstable@*
@@ -5596,6 +5640,8 @@ jsd.onmicrosoft.cn/combine/gh/TwiLabs/*
 jsd.onmicrosoft.cn/combine/gh/Zaapiz/*
 jsd.onmicrosoft.cn/combine/gh/Zanez-Arcade-Games/*
 jsd.onmicrosoft.cn/combine/gh/achroma-ubg/*
+jsd.onmicrosoft.cn/combine/gh/achroma-ubg/svg/*
+jsd.onmicrosoft.cn/combine/gh/achroma-ubg/svg@*
 jsd.onmicrosoft.cn/combine/gh/aethergamesofficial/*
 jsd.onmicrosoft.cn/combine/gh/allegedcarrot4/Project-Unstable/*
 jsd.onmicrosoft.cn/combine/gh/allegedcarrot4/Project-Unstable@*
@@ -5800,6 +5846,8 @@ jsd.onmicrosoft.cn/gh/TwiLabs/*
 jsd.onmicrosoft.cn/gh/Zaapiz/*
 jsd.onmicrosoft.cn/gh/Zanez-Arcade-Games/*
 jsd.onmicrosoft.cn/gh/achroma-ubg/*
+jsd.onmicrosoft.cn/gh/achroma-ubg/svg/*
+jsd.onmicrosoft.cn/gh/achroma-ubg/svg@*
 jsd.onmicrosoft.cn/gh/aethergamesofficial/*
 jsd.onmicrosoft.cn/gh/allegedcarrot4/Project-Unstable/*
 jsd.onmicrosoft.cn/gh/allegedcarrot4/Project-Unstable@*
@@ -6098,6 +6146,8 @@ jsd.yizex.cn/combine/gh/TwiLabs/*
 jsd.yizex.cn/combine/gh/Zaapiz/*
 jsd.yizex.cn/combine/gh/Zanez-Arcade-Games/*
 jsd.yizex.cn/combine/gh/achroma-ubg/*
+jsd.yizex.cn/combine/gh/achroma-ubg/svg/*
+jsd.yizex.cn/combine/gh/achroma-ubg/svg@*
 jsd.yizex.cn/combine/gh/aethergamesofficial/*
 jsd.yizex.cn/combine/gh/allegedcarrot4/Project-Unstable/*
 jsd.yizex.cn/combine/gh/allegedcarrot4/Project-Unstable@*
@@ -6302,6 +6352,8 @@ jsd.yizex.cn/gh/TwiLabs/*
 jsd.yizex.cn/gh/Zaapiz/*
 jsd.yizex.cn/gh/Zanez-Arcade-Games/*
 jsd.yizex.cn/gh/achroma-ubg/*
+jsd.yizex.cn/gh/achroma-ubg/svg/*
+jsd.yizex.cn/gh/achroma-ubg/svg@*
 jsd.yizex.cn/gh/aethergamesofficial/*
 jsd.yizex.cn/gh/allegedcarrot4/Project-Unstable/*
 jsd.yizex.cn/gh/allegedcarrot4/Project-Unstable@*
@@ -6600,6 +6652,8 @@ jsdelivr.b-cdn.net/combine/gh/TwiLabs/*
 jsdelivr.b-cdn.net/combine/gh/Zaapiz/*
 jsdelivr.b-cdn.net/combine/gh/Zanez-Arcade-Games/*
 jsdelivr.b-cdn.net/combine/gh/achroma-ubg/*
+jsdelivr.b-cdn.net/combine/gh/achroma-ubg/svg/*
+jsdelivr.b-cdn.net/combine/gh/achroma-ubg/svg@*
 jsdelivr.b-cdn.net/combine/gh/aethergamesofficial/*
 jsdelivr.b-cdn.net/combine/gh/allegedcarrot4/Project-Unstable/*
 jsdelivr.b-cdn.net/combine/gh/allegedcarrot4/Project-Unstable@*
@@ -6804,6 +6858,8 @@ jsdelivr.b-cdn.net/gh/TwiLabs/*
 jsdelivr.b-cdn.net/gh/Zaapiz/*
 jsdelivr.b-cdn.net/gh/Zanez-Arcade-Games/*
 jsdelivr.b-cdn.net/gh/achroma-ubg/*
+jsdelivr.b-cdn.net/gh/achroma-ubg/svg/*
+jsdelivr.b-cdn.net/gh/achroma-ubg/svg@*
 jsdelivr.b-cdn.net/gh/aethergamesofficial/*
 jsdelivr.b-cdn.net/gh/allegedcarrot4/Project-Unstable/*
 jsdelivr.b-cdn.net/gh/allegedcarrot4/Project-Unstable@*
@@ -7102,6 +7158,8 @@ originfastly.jsdelivr.net/combine/gh/TwiLabs/*
 originfastly.jsdelivr.net/combine/gh/Zaapiz/*
 originfastly.jsdelivr.net/combine/gh/Zanez-Arcade-Games/*
 originfastly.jsdelivr.net/combine/gh/achroma-ubg/*
+originfastly.jsdelivr.net/combine/gh/achroma-ubg/svg/*
+originfastly.jsdelivr.net/combine/gh/achroma-ubg/svg@*
 originfastly.jsdelivr.net/combine/gh/aethergamesofficial/*
 originfastly.jsdelivr.net/combine/gh/allegedcarrot4/Project-Unstable/*
 originfastly.jsdelivr.net/combine/gh/allegedcarrot4/Project-Unstable@*
@@ -7306,6 +7364,8 @@ originfastly.jsdelivr.net/gh/TwiLabs/*
 originfastly.jsdelivr.net/gh/Zaapiz/*
 originfastly.jsdelivr.net/gh/Zanez-Arcade-Games/*
 originfastly.jsdelivr.net/gh/achroma-ubg/*
+originfastly.jsdelivr.net/gh/achroma-ubg/svg/*
+originfastly.jsdelivr.net/gh/achroma-ubg/svg@*
 originfastly.jsdelivr.net/gh/aethergamesofficial/*
 originfastly.jsdelivr.net/gh/allegedcarrot4/Project-Unstable/*
 originfastly.jsdelivr.net/gh/allegedcarrot4/Project-Unstable@*
@@ -7604,6 +7664,8 @@ quantil.jsdelivr.net/combine/gh/TwiLabs/*
 quantil.jsdelivr.net/combine/gh/Zaapiz/*
 quantil.jsdelivr.net/combine/gh/Zanez-Arcade-Games/*
 quantil.jsdelivr.net/combine/gh/achroma-ubg/*
+quantil.jsdelivr.net/combine/gh/achroma-ubg/svg/*
+quantil.jsdelivr.net/combine/gh/achroma-ubg/svg@*
 quantil.jsdelivr.net/combine/gh/aethergamesofficial/*
 quantil.jsdelivr.net/combine/gh/allegedcarrot4/Project-Unstable/*
 quantil.jsdelivr.net/combine/gh/allegedcarrot4/Project-Unstable@*
@@ -7808,6 +7870,8 @@ quantil.jsdelivr.net/gh/TwiLabs/*
 quantil.jsdelivr.net/gh/Zaapiz/*
 quantil.jsdelivr.net/gh/Zanez-Arcade-Games/*
 quantil.jsdelivr.net/gh/achroma-ubg/*
+quantil.jsdelivr.net/gh/achroma-ubg/svg/*
+quantil.jsdelivr.net/gh/achroma-ubg/svg@*
 quantil.jsdelivr.net/gh/aethergamesofficial/*
 quantil.jsdelivr.net/gh/allegedcarrot4/Project-Unstable/*
 quantil.jsdelivr.net/gh/allegedcarrot4/Project-Unstable@*
@@ -8150,6 +8214,8 @@ raw.esm.sh/gh/TwiLabs/*
 raw.esm.sh/gh/Zaapiz/*
 raw.esm.sh/gh/Zanez-Arcade-Games/*
 raw.esm.sh/gh/achroma-ubg/*
+raw.esm.sh/gh/achroma-ubg/svg/*
+raw.esm.sh/gh/achroma-ubg/svg@*
 raw.esm.sh/gh/aethergamesofficial/*
 raw.esm.sh/gh/allegedcarrot4/Project-Unstable/*
 raw.esm.sh/gh/allegedcarrot4/Project-Unstable@*
@@ -8405,6 +8471,8 @@ raw.githack.com/TwiLabs/*
 raw.githack.com/Zaapiz/*
 raw.githack.com/Zanez-Arcade-Games/*
 raw.githack.com/achroma-ubg/*
+raw.githack.com/achroma-ubg/svg/*
+raw.githack.com/achroma-ubg/svg@*
 raw.githack.com/aethergamesofficial/*
 raw.githack.com/allegedcarrot4/Project-Unstable/*
 raw.githack.com/allegedcarrot4/Project-Unstable@*
@@ -8612,6 +8680,8 @@ rawcdn.githack.com/TwiLabs/*
 rawcdn.githack.com/Zaapiz/*
 rawcdn.githack.com/Zanez-Arcade-Games/*
 rawcdn.githack.com/achroma-ubg/*
+rawcdn.githack.com/achroma-ubg/svg/*
+rawcdn.githack.com/achroma-ubg/svg@*
 rawcdn.githack.com/aethergamesofficial/*
 rawcdn.githack.com/allegedcarrot4/Project-Unstable/*
 rawcdn.githack.com/allegedcarrot4/Project-Unstable@*
@@ -8765,6 +8835,7 @@ s3.amazonaws.com/educationate*
 s3.amazonaws.com/elliotslinks-tnjavxyp*
 s3.amazonaws.com/fernisbest*
 s3.amazonaws.com/fernlinks*
+s3.amazonaws.com/kitestudy*
 s3.amazonaws.com/lsrelay-a*
 s3.amazonaws.com/lucidestatic*
 s3.amazonaws.com/notehaven*
@@ -8778,6 +8849,7 @@ s3.amazonaws.com/superbull*
 s3.dualstack.us-east-1.amazonaws.com/superbull*
 s3.us-east-1.amazonaws.com/studyorbit*
 s3.us-east-1.amazonaws.com/superbull*
+s3.us-west-1.amazonaws.com/strawberri-261207-0dev11*
 s4.zstatic.net/combine/gh/2hz4kjwbr5-ux/*
 s4.zstatic.net/combine/gh/619amandagaiser-del/*
 s4.zstatic.net/combine/gh/AetherGamesOfficial/*
@@ -8840,6 +8912,8 @@ s4.zstatic.net/combine/gh/TwiLabs/*
 s4.zstatic.net/combine/gh/Zaapiz/*
 s4.zstatic.net/combine/gh/Zanez-Arcade-Games/*
 s4.zstatic.net/combine/gh/achroma-ubg/*
+s4.zstatic.net/combine/gh/achroma-ubg/svg/*
+s4.zstatic.net/combine/gh/achroma-ubg/svg@*
 s4.zstatic.net/combine/gh/aethergamesofficial/*
 s4.zstatic.net/combine/gh/allegedcarrot4/Project-Unstable/*
 s4.zstatic.net/combine/gh/allegedcarrot4/Project-Unstable@*
@@ -9044,6 +9118,8 @@ s4.zstatic.net/gh/TwiLabs/*
 s4.zstatic.net/gh/Zaapiz/*
 s4.zstatic.net/gh/Zanez-Arcade-Games/*
 s4.zstatic.net/gh/achroma-ubg/*
+s4.zstatic.net/gh/achroma-ubg/svg/*
+s4.zstatic.net/gh/achroma-ubg/svg@*
 s4.zstatic.net/gh/aethergamesofficial/*
 s4.zstatic.net/gh/allegedcarrot4/Project-Unstable/*
 s4.zstatic.net/gh/allegedcarrot4/Project-Unstable@*
@@ -9404,6 +9480,8 @@ testingcf.jsdelivr.net/combine/gh/TwiLabs/*
 testingcf.jsdelivr.net/combine/gh/Zaapiz/*
 testingcf.jsdelivr.net/combine/gh/Zanez-Arcade-Games/*
 testingcf.jsdelivr.net/combine/gh/achroma-ubg/*
+testingcf.jsdelivr.net/combine/gh/achroma-ubg/svg/*
+testingcf.jsdelivr.net/combine/gh/achroma-ubg/svg@*
 testingcf.jsdelivr.net/combine/gh/aethergamesofficial/*
 testingcf.jsdelivr.net/combine/gh/allegedcarrot4/Project-Unstable/*
 testingcf.jsdelivr.net/combine/gh/allegedcarrot4/Project-Unstable@*
@@ -9608,6 +9686,8 @@ testingcf.jsdelivr.net/gh/TwiLabs/*
 testingcf.jsdelivr.net/gh/Zaapiz/*
 testingcf.jsdelivr.net/gh/Zanez-Arcade-Games/*
 testingcf.jsdelivr.net/gh/achroma-ubg/*
+testingcf.jsdelivr.net/gh/achroma-ubg/svg/*
+testingcf.jsdelivr.net/gh/achroma-ubg/svg@*
 testingcf.jsdelivr.net/gh/aethergamesofficial/*
 testingcf.jsdelivr.net/gh/allegedcarrot4/Project-Unstable/*
 testingcf.jsdelivr.net/gh/allegedcarrot4/Project-Unstable@*
