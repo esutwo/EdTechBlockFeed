@@ -127,3 +127,10 @@ play.f2touch.com                   # 2026-12-08 review: "F2 Touch" browser port 
 d3j9h66py48dt2.cloudfront.net      # 2026-12-09 review: "fern" bypass app (from a bypass list); service-worker shell loading from unrelated mirror domains, same as d29nzunukwpbhb.cloudfront.net
 frogfrog.b-cdn.net                 # 2026-12-09 review: bypass site from a YouTube bypass video (was cloaked as "IXL"); Bunny zone now suspended, kept blocked in case it is re-enabled
 larp.asia                          # 2026-12-09 review: disguised bypass site; rotating fake education decoys ("KindPath", "ScholarGrid") behind a bot-check script that reloads into hidden content
+# 2026-12-10 review
+d32ios4n4x92rk.cloudfront.net      # 2026-12-10 review: "fern" bypass app (from a bypass list); same service-worker shell as d3j9h66py48dt2.cloudfront.net
+fern-261203-fequiy.s3-us-west-1.amazonaws.com   # 2026-12-10 review: "fern" bypass app in its own S3 bucket; page identical to d32ios4n4x92rk.cloudfront.net
+lum.livive.net                     # 2026-12-10 review: browser platformer game listed in a web-game-ports catalog (hostname only)
+dailyorbs.com                      # 2026-12-10 review: daily puzzle game site (bestdaily.games referral); fingerprint lapsed, kept blocked
+playobsidian.com                   # 2026-12-10 review: "Obsidian" game site (web ports, Flash titles, console emulators); fingerprint lapsed, kept blocked
+dr-ge-laoshi.global.ssl.fastly.net # 2026-12-10 review: proxy from a bypass list, cloaked as "Common Sense Healthcare"; backend down (503), kept blocked in case it returns

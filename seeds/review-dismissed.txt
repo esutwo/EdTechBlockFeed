@@ -161,3 +161,10 @@ g.ubgs.workers.dev                 # 2026-12-08 review: kept blocked (seeds/conf
 # 2026-12-09 review: blocked sites whose fingerprint lapsed; kept blocked via seeds/confirmed.txt
 frogfrog.b-cdn.net                 # 2026-12-09 review: kept blocked (seeds/confirmed.txt)
 larp.asia                          # 2026-12-09 review: kept blocked (seeds/confirmed.txt)
+# 2026-12-10 review
+automatio.ai                       # 2026-12-10 review: AI automation/coding agent product, not a game site (picked up from an llms.txt directory)
+cdn:gh/task4z/classroom-15x/images/008f38d1da/catclass/logo.svg   # 2026-12-10 review: live catclass.space loader; owner gh task4z blocked
+cdn:npm/@dogesploitdev/gnmath-npm/index.html   # 2026-12-10 review: live gn-math proxy "Workspace" page; package already blocked on every mirror (urls.txt)
+dailyorbs.com                      # 2026-12-10 review: kept blocked (seeds/confirmed.txt)
+playobsidian.com                   # 2026-12-10 review: kept blocked (seeds/confirmed.txt)
+dr-ge-laoshi.global.ssl.fastly.net # 2026-12-10 review: kept blocked (seeds/confirmed.txt)
