@@ -1172,6 +1172,7 @@ canutoregala.com.ar
 chateagratis.com.ar
 chathispano.com.ar
 chatsfriends.com.ar
+o18hypoew2.cjmax.com.ar
 copero.com.ar
 media.copero.com.ar
 bump.cristiangallo.com.ar
@@ -10617,11 +10618,13 @@ shop.en.yuzu-2.vpn64.de
 store.en.yuzu-2.vpn64.de
 test.en.yuzu-2.vpn64.de
 www.en.yuzu-2.vpn64.de
+dev.www.en.yuzu-2.vpn64.de
 mvd.yuzu-2.vpn64.de
 www.mvd.yuzu-2.vpn64.de
 dev.nwww.yuzu-2.vpn64.de
 en.a.yuzu-4.vpn64.de
 old.en.a.yuzu-4.vpn64.de
+au.yuzu-4.vpn64.de
 blog.da.yuzu-4.vpn64.de
 notexistswordpress.da.yuzu-4.vpn64.de
 beta.e.yuzu-4.vpn64.de
@@ -16068,6 +16071,7 @@ kaycedoug-cyber.github.io
 kazuto0217.github.io
 kbhgamesonline.github.io
 kcheburek.github.io
+kdevarasetty7.github.io
 kebabfanpl.github.io
 kelvenclay19.github.io
 kenfin777.github.io
@@ -20594,6 +20598,7 @@ history.global.ssl.fastly.net
 holyunblocker.global.ssl.fastly.net
 homeroom.global.ssl.fastly.net
 hydra.global.ssl.fastly.net
+i-ready.global.ssl.fastly.net
 inbred.global.ssl.fastly.net
 incognito.global.ssl.fastly.net
 infrared.global.ssl.fastly.net
@@ -20724,6 +20729,7 @@ unblocked-games.global.ssl.fastly.net
 unblocked6.global.ssl.fastly.net
 unnamedservice.global.ssl.fastly.net
 us.global.ssl.fastly.net
+use-brunysixlwork.global.ssl.fastly.net
 uv.global.ssl.fastly.net
 vapor.global.ssl.fastly.net
 vault.global.ssl.fastly.net
@@ -21992,6 +21998,8 @@ whm.097update.cyberspeedtech.accesscam.org
 mvd.www.en.cyberspeedtech.accesscam.org
 0notexistsdev.update.cyberspeedtech.accesscam.org
 6www.10notexistswww.update.cyberspeedtech.accesscam.org
+65notexistsmvl.3dev.update.cyberspeedtech.accesscam.org
+765notexistsmvl.3dev.update.cyberspeedtech.accesscam.org
 4notexists7053dev.update.cyberspeedtech.accesscam.org
 5dnotexists7053dev.update.cyberspeedtech.accesscam.org
 65dnotexists7053dev.update.cyberspeedtech.accesscam.org
@@ -22011,6 +22019,7 @@ dev.update.axekqshr.scantemeh23ye32yeh.accesscam.org
 update.bdrjfyso.scantemeh23ye32yeh.accesscam.org
 update.uat.dev.scantemeh23ye32yeh.accesscam.org
 dev.update.dev.scantemeh23ye32yeh.accesscam.org
+update.www.dev.scantemeh23ye32yeh.accesscam.org
 7053whm.en.scantemeh23ye32yeh.accesscam.org
 update.www.henlrjbf.scantemeh23ye32yeh.accesscam.org
 update.irguqcsm.scantemeh23ye32yeh.accesscam.org
