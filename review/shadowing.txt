@@ -3,6 +3,7 @@
 # hijacked, and parent domains with several such subdomains (bursts).
 # Consider notifying the domain's owner; held ones are in review/held.txt.
 # host	status	signals	source
+0866042dev.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 086update.cbuohhfopapp.we.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 0dev.update.104-243-38-18.backname.io	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 0notexistsdev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -48,6 +49,7 @@ aero.uitgavepatroon.nl	confirmed	different-servers-than-parent	aggregator:https:
 afar.euasazic.ro	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 afro.carcano.me	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 afro.ladatap.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+ai.runro.io	pending	different-servers-than-parent	github-readme:marcelscruz/public-apis
 aircargo.maasrazinternational.com	confirmed	different-servers-than-parent	youtube:Fu5-REbcvIs
 airs.crisdantas.com.br	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 airs.keybusinessconnection.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -184,6 +186,7 @@ dauafwww.update.www.104-243-38-18.backname.io	confirmed	different-servers-than-p
 deb.nodesource.com	pending	different-servers-than-parent	youtube:OPEwgJE8ayA
 deend.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 deephook.mobx.games	confirmed	cname->d7r6vx111wgoq.cloudfront.net,different-servers-than-parent	github-readme:JefferyLee/awesome-vibe-coded-apps
+dev.gwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.login.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.nwww.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.test.scantemeh23ye32yeh.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -348,6 +351,7 @@ notexistsdev.dev.www.yuzu-1.vpn64.de	confirmed	different-servers-than-parent	url
 notexistsdev.we.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 notexistsen.backend.v2202211108857209545.megasrv.de	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 notexistsnotexists7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+notexistsnotexistswhm.nxngv.hgkf01001-fukuharakokihakami-sh1.camdvr.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 notexistsshop.dev.en.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 notexistsupdate.update.ygtumdwc.scantemeh23ye32yeh.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 notexistswordpress.da.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -529,14 +533,14 @@ zlami.unibutton.com	confirmed	different-servers-than-parent	aggregator:https://r
 
 # Parent domains with 3+ discovered subdomains in the last 14 days:
 # parent	subdomains	examples
-vpn64.de	46	086update.cbuohhfopapp.we.yuzu-4.vpn64.de au.yuzu-4.vpn64.de beta.e.yuzu-4.vpn64.de blog.da.yuzu-4.vpn64.de blog.en.yuzu-2.vpn64.de
+vpn64.de	47	086update.cbuohhfopapp.we.yuzu-4.vpn64.de au.yuzu-4.vpn64.de beta.e.yuzu-4.vpn64.de blog.da.yuzu-4.vpn64.de blog.en.yuzu-2.vpn64.de
 accesscam.org	40	0notexistsdev.update.cyberspeedtech.accesscam.org 210dev.cyberspeedtech.accesscam.org 2update.poc-cicd.bebanndakorou-scandj.accesscam.org 3staging.7053dev.update.cyberspeedtech.accesscam.org 4notexists7053dev.update.cyberspeedtech.accesscam.org
+loseyourip.com	15	0866042dev.update.asdf.loseyourip.com 1ubbzwi4r4ntvxfv.www.don3hi3docaakabm.asdf.loseyourip.com 2dev.update.asdf.loseyourip.com 54370532dev.update.asdf.loseyourip.com 66042dev.update.asdf.loseyourip.com
 backname.io	12	0dev.update.104-243-38-18.backname.io 4020dev.update.104-243-38-18.backname.io 5notexistsupdate.104-243-38-18.backname.io 650update.104-243-38-18.backname.io dauafwww.update.www.104-243-38-18.backname.io
-loseyourip.com	12	1ubbzwi4r4ntvxfv.www.don3hi3docaakabm.asdf.loseyourip.com 2dev.update.asdf.loseyourip.com 54370532dev.update.asdf.loseyourip.com 66042dev.update.asdf.loseyourip.com blog.don3hi3docaakabm.en.asdf.loseyourip.com
 syn-ack.eu	5	flver.syn-ack.eu kite.syn-ack.eu qasar.syn-ack.eu studyhub.syn-ack.eu sumi.syn-ack.eu
 g2g.asia	5	goguardian.g2g.asia goguardian2.g2g.asia goguardian3.g2g.asia goguardian4.g2g.asia goguardian5.g2g.asia
 clicademia.com	5	hotdog.clicademia.com hotdoggoodatfortnite.clicademia.com hotdoggy.clicademia.com vdrtes.clicademia.com vrdtesucksatfortnite.clicademia.com
-camdvr.org	3	54www.7api.hgkf01001-fukuharakokihakami-sh1.camdvr.org notexistscapi.hgkf01001-fukuharakokihakami-sh1.camdvr.org staging.capi.hgkf01001-fukuharakokihakami-sh1.camdvr.org
+camdvr.org	4	54www.7api.hgkf01001-fukuharakokihakami-sh1.camdvr.org notexistscapi.hgkf01001-fukuharakokihakami-sh1.camdvr.org notexistsnotexistswhm.nxngv.hgkf01001-fukuharakokihakami-sh1.camdvr.org staging.capi.hgkf01001-fukuharakokihakami-sh1.camdvr.org
 casacam.net	3	6v9m5ytzffbn6rsa.zx2lom.casacam.net kp.zx2lom.casacam.net vlr6ys2rs0tnh3mt.en.zx2lom.casacam.net
 tozsugianto.com	3	appeal.tozsugianto.com eta.tozsugianto.com jzxgm.tozsugianto.com
 com.ar	3	bull.leonbenasayag.com.ar o18hypoew2.cjmax.com.ar work.geo-sistemas.com.ar

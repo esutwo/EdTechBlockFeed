@@ -6325,6 +6325,7 @@ lopigames.com
 blog.don3hi3docaakabm.en.asdf.loseyourip.com
 ro40pwre16oz165e.en.asdf.loseyourip.com
 mvl.07705370532dev.update.asdf.loseyourip.com
+0866042dev.update.asdf.loseyourip.com
 2dev.update.asdf.loseyourip.com
 mvd.370532dev.update.asdf.loseyourip.com
 whm.40207705370532dev.update.asdf.loseyourip.com
@@ -10646,6 +10647,7 @@ mvd.e.yuzu-4.vpn64.de
 whm.rxjevwww.e.yuzu-4.vpn64.de
 test.e.yuzu-4.vpn64.de
 portal.eu.yuzu-4.vpn64.de
+dev.gwwea.yuzu-4.vpn64.de
 whm.dev.mw.yuzu-4.vpn64.de
 update.en.mw.yuzu-4.vpn64.de
 mvl.mw.yuzu-4.vpn64.de
@@ -22196,6 +22198,7 @@ calcsolver.org
 54www.7api.hgkf01001-fukuharakokihakami-sh1.camdvr.org
 staging.capi.hgkf01001-fukuharakokihakami-sh1.camdvr.org
 notexistscapi.hgkf01001-fukuharakokihakami-sh1.camdvr.org
+notexistsnotexistswhm.nxngv.hgkf01001-fukuharakokihakami-sh1.camdvr.org
 mvl.en.uhwhat123.camdvr.org
 yami-kawaii.camdvr.org
 *.candycrush.org
