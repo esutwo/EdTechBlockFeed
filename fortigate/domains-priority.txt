@@ -8049,6 +8049,8 @@ pokigames.com
 pokigamesonline.com
 *.pokiigame.com
 pokiigame.com
+*.pokitx.com
+pokitx.com
 *.pokugames.com
 pokugames.com
 eejezys7ha.polariband.com
@@ -14517,6 +14519,7 @@ geometryvibes.io
 2player-online.github.io
 2vision-rubx.github.io
 2ygty.github.io
+30nnguyen.github.io
 3kh0.github.io
 3kh0-hel.github.io
 3kh04ever.github.io
@@ -20130,6 +20133,7 @@ d1b8zsan60tues.cloudfront.net
 d1imv5hmyw4kfp.cloudfront.net
 d1ljihqku73jk2.cloudfront.net
 d1pgfzxl8xljfg.cloudfront.net
+d1qh2ou2210k6v.cloudfront.net
 d1rfp96tsy4brs.cloudfront.net
 d1sjxq8pnwjv9j.cloudfront.net
 d1tmbzjih4bfq6.cloudfront.net
