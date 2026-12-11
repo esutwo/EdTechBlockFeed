@@ -1254,7 +1254,6 @@ tessel.at
 topbrowsergames.at
 *.wordle.at
 wordle.at
-steam.ix.asn.au
 bros.dstand.com.au
 *.free-games.com.au
 free-games.com.au
@@ -2148,7 +2147,6 @@ szhong.4399.com
 dvv8mouqp2.72745.com
 lhwwvliajg.72745.com
 lpirl68qlb.72745.com
-cdn.mileweb.cs.steampowered.com.8686c.com
 *.888tragamonedas.com
 888tragamonedas.com
 *.8ballpool.com
@@ -3376,8 +3374,6 @@ cplegacy.com
 51-222-206-184.cprapid.com
 *.cpscount.com
 cpscount.com
-steam-content-dnld-1.apac-1-cdn.cqloud.com
-steam-content-dnld-1.eu-c1-cdn.cqloud.com
 *.crashgames.com
 crashgames.com
 *.crazy-cattle3d.com
@@ -6835,7 +6831,6 @@ mundogamers.com
 muplatas2.com
 *.murder-mystery-game.com
 murder-mystery-game.com
-steam.apac.qtlglb.com.mwcloudcdn.com
 *.my-free-games.com
 my-free-games.com
 *.my-serv.com
@@ -8185,9 +8180,6 @@ qiyaasgame.com
 roblox.qq.com
 *.qrmfgame.com
 qrmfgame.com
-steam.apac.qtlglb.com
-steam.eca.qtlglb.com
-steam.naeu.qtlglb.com
 db.quackprep.com
 db2.quackprep.com
 duck.quackprep.com
@@ -9071,8 +9063,6 @@ steamdeck.com
 steamgames.com
 *.steamstatic.com
 steamstatic.com
-*.steamtransparent.com
-steamtransparent.com
 *.steamusercontent.com
 steamusercontent.com
 *.steppedupdle.com
@@ -10646,6 +10636,7 @@ beta.e.yuzu-4.vpn64.de
 mvd.e.yuzu-4.vpn64.de
 whm.rxjevwww.e.yuzu-4.vpn64.de
 test.e.yuzu-4.vpn64.de
+en.yuzu-4.vpn64.de
 portal.eu.yuzu-4.vpn64.de
 dev.gwwea.yuzu-4.vpn64.de
 whm.dev.mw.yuzu-4.vpn64.de
@@ -15780,6 +15771,7 @@ hellkxxxi.github.io
 helloiamarealperson.github.io
 hellomrgoodie2-eng.github.io
 hellopir2.github.io
+helpmeid.github.io
 herbert2809.github.io
 herfbug.github.io
 hermes98761234.github.io
@@ -16145,6 +16137,7 @@ korifcan.github.io
 koushik-kt.github.io
 krillekz.github.io
 krish2248.github.io
+krishthesmart.github.io
 krispy1424.github.io
 krpather.github.io
 krunker-game.github.io
@@ -19956,6 +19949,7 @@ anchor3.b-cdn.net
 bloom13.b-cdn.net
 cedar9.b-cdn.net
 classnotes9.b-cdn.net
+creativepoems.b-cdn.net
 d22cacc37ef3cc12d1ff.b-cdn.net
 duck-math.b-cdn.net
 fable4.b-cdn.net
@@ -20175,7 +20169,6 @@ codetorch.net
 *.combatreloaded.net
 combatreloaded.net
 edge.steam-dns.top.comcast.net
-edge.steam-dns-2.top.comcast.net
 foxes.computersforpeace.net
 japan.computersforpeace.net
 *.connections-game.net
@@ -22049,6 +22042,7 @@ update.uat.dev.scantemeh23ye32yeh.accesscam.org
 dev.update.dev.scantemeh23ye32yeh.accesscam.org
 update.www.dev.scantemeh23ye32yeh.accesscam.org
 7053whm.en.scantemeh23ye32yeh.accesscam.org
+mvd.7053whm.en.scantemeh23ye32yeh.accesscam.org
 update.www.henlrjbf.scantemeh23ye32yeh.accesscam.org
 update.irguqcsm.scantemeh23ye32yeh.accesscam.org
 notexistsanotexistswhm.update.rynglqtv.scantemeh23ye32yeh.accesscam.org
@@ -22198,7 +22192,9 @@ cakemania.org
 calcsolver.org
 54www.7api.hgkf01001-fukuharakokihakami-sh1.camdvr.org
 staging.capi.hgkf01001-fukuharakokihakami-sh1.camdvr.org
+notexistswww.1dev.m.hgkf01001-fukuharakokihakami-sh1.camdvr.org
 notexistscapi.hgkf01001-fukuharakokihakami-sh1.camdvr.org
+notexistswww.9dev.nxngv.hgkf01001-fukuharakokihakami-sh1.camdvr.org
 notexistsnotexistswhm.nxngv.hgkf01001-fukuharakokihakami-sh1.camdvr.org
 mvl.en.uhwhat123.camdvr.org
 yami-kawaii.camdvr.org
