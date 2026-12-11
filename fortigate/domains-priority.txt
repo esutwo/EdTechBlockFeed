@@ -1117,6 +1117,7 @@ retrobowlcollege.web.app
 rocketbotroyale.web.app
 rooftopsnipers.web.app
 run3.web.app
+seuss-search-app.web.app
 slingdrift.web.app
 smashkarts.web.app
 soccerrandom.web.app
@@ -10627,6 +10628,7 @@ dev.www.en.yuzu-2.vpn64.de
 mvd.yuzu-2.vpn64.de
 www.mvd.yuzu-2.vpn64.de
 dev.nwww.yuzu-2.vpn64.de
+a.yuzu-4.vpn64.de
 en.a.yuzu-4.vpn64.de
 old.en.a.yuzu-4.vpn64.de
 au.yuzu-4.vpn64.de
@@ -10755,6 +10757,7 @@ mcsrc.dev
 games.meirmsn.dev
 *.monoxide.dev
 monoxide.dev
+mga-shadow-03.myaddr.dev
 071616-com-games.pages.dev
 100-games.pages.dev
 1990-arcade.pages.dev
@@ -13640,7 +13643,9 @@ backgammonworld.io
 650update.104-243-38-18.backname.io
 0dev.update.104-243-38-18.backname.io
 mvd.0dev.update.104-243-38-18.backname.io
+3w8eu7tf2t29z0iw.update.104-243-38-18.backname.io
 4020dev.update.104-243-38-18.backname.io
+650whm.update.104-243-38-18.backname.io
 whm.dev.update.104-243-38-18.backname.io
 en.update.104-243-38-18.backname.io
 whm.en.update.104-243-38-18.backname.io
@@ -19849,6 +19854,7 @@ mundijuegos.com.mx
 bestspark.oxsec.com.mx
 *.stickmanhook.com.mx
 stickmanhook.com.mx
+kisida-u-1.hospitaldelninodif.gob.mx
 *.juegos-poki.mx
 juegos-poki.mx
 *.minijuegos.mx
@@ -22028,6 +22034,7 @@ mvd.www.en.cyberspeedtech.accesscam.org
 65dnotexists7053dev.update.cyberspeedtech.accesscam.org
 3staging.7053dev.update.cyberspeedtech.accesscam.org
 staging.7053dev.update.cyberspeedtech.accesscam.org
+whm.7053dev.update.cyberspeedtech.accesscam.org
 765dnotexists7053dev.update.cyberspeedtech.accesscam.org
 83dev.update.cyberspeedtech.accesscam.org
 8765dnotexists7053dev.update.cyberspeedtech.accesscam.org
@@ -22426,6 +22433,7 @@ db.exampredictor.org
 db2.exampredictor.org
 duck.exampredictor.org
 maddox.exampredictor.org
+apstudyhub-xyz.explosionlearning.org
 *.fireboyandwatergirl.org
 fireboyandwatergirl.org
 *.fireboywatergirl.org
