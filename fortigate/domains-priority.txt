@@ -509,6 +509,7 @@ backend-games-oddlatent.vercel.app
 backgammon-io.vercel.app
 backyard-rascals.vercel.app
 basketballstarsunblocked.vercel.app
+bitcade-six.vercel.app
 bitlife-india.vercel.app
 bitlife-web.vercel.app
 blacksite-sable.vercel.app
@@ -2243,6 +2244,8 @@ agarioio.com
 agariomoddedserver.com
 *.agarz.com
 agarz.com
+*.agnostify.com
+agnostify.com
 *.ai-rebuilds.com
 ai-rebuilds.com
 *.aibuiltgames.com
@@ -11293,6 +11296,7 @@ level-devil.pages.dev
 leveldevil-unblocked.pages.dev
 lfgatlas.pages.dev
 like-games-in-roblox.pages.dev
+linen-folio.pages.dev
 linkedingameanswer-today.pages.dev
 little-play-preview-1dd31c85.pages.dev
 littlealchemy2.pages.dev
@@ -16907,6 +16911,7 @@ roblox-unblocked-game.github.io
 roblox-unblocked1.github.io
 robloxunblockedgames.github.io
 roboaaron.github.io
+robotyson2.github.io
 robsonfounar.github.io
 robwood17.github.io
 rocket-gamer76.github.io
@@ -19973,6 +19978,7 @@ raskb31tro0.map.azionedge.net
 si1aawmaz3w.map.azionedge.net
 uohlqsfi2d4.map.azionedge.net
 delightful-pebble-0477dc310.6.azurestaticapps.net
+green-sea-0d3c6490f.6.azurestaticapps.net
 anchor3.b-cdn.net
 bloom13.b-cdn.net
 cedar9.b-cdn.net
