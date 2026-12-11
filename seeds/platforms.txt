@@ -101,3 +101,4 @@ digitaloceanspaces.com             # 2026-12-02: DigitalOcean Spaces; <bucket>.<
 blob.core.windows.net              # 2026-12-02: Azure Blob static sites; <account>.blob.core.windows.net
 r2.dev                             # 2026-12-02: Cloudflare R2 public buckets; pub-<id>.r2.dev
 dpdns.org                          # 2026-12-04 review: free dynamic-DNS subdomains (DigitalPlat); <name>.dpdns.org
+kozow.com                          # 2026-12-11 review: Dynu dynamic-DNS domain; one subdomain per user (IXL-disguised proxy found on m8ne.kozow.com)

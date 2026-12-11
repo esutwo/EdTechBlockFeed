@@ -134,3 +134,9 @@ lum.livive.net                     # 2026-12-10 review: browser platformer game 
 dailyorbs.com                      # 2026-12-10 review: daily puzzle game site (bestdaily.games referral); fingerprint lapsed, kept blocked
 playobsidian.com                   # 2026-12-10 review: "Obsidian" game site (web ports, Flash titles, console emulators); fingerprint lapsed, kept blocked
 dr-ge-laoshi.global.ssl.fastly.net # 2026-12-10 review: proxy from a bypass list, cloaked as "Common Sense Healthcare"; backend down (503), kept blocked in case it returns
+# 2026-12-11 review
+notexists9neexfpcjhdgtsco.dev.m8ne.kozow.com   # 2026-12-11 review: Ultraviolet/bare-mux web proxy disguised as "IXL" on a dynamic-DNS wildcard name
+notexistsen.www.nuihythe.m8ne.kozow.com        # 2026-12-11 review: same IXL-disguised Ultraviolet proxy (same server as m8ne.kozow.com)
+m8ne.kozow.com                                 # 2026-12-11 review: base name of the IXL-disguised Ultraviolet proxy above (wildcard DNS, dedicated host)
+githubgames.silkandpepper.com                  # 2026-12-11 review: "githubgames" game mirror; now a parked page, kept blocked in case it returns
+rehan-profile.github.io                        # 2026-12-11 review: github.io host serving only a browser endless-runner game (root is empty); fingerprint lapsed, kept blocked

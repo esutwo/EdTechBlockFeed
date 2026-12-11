@@ -168,3 +168,7 @@ cdn:npm/@dogesploitdev/gnmath-npm/index.html   # 2026-12-10 review: live gn-math
 dailyorbs.com                      # 2026-12-10 review: kept blocked (seeds/confirmed.txt)
 playobsidian.com                   # 2026-12-10 review: kept blocked (seeds/confirmed.txt)
 dr-ge-laoshi.global.ssl.fastly.net # 2026-12-10 review: kept blocked (seeds/confirmed.txt)
+# 2026-12-11 review
+cdn:gh/mathissofun137/scramjet/packages/core/rewriter/native/flamegraph.svg   # 2026-12-11 review: profiler flame graph in a Scramjet proxy repo, not a loader; owner gh mathissofun137 already blocked
+githubgames.silkandpepper.com      # 2026-12-11 review: kept blocked (seeds/confirmed.txt)
+rehan-profile.github.io            # 2026-12-11 review: kept blocked (seeds/confirmed.txt)
