@@ -840,6 +840,7 @@ princeton-tower-defense.vercel.app
 prismscience.vercel.app
 project-87xpi.vercel.app
 project-bftvz.vercel.app
+project-kpmm0.vercel.app
 project-scythe.vercel.app
 quantum-backrooms.vercel.app
 quenq-jade.vercel.app
@@ -2290,6 +2291,7 @@ amazinggamesnetwork.com
 algebranotebook.s3.amazonaws.com
 atlasgeography.s3.amazonaws.com
 biologyworkbook.s3.amazonaws.com
+bullproxmwah.s3.amazonaws.com
 cedarprep.s3.amazonaws.com
 chemistryworkshop.s3.amazonaws.com
 cleverlearning.s3.amazonaws.com
@@ -2308,6 +2310,7 @@ sumimath.s3.amazonaws.com
 superbull.s3.amazonaws.com
 unblocked-games.s3.amazonaws.com
 fern-261203-fequiy.s3-us-west-1.amazonaws.com
+strawberri-261207-0dev11.s3-us-west-1.amazonaws.com
 bullbstlol.s3.dualstack.us-east-1.amazonaws.com
 fklarpers.s3.dualstack.us-east-1.amazonaws.com
 lessonloft.s3.dualstack.us-east-1.amazonaws.com
@@ -2315,6 +2318,7 @@ maplelearn.s3.dualstack.us-east-1.amazonaws.com
 mathkit.s3.dualstack.us-east-1.amazonaws.com
 strawberri-261110-p2cvcz.s3.dualstack.us-east-1.amazonaws.com
 superbull.s3.dualstack.us-east-1.amazonaws.com
+bullproxmwah.s3.us-east-1.amazonaws.com
 fklarpers.s3.us-east-1.amazonaws.com
 ilybull.s3.us-east-1.amazonaws.com
 lessonloft.s3.us-east-1.amazonaws.com
@@ -2330,6 +2334,7 @@ goldfield-homework-12.s3.us-east-2.amazonaws.com
 ironwood-classwork-3.s3.us-east-2.amazonaws.com
 lunar-k7q3m9x2.s3.us-east-2.amazonaws.com
 silvergate-classzone-5.s3.us-east-2.amazonaws.com
+fern-261203-fequiy.s3.dualstack.us-west-1.amazonaws.com
 strawberri-261207-0dev11.s3.us-west-1.amazonaws.com
 balk.amber-cypress.com
 *.ambergames.com
@@ -5443,8 +5448,12 @@ hazargames.com
 hazmobfps.com
 *.hcemobile.com
 hcemobile.com
+cinera.hciledcloud.com
 flvr.hciledcloud.com
 qasar.hciledcloud.com
+solara.hciledcloud.com
+utopia.hciledcloud.com
+voya.hciledcloud.com
 *.hdgames.com
 hdgames.com
 *.headlesschickengames.com
@@ -7569,6 +7578,8 @@ pizagame.com
 pizzaedition.com
 *.pizzaeditiongames.com
 pizzaeditiongames.com
+*.pizzaeditions.com
+pizzaeditions.com
 *.pkmnreborn.com
 pkmnreborn.com
 *.planete-games.com
@@ -9389,6 +9400,7 @@ acyl.thesqueakandoilchart.com
 thetexttospeech.com
 *.thetinyfishing.com
 thetinyfishing.com
+santaxmas.thevoiceexchange.com
 *.thewebsitesbridge.com
 thewebsitesbridge.com
 *.thewikigame.com
@@ -10650,6 +10662,7 @@ en.www.mw.yuzu-4.vpn64.de
 nmw.yuzu-4.vpn64.de
 www.nmw.yuzu-4.vpn64.de
 wp.nmyjjas.yuzu-4.vpn64.de
+mail.portal.yuzu-4.vpn64.de
 rxjeve.yuzu-4.vpn64.de
 whm.dev.rxjeve.yuzu-4.vpn64.de
 whm.uwqmdau.yuzu-4.vpn64.de
@@ -11956,6 +11969,7 @@ client.tlochsta.dev
 *.unblockedgames.dev
 unblockedgames.dev
 eaglercraft-launcher.vexr.dev
+larp.vexr.dev
 hoof-game.a2040404.workers.dev
 super-3t.aggiovato.workers.dev
 bloxcraft-ubg.bucket-ported.workers.dev
@@ -12264,6 +12278,7 @@ goodgamebigfarm.eu
 gtaweb.eu
 *.kapilands.eu
 kapilands.eu
+truffled.kaszonmuzeum.eu
 *.mahjong-free.eu
 mahjong-free.eu
 *.mahjong-igre.eu
@@ -14772,6 +14787,7 @@ azatlik29.github.io
 azenark.github.io
 azimdesings.github.io
 azproject123.github.io
+azprojectofficial.github.io
 b01092661738-prog.github.io
 b0bert1us.github.io
 b2geravesh-cmd.github.io
@@ -20164,12 +20180,15 @@ d3j9h66py48dt2.cloudfront.net
 d3mapax0c3izpi.cloudfront.net
 d3qubjunifc70f.cloudfront.net
 d3u0ui99s4kkgt.cloudfront.net
+d58b6j797id0l.cloudfront.net
 dbdb8oq1j5mbu.cloudfront.net
+dbzfherunw3ob.cloudfront.net
 dcxxzja60hx3x.cloudfront.net
 dg09bbdka95md.cloudfront.net
 dgdpxrbgp4v67.cloudfront.net
 dj334tuxfntx2.cloudfront.net
 dnrweqffuwjtx.cloudfront.net
+dntimje5ox7f3.cloudfront.net
 dosl6rc74a8u6.cloudfront.net
 gointerstellar.cloudwatch.net
 *.cloverpit.net
@@ -21326,6 +21345,7 @@ stressreliefgames.net
 sudokupuzzles.net
 *.supermario.net
 supermario.net
+pote-shadow01.swanndvr.net
 *.sybo.net
 sybo.net
 *.szgames.net
@@ -21427,8 +21447,13 @@ geometry11765.z13.web.core.windows.net
 nutrition80874.z13.web.core.windows.net
 robotics58512.z13.web.core.windows.net
 speech21031.z13.web.core.windows.net
+utcm.z13.web.core.windows.net
 worldhistory32749.z13.web.core.windows.net
 writing80376.z13.web.core.windows.net
+nqe9.z19.web.core.windows.net
+haq9.z21.web.core.windows.net
+icye.z5.web.core.windows.net
+gw1q.z9.web.core.windows.net
 *.winfy.net
 winfy.net
 *.wishlink.net
@@ -22143,6 +22168,7 @@ bitlife2.org
 bitlifegame.org
 *.bitlifeunblocked.org
 bitlifeunblocked.org
+blackmoon.blackstaropal.org
 *.blockblast.org
 blockblast.org
 *.blockblastfree.org
@@ -24483,6 +24509,7 @@ qasar.urrutia.us
 volleyrandom.us
 *.wildcatstudio.us
 wildcatstudio.us
+linewize.ferreindustrialtocome.com.ve
 mundijuegos.com.ve
 *.play.vg
 play.vg

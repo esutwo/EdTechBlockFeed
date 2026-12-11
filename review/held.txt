@@ -8,6 +8,7 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+bullproxmwah.s3.dualstack.us-east-1.amazonaws.com	2026-12-11	stalled bypass-list site with registers a service worker	https://bullproxmwah.s3.dualstack.us-east-1.amazonaws.com/index.html	https://bullproxmwah.s3.dualstack.us-east-1.amazonaws.com/index.html HTTP 200 title='BullBooks — Books for Investors &amp; Traders'
 cdn:gh/mathissofun137/scramjet/packages/core/rewriter/native/flamegraph.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/mathissofun137/scramjet@main/packages/core/rewriter/native/flamegraph.svg	https://cdn.jsdelivr.net/gh/mathissofun137/scramjet@main/packages/core/rewriter/native/flamegraph.svg HTTP 200 title=''
 githubgames.silkandpepper.com	2026-12-04	blocked, but the game fingerprint no longer matches	https://githubgames.silkandpepper.com/	https://githubgames.silkandpepper.com/ HTTP 200 title='Cloudflare Registrar'
 notexists9neexfpcjhdgtsco.dev.m8ne.kozow.com	2026-12-11	kozow.com is a top-10000 site (Tranco #8468); confirm manually	https://notexists9neexfpcjhdgtsco.dev.m8ne.kozow.com/	Math, Language Arts, Science, Social Studies, and Spanish' strong=[] weak=[] proxy=['/baremux/index.js', 'baremux', 'id="uv-form"']

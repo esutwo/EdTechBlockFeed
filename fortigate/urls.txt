@@ -8933,6 +8933,7 @@ rawcdn.githack.com/zanez-arcade-games/*
 s3.amazonaws.com/angelfern*
 s3.amazonaws.com/bulledu*
 s3.amazonaws.com/bullmath*
+s3.amazonaws.com/bullproxmwah*
 s3.amazonaws.com/bullubg*
 s3.amazonaws.com/caddyprep*
 s3.amazonaws.com/deaganfern*
@@ -8952,7 +8953,9 @@ s3.amazonaws.com/strawberrii*
 s3.amazonaws.com/strawbloom*
 s3.amazonaws.com/studyorbit*
 s3.amazonaws.com/superbull*
+s3.dualstack.us-east-1.amazonaws.com/bullproxmwah*
 s3.dualstack.us-east-1.amazonaws.com/superbull*
+s3.us-east-1.amazonaws.com/bullproxmwah*
 s3.us-east-1.amazonaws.com/studyorbit*
 s3.us-east-1.amazonaws.com/superbull*
 s3.us-west-1.amazonaws.com/strawberri-261207-0dev11*
