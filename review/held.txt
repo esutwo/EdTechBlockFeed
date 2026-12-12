@@ -8,7 +8,9 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+cdn:gh/fidgetsetc/mathpractice1482/index.html	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/fidgetsetc/mathpractice1482@main/index.html	https://cdn.jsdelivr.net/gh/fidgetsetc/mathpractice1482@main/index.html HTTP 200 title=''
 cdn:gh/mathissofun137/scramjet/packages/core/rewriter/native/flamegraph.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/mathissofun137/scramjet@main/packages/core/rewriter/native/flamegraph.svg	https://cdn.jsdelivr.net/gh/mathissofun137/scramjet@main/packages/core/rewriter/native/flamegraph.svg HTTP 200 title=''
+cdn:gh/zaka13alt/wg/gd/index.html	2026-11-21	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/zaka13alt/wg@main/gd/index.html	https://cdn.jsdelivr.net/gh/zaka13alt/wg@main/gd/index.html HTTP 200 title='Geometry Dash'
 githubgames.silkandpepper.com	2026-12-04	blocked, but the game fingerprint no longer matches	https://githubgames.silkandpepper.com/	https://githubgames.silkandpepper.com/ HTTP 200 title='Cloudflare Registrar'
 notexists9neexfpcjhdgtsco.dev.m8ne.kozow.com	2026-12-11	kozow.com is a top-10000 site (Tranco #8468); confirm manually	https://notexists9neexfpcjhdgtsco.dev.m8ne.kozow.com/	Math, Language Arts, Science, Social Studies, and Spanish' strong=[] weak=[] proxy=['/baremux/index.js', 'baremux', 'id="uv-form"']
 notexistsen.www.nuihythe.m8ne.kozow.com	2026-12-11	kozow.com is a top-10000 site (Tranco #8468); confirm manually	https://notexistsen.www.nuihythe.m8ne.kozow.com/	Math, Language Arts, Science, Social Studies, and Spanish' strong=[] weak=[] proxy=['/baremux/index.js', 'baremux', 'id="uv-form"']

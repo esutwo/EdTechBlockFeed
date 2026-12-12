@@ -660,6 +660,7 @@ freecell-online.vercel.app
 fundradar.vercel.app
 gal-arcade.vercel.app
 game-board-pi.vercel.app
+game-center-zeta-two.vercel.app
 game-galaxy-hub.vercel.app
 game-monetize-responsive-html-5-gam.vercel.app
 game-portal-client.vercel.app
@@ -10661,6 +10662,7 @@ dev.gwwea.yuzu-4.vpn64.de
 whm.dev.mw.yuzu-4.vpn64.de
 update.en.mw.yuzu-4.vpn64.de
 mvl.mw.yuzu-4.vpn64.de
+dev.www.mw.yuzu-4.vpn64.de
 en.www.mw.yuzu-4.vpn64.de
 nmw.yuzu-4.vpn64.de
 www.nmw.yuzu-4.vpn64.de
@@ -11989,6 +11991,7 @@ winf-dictionary.dk-ubg.workers.dev
 wirestone-park.helpful-learning.workers.dev
 kantmicrogames.lohyapkant.workers.dev
 nexus-games.metricsmedia.workers.dev
+eaglercraft.nyasys.workers.dev
 nexaplay.online-nexaplay.workers.dev
 theunblockedinitiative.p2pgames.workers.dev
 gotok-beta.parepmah000.workers.dev
@@ -13664,6 +13667,7 @@ backgammonworld.io
 650update.104-243-38-18.backname.io
 0dev.update.104-243-38-18.backname.io
 mvd.0dev.update.104-243-38-18.backname.io
+0uxsocen.update.104-243-38-18.backname.io
 3w8eu7tf2t29z0iw.update.104-243-38-18.backname.io
 4020dev.update.104-243-38-18.backname.io
 650whm.update.104-243-38-18.backname.io
@@ -15490,6 +15494,7 @@ eurpo.github.io
 evangoldberg1234.github.io
 evolutionsofgame.github.io
 ewang8268-hue.github.io
+ewop1118.github.io
 ex1tt-games.github.io
 exgg1453.github.io
 exoticghost404.github.io
@@ -15502,6 +15507,7 @@ faf-game.github.io
 faf-gamezs.github.io
 faf-gaming.github.io
 fafgamess.github.io
+fairytale-studios.github.io
 faisalnadeem470056-debug.github.io
 faisalnatour123-hue.github.io
 family-arcade.github.io
@@ -22046,6 +22052,8 @@ math.canvas-lms.22web.org
 *.67clicker.org
 67clicker.org
 games.aarp.org
+bebanndakorou-scandj.accesscam.org
+update.beta.ci.bebanndakorou-scandj.accesscam.org
 update.dev.ci.bebanndakorou-scandj.accesscam.org
 update.dihuyekl.bebanndakorou-scandj.accesscam.org
 dev.login.bebanndakorou-scandj.accesscam.org
