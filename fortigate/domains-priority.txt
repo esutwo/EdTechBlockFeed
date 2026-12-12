@@ -12523,6 +12523,8 @@ agarioplay.fun
 agbero-highway.fun
 *.amogus.fun
 amogus.fun
+*.arcade.fun
+arcade.fun
 *.basketballbros.fun
 basketballbros.fun
 *.basketballlegends.fun
