@@ -4703,6 +4703,8 @@ gamegutter.com
 gameh5plus.com
 *.gamehouse.com
 gamehouse.com
+*.gamehubstar.com
+gamehubstar.com
 *.gameinabottle.com
 gameinabottle.com
 *.gameistarz.com
@@ -15661,6 +15663,7 @@ garebear5245-ux.github.io
 gasgasgoose.github.io
 gatlin303.github.io
 gavinruls516.github.io
+gcodes13.github.io
 gd-codes.github.io
 gdcreatorschool.github.io
 gdub156.github.io
