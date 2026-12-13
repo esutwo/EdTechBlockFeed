@@ -38,6 +38,8 @@ miniapps.ai
 myriade.ai
 *.neon-arcade.ai
 neon-arcade.ai
+*.ourart.ai
+ourart.ai
 *.playdrop.ai
 playdrop.ai
 *.playgama.ai
@@ -364,6 +366,7 @@ ubg235.netlify.app
 ultrakill.netlify.app
 unblocked-games.netlify.app
 unblocked-games-free.netlify.app
+unblocked-games-now.netlify.app
 unblocked-games-wtf.netlify.app
 unblockedgames77.netlify.app
 unblockedswaggygames.netlify.app
@@ -16277,6 +16280,7 @@ lolygames.github.io
 lomuroundtheoutside.github.io
 london47990.github.io
 longhtd.github.io
+longreaf.github.io
 lonniebeal-droid.github.io
 lord-funion.github.io
 lord1egypt.github.io
@@ -16990,6 +16994,7 @@ run3-pro.github.io
 run3free.github.io
 run3unblocked.github.io
 runninghorse-games.github.io
+rupertgermann.github.io
 rusello25.github.io
 rx1ncreations.github.io
 ryanod52.github.io

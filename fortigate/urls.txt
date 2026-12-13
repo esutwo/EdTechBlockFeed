@@ -175,6 +175,7 @@ cdn.esm.sh/gh/jace01b-web/*
 cdn.esm.sh/gh/jcytech/*
 cdn.esm.sh/gh/johnalbertini14-glitch/openclaw-skills/*
 cdn.esm.sh/gh/johnalbertini14-glitch/openclaw-skills@*
+cdn.esm.sh/gh/julianlockibarra-cat/*
 cdn.esm.sh/gh/justin-city-games-and-more/Singlefile/*
 cdn.esm.sh/gh/justin-city-games-and-more/Singlefile@*
 cdn.esm.sh/gh/justin-city-games-and-more/singlefile/*
@@ -187,6 +188,8 @@ cdn.esm.sh/gh/kernel8901/ai-agent-skills-classification@*
 cdn.esm.sh/gh/kkudzu/*
 cdn.esm.sh/gh/ktxojdev/webportunion/*
 cdn.esm.sh/gh/ktxojdev/webportunion@*
+cdn.esm.sh/gh/lightspedfr/single/*
+cdn.esm.sh/gh/lightspedfr/single@*
 cdn.esm.sh/gh/lolration/*
 cdn.esm.sh/gh/ltorl/*
 cdn.esm.sh/gh/lucideproxy/svg/*
@@ -436,6 +439,7 @@ cdn.githubraw.com/jace01b-web/*
 cdn.githubraw.com/jcytech/*
 cdn.githubraw.com/johnalbertini14-glitch/openclaw-skills/*
 cdn.githubraw.com/johnalbertini14-glitch/openclaw-skills@*
+cdn.githubraw.com/julianlockibarra-cat/*
 cdn.githubraw.com/justin-city-games-and-more/Singlefile/*
 cdn.githubraw.com/justin-city-games-and-more/Singlefile@*
 cdn.githubraw.com/justin-city-games-and-more/singlefile/*
@@ -448,6 +452,8 @@ cdn.githubraw.com/kernel8901/ai-agent-skills-classification@*
 cdn.githubraw.com/kkudzu/*
 cdn.githubraw.com/ktxojdev/webportunion/*
 cdn.githubraw.com/ktxojdev/webportunion@*
+cdn.githubraw.com/lightspedfr/single/*
+cdn.githubraw.com/lightspedfr/single@*
 cdn.githubraw.com/lolration/*
 cdn.githubraw.com/ltorl/*
 cdn.githubraw.com/lucideproxy/svg/*
@@ -648,6 +654,7 @@ cdn.jsdelivr.net.cn/combine/gh/jace01b-web/*
 cdn.jsdelivr.net.cn/combine/gh/jcytech/*
 cdn.jsdelivr.net.cn/combine/gh/johnalbertini14-glitch/openclaw-skills/*
 cdn.jsdelivr.net.cn/combine/gh/johnalbertini14-glitch/openclaw-skills@*
+cdn.jsdelivr.net.cn/combine/gh/julianlockibarra-cat/*
 cdn.jsdelivr.net.cn/combine/gh/justin-city-games-and-more/Singlefile/*
 cdn.jsdelivr.net.cn/combine/gh/justin-city-games-and-more/Singlefile@*
 cdn.jsdelivr.net.cn/combine/gh/justin-city-games-and-more/singlefile/*
@@ -660,6 +667,8 @@ cdn.jsdelivr.net.cn/combine/gh/kernel8901/ai-agent-skills-classification@*
 cdn.jsdelivr.net.cn/combine/gh/kkudzu/*
 cdn.jsdelivr.net.cn/combine/gh/ktxojdev/webportunion/*
 cdn.jsdelivr.net.cn/combine/gh/ktxojdev/webportunion@*
+cdn.jsdelivr.net.cn/combine/gh/lightspedfr/single/*
+cdn.jsdelivr.net.cn/combine/gh/lightspedfr/single@*
 cdn.jsdelivr.net.cn/combine/gh/lolration/*
 cdn.jsdelivr.net.cn/combine/gh/ltorl/*
 cdn.jsdelivr.net.cn/combine/gh/lucideproxy/svg/*
@@ -859,6 +868,7 @@ cdn.jsdelivr.net.cn/gh/jace01b-web/*
 cdn.jsdelivr.net.cn/gh/jcytech/*
 cdn.jsdelivr.net.cn/gh/johnalbertini14-glitch/openclaw-skills/*
 cdn.jsdelivr.net.cn/gh/johnalbertini14-glitch/openclaw-skills@*
+cdn.jsdelivr.net.cn/gh/julianlockibarra-cat/*
 cdn.jsdelivr.net.cn/gh/justin-city-games-and-more/Singlefile/*
 cdn.jsdelivr.net.cn/gh/justin-city-games-and-more/Singlefile@*
 cdn.jsdelivr.net.cn/gh/justin-city-games-and-more/singlefile/*
@@ -871,6 +881,8 @@ cdn.jsdelivr.net.cn/gh/kernel8901/ai-agent-skills-classification@*
 cdn.jsdelivr.net.cn/gh/kkudzu/*
 cdn.jsdelivr.net.cn/gh/ktxojdev/webportunion/*
 cdn.jsdelivr.net.cn/gh/ktxojdev/webportunion@*
+cdn.jsdelivr.net.cn/gh/lightspedfr/single/*
+cdn.jsdelivr.net.cn/gh/lightspedfr/single@*
 cdn.jsdelivr.net.cn/gh/lolration/*
 cdn.jsdelivr.net.cn/gh/ltorl/*
 cdn.jsdelivr.net.cn/gh/lucideproxy/svg/*
@@ -1164,6 +1176,7 @@ cdn.jsdelivr.net/combine/gh/jace01b-web/*
 cdn.jsdelivr.net/combine/gh/jcytech/*
 cdn.jsdelivr.net/combine/gh/johnalbertini14-glitch/openclaw-skills/*
 cdn.jsdelivr.net/combine/gh/johnalbertini14-glitch/openclaw-skills@*
+cdn.jsdelivr.net/combine/gh/julianlockibarra-cat/*
 cdn.jsdelivr.net/combine/gh/justin-city-games-and-more/Singlefile/*
 cdn.jsdelivr.net/combine/gh/justin-city-games-and-more/Singlefile@*
 cdn.jsdelivr.net/combine/gh/justin-city-games-and-more/singlefile/*
@@ -1176,6 +1189,8 @@ cdn.jsdelivr.net/combine/gh/kernel8901/ai-agent-skills-classification@*
 cdn.jsdelivr.net/combine/gh/kkudzu/*
 cdn.jsdelivr.net/combine/gh/ktxojdev/webportunion/*
 cdn.jsdelivr.net/combine/gh/ktxojdev/webportunion@*
+cdn.jsdelivr.net/combine/gh/lightspedfr/single/*
+cdn.jsdelivr.net/combine/gh/lightspedfr/single@*
 cdn.jsdelivr.net/combine/gh/lolration/*
 cdn.jsdelivr.net/combine/gh/ltorl/*
 cdn.jsdelivr.net/combine/gh/lucideproxy/svg/*
@@ -1375,6 +1390,7 @@ cdn.jsdelivr.net/gh/jace01b-web/*
 cdn.jsdelivr.net/gh/jcytech/*
 cdn.jsdelivr.net/gh/johnalbertini14-glitch/openclaw-skills/*
 cdn.jsdelivr.net/gh/johnalbertini14-glitch/openclaw-skills@*
+cdn.jsdelivr.net/gh/julianlockibarra-cat/*
 cdn.jsdelivr.net/gh/justin-city-games-and-more/Singlefile/*
 cdn.jsdelivr.net/gh/justin-city-games-and-more/Singlefile@*
 cdn.jsdelivr.net/gh/justin-city-games-and-more/singlefile/*
@@ -1387,6 +1403,8 @@ cdn.jsdelivr.net/gh/kernel8901/ai-agent-skills-classification@*
 cdn.jsdelivr.net/gh/kkudzu/*
 cdn.jsdelivr.net/gh/ktxojdev/webportunion/*
 cdn.jsdelivr.net/gh/ktxojdev/webportunion@*
+cdn.jsdelivr.net/gh/lightspedfr/single/*
+cdn.jsdelivr.net/gh/lightspedfr/single@*
 cdn.jsdelivr.net/gh/lolration/*
 cdn.jsdelivr.net/gh/ltorl/*
 cdn.jsdelivr.net/gh/lucideproxy/svg/*
@@ -1682,6 +1700,7 @@ cdn.jsdmirror.com/combine/gh/jace01b-web/*
 cdn.jsdmirror.com/combine/gh/jcytech/*
 cdn.jsdmirror.com/combine/gh/johnalbertini14-glitch/openclaw-skills/*
 cdn.jsdmirror.com/combine/gh/johnalbertini14-glitch/openclaw-skills@*
+cdn.jsdmirror.com/combine/gh/julianlockibarra-cat/*
 cdn.jsdmirror.com/combine/gh/justin-city-games-and-more/Singlefile/*
 cdn.jsdmirror.com/combine/gh/justin-city-games-and-more/Singlefile@*
 cdn.jsdmirror.com/combine/gh/justin-city-games-and-more/singlefile/*
@@ -1694,6 +1713,8 @@ cdn.jsdmirror.com/combine/gh/kernel8901/ai-agent-skills-classification@*
 cdn.jsdmirror.com/combine/gh/kkudzu/*
 cdn.jsdmirror.com/combine/gh/ktxojdev/webportunion/*
 cdn.jsdmirror.com/combine/gh/ktxojdev/webportunion@*
+cdn.jsdmirror.com/combine/gh/lightspedfr/single/*
+cdn.jsdmirror.com/combine/gh/lightspedfr/single@*
 cdn.jsdmirror.com/combine/gh/lolration/*
 cdn.jsdmirror.com/combine/gh/ltorl/*
 cdn.jsdmirror.com/combine/gh/lucideproxy/svg/*
@@ -1893,6 +1914,7 @@ cdn.jsdmirror.com/gh/jace01b-web/*
 cdn.jsdmirror.com/gh/jcytech/*
 cdn.jsdmirror.com/gh/johnalbertini14-glitch/openclaw-skills/*
 cdn.jsdmirror.com/gh/johnalbertini14-glitch/openclaw-skills@*
+cdn.jsdmirror.com/gh/julianlockibarra-cat/*
 cdn.jsdmirror.com/gh/justin-city-games-and-more/Singlefile/*
 cdn.jsdmirror.com/gh/justin-city-games-and-more/Singlefile@*
 cdn.jsdmirror.com/gh/justin-city-games-and-more/singlefile/*
@@ -1905,6 +1927,8 @@ cdn.jsdmirror.com/gh/kernel8901/ai-agent-skills-classification@*
 cdn.jsdmirror.com/gh/kkudzu/*
 cdn.jsdmirror.com/gh/ktxojdev/webportunion/*
 cdn.jsdmirror.com/gh/ktxojdev/webportunion@*
+cdn.jsdmirror.com/gh/lightspedfr/single/*
+cdn.jsdmirror.com/gh/lightspedfr/single@*
 cdn.jsdmirror.com/gh/lolration/*
 cdn.jsdmirror.com/gh/ltorl/*
 cdn.jsdmirror.com/gh/lucideproxy/svg/*
@@ -2198,6 +2222,7 @@ cdn.statically.io/gh/jace01b-web/*
 cdn.statically.io/gh/jcytech/*
 cdn.statically.io/gh/johnalbertini14-glitch/openclaw-skills/*
 cdn.statically.io/gh/johnalbertini14-glitch/openclaw-skills@*
+cdn.statically.io/gh/julianlockibarra-cat/*
 cdn.statically.io/gh/justin-city-games-and-more/Singlefile/*
 cdn.statically.io/gh/justin-city-games-and-more/Singlefile@*
 cdn.statically.io/gh/justin-city-games-and-more/singlefile/*
@@ -2210,6 +2235,8 @@ cdn.statically.io/gh/kernel8901/ai-agent-skills-classification@*
 cdn.statically.io/gh/kkudzu/*
 cdn.statically.io/gh/ktxojdev/webportunion/*
 cdn.statically.io/gh/ktxojdev/webportunion@*
+cdn.statically.io/gh/lightspedfr/single/*
+cdn.statically.io/gh/lightspedfr/single@*
 cdn.statically.io/gh/lolration/*
 cdn.statically.io/gh/ltorl/*
 cdn.statically.io/gh/lucideproxy/svg/*
@@ -2409,6 +2436,7 @@ cdn.staticdelivr.com/combine/gh/jace01b-web/*
 cdn.staticdelivr.com/combine/gh/jcytech/*
 cdn.staticdelivr.com/combine/gh/johnalbertini14-glitch/openclaw-skills/*
 cdn.staticdelivr.com/combine/gh/johnalbertini14-glitch/openclaw-skills@*
+cdn.staticdelivr.com/combine/gh/julianlockibarra-cat/*
 cdn.staticdelivr.com/combine/gh/justin-city-games-and-more/Singlefile/*
 cdn.staticdelivr.com/combine/gh/justin-city-games-and-more/Singlefile@*
 cdn.staticdelivr.com/combine/gh/justin-city-games-and-more/singlefile/*
@@ -2421,6 +2449,8 @@ cdn.staticdelivr.com/combine/gh/kernel8901/ai-agent-skills-classification@*
 cdn.staticdelivr.com/combine/gh/kkudzu/*
 cdn.staticdelivr.com/combine/gh/ktxojdev/webportunion/*
 cdn.staticdelivr.com/combine/gh/ktxojdev/webportunion@*
+cdn.staticdelivr.com/combine/gh/lightspedfr/single/*
+cdn.staticdelivr.com/combine/gh/lightspedfr/single@*
 cdn.staticdelivr.com/combine/gh/lolration/*
 cdn.staticdelivr.com/combine/gh/ltorl/*
 cdn.staticdelivr.com/combine/gh/lucideproxy/svg/*
@@ -2620,6 +2650,7 @@ cdn.staticdelivr.com/gh/jace01b-web/*
 cdn.staticdelivr.com/gh/jcytech/*
 cdn.staticdelivr.com/gh/johnalbertini14-glitch/openclaw-skills/*
 cdn.staticdelivr.com/gh/johnalbertini14-glitch/openclaw-skills@*
+cdn.staticdelivr.com/gh/julianlockibarra-cat/*
 cdn.staticdelivr.com/gh/justin-city-games-and-more/Singlefile/*
 cdn.staticdelivr.com/gh/justin-city-games-and-more/Singlefile@*
 cdn.staticdelivr.com/gh/justin-city-games-and-more/singlefile/*
@@ -2632,6 +2663,8 @@ cdn.staticdelivr.com/gh/kernel8901/ai-agent-skills-classification@*
 cdn.staticdelivr.com/gh/kkudzu/*
 cdn.staticdelivr.com/gh/ktxojdev/webportunion/*
 cdn.staticdelivr.com/gh/ktxojdev/webportunion@*
+cdn.staticdelivr.com/gh/lightspedfr/single/*
+cdn.staticdelivr.com/gh/lightspedfr/single@*
 cdn.staticdelivr.com/gh/lolration/*
 cdn.staticdelivr.com/gh/ltorl/*
 cdn.staticdelivr.com/gh/lucideproxy/svg/*
@@ -2925,6 +2958,7 @@ code.webcache.cn/combine/gh/jace01b-web/*
 code.webcache.cn/combine/gh/jcytech/*
 code.webcache.cn/combine/gh/johnalbertini14-glitch/openclaw-skills/*
 code.webcache.cn/combine/gh/johnalbertini14-glitch/openclaw-skills@*
+code.webcache.cn/combine/gh/julianlockibarra-cat/*
 code.webcache.cn/combine/gh/justin-city-games-and-more/Singlefile/*
 code.webcache.cn/combine/gh/justin-city-games-and-more/Singlefile@*
 code.webcache.cn/combine/gh/justin-city-games-and-more/singlefile/*
@@ -2937,6 +2971,8 @@ code.webcache.cn/combine/gh/kernel8901/ai-agent-skills-classification@*
 code.webcache.cn/combine/gh/kkudzu/*
 code.webcache.cn/combine/gh/ktxojdev/webportunion/*
 code.webcache.cn/combine/gh/ktxojdev/webportunion@*
+code.webcache.cn/combine/gh/lightspedfr/single/*
+code.webcache.cn/combine/gh/lightspedfr/single@*
 code.webcache.cn/combine/gh/lolration/*
 code.webcache.cn/combine/gh/ltorl/*
 code.webcache.cn/combine/gh/lucideproxy/svg/*
@@ -3136,6 +3172,7 @@ code.webcache.cn/gh/jace01b-web/*
 code.webcache.cn/gh/jcytech/*
 code.webcache.cn/gh/johnalbertini14-glitch/openclaw-skills/*
 code.webcache.cn/gh/johnalbertini14-glitch/openclaw-skills@*
+code.webcache.cn/gh/julianlockibarra-cat/*
 code.webcache.cn/gh/justin-city-games-and-more/Singlefile/*
 code.webcache.cn/gh/justin-city-games-and-more/Singlefile@*
 code.webcache.cn/gh/justin-city-games-and-more/singlefile/*
@@ -3148,6 +3185,8 @@ code.webcache.cn/gh/kernel8901/ai-agent-skills-classification@*
 code.webcache.cn/gh/kkudzu/*
 code.webcache.cn/gh/ktxojdev/webportunion/*
 code.webcache.cn/gh/ktxojdev/webportunion@*
+code.webcache.cn/gh/lightspedfr/single/*
+code.webcache.cn/gh/lightspedfr/single@*
 code.webcache.cn/gh/lolration/*
 code.webcache.cn/gh/ltorl/*
 code.webcache.cn/gh/lucideproxy/svg/*
@@ -3491,6 +3530,7 @@ esm.sh/gh/jace01b-web/*
 esm.sh/gh/jcytech/*
 esm.sh/gh/johnalbertini14-glitch/openclaw-skills/*
 esm.sh/gh/johnalbertini14-glitch/openclaw-skills@*
+esm.sh/gh/julianlockibarra-cat/*
 esm.sh/gh/justin-city-games-and-more/Singlefile/*
 esm.sh/gh/justin-city-games-and-more/Singlefile@*
 esm.sh/gh/justin-city-games-and-more/singlefile/*
@@ -3503,6 +3543,8 @@ esm.sh/gh/kernel8901/ai-agent-skills-classification@*
 esm.sh/gh/kkudzu/*
 esm.sh/gh/ktxojdev/webportunion/*
 esm.sh/gh/ktxojdev/webportunion@*
+esm.sh/gh/lightspedfr/single/*
+esm.sh/gh/lightspedfr/single@*
 esm.sh/gh/lolration/*
 esm.sh/gh/ltorl/*
 esm.sh/gh/lucideproxy/svg/*
@@ -3753,6 +3795,7 @@ fastly.jsdelivr.net/combine/gh/jace01b-web/*
 fastly.jsdelivr.net/combine/gh/jcytech/*
 fastly.jsdelivr.net/combine/gh/johnalbertini14-glitch/openclaw-skills/*
 fastly.jsdelivr.net/combine/gh/johnalbertini14-glitch/openclaw-skills@*
+fastly.jsdelivr.net/combine/gh/julianlockibarra-cat/*
 fastly.jsdelivr.net/combine/gh/justin-city-games-and-more/Singlefile/*
 fastly.jsdelivr.net/combine/gh/justin-city-games-and-more/Singlefile@*
 fastly.jsdelivr.net/combine/gh/justin-city-games-and-more/singlefile/*
@@ -3765,6 +3808,8 @@ fastly.jsdelivr.net/combine/gh/kernel8901/ai-agent-skills-classification@*
 fastly.jsdelivr.net/combine/gh/kkudzu/*
 fastly.jsdelivr.net/combine/gh/ktxojdev/webportunion/*
 fastly.jsdelivr.net/combine/gh/ktxojdev/webportunion@*
+fastly.jsdelivr.net/combine/gh/lightspedfr/single/*
+fastly.jsdelivr.net/combine/gh/lightspedfr/single@*
 fastly.jsdelivr.net/combine/gh/lolration/*
 fastly.jsdelivr.net/combine/gh/ltorl/*
 fastly.jsdelivr.net/combine/gh/lucideproxy/svg/*
@@ -3964,6 +4009,7 @@ fastly.jsdelivr.net/gh/jace01b-web/*
 fastly.jsdelivr.net/gh/jcytech/*
 fastly.jsdelivr.net/gh/johnalbertini14-glitch/openclaw-skills/*
 fastly.jsdelivr.net/gh/johnalbertini14-glitch/openclaw-skills@*
+fastly.jsdelivr.net/gh/julianlockibarra-cat/*
 fastly.jsdelivr.net/gh/justin-city-games-and-more/Singlefile/*
 fastly.jsdelivr.net/gh/justin-city-games-and-more/Singlefile@*
 fastly.jsdelivr.net/gh/justin-city-games-and-more/singlefile/*
@@ -3976,6 +4022,8 @@ fastly.jsdelivr.net/gh/kernel8901/ai-agent-skills-classification@*
 fastly.jsdelivr.net/gh/kkudzu/*
 fastly.jsdelivr.net/gh/ktxojdev/webportunion/*
 fastly.jsdelivr.net/gh/ktxojdev/webportunion@*
+fastly.jsdelivr.net/gh/lightspedfr/single/*
+fastly.jsdelivr.net/gh/lightspedfr/single@*
 fastly.jsdelivr.net/gh/lolration/*
 fastly.jsdelivr.net/gh/ltorl/*
 fastly.jsdelivr.net/gh/lucideproxy/svg/*
@@ -4269,6 +4317,7 @@ gcore.jsdelivr.net/combine/gh/jace01b-web/*
 gcore.jsdelivr.net/combine/gh/jcytech/*
 gcore.jsdelivr.net/combine/gh/johnalbertini14-glitch/openclaw-skills/*
 gcore.jsdelivr.net/combine/gh/johnalbertini14-glitch/openclaw-skills@*
+gcore.jsdelivr.net/combine/gh/julianlockibarra-cat/*
 gcore.jsdelivr.net/combine/gh/justin-city-games-and-more/Singlefile/*
 gcore.jsdelivr.net/combine/gh/justin-city-games-and-more/Singlefile@*
 gcore.jsdelivr.net/combine/gh/justin-city-games-and-more/singlefile/*
@@ -4281,6 +4330,8 @@ gcore.jsdelivr.net/combine/gh/kernel8901/ai-agent-skills-classification@*
 gcore.jsdelivr.net/combine/gh/kkudzu/*
 gcore.jsdelivr.net/combine/gh/ktxojdev/webportunion/*
 gcore.jsdelivr.net/combine/gh/ktxojdev/webportunion@*
+gcore.jsdelivr.net/combine/gh/lightspedfr/single/*
+gcore.jsdelivr.net/combine/gh/lightspedfr/single@*
 gcore.jsdelivr.net/combine/gh/lolration/*
 gcore.jsdelivr.net/combine/gh/ltorl/*
 gcore.jsdelivr.net/combine/gh/lucideproxy/svg/*
@@ -4480,6 +4531,7 @@ gcore.jsdelivr.net/gh/jace01b-web/*
 gcore.jsdelivr.net/gh/jcytech/*
 gcore.jsdelivr.net/gh/johnalbertini14-glitch/openclaw-skills/*
 gcore.jsdelivr.net/gh/johnalbertini14-glitch/openclaw-skills@*
+gcore.jsdelivr.net/gh/julianlockibarra-cat/*
 gcore.jsdelivr.net/gh/justin-city-games-and-more/Singlefile/*
 gcore.jsdelivr.net/gh/justin-city-games-and-more/Singlefile@*
 gcore.jsdelivr.net/gh/justin-city-games-and-more/singlefile/*
@@ -4492,6 +4544,8 @@ gcore.jsdelivr.net/gh/kernel8901/ai-agent-skills-classification@*
 gcore.jsdelivr.net/gh/kkudzu/*
 gcore.jsdelivr.net/gh/ktxojdev/webportunion/*
 gcore.jsdelivr.net/gh/ktxojdev/webportunion@*
+gcore.jsdelivr.net/gh/lightspedfr/single/*
+gcore.jsdelivr.net/gh/lightspedfr/single@*
 gcore.jsdelivr.net/gh/lolration/*
 gcore.jsdelivr.net/gh/ltorl/*
 gcore.jsdelivr.net/gh/lucideproxy/svg/*
@@ -4785,6 +4839,7 @@ jsd.cdn.zzko.cn/combine/gh/jace01b-web/*
 jsd.cdn.zzko.cn/combine/gh/jcytech/*
 jsd.cdn.zzko.cn/combine/gh/johnalbertini14-glitch/openclaw-skills/*
 jsd.cdn.zzko.cn/combine/gh/johnalbertini14-glitch/openclaw-skills@*
+jsd.cdn.zzko.cn/combine/gh/julianlockibarra-cat/*
 jsd.cdn.zzko.cn/combine/gh/justin-city-games-and-more/Singlefile/*
 jsd.cdn.zzko.cn/combine/gh/justin-city-games-and-more/Singlefile@*
 jsd.cdn.zzko.cn/combine/gh/justin-city-games-and-more/singlefile/*
@@ -4797,6 +4852,8 @@ jsd.cdn.zzko.cn/combine/gh/kernel8901/ai-agent-skills-classification@*
 jsd.cdn.zzko.cn/combine/gh/kkudzu/*
 jsd.cdn.zzko.cn/combine/gh/ktxojdev/webportunion/*
 jsd.cdn.zzko.cn/combine/gh/ktxojdev/webportunion@*
+jsd.cdn.zzko.cn/combine/gh/lightspedfr/single/*
+jsd.cdn.zzko.cn/combine/gh/lightspedfr/single@*
 jsd.cdn.zzko.cn/combine/gh/lolration/*
 jsd.cdn.zzko.cn/combine/gh/ltorl/*
 jsd.cdn.zzko.cn/combine/gh/lucideproxy/svg/*
@@ -4996,6 +5053,7 @@ jsd.cdn.zzko.cn/gh/jace01b-web/*
 jsd.cdn.zzko.cn/gh/jcytech/*
 jsd.cdn.zzko.cn/gh/johnalbertini14-glitch/openclaw-skills/*
 jsd.cdn.zzko.cn/gh/johnalbertini14-glitch/openclaw-skills@*
+jsd.cdn.zzko.cn/gh/julianlockibarra-cat/*
 jsd.cdn.zzko.cn/gh/justin-city-games-and-more/Singlefile/*
 jsd.cdn.zzko.cn/gh/justin-city-games-and-more/Singlefile@*
 jsd.cdn.zzko.cn/gh/justin-city-games-and-more/singlefile/*
@@ -5008,6 +5066,8 @@ jsd.cdn.zzko.cn/gh/kernel8901/ai-agent-skills-classification@*
 jsd.cdn.zzko.cn/gh/kkudzu/*
 jsd.cdn.zzko.cn/gh/ktxojdev/webportunion/*
 jsd.cdn.zzko.cn/gh/ktxojdev/webportunion@*
+jsd.cdn.zzko.cn/gh/lightspedfr/single/*
+jsd.cdn.zzko.cn/gh/lightspedfr/single@*
 jsd.cdn.zzko.cn/gh/lolration/*
 jsd.cdn.zzko.cn/gh/ltorl/*
 jsd.cdn.zzko.cn/gh/lucideproxy/svg/*
@@ -5301,6 +5361,7 @@ jsd.liiiu.cn/combine/gh/jace01b-web/*
 jsd.liiiu.cn/combine/gh/jcytech/*
 jsd.liiiu.cn/combine/gh/johnalbertini14-glitch/openclaw-skills/*
 jsd.liiiu.cn/combine/gh/johnalbertini14-glitch/openclaw-skills@*
+jsd.liiiu.cn/combine/gh/julianlockibarra-cat/*
 jsd.liiiu.cn/combine/gh/justin-city-games-and-more/Singlefile/*
 jsd.liiiu.cn/combine/gh/justin-city-games-and-more/Singlefile@*
 jsd.liiiu.cn/combine/gh/justin-city-games-and-more/singlefile/*
@@ -5313,6 +5374,8 @@ jsd.liiiu.cn/combine/gh/kernel8901/ai-agent-skills-classification@*
 jsd.liiiu.cn/combine/gh/kkudzu/*
 jsd.liiiu.cn/combine/gh/ktxojdev/webportunion/*
 jsd.liiiu.cn/combine/gh/ktxojdev/webportunion@*
+jsd.liiiu.cn/combine/gh/lightspedfr/single/*
+jsd.liiiu.cn/combine/gh/lightspedfr/single@*
 jsd.liiiu.cn/combine/gh/lolration/*
 jsd.liiiu.cn/combine/gh/ltorl/*
 jsd.liiiu.cn/combine/gh/lucideproxy/svg/*
@@ -5512,6 +5575,7 @@ jsd.liiiu.cn/gh/jace01b-web/*
 jsd.liiiu.cn/gh/jcytech/*
 jsd.liiiu.cn/gh/johnalbertini14-glitch/openclaw-skills/*
 jsd.liiiu.cn/gh/johnalbertini14-glitch/openclaw-skills@*
+jsd.liiiu.cn/gh/julianlockibarra-cat/*
 jsd.liiiu.cn/gh/justin-city-games-and-more/Singlefile/*
 jsd.liiiu.cn/gh/justin-city-games-and-more/Singlefile@*
 jsd.liiiu.cn/gh/justin-city-games-and-more/singlefile/*
@@ -5524,6 +5588,8 @@ jsd.liiiu.cn/gh/kernel8901/ai-agent-skills-classification@*
 jsd.liiiu.cn/gh/kkudzu/*
 jsd.liiiu.cn/gh/ktxojdev/webportunion/*
 jsd.liiiu.cn/gh/ktxojdev/webportunion@*
+jsd.liiiu.cn/gh/lightspedfr/single/*
+jsd.liiiu.cn/gh/lightspedfr/single@*
 jsd.liiiu.cn/gh/lolration/*
 jsd.liiiu.cn/gh/ltorl/*
 jsd.liiiu.cn/gh/lucideproxy/svg/*
@@ -5817,6 +5883,7 @@ jsd.onmicrosoft.cn/combine/gh/jace01b-web/*
 jsd.onmicrosoft.cn/combine/gh/jcytech/*
 jsd.onmicrosoft.cn/combine/gh/johnalbertini14-glitch/openclaw-skills/*
 jsd.onmicrosoft.cn/combine/gh/johnalbertini14-glitch/openclaw-skills@*
+jsd.onmicrosoft.cn/combine/gh/julianlockibarra-cat/*
 jsd.onmicrosoft.cn/combine/gh/justin-city-games-and-more/Singlefile/*
 jsd.onmicrosoft.cn/combine/gh/justin-city-games-and-more/Singlefile@*
 jsd.onmicrosoft.cn/combine/gh/justin-city-games-and-more/singlefile/*
@@ -5829,6 +5896,8 @@ jsd.onmicrosoft.cn/combine/gh/kernel8901/ai-agent-skills-classification@*
 jsd.onmicrosoft.cn/combine/gh/kkudzu/*
 jsd.onmicrosoft.cn/combine/gh/ktxojdev/webportunion/*
 jsd.onmicrosoft.cn/combine/gh/ktxojdev/webportunion@*
+jsd.onmicrosoft.cn/combine/gh/lightspedfr/single/*
+jsd.onmicrosoft.cn/combine/gh/lightspedfr/single@*
 jsd.onmicrosoft.cn/combine/gh/lolration/*
 jsd.onmicrosoft.cn/combine/gh/ltorl/*
 jsd.onmicrosoft.cn/combine/gh/lucideproxy/svg/*
@@ -6028,6 +6097,7 @@ jsd.onmicrosoft.cn/gh/jace01b-web/*
 jsd.onmicrosoft.cn/gh/jcytech/*
 jsd.onmicrosoft.cn/gh/johnalbertini14-glitch/openclaw-skills/*
 jsd.onmicrosoft.cn/gh/johnalbertini14-glitch/openclaw-skills@*
+jsd.onmicrosoft.cn/gh/julianlockibarra-cat/*
 jsd.onmicrosoft.cn/gh/justin-city-games-and-more/Singlefile/*
 jsd.onmicrosoft.cn/gh/justin-city-games-and-more/Singlefile@*
 jsd.onmicrosoft.cn/gh/justin-city-games-and-more/singlefile/*
@@ -6040,6 +6110,8 @@ jsd.onmicrosoft.cn/gh/kernel8901/ai-agent-skills-classification@*
 jsd.onmicrosoft.cn/gh/kkudzu/*
 jsd.onmicrosoft.cn/gh/ktxojdev/webportunion/*
 jsd.onmicrosoft.cn/gh/ktxojdev/webportunion@*
+jsd.onmicrosoft.cn/gh/lightspedfr/single/*
+jsd.onmicrosoft.cn/gh/lightspedfr/single@*
 jsd.onmicrosoft.cn/gh/lolration/*
 jsd.onmicrosoft.cn/gh/ltorl/*
 jsd.onmicrosoft.cn/gh/lucideproxy/svg/*
@@ -6333,6 +6405,7 @@ jsd.yizex.cn/combine/gh/jace01b-web/*
 jsd.yizex.cn/combine/gh/jcytech/*
 jsd.yizex.cn/combine/gh/johnalbertini14-glitch/openclaw-skills/*
 jsd.yizex.cn/combine/gh/johnalbertini14-glitch/openclaw-skills@*
+jsd.yizex.cn/combine/gh/julianlockibarra-cat/*
 jsd.yizex.cn/combine/gh/justin-city-games-and-more/Singlefile/*
 jsd.yizex.cn/combine/gh/justin-city-games-and-more/Singlefile@*
 jsd.yizex.cn/combine/gh/justin-city-games-and-more/singlefile/*
@@ -6345,6 +6418,8 @@ jsd.yizex.cn/combine/gh/kernel8901/ai-agent-skills-classification@*
 jsd.yizex.cn/combine/gh/kkudzu/*
 jsd.yizex.cn/combine/gh/ktxojdev/webportunion/*
 jsd.yizex.cn/combine/gh/ktxojdev/webportunion@*
+jsd.yizex.cn/combine/gh/lightspedfr/single/*
+jsd.yizex.cn/combine/gh/lightspedfr/single@*
 jsd.yizex.cn/combine/gh/lolration/*
 jsd.yizex.cn/combine/gh/ltorl/*
 jsd.yizex.cn/combine/gh/lucideproxy/svg/*
@@ -6544,6 +6619,7 @@ jsd.yizex.cn/gh/jace01b-web/*
 jsd.yizex.cn/gh/jcytech/*
 jsd.yizex.cn/gh/johnalbertini14-glitch/openclaw-skills/*
 jsd.yizex.cn/gh/johnalbertini14-glitch/openclaw-skills@*
+jsd.yizex.cn/gh/julianlockibarra-cat/*
 jsd.yizex.cn/gh/justin-city-games-and-more/Singlefile/*
 jsd.yizex.cn/gh/justin-city-games-and-more/Singlefile@*
 jsd.yizex.cn/gh/justin-city-games-and-more/singlefile/*
@@ -6556,6 +6632,8 @@ jsd.yizex.cn/gh/kernel8901/ai-agent-skills-classification@*
 jsd.yizex.cn/gh/kkudzu/*
 jsd.yizex.cn/gh/ktxojdev/webportunion/*
 jsd.yizex.cn/gh/ktxojdev/webportunion@*
+jsd.yizex.cn/gh/lightspedfr/single/*
+jsd.yizex.cn/gh/lightspedfr/single@*
 jsd.yizex.cn/gh/lolration/*
 jsd.yizex.cn/gh/ltorl/*
 jsd.yizex.cn/gh/lucideproxy/svg/*
@@ -6849,6 +6927,7 @@ jsdelivr.b-cdn.net/combine/gh/jace01b-web/*
 jsdelivr.b-cdn.net/combine/gh/jcytech/*
 jsdelivr.b-cdn.net/combine/gh/johnalbertini14-glitch/openclaw-skills/*
 jsdelivr.b-cdn.net/combine/gh/johnalbertini14-glitch/openclaw-skills@*
+jsdelivr.b-cdn.net/combine/gh/julianlockibarra-cat/*
 jsdelivr.b-cdn.net/combine/gh/justin-city-games-and-more/Singlefile/*
 jsdelivr.b-cdn.net/combine/gh/justin-city-games-and-more/Singlefile@*
 jsdelivr.b-cdn.net/combine/gh/justin-city-games-and-more/singlefile/*
@@ -6861,6 +6940,8 @@ jsdelivr.b-cdn.net/combine/gh/kernel8901/ai-agent-skills-classification@*
 jsdelivr.b-cdn.net/combine/gh/kkudzu/*
 jsdelivr.b-cdn.net/combine/gh/ktxojdev/webportunion/*
 jsdelivr.b-cdn.net/combine/gh/ktxojdev/webportunion@*
+jsdelivr.b-cdn.net/combine/gh/lightspedfr/single/*
+jsdelivr.b-cdn.net/combine/gh/lightspedfr/single@*
 jsdelivr.b-cdn.net/combine/gh/lolration/*
 jsdelivr.b-cdn.net/combine/gh/ltorl/*
 jsdelivr.b-cdn.net/combine/gh/lucideproxy/svg/*
@@ -7060,6 +7141,7 @@ jsdelivr.b-cdn.net/gh/jace01b-web/*
 jsdelivr.b-cdn.net/gh/jcytech/*
 jsdelivr.b-cdn.net/gh/johnalbertini14-glitch/openclaw-skills/*
 jsdelivr.b-cdn.net/gh/johnalbertini14-glitch/openclaw-skills@*
+jsdelivr.b-cdn.net/gh/julianlockibarra-cat/*
 jsdelivr.b-cdn.net/gh/justin-city-games-and-more/Singlefile/*
 jsdelivr.b-cdn.net/gh/justin-city-games-and-more/Singlefile@*
 jsdelivr.b-cdn.net/gh/justin-city-games-and-more/singlefile/*
@@ -7072,6 +7154,8 @@ jsdelivr.b-cdn.net/gh/kernel8901/ai-agent-skills-classification@*
 jsdelivr.b-cdn.net/gh/kkudzu/*
 jsdelivr.b-cdn.net/gh/ktxojdev/webportunion/*
 jsdelivr.b-cdn.net/gh/ktxojdev/webportunion@*
+jsdelivr.b-cdn.net/gh/lightspedfr/single/*
+jsdelivr.b-cdn.net/gh/lightspedfr/single@*
 jsdelivr.b-cdn.net/gh/lolration/*
 jsdelivr.b-cdn.net/gh/ltorl/*
 jsdelivr.b-cdn.net/gh/lucideproxy/svg/*
@@ -7365,6 +7449,7 @@ originfastly.jsdelivr.net/combine/gh/jace01b-web/*
 originfastly.jsdelivr.net/combine/gh/jcytech/*
 originfastly.jsdelivr.net/combine/gh/johnalbertini14-glitch/openclaw-skills/*
 originfastly.jsdelivr.net/combine/gh/johnalbertini14-glitch/openclaw-skills@*
+originfastly.jsdelivr.net/combine/gh/julianlockibarra-cat/*
 originfastly.jsdelivr.net/combine/gh/justin-city-games-and-more/Singlefile/*
 originfastly.jsdelivr.net/combine/gh/justin-city-games-and-more/Singlefile@*
 originfastly.jsdelivr.net/combine/gh/justin-city-games-and-more/singlefile/*
@@ -7377,6 +7462,8 @@ originfastly.jsdelivr.net/combine/gh/kernel8901/ai-agent-skills-classification@*
 originfastly.jsdelivr.net/combine/gh/kkudzu/*
 originfastly.jsdelivr.net/combine/gh/ktxojdev/webportunion/*
 originfastly.jsdelivr.net/combine/gh/ktxojdev/webportunion@*
+originfastly.jsdelivr.net/combine/gh/lightspedfr/single/*
+originfastly.jsdelivr.net/combine/gh/lightspedfr/single@*
 originfastly.jsdelivr.net/combine/gh/lolration/*
 originfastly.jsdelivr.net/combine/gh/ltorl/*
 originfastly.jsdelivr.net/combine/gh/lucideproxy/svg/*
@@ -7576,6 +7663,7 @@ originfastly.jsdelivr.net/gh/jace01b-web/*
 originfastly.jsdelivr.net/gh/jcytech/*
 originfastly.jsdelivr.net/gh/johnalbertini14-glitch/openclaw-skills/*
 originfastly.jsdelivr.net/gh/johnalbertini14-glitch/openclaw-skills@*
+originfastly.jsdelivr.net/gh/julianlockibarra-cat/*
 originfastly.jsdelivr.net/gh/justin-city-games-and-more/Singlefile/*
 originfastly.jsdelivr.net/gh/justin-city-games-and-more/Singlefile@*
 originfastly.jsdelivr.net/gh/justin-city-games-and-more/singlefile/*
@@ -7588,6 +7676,8 @@ originfastly.jsdelivr.net/gh/kernel8901/ai-agent-skills-classification@*
 originfastly.jsdelivr.net/gh/kkudzu/*
 originfastly.jsdelivr.net/gh/ktxojdev/webportunion/*
 originfastly.jsdelivr.net/gh/ktxojdev/webportunion@*
+originfastly.jsdelivr.net/gh/lightspedfr/single/*
+originfastly.jsdelivr.net/gh/lightspedfr/single@*
 originfastly.jsdelivr.net/gh/lolration/*
 originfastly.jsdelivr.net/gh/ltorl/*
 originfastly.jsdelivr.net/gh/lucideproxy/svg/*
@@ -7881,6 +7971,7 @@ quantil.jsdelivr.net/combine/gh/jace01b-web/*
 quantil.jsdelivr.net/combine/gh/jcytech/*
 quantil.jsdelivr.net/combine/gh/johnalbertini14-glitch/openclaw-skills/*
 quantil.jsdelivr.net/combine/gh/johnalbertini14-glitch/openclaw-skills@*
+quantil.jsdelivr.net/combine/gh/julianlockibarra-cat/*
 quantil.jsdelivr.net/combine/gh/justin-city-games-and-more/Singlefile/*
 quantil.jsdelivr.net/combine/gh/justin-city-games-and-more/Singlefile@*
 quantil.jsdelivr.net/combine/gh/justin-city-games-and-more/singlefile/*
@@ -7893,6 +7984,8 @@ quantil.jsdelivr.net/combine/gh/kernel8901/ai-agent-skills-classification@*
 quantil.jsdelivr.net/combine/gh/kkudzu/*
 quantil.jsdelivr.net/combine/gh/ktxojdev/webportunion/*
 quantil.jsdelivr.net/combine/gh/ktxojdev/webportunion@*
+quantil.jsdelivr.net/combine/gh/lightspedfr/single/*
+quantil.jsdelivr.net/combine/gh/lightspedfr/single@*
 quantil.jsdelivr.net/combine/gh/lolration/*
 quantil.jsdelivr.net/combine/gh/ltorl/*
 quantil.jsdelivr.net/combine/gh/lucideproxy/svg/*
@@ -8092,6 +8185,7 @@ quantil.jsdelivr.net/gh/jace01b-web/*
 quantil.jsdelivr.net/gh/jcytech/*
 quantil.jsdelivr.net/gh/johnalbertini14-glitch/openclaw-skills/*
 quantil.jsdelivr.net/gh/johnalbertini14-glitch/openclaw-skills@*
+quantil.jsdelivr.net/gh/julianlockibarra-cat/*
 quantil.jsdelivr.net/gh/justin-city-games-and-more/Singlefile/*
 quantil.jsdelivr.net/gh/justin-city-games-and-more/Singlefile@*
 quantil.jsdelivr.net/gh/justin-city-games-and-more/singlefile/*
@@ -8104,6 +8198,8 @@ quantil.jsdelivr.net/gh/kernel8901/ai-agent-skills-classification@*
 quantil.jsdelivr.net/gh/kkudzu/*
 quantil.jsdelivr.net/gh/ktxojdev/webportunion/*
 quantil.jsdelivr.net/gh/ktxojdev/webportunion@*
+quantil.jsdelivr.net/gh/lightspedfr/single/*
+quantil.jsdelivr.net/gh/lightspedfr/single@*
 quantil.jsdelivr.net/gh/lolration/*
 quantil.jsdelivr.net/gh/ltorl/*
 quantil.jsdelivr.net/gh/lucideproxy/svg/*
@@ -8441,6 +8537,7 @@ raw.esm.sh/gh/jace01b-web/*
 raw.esm.sh/gh/jcytech/*
 raw.esm.sh/gh/johnalbertini14-glitch/openclaw-skills/*
 raw.esm.sh/gh/johnalbertini14-glitch/openclaw-skills@*
+raw.esm.sh/gh/julianlockibarra-cat/*
 raw.esm.sh/gh/justin-city-games-and-more/Singlefile/*
 raw.esm.sh/gh/justin-city-games-and-more/Singlefile@*
 raw.esm.sh/gh/justin-city-games-and-more/singlefile/*
@@ -8453,6 +8550,8 @@ raw.esm.sh/gh/kernel8901/ai-agent-skills-classification@*
 raw.esm.sh/gh/kkudzu/*
 raw.esm.sh/gh/ktxojdev/webportunion/*
 raw.esm.sh/gh/ktxojdev/webportunion@*
+raw.esm.sh/gh/lightspedfr/single/*
+raw.esm.sh/gh/lightspedfr/single@*
 raw.esm.sh/gh/lolration/*
 raw.esm.sh/gh/ltorl/*
 raw.esm.sh/gh/lucideproxy/svg/*
@@ -8703,6 +8802,7 @@ raw.githack.com/jace01b-web/*
 raw.githack.com/jcytech/*
 raw.githack.com/johnalbertini14-glitch/openclaw-skills/*
 raw.githack.com/johnalbertini14-glitch/openclaw-skills@*
+raw.githack.com/julianlockibarra-cat/*
 raw.githack.com/justin-city-games-and-more/Singlefile/*
 raw.githack.com/justin-city-games-and-more/Singlefile@*
 raw.githack.com/justin-city-games-and-more/singlefile/*
@@ -8715,6 +8815,8 @@ raw.githack.com/kernel8901/ai-agent-skills-classification@*
 raw.githack.com/kkudzu/*
 raw.githack.com/ktxojdev/webportunion/*
 raw.githack.com/ktxojdev/webportunion@*
+raw.githack.com/lightspedfr/single/*
+raw.githack.com/lightspedfr/single@*
 raw.githack.com/lolration/*
 raw.githack.com/lolration/svg*
 raw.githack.com/ltorl/*
@@ -8917,6 +9019,7 @@ rawcdn.githack.com/jace01b-web/*
 rawcdn.githack.com/jcytech/*
 rawcdn.githack.com/johnalbertini14-glitch/openclaw-skills/*
 rawcdn.githack.com/johnalbertini14-glitch/openclaw-skills@*
+rawcdn.githack.com/julianlockibarra-cat/*
 rawcdn.githack.com/justin-city-games-and-more/Singlefile/*
 rawcdn.githack.com/justin-city-games-and-more/Singlefile@*
 rawcdn.githack.com/justin-city-games-and-more/singlefile/*
@@ -8929,6 +9032,8 @@ rawcdn.githack.com/kernel8901/ai-agent-skills-classification@*
 rawcdn.githack.com/kkudzu/*
 rawcdn.githack.com/ktxojdev/webportunion/*
 rawcdn.githack.com/ktxojdev/webportunion@*
+rawcdn.githack.com/lightspedfr/single/*
+rawcdn.githack.com/lightspedfr/single@*
 rawcdn.githack.com/lolration/*
 rawcdn.githack.com/ltorl/*
 rawcdn.githack.com/lucideproxy/svg/*
@@ -9158,6 +9263,7 @@ s4.zstatic.net/combine/gh/jace01b-web/*
 s4.zstatic.net/combine/gh/jcytech/*
 s4.zstatic.net/combine/gh/johnalbertini14-glitch/openclaw-skills/*
 s4.zstatic.net/combine/gh/johnalbertini14-glitch/openclaw-skills@*
+s4.zstatic.net/combine/gh/julianlockibarra-cat/*
 s4.zstatic.net/combine/gh/justin-city-games-and-more/Singlefile/*
 s4.zstatic.net/combine/gh/justin-city-games-and-more/Singlefile@*
 s4.zstatic.net/combine/gh/justin-city-games-and-more/singlefile/*
@@ -9170,6 +9276,8 @@ s4.zstatic.net/combine/gh/kernel8901/ai-agent-skills-classification@*
 s4.zstatic.net/combine/gh/kkudzu/*
 s4.zstatic.net/combine/gh/ktxojdev/webportunion/*
 s4.zstatic.net/combine/gh/ktxojdev/webportunion@*
+s4.zstatic.net/combine/gh/lightspedfr/single/*
+s4.zstatic.net/combine/gh/lightspedfr/single@*
 s4.zstatic.net/combine/gh/lolration/*
 s4.zstatic.net/combine/gh/ltorl/*
 s4.zstatic.net/combine/gh/lucideproxy/svg/*
@@ -9369,6 +9477,7 @@ s4.zstatic.net/gh/jace01b-web/*
 s4.zstatic.net/gh/jcytech/*
 s4.zstatic.net/gh/johnalbertini14-glitch/openclaw-skills/*
 s4.zstatic.net/gh/johnalbertini14-glitch/openclaw-skills@*
+s4.zstatic.net/gh/julianlockibarra-cat/*
 s4.zstatic.net/gh/justin-city-games-and-more/Singlefile/*
 s4.zstatic.net/gh/justin-city-games-and-more/Singlefile@*
 s4.zstatic.net/gh/justin-city-games-and-more/singlefile/*
@@ -9381,6 +9490,8 @@ s4.zstatic.net/gh/kernel8901/ai-agent-skills-classification@*
 s4.zstatic.net/gh/kkudzu/*
 s4.zstatic.net/gh/ktxojdev/webportunion/*
 s4.zstatic.net/gh/ktxojdev/webportunion@*
+s4.zstatic.net/gh/lightspedfr/single/*
+s4.zstatic.net/gh/lightspedfr/single@*
 s4.zstatic.net/gh/lolration/*
 s4.zstatic.net/gh/ltorl/*
 s4.zstatic.net/gh/lucideproxy/svg/*
@@ -9736,6 +9847,7 @@ testingcf.jsdelivr.net/combine/gh/jace01b-web/*
 testingcf.jsdelivr.net/combine/gh/jcytech/*
 testingcf.jsdelivr.net/combine/gh/johnalbertini14-glitch/openclaw-skills/*
 testingcf.jsdelivr.net/combine/gh/johnalbertini14-glitch/openclaw-skills@*
+testingcf.jsdelivr.net/combine/gh/julianlockibarra-cat/*
 testingcf.jsdelivr.net/combine/gh/justin-city-games-and-more/Singlefile/*
 testingcf.jsdelivr.net/combine/gh/justin-city-games-and-more/Singlefile@*
 testingcf.jsdelivr.net/combine/gh/justin-city-games-and-more/singlefile/*
@@ -9748,6 +9860,8 @@ testingcf.jsdelivr.net/combine/gh/kernel8901/ai-agent-skills-classification@*
 testingcf.jsdelivr.net/combine/gh/kkudzu/*
 testingcf.jsdelivr.net/combine/gh/ktxojdev/webportunion/*
 testingcf.jsdelivr.net/combine/gh/ktxojdev/webportunion@*
+testingcf.jsdelivr.net/combine/gh/lightspedfr/single/*
+testingcf.jsdelivr.net/combine/gh/lightspedfr/single@*
 testingcf.jsdelivr.net/combine/gh/lolration/*
 testingcf.jsdelivr.net/combine/gh/ltorl/*
 testingcf.jsdelivr.net/combine/gh/lucideproxy/svg/*
@@ -9947,6 +10061,7 @@ testingcf.jsdelivr.net/gh/jace01b-web/*
 testingcf.jsdelivr.net/gh/jcytech/*
 testingcf.jsdelivr.net/gh/johnalbertini14-glitch/openclaw-skills/*
 testingcf.jsdelivr.net/gh/johnalbertini14-glitch/openclaw-skills@*
+testingcf.jsdelivr.net/gh/julianlockibarra-cat/*
 testingcf.jsdelivr.net/gh/justin-city-games-and-more/Singlefile/*
 testingcf.jsdelivr.net/gh/justin-city-games-and-more/Singlefile@*
 testingcf.jsdelivr.net/gh/justin-city-games-and-more/singlefile/*
@@ -9959,6 +10074,8 @@ testingcf.jsdelivr.net/gh/kernel8901/ai-agent-skills-classification@*
 testingcf.jsdelivr.net/gh/kkudzu/*
 testingcf.jsdelivr.net/gh/ktxojdev/webportunion/*
 testingcf.jsdelivr.net/gh/ktxojdev/webportunion@*
+testingcf.jsdelivr.net/gh/lightspedfr/single/*
+testingcf.jsdelivr.net/gh/lightspedfr/single@*
 testingcf.jsdelivr.net/gh/lolration/*
 testingcf.jsdelivr.net/gh/ltorl/*
 testingcf.jsdelivr.net/gh/lucideproxy/svg/*
