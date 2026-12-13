@@ -4,6 +4,8 @@ bulsobk.s3.amazonaws.com/math.html*
 caddyprep.s3.amazonaws.com
 cdn.esm.sh/@dogesploitdev/browserjs-standalone/*
 cdn.esm.sh/@dogesploitdev/browserjs-standalone@*
+cdn.esm.sh/@educationpete/lee-proxy/*
+cdn.esm.sh/@educationpete/lee-proxy@*
 cdn.esm.sh/@foundry-play/sdk/*
 cdn.esm.sh/@foundry-play/sdk@*
 cdn.esm.sh/@fowntain/*
@@ -137,6 +139,8 @@ cdn.esm.sh/gh/cherriunblocked/svg@*
 cdn.esm.sh/gh/cloudmoonapp/web/*
 cdn.esm.sh/gh/cloudmoonapp/web@*
 cdn.esm.sh/gh/coinbaselarper/*
+cdn.esm.sh/gh/dangervnukovo/dangervnukovo.github.io/*
+cdn.esm.sh/gh/dangervnukovo/dangervnukovo.github.io@*
 cdn.esm.sh/gh/darkdragonzxs/*
 cdn.esm.sh/gh/debugfr/*
 cdn.esm.sh/gh/dogeub/*
@@ -397,6 +401,8 @@ cdn.githubraw.com/cherriunblocked/svg@*
 cdn.githubraw.com/cloudmoonapp/web/*
 cdn.githubraw.com/cloudmoonapp/web@*
 cdn.githubraw.com/coinbaselarper/*
+cdn.githubraw.com/dangervnukovo/dangervnukovo.github.io/*
+cdn.githubraw.com/dangervnukovo/dangervnukovo.github.io@*
 cdn.githubraw.com/darkdragonzxs/*
 cdn.githubraw.com/debugfr/*
 cdn.githubraw.com/dogeub/*
@@ -608,6 +614,8 @@ cdn.jsdelivr.net.cn/combine/gh/cherriunblocked/svg@*
 cdn.jsdelivr.net.cn/combine/gh/cloudmoonapp/web/*
 cdn.jsdelivr.net.cn/combine/gh/cloudmoonapp/web@*
 cdn.jsdelivr.net.cn/combine/gh/coinbaselarper/*
+cdn.jsdelivr.net.cn/combine/gh/dangervnukovo/dangervnukovo.github.io/*
+cdn.jsdelivr.net.cn/combine/gh/dangervnukovo/dangervnukovo.github.io@*
 cdn.jsdelivr.net.cn/combine/gh/darkdragonzxs/*
 cdn.jsdelivr.net.cn/combine/gh/debugfr/*
 cdn.jsdelivr.net.cn/combine/gh/dogeub/*
@@ -818,6 +826,8 @@ cdn.jsdelivr.net.cn/gh/cherriunblocked/svg@*
 cdn.jsdelivr.net.cn/gh/cloudmoonapp/web/*
 cdn.jsdelivr.net.cn/gh/cloudmoonapp/web@*
 cdn.jsdelivr.net.cn/gh/coinbaselarper/*
+cdn.jsdelivr.net.cn/gh/dangervnukovo/dangervnukovo.github.io/*
+cdn.jsdelivr.net.cn/gh/dangervnukovo/dangervnukovo.github.io@*
 cdn.jsdelivr.net.cn/gh/darkdragonzxs/*
 cdn.jsdelivr.net.cn/gh/debugfr/*
 cdn.jsdelivr.net.cn/gh/dogeub/*
@@ -937,6 +947,8 @@ cdn.jsdelivr.net.cn/gh/zaka13alt/*
 cdn.jsdelivr.net.cn/gh/zanez-arcade-games/*
 cdn.jsdelivr.net.cn/npm/@dogesploitdev/browserjs-standalone/*
 cdn.jsdelivr.net.cn/npm/@dogesploitdev/browserjs-standalone@*
+cdn.jsdelivr.net.cn/npm/@educationpete/lee-proxy/*
+cdn.jsdelivr.net.cn/npm/@educationpete/lee-proxy@*
 cdn.jsdelivr.net.cn/npm/@foundry-play/sdk/*
 cdn.jsdelivr.net.cn/npm/@foundry-play/sdk@*
 cdn.jsdelivr.net.cn/npm/@fowntain/*
@@ -1120,6 +1132,8 @@ cdn.jsdelivr.net/combine/gh/cherriunblocked/svg@*
 cdn.jsdelivr.net/combine/gh/cloudmoonapp/web/*
 cdn.jsdelivr.net/combine/gh/cloudmoonapp/web@*
 cdn.jsdelivr.net/combine/gh/coinbaselarper/*
+cdn.jsdelivr.net/combine/gh/dangervnukovo/dangervnukovo.github.io/*
+cdn.jsdelivr.net/combine/gh/dangervnukovo/dangervnukovo.github.io@*
 cdn.jsdelivr.net/combine/gh/darkdragonzxs/*
 cdn.jsdelivr.net/combine/gh/debugfr/*
 cdn.jsdelivr.net/combine/gh/dogeub/*
@@ -1330,6 +1344,8 @@ cdn.jsdelivr.net/gh/cherriunblocked/svg@*
 cdn.jsdelivr.net/gh/cloudmoonapp/web/*
 cdn.jsdelivr.net/gh/cloudmoonapp/web@*
 cdn.jsdelivr.net/gh/coinbaselarper/*
+cdn.jsdelivr.net/gh/dangervnukovo/dangervnukovo.github.io/*
+cdn.jsdelivr.net/gh/dangervnukovo/dangervnukovo.github.io@*
 cdn.jsdelivr.net/gh/darkdragonzxs/*
 cdn.jsdelivr.net/gh/debugfr/*
 cdn.jsdelivr.net/gh/dogeub/*
@@ -1449,6 +1465,8 @@ cdn.jsdelivr.net/gh/zaka13alt/*
 cdn.jsdelivr.net/gh/zanez-arcade-games/*
 cdn.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
 cdn.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
+cdn.jsdelivr.net/npm/@educationpete/lee-proxy/*
+cdn.jsdelivr.net/npm/@educationpete/lee-proxy@*
 cdn.jsdelivr.net/npm/@foundry-play/sdk/*
 cdn.jsdelivr.net/npm/@foundry-play/sdk@*
 cdn.jsdelivr.net/npm/@fowntain/*
@@ -1634,6 +1652,8 @@ cdn.jsdmirror.com/combine/gh/cherriunblocked/svg@*
 cdn.jsdmirror.com/combine/gh/cloudmoonapp/web/*
 cdn.jsdmirror.com/combine/gh/cloudmoonapp/web@*
 cdn.jsdmirror.com/combine/gh/coinbaselarper/*
+cdn.jsdmirror.com/combine/gh/dangervnukovo/dangervnukovo.github.io/*
+cdn.jsdmirror.com/combine/gh/dangervnukovo/dangervnukovo.github.io@*
 cdn.jsdmirror.com/combine/gh/darkdragonzxs/*
 cdn.jsdmirror.com/combine/gh/debugfr/*
 cdn.jsdmirror.com/combine/gh/dogeub/*
@@ -1844,6 +1864,8 @@ cdn.jsdmirror.com/gh/cherriunblocked/svg@*
 cdn.jsdmirror.com/gh/cloudmoonapp/web/*
 cdn.jsdmirror.com/gh/cloudmoonapp/web@*
 cdn.jsdmirror.com/gh/coinbaselarper/*
+cdn.jsdmirror.com/gh/dangervnukovo/dangervnukovo.github.io/*
+cdn.jsdmirror.com/gh/dangervnukovo/dangervnukovo.github.io@*
 cdn.jsdmirror.com/gh/darkdragonzxs/*
 cdn.jsdmirror.com/gh/debugfr/*
 cdn.jsdmirror.com/gh/dogeub/*
@@ -1963,6 +1985,8 @@ cdn.jsdmirror.com/gh/zaka13alt/*
 cdn.jsdmirror.com/gh/zanez-arcade-games/*
 cdn.jsdmirror.com/npm/@dogesploitdev/browserjs-standalone/*
 cdn.jsdmirror.com/npm/@dogesploitdev/browserjs-standalone@*
+cdn.jsdmirror.com/npm/@educationpete/lee-proxy/*
+cdn.jsdmirror.com/npm/@educationpete/lee-proxy@*
 cdn.jsdmirror.com/npm/@foundry-play/sdk/*
 cdn.jsdmirror.com/npm/@foundry-play/sdk@*
 cdn.jsdmirror.com/npm/@fowntain/*
@@ -2146,6 +2170,8 @@ cdn.statically.io/gh/cherriunblocked/svg@*
 cdn.statically.io/gh/cloudmoonapp/web/*
 cdn.statically.io/gh/cloudmoonapp/web@*
 cdn.statically.io/gh/coinbaselarper/*
+cdn.statically.io/gh/dangervnukovo/dangervnukovo.github.io/*
+cdn.statically.io/gh/dangervnukovo/dangervnukovo.github.io@*
 cdn.statically.io/gh/darkdragonzxs/*
 cdn.statically.io/gh/debugfr/*
 cdn.statically.io/gh/dogeub/*
@@ -2356,6 +2382,8 @@ cdn.staticdelivr.com/combine/gh/cherriunblocked/svg@*
 cdn.staticdelivr.com/combine/gh/cloudmoonapp/web/*
 cdn.staticdelivr.com/combine/gh/cloudmoonapp/web@*
 cdn.staticdelivr.com/combine/gh/coinbaselarper/*
+cdn.staticdelivr.com/combine/gh/dangervnukovo/dangervnukovo.github.io/*
+cdn.staticdelivr.com/combine/gh/dangervnukovo/dangervnukovo.github.io@*
 cdn.staticdelivr.com/combine/gh/darkdragonzxs/*
 cdn.staticdelivr.com/combine/gh/debugfr/*
 cdn.staticdelivr.com/combine/gh/dogeub/*
@@ -2566,6 +2594,8 @@ cdn.staticdelivr.com/gh/cherriunblocked/svg@*
 cdn.staticdelivr.com/gh/cloudmoonapp/web/*
 cdn.staticdelivr.com/gh/cloudmoonapp/web@*
 cdn.staticdelivr.com/gh/coinbaselarper/*
+cdn.staticdelivr.com/gh/dangervnukovo/dangervnukovo.github.io/*
+cdn.staticdelivr.com/gh/dangervnukovo/dangervnukovo.github.io@*
 cdn.staticdelivr.com/gh/darkdragonzxs/*
 cdn.staticdelivr.com/gh/debugfr/*
 cdn.staticdelivr.com/gh/dogeub/*
@@ -2685,6 +2715,8 @@ cdn.staticdelivr.com/gh/zaka13alt/*
 cdn.staticdelivr.com/gh/zanez-arcade-games/*
 cdn.staticdelivr.com/npm/@dogesploitdev/browserjs-standalone/*
 cdn.staticdelivr.com/npm/@dogesploitdev/browserjs-standalone@*
+cdn.staticdelivr.com/npm/@educationpete/lee-proxy/*
+cdn.staticdelivr.com/npm/@educationpete/lee-proxy@*
 cdn.staticdelivr.com/npm/@foundry-play/sdk/*
 cdn.staticdelivr.com/npm/@foundry-play/sdk@*
 cdn.staticdelivr.com/npm/@fowntain/*
@@ -2868,6 +2900,8 @@ code.webcache.cn/combine/gh/cherriunblocked/svg@*
 code.webcache.cn/combine/gh/cloudmoonapp/web/*
 code.webcache.cn/combine/gh/cloudmoonapp/web@*
 code.webcache.cn/combine/gh/coinbaselarper/*
+code.webcache.cn/combine/gh/dangervnukovo/dangervnukovo.github.io/*
+code.webcache.cn/combine/gh/dangervnukovo/dangervnukovo.github.io@*
 code.webcache.cn/combine/gh/darkdragonzxs/*
 code.webcache.cn/combine/gh/debugfr/*
 code.webcache.cn/combine/gh/dogeub/*
@@ -3078,6 +3112,8 @@ code.webcache.cn/gh/cherriunblocked/svg@*
 code.webcache.cn/gh/cloudmoonapp/web/*
 code.webcache.cn/gh/cloudmoonapp/web@*
 code.webcache.cn/gh/coinbaselarper/*
+code.webcache.cn/gh/dangervnukovo/dangervnukovo.github.io/*
+code.webcache.cn/gh/dangervnukovo/dangervnukovo.github.io@*
 code.webcache.cn/gh/darkdragonzxs/*
 code.webcache.cn/gh/debugfr/*
 code.webcache.cn/gh/dogeub/*
@@ -3197,6 +3233,8 @@ code.webcache.cn/gh/zaka13alt/*
 code.webcache.cn/gh/zanez-arcade-games/*
 code.webcache.cn/npm/@dogesploitdev/browserjs-standalone/*
 code.webcache.cn/npm/@dogesploitdev/browserjs-standalone@*
+code.webcache.cn/npm/@educationpete/lee-proxy/*
+code.webcache.cn/npm/@educationpete/lee-proxy@*
 code.webcache.cn/npm/@foundry-play/sdk/*
 code.webcache.cn/npm/@foundry-play/sdk@*
 code.webcache.cn/npm/@fowntain/*
@@ -3294,6 +3332,8 @@ codehs.com/uploads/0b54c1966feda9db6885a632dcd9031a*
 codehs.com/uploads/edf989a37aad2e8e728ece9cf58a778a*
 esm.sh/@dogesploitdev/browserjs-standalone/*
 esm.sh/@dogesploitdev/browserjs-standalone@*
+esm.sh/@educationpete/lee-proxy/*
+esm.sh/@educationpete/lee-proxy@*
 esm.sh/@foundry-play/sdk/*
 esm.sh/@foundry-play/sdk@*
 esm.sh/@fowntain/*
@@ -3428,6 +3468,8 @@ esm.sh/gh/cherriunblocked/svg@*
 esm.sh/gh/cloudmoonapp/web/*
 esm.sh/gh/cloudmoonapp/web@*
 esm.sh/gh/coinbaselarper/*
+esm.sh/gh/dangervnukovo/dangervnukovo.github.io/*
+esm.sh/gh/dangervnukovo/dangervnukovo.github.io@*
 esm.sh/gh/darkdragonzxs/*
 esm.sh/gh/debugfr/*
 esm.sh/gh/dogeub/*
@@ -3689,6 +3731,8 @@ fastly.jsdelivr.net/combine/gh/cherriunblocked/svg@*
 fastly.jsdelivr.net/combine/gh/cloudmoonapp/web/*
 fastly.jsdelivr.net/combine/gh/cloudmoonapp/web@*
 fastly.jsdelivr.net/combine/gh/coinbaselarper/*
+fastly.jsdelivr.net/combine/gh/dangervnukovo/dangervnukovo.github.io/*
+fastly.jsdelivr.net/combine/gh/dangervnukovo/dangervnukovo.github.io@*
 fastly.jsdelivr.net/combine/gh/darkdragonzxs/*
 fastly.jsdelivr.net/combine/gh/debugfr/*
 fastly.jsdelivr.net/combine/gh/dogeub/*
@@ -3899,6 +3943,8 @@ fastly.jsdelivr.net/gh/cherriunblocked/svg@*
 fastly.jsdelivr.net/gh/cloudmoonapp/web/*
 fastly.jsdelivr.net/gh/cloudmoonapp/web@*
 fastly.jsdelivr.net/gh/coinbaselarper/*
+fastly.jsdelivr.net/gh/dangervnukovo/dangervnukovo.github.io/*
+fastly.jsdelivr.net/gh/dangervnukovo/dangervnukovo.github.io@*
 fastly.jsdelivr.net/gh/darkdragonzxs/*
 fastly.jsdelivr.net/gh/debugfr/*
 fastly.jsdelivr.net/gh/dogeub/*
@@ -4018,6 +4064,8 @@ fastly.jsdelivr.net/gh/zaka13alt/*
 fastly.jsdelivr.net/gh/zanez-arcade-games/*
 fastly.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
 fastly.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
+fastly.jsdelivr.net/npm/@educationpete/lee-proxy/*
+fastly.jsdelivr.net/npm/@educationpete/lee-proxy@*
 fastly.jsdelivr.net/npm/@foundry-play/sdk/*
 fastly.jsdelivr.net/npm/@foundry-play/sdk@*
 fastly.jsdelivr.net/npm/@fowntain/*
@@ -4201,6 +4249,8 @@ gcore.jsdelivr.net/combine/gh/cherriunblocked/svg@*
 gcore.jsdelivr.net/combine/gh/cloudmoonapp/web/*
 gcore.jsdelivr.net/combine/gh/cloudmoonapp/web@*
 gcore.jsdelivr.net/combine/gh/coinbaselarper/*
+gcore.jsdelivr.net/combine/gh/dangervnukovo/dangervnukovo.github.io/*
+gcore.jsdelivr.net/combine/gh/dangervnukovo/dangervnukovo.github.io@*
 gcore.jsdelivr.net/combine/gh/darkdragonzxs/*
 gcore.jsdelivr.net/combine/gh/debugfr/*
 gcore.jsdelivr.net/combine/gh/dogeub/*
@@ -4411,6 +4461,8 @@ gcore.jsdelivr.net/gh/cherriunblocked/svg@*
 gcore.jsdelivr.net/gh/cloudmoonapp/web/*
 gcore.jsdelivr.net/gh/cloudmoonapp/web@*
 gcore.jsdelivr.net/gh/coinbaselarper/*
+gcore.jsdelivr.net/gh/dangervnukovo/dangervnukovo.github.io/*
+gcore.jsdelivr.net/gh/dangervnukovo/dangervnukovo.github.io@*
 gcore.jsdelivr.net/gh/darkdragonzxs/*
 gcore.jsdelivr.net/gh/debugfr/*
 gcore.jsdelivr.net/gh/dogeub/*
@@ -4530,6 +4582,8 @@ gcore.jsdelivr.net/gh/zaka13alt/*
 gcore.jsdelivr.net/gh/zanez-arcade-games/*
 gcore.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
 gcore.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
+gcore.jsdelivr.net/npm/@educationpete/lee-proxy/*
+gcore.jsdelivr.net/npm/@educationpete/lee-proxy@*
 gcore.jsdelivr.net/npm/@foundry-play/sdk/*
 gcore.jsdelivr.net/npm/@foundry-play/sdk@*
 gcore.jsdelivr.net/npm/@fowntain/*
@@ -4713,6 +4767,8 @@ jsd.cdn.zzko.cn/combine/gh/cherriunblocked/svg@*
 jsd.cdn.zzko.cn/combine/gh/cloudmoonapp/web/*
 jsd.cdn.zzko.cn/combine/gh/cloudmoonapp/web@*
 jsd.cdn.zzko.cn/combine/gh/coinbaselarper/*
+jsd.cdn.zzko.cn/combine/gh/dangervnukovo/dangervnukovo.github.io/*
+jsd.cdn.zzko.cn/combine/gh/dangervnukovo/dangervnukovo.github.io@*
 jsd.cdn.zzko.cn/combine/gh/darkdragonzxs/*
 jsd.cdn.zzko.cn/combine/gh/debugfr/*
 jsd.cdn.zzko.cn/combine/gh/dogeub/*
@@ -4923,6 +4979,8 @@ jsd.cdn.zzko.cn/gh/cherriunblocked/svg@*
 jsd.cdn.zzko.cn/gh/cloudmoonapp/web/*
 jsd.cdn.zzko.cn/gh/cloudmoonapp/web@*
 jsd.cdn.zzko.cn/gh/coinbaselarper/*
+jsd.cdn.zzko.cn/gh/dangervnukovo/dangervnukovo.github.io/*
+jsd.cdn.zzko.cn/gh/dangervnukovo/dangervnukovo.github.io@*
 jsd.cdn.zzko.cn/gh/darkdragonzxs/*
 jsd.cdn.zzko.cn/gh/debugfr/*
 jsd.cdn.zzko.cn/gh/dogeub/*
@@ -5042,6 +5100,8 @@ jsd.cdn.zzko.cn/gh/zaka13alt/*
 jsd.cdn.zzko.cn/gh/zanez-arcade-games/*
 jsd.cdn.zzko.cn/npm/@dogesploitdev/browserjs-standalone/*
 jsd.cdn.zzko.cn/npm/@dogesploitdev/browserjs-standalone@*
+jsd.cdn.zzko.cn/npm/@educationpete/lee-proxy/*
+jsd.cdn.zzko.cn/npm/@educationpete/lee-proxy@*
 jsd.cdn.zzko.cn/npm/@foundry-play/sdk/*
 jsd.cdn.zzko.cn/npm/@foundry-play/sdk@*
 jsd.cdn.zzko.cn/npm/@fowntain/*
@@ -5225,6 +5285,8 @@ jsd.liiiu.cn/combine/gh/cherriunblocked/svg@*
 jsd.liiiu.cn/combine/gh/cloudmoonapp/web/*
 jsd.liiiu.cn/combine/gh/cloudmoonapp/web@*
 jsd.liiiu.cn/combine/gh/coinbaselarper/*
+jsd.liiiu.cn/combine/gh/dangervnukovo/dangervnukovo.github.io/*
+jsd.liiiu.cn/combine/gh/dangervnukovo/dangervnukovo.github.io@*
 jsd.liiiu.cn/combine/gh/darkdragonzxs/*
 jsd.liiiu.cn/combine/gh/debugfr/*
 jsd.liiiu.cn/combine/gh/dogeub/*
@@ -5435,6 +5497,8 @@ jsd.liiiu.cn/gh/cherriunblocked/svg@*
 jsd.liiiu.cn/gh/cloudmoonapp/web/*
 jsd.liiiu.cn/gh/cloudmoonapp/web@*
 jsd.liiiu.cn/gh/coinbaselarper/*
+jsd.liiiu.cn/gh/dangervnukovo/dangervnukovo.github.io/*
+jsd.liiiu.cn/gh/dangervnukovo/dangervnukovo.github.io@*
 jsd.liiiu.cn/gh/darkdragonzxs/*
 jsd.liiiu.cn/gh/debugfr/*
 jsd.liiiu.cn/gh/dogeub/*
@@ -5554,6 +5618,8 @@ jsd.liiiu.cn/gh/zaka13alt/*
 jsd.liiiu.cn/gh/zanez-arcade-games/*
 jsd.liiiu.cn/npm/@dogesploitdev/browserjs-standalone/*
 jsd.liiiu.cn/npm/@dogesploitdev/browserjs-standalone@*
+jsd.liiiu.cn/npm/@educationpete/lee-proxy/*
+jsd.liiiu.cn/npm/@educationpete/lee-proxy@*
 jsd.liiiu.cn/npm/@foundry-play/sdk/*
 jsd.liiiu.cn/npm/@foundry-play/sdk@*
 jsd.liiiu.cn/npm/@fowntain/*
@@ -5737,6 +5803,8 @@ jsd.onmicrosoft.cn/combine/gh/cherriunblocked/svg@*
 jsd.onmicrosoft.cn/combine/gh/cloudmoonapp/web/*
 jsd.onmicrosoft.cn/combine/gh/cloudmoonapp/web@*
 jsd.onmicrosoft.cn/combine/gh/coinbaselarper/*
+jsd.onmicrosoft.cn/combine/gh/dangervnukovo/dangervnukovo.github.io/*
+jsd.onmicrosoft.cn/combine/gh/dangervnukovo/dangervnukovo.github.io@*
 jsd.onmicrosoft.cn/combine/gh/darkdragonzxs/*
 jsd.onmicrosoft.cn/combine/gh/debugfr/*
 jsd.onmicrosoft.cn/combine/gh/dogeub/*
@@ -5947,6 +6015,8 @@ jsd.onmicrosoft.cn/gh/cherriunblocked/svg@*
 jsd.onmicrosoft.cn/gh/cloudmoonapp/web/*
 jsd.onmicrosoft.cn/gh/cloudmoonapp/web@*
 jsd.onmicrosoft.cn/gh/coinbaselarper/*
+jsd.onmicrosoft.cn/gh/dangervnukovo/dangervnukovo.github.io/*
+jsd.onmicrosoft.cn/gh/dangervnukovo/dangervnukovo.github.io@*
 jsd.onmicrosoft.cn/gh/darkdragonzxs/*
 jsd.onmicrosoft.cn/gh/debugfr/*
 jsd.onmicrosoft.cn/gh/dogeub/*
@@ -6066,6 +6136,8 @@ jsd.onmicrosoft.cn/gh/zaka13alt/*
 jsd.onmicrosoft.cn/gh/zanez-arcade-games/*
 jsd.onmicrosoft.cn/npm/@dogesploitdev/browserjs-standalone/*
 jsd.onmicrosoft.cn/npm/@dogesploitdev/browserjs-standalone@*
+jsd.onmicrosoft.cn/npm/@educationpete/lee-proxy/*
+jsd.onmicrosoft.cn/npm/@educationpete/lee-proxy@*
 jsd.onmicrosoft.cn/npm/@foundry-play/sdk/*
 jsd.onmicrosoft.cn/npm/@foundry-play/sdk@*
 jsd.onmicrosoft.cn/npm/@fowntain/*
@@ -6249,6 +6321,8 @@ jsd.yizex.cn/combine/gh/cherriunblocked/svg@*
 jsd.yizex.cn/combine/gh/cloudmoonapp/web/*
 jsd.yizex.cn/combine/gh/cloudmoonapp/web@*
 jsd.yizex.cn/combine/gh/coinbaselarper/*
+jsd.yizex.cn/combine/gh/dangervnukovo/dangervnukovo.github.io/*
+jsd.yizex.cn/combine/gh/dangervnukovo/dangervnukovo.github.io@*
 jsd.yizex.cn/combine/gh/darkdragonzxs/*
 jsd.yizex.cn/combine/gh/debugfr/*
 jsd.yizex.cn/combine/gh/dogeub/*
@@ -6459,6 +6533,8 @@ jsd.yizex.cn/gh/cherriunblocked/svg@*
 jsd.yizex.cn/gh/cloudmoonapp/web/*
 jsd.yizex.cn/gh/cloudmoonapp/web@*
 jsd.yizex.cn/gh/coinbaselarper/*
+jsd.yizex.cn/gh/dangervnukovo/dangervnukovo.github.io/*
+jsd.yizex.cn/gh/dangervnukovo/dangervnukovo.github.io@*
 jsd.yizex.cn/gh/darkdragonzxs/*
 jsd.yizex.cn/gh/debugfr/*
 jsd.yizex.cn/gh/dogeub/*
@@ -6578,6 +6654,8 @@ jsd.yizex.cn/gh/zaka13alt/*
 jsd.yizex.cn/gh/zanez-arcade-games/*
 jsd.yizex.cn/npm/@dogesploitdev/browserjs-standalone/*
 jsd.yizex.cn/npm/@dogesploitdev/browserjs-standalone@*
+jsd.yizex.cn/npm/@educationpete/lee-proxy/*
+jsd.yizex.cn/npm/@educationpete/lee-proxy@*
 jsd.yizex.cn/npm/@foundry-play/sdk/*
 jsd.yizex.cn/npm/@foundry-play/sdk@*
 jsd.yizex.cn/npm/@fowntain/*
@@ -6761,6 +6839,8 @@ jsdelivr.b-cdn.net/combine/gh/cherriunblocked/svg@*
 jsdelivr.b-cdn.net/combine/gh/cloudmoonapp/web/*
 jsdelivr.b-cdn.net/combine/gh/cloudmoonapp/web@*
 jsdelivr.b-cdn.net/combine/gh/coinbaselarper/*
+jsdelivr.b-cdn.net/combine/gh/dangervnukovo/dangervnukovo.github.io/*
+jsdelivr.b-cdn.net/combine/gh/dangervnukovo/dangervnukovo.github.io@*
 jsdelivr.b-cdn.net/combine/gh/darkdragonzxs/*
 jsdelivr.b-cdn.net/combine/gh/debugfr/*
 jsdelivr.b-cdn.net/combine/gh/dogeub/*
@@ -6971,6 +7051,8 @@ jsdelivr.b-cdn.net/gh/cherriunblocked/svg@*
 jsdelivr.b-cdn.net/gh/cloudmoonapp/web/*
 jsdelivr.b-cdn.net/gh/cloudmoonapp/web@*
 jsdelivr.b-cdn.net/gh/coinbaselarper/*
+jsdelivr.b-cdn.net/gh/dangervnukovo/dangervnukovo.github.io/*
+jsdelivr.b-cdn.net/gh/dangervnukovo/dangervnukovo.github.io@*
 jsdelivr.b-cdn.net/gh/darkdragonzxs/*
 jsdelivr.b-cdn.net/gh/debugfr/*
 jsdelivr.b-cdn.net/gh/dogeub/*
@@ -7090,6 +7172,8 @@ jsdelivr.b-cdn.net/gh/zaka13alt/*
 jsdelivr.b-cdn.net/gh/zanez-arcade-games/*
 jsdelivr.b-cdn.net/npm/@dogesploitdev/browserjs-standalone/*
 jsdelivr.b-cdn.net/npm/@dogesploitdev/browserjs-standalone@*
+jsdelivr.b-cdn.net/npm/@educationpete/lee-proxy/*
+jsdelivr.b-cdn.net/npm/@educationpete/lee-proxy@*
 jsdelivr.b-cdn.net/npm/@foundry-play/sdk/*
 jsdelivr.b-cdn.net/npm/@foundry-play/sdk@*
 jsdelivr.b-cdn.net/npm/@fowntain/*
@@ -7273,6 +7357,8 @@ originfastly.jsdelivr.net/combine/gh/cherriunblocked/svg@*
 originfastly.jsdelivr.net/combine/gh/cloudmoonapp/web/*
 originfastly.jsdelivr.net/combine/gh/cloudmoonapp/web@*
 originfastly.jsdelivr.net/combine/gh/coinbaselarper/*
+originfastly.jsdelivr.net/combine/gh/dangervnukovo/dangervnukovo.github.io/*
+originfastly.jsdelivr.net/combine/gh/dangervnukovo/dangervnukovo.github.io@*
 originfastly.jsdelivr.net/combine/gh/darkdragonzxs/*
 originfastly.jsdelivr.net/combine/gh/debugfr/*
 originfastly.jsdelivr.net/combine/gh/dogeub/*
@@ -7483,6 +7569,8 @@ originfastly.jsdelivr.net/gh/cherriunblocked/svg@*
 originfastly.jsdelivr.net/gh/cloudmoonapp/web/*
 originfastly.jsdelivr.net/gh/cloudmoonapp/web@*
 originfastly.jsdelivr.net/gh/coinbaselarper/*
+originfastly.jsdelivr.net/gh/dangervnukovo/dangervnukovo.github.io/*
+originfastly.jsdelivr.net/gh/dangervnukovo/dangervnukovo.github.io@*
 originfastly.jsdelivr.net/gh/darkdragonzxs/*
 originfastly.jsdelivr.net/gh/debugfr/*
 originfastly.jsdelivr.net/gh/dogeub/*
@@ -7602,6 +7690,8 @@ originfastly.jsdelivr.net/gh/zaka13alt/*
 originfastly.jsdelivr.net/gh/zanez-arcade-games/*
 originfastly.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
 originfastly.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
+originfastly.jsdelivr.net/npm/@educationpete/lee-proxy/*
+originfastly.jsdelivr.net/npm/@educationpete/lee-proxy@*
 originfastly.jsdelivr.net/npm/@foundry-play/sdk/*
 originfastly.jsdelivr.net/npm/@foundry-play/sdk@*
 originfastly.jsdelivr.net/npm/@fowntain/*
@@ -7785,6 +7875,8 @@ quantil.jsdelivr.net/combine/gh/cherriunblocked/svg@*
 quantil.jsdelivr.net/combine/gh/cloudmoonapp/web/*
 quantil.jsdelivr.net/combine/gh/cloudmoonapp/web@*
 quantil.jsdelivr.net/combine/gh/coinbaselarper/*
+quantil.jsdelivr.net/combine/gh/dangervnukovo/dangervnukovo.github.io/*
+quantil.jsdelivr.net/combine/gh/dangervnukovo/dangervnukovo.github.io@*
 quantil.jsdelivr.net/combine/gh/darkdragonzxs/*
 quantil.jsdelivr.net/combine/gh/debugfr/*
 quantil.jsdelivr.net/combine/gh/dogeub/*
@@ -7995,6 +8087,8 @@ quantil.jsdelivr.net/gh/cherriunblocked/svg@*
 quantil.jsdelivr.net/gh/cloudmoonapp/web/*
 quantil.jsdelivr.net/gh/cloudmoonapp/web@*
 quantil.jsdelivr.net/gh/coinbaselarper/*
+quantil.jsdelivr.net/gh/dangervnukovo/dangervnukovo.github.io/*
+quantil.jsdelivr.net/gh/dangervnukovo/dangervnukovo.github.io@*
 quantil.jsdelivr.net/gh/darkdragonzxs/*
 quantil.jsdelivr.net/gh/debugfr/*
 quantil.jsdelivr.net/gh/dogeub/*
@@ -8114,6 +8208,8 @@ quantil.jsdelivr.net/gh/zaka13alt/*
 quantil.jsdelivr.net/gh/zanez-arcade-games/*
 quantil.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
 quantil.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
+quantil.jsdelivr.net/npm/@educationpete/lee-proxy/*
+quantil.jsdelivr.net/npm/@educationpete/lee-proxy@*
 quantil.jsdelivr.net/npm/@foundry-play/sdk/*
 quantil.jsdelivr.net/npm/@foundry-play/sdk@*
 quantil.jsdelivr.net/npm/@fowntain/*
@@ -8206,6 +8302,8 @@ quantil.jsdelivr.net/npm/youareabadapple/*
 quantil.jsdelivr.net/npm/youareabadapple@*
 raw.esm.sh/@dogesploitdev/browserjs-standalone/*
 raw.esm.sh/@dogesploitdev/browserjs-standalone@*
+raw.esm.sh/@educationpete/lee-proxy/*
+raw.esm.sh/@educationpete/lee-proxy@*
 raw.esm.sh/@foundry-play/sdk/*
 raw.esm.sh/@foundry-play/sdk@*
 raw.esm.sh/@fowntain/*
@@ -8339,6 +8437,8 @@ raw.esm.sh/gh/cherriunblocked/svg@*
 raw.esm.sh/gh/cloudmoonapp/web/*
 raw.esm.sh/gh/cloudmoonapp/web@*
 raw.esm.sh/gh/coinbaselarper/*
+raw.esm.sh/gh/dangervnukovo/dangervnukovo.github.io/*
+raw.esm.sh/gh/dangervnukovo/dangervnukovo.github.io@*
 raw.esm.sh/gh/darkdragonzxs/*
 raw.esm.sh/gh/debugfr/*
 raw.esm.sh/gh/dogeub/*
@@ -8600,6 +8700,8 @@ raw.githack.com/cherriunblocked/svg@*
 raw.githack.com/cloudmoonapp/web/*
 raw.githack.com/cloudmoonapp/web@*
 raw.githack.com/coinbaselarper/*
+raw.githack.com/dangervnukovo/dangervnukovo.github.io/*
+raw.githack.com/dangervnukovo/dangervnukovo.github.io@*
 raw.githack.com/darkdragonzxs/*
 raw.githack.com/debugfr/*
 raw.githack.com/dogeub/*
@@ -8813,6 +8915,8 @@ rawcdn.githack.com/cherriunblocked/svg@*
 rawcdn.githack.com/cloudmoonapp/web/*
 rawcdn.githack.com/cloudmoonapp/web@*
 rawcdn.githack.com/coinbaselarper/*
+rawcdn.githack.com/dangervnukovo/dangervnukovo.github.io/*
+rawcdn.githack.com/dangervnukovo/dangervnukovo.github.io@*
 rawcdn.githack.com/darkdragonzxs/*
 rawcdn.githack.com/debugfr/*
 rawcdn.githack.com/dogeub/*
@@ -9053,6 +9157,8 @@ s4.zstatic.net/combine/gh/cherriunblocked/svg@*
 s4.zstatic.net/combine/gh/cloudmoonapp/web/*
 s4.zstatic.net/combine/gh/cloudmoonapp/web@*
 s4.zstatic.net/combine/gh/coinbaselarper/*
+s4.zstatic.net/combine/gh/dangervnukovo/dangervnukovo.github.io/*
+s4.zstatic.net/combine/gh/dangervnukovo/dangervnukovo.github.io@*
 s4.zstatic.net/combine/gh/darkdragonzxs/*
 s4.zstatic.net/combine/gh/debugfr/*
 s4.zstatic.net/combine/gh/dogeub/*
@@ -9263,6 +9369,8 @@ s4.zstatic.net/gh/cherriunblocked/svg@*
 s4.zstatic.net/gh/cloudmoonapp/web/*
 s4.zstatic.net/gh/cloudmoonapp/web@*
 s4.zstatic.net/gh/coinbaselarper/*
+s4.zstatic.net/gh/dangervnukovo/dangervnukovo.github.io/*
+s4.zstatic.net/gh/dangervnukovo/dangervnukovo.github.io@*
 s4.zstatic.net/gh/darkdragonzxs/*
 s4.zstatic.net/gh/debugfr/*
 s4.zstatic.net/gh/dogeub/*
@@ -9382,6 +9490,8 @@ s4.zstatic.net/gh/zaka13alt/*
 s4.zstatic.net/gh/zanez-arcade-games/*
 s4.zstatic.net/npm/@dogesploitdev/browserjs-standalone/*
 s4.zstatic.net/npm/@dogesploitdev/browserjs-standalone@*
+s4.zstatic.net/npm/@educationpete/lee-proxy/*
+s4.zstatic.net/npm/@educationpete/lee-proxy@*
 s4.zstatic.net/npm/@foundry-play/sdk/*
 s4.zstatic.net/npm/@foundry-play/sdk@*
 s4.zstatic.net/npm/@fowntain/*
@@ -9627,6 +9737,8 @@ testingcf.jsdelivr.net/combine/gh/cherriunblocked/svg@*
 testingcf.jsdelivr.net/combine/gh/cloudmoonapp/web/*
 testingcf.jsdelivr.net/combine/gh/cloudmoonapp/web@*
 testingcf.jsdelivr.net/combine/gh/coinbaselarper/*
+testingcf.jsdelivr.net/combine/gh/dangervnukovo/dangervnukovo.github.io/*
+testingcf.jsdelivr.net/combine/gh/dangervnukovo/dangervnukovo.github.io@*
 testingcf.jsdelivr.net/combine/gh/darkdragonzxs/*
 testingcf.jsdelivr.net/combine/gh/debugfr/*
 testingcf.jsdelivr.net/combine/gh/dogeub/*
@@ -9837,6 +9949,8 @@ testingcf.jsdelivr.net/gh/cherriunblocked/svg@*
 testingcf.jsdelivr.net/gh/cloudmoonapp/web/*
 testingcf.jsdelivr.net/gh/cloudmoonapp/web@*
 testingcf.jsdelivr.net/gh/coinbaselarper/*
+testingcf.jsdelivr.net/gh/dangervnukovo/dangervnukovo.github.io/*
+testingcf.jsdelivr.net/gh/dangervnukovo/dangervnukovo.github.io@*
 testingcf.jsdelivr.net/gh/darkdragonzxs/*
 testingcf.jsdelivr.net/gh/debugfr/*
 testingcf.jsdelivr.net/gh/dogeub/*
@@ -9956,6 +10070,8 @@ testingcf.jsdelivr.net/gh/zaka13alt/*
 testingcf.jsdelivr.net/gh/zanez-arcade-games/*
 testingcf.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone/*
 testingcf.jsdelivr.net/npm/@dogesploitdev/browserjs-standalone@*
+testingcf.jsdelivr.net/npm/@educationpete/lee-proxy/*
+testingcf.jsdelivr.net/npm/@educationpete/lee-proxy@*
 testingcf.jsdelivr.net/npm/@foundry-play/sdk/*
 testingcf.jsdelivr.net/npm/@foundry-play/sdk@*
 testingcf.jsdelivr.net/npm/@fowntain/*
@@ -10048,6 +10164,8 @@ testingcf.jsdelivr.net/npm/youareabadapple/*
 testingcf.jsdelivr.net/npm/youareabadapple@*
 unpkg-www.us-west-1.workers.dev/@dogesploitdev/browserjs-standalone/*
 unpkg-www.us-west-1.workers.dev/@dogesploitdev/browserjs-standalone@*
+unpkg-www.us-west-1.workers.dev/@educationpete/lee-proxy/*
+unpkg-www.us-west-1.workers.dev/@educationpete/lee-proxy@*
 unpkg-www.us-west-1.workers.dev/@foundry-play/sdk/*
 unpkg-www.us-west-1.workers.dev/@foundry-play/sdk@*
 unpkg-www.us-west-1.workers.dev/@fowntain/*
@@ -10140,6 +10258,8 @@ unpkg-www.us-west-1.workers.dev/youareabadapple/*
 unpkg-www.us-west-1.workers.dev/youareabadapple@*
 unpkg.com/@dogesploitdev/browserjs-standalone/*
 unpkg.com/@dogesploitdev/browserjs-standalone@*
+unpkg.com/@educationpete/lee-proxy/*
+unpkg.com/@educationpete/lee-proxy@*
 unpkg.com/@foundry-play/sdk/*
 unpkg.com/@foundry-play/sdk@*
 unpkg.com/@fowntain/*
