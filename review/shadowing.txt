@@ -77,6 +77,7 @@ anon.allisons.org	confirmed	different-servers-than-parent	aggregator:https://raw
 api.15-204-116-29.my.local-ip.co	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 api.infocommthailand.com	confirmed	different-servers-than-parent	youtube:u1wni4sErDQ
 api.ortellsgrandal.org	confirmed	different-servers-than-parent	youtube:u1wni4sErDQ
+api.scorecard.dev	pending	different-servers-than-parent	github-readme:ndovu09/dyson-nestbox
 api.www.login.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 appeal.tozsugianto.com	confirmed	different-servers-than-parent	youtube:0QWi8UAr2gA
 arcade.nitsuah.io	confirmed	different-servers-than-parent	github:nitsuah/games
