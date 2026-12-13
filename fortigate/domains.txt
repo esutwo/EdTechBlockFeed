@@ -870,6 +870,7 @@ scarmjet.vercel.app
 scroll-games.vercel.app
 seo-game-website.vercel.app
 seqle.vercel.app
+set-game-bay.vercel.app
 shell-shockers-2d.vercel.app
 shrcade.vercel.app
 simplelife-blond.vercel.app
@@ -16603,6 +16604,7 @@ nstudios1.github.io
 null-x-team.github.io
 nullboy000.github.io
 nunorgcarvalho.github.io
+nuromirzak.github.io
 nurunnobi7.github.io
 nvshs.github.io
 nxx99.github.io
@@ -17453,6 +17455,7 @@ toiletsailor.github.io
 tom6676.github.io
 tomb-of-the-mask-online.github.io
 tomfordgames.github.io
+tomlee2013.github.io
 tommalbran.github.io
 toocool12544.github.io
 toorichfoyall.github.io
@@ -17892,6 +17895,7 @@ zephyruszt.github.io
 zeronvi.github.io
 zeroxiphyt.github.io
 zeues-pastel.github.io
+zevrobloxdoors2.github.io
 zgr2575.github.io
 zhiz0id.github.io
 zhoujun94511.github.io
@@ -23597,6 +23601,8 @@ crazygames.plus
 playertwo.plus
 *.1games.pro
 1games.pro
+*.agentplugins.pro
+agentplugins.pro
 *.aiming.pro
 aiming.pro
 1255.areso.pro
