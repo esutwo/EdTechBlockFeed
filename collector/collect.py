@@ -862,11 +862,14 @@ def discover_youtube(cfg: dict, cands: Candidates, state: dict) -> None:
     """Links posted in the descriptions and comments of YouTube videos about
     unblocked proxies and games. See youtube.py; needs YOUTUBE_API_KEY."""
     n = 0
-    for url, source in youtube.discover(cfg, state, http_get, log, METRICS):
+    watch = youtube.load_watch(ROOT / "seeds" / "youtube-watch.txt")
+    for url, source in youtube.discover(cfg, state, http_get, log, METRICS, watch):
         cands.add(url, source, priority=2)
         n += 1
     if n:
         log(f"[youtube] {n} links passed to the candidate filters")
+    if cfg.get("youtube", {}).get("enabled") and state.get("youtube_queries"):
+        youtube.write_review(cfg, state, ROOT / "review" / "youtube.txt")
 
 
 def discover_npm(cfg: dict, cands: Candidates, state: dict) -> None:
@@ -1726,9 +1729,18 @@ def write_run_report(stats: dict, entries: dict) -> None:
         ("Student link-list pages scanned", g("aggregator_pages_fetched")),
         ("Links harvested from link lists", g("aggregator_links_harvested")),
         ("YouTube searches (video descriptions and comments)", g("youtube_searches")),
+        ("  extra result pages fetched for full queries", g("youtube_search_extra_pages")),
+        ("  channels followed", g("youtube_channels_watched")),
+        ("  channel upload lists checked", g("youtube_channels_checked")),
+        ("  new videos found through followed channels", g("youtube_videos_from_channels")),
         ("  videos examined", g("youtube_videos_examined")),
         ("  videos relevant (bypass wording in title/description)", g("youtube_videos_relevant")),
+        ("  videos re-read for links added after upload", g("youtube_videos_reread")),
+        ("  videos removed since they were first read", g("youtube_videos_removed")),
         ("  links harvested", g("youtube_links_harvested")),
+        ("    from titles and descriptions", g("youtube_links_from_description")),
+        ("    from comments only", g("youtube_links_from_comments")),
+        ("    added after the first read", g("youtube_links_added_later")),
         ("  videos with comments disabled or unavailable", g("youtube_comments_unavailable")),
         ("  API quota units used (free tier: 10,000/day)", g("youtube_quota_units")),
         ("  skipped: YOUTUBE_API_KEY not set", g("youtube_no_key")),

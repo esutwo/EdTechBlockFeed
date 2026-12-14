@@ -167,6 +167,8 @@ Before every publish, a safety check fails the run if any allowlisted, CDN-netwo
 | Handle a newly detected CDN mirror (GitHub issue labelled `new-cdn`) | Already active. Add it to the Chrome URL blocklist, and make it permanent in `seeds/cdn-mirrors.txt` (or `<host> ignore`) |
 | Change when a CDN owner is blocked as a whole | `owner_promote_min` in `config/sources.toml` (default 2 confirmed repos) |
 | Add a blocklist or aggregator page | `config/sources.toml` |
+| Report a YouTube video or channel advertising bypass sites | Add its URL to `seeds/youtube-watch.txt` |
+| Tune the YouTube searches | [`review/youtube.txt`](review/youtube.txt) shows what each query finds and suggests new ones; edit `[youtube]` in `config/sources.toml` |
 | See what needs a human decision | [`review/held.txt`](review/held.txt): block (`seeds/confirmed.txt`), dismiss (`seeds/review-dismissed.txt`) or allow (`seeds/allow.txt`). A daily review opens a PR with proposed decisions. |
 | See the automatic retry queue | `review/pending.txt` on the [`state` branch](../../tree/state). No action needed. |
 | See run stats | [`docs/latest-run.md`](docs/latest-run.md), or the Actions run summary |
