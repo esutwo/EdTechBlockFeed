@@ -153,3 +153,17 @@ disband.dev                        # 2026-12-14 reported: bypass site from the s
 hiring.phire.ca                    # 2026-12-14 reported: bypass site on a hiring-page subdomain rated Business
 thinkbabyy.s3-fips.us-east-1.amazonaws.com   # 2026-12-14 reported: bypass app in its own S3 bucket, used alongside the two "Fern AI" domains
 educationate.storage.googleapis.com          # 2026-12-14 reported: "educationate" bundle (npm package already in urls.txt) served from its own GCS bucket
+e-rackets.com                      # 2026-12-14: proxy front found via YouTube descriptions; fake "Just a moment" cover page shared across this group (invisiproxy LTS)
+*.e-rackets.com
+dcwireworks.com                    # 2026-12-14: proxy front found via YouTube descriptions; fake "Just a moment" cover page shared across this group (invisiproxy LTS)
+*.dcwireworks.com
+armchairtrading.com                # 2026-12-14: proxy front found via YouTube descriptions; fake "Just a moment" cover page shared across this group (invisiproxy LTS)
+*.armchairtrading.com
+pc-makers.com                      # 2026-12-14: proxy front found via YouTube descriptions; identical "Notes and study tools" student-portal page shared across this group
+*.pc-makers.com
+waterhealstheworld.com             # 2026-12-14: proxy front found via YouTube descriptions; identical "Notes and study tools" student-portal page shared across this group
+*.waterhealstheworld.com
+communitycollegesinusa.com         # 2026-12-14: proxy front found via YouTube descriptions; identical "Notes and study tools" student-portal page shared across this group
+*.communitycollegesinusa.com
+maps-mali.com                      # 2026-12-14: proxy front found via YouTube descriptions; identical "Notes and study tools" student-portal page shared across this group
+*.maps-mali.com
