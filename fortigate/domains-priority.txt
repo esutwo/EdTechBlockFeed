@@ -24178,6 +24178,7 @@ bast.kancilja.si
 *.mahjong-igre.si
 mahjong-igre.si
 aura.music-menges.si
+play.puup.si
 *.vojnaplemen.si
 vojnaplemen.si
 *.addictinggames.site
