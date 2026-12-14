@@ -137,3 +137,12 @@ gofund.me
 *.nitrotype.com
 # 2026-12-09: chess.com (removed at the district's request; chess is allowed for students). Listed by the curated game lists.
 *.chess.com
+# 2026-12-14: Learnosity (assessment platform embedded in classroom testing tools). Linked from a video description picked up by the YouTube collector; not a game or proxy
+*.learnosity.com
+# 2026-12-14: creator tools and media credits that appear in YouTube video descriptions (stock media, music, editing, voice); not games or proxies
+*.pixabay.com
+*.ncs.io
+*.capcut.com
+*.elevenlabs.io
+# 2026-12-14: Fandango (movie listings), linked in passing from a video description
+*.fandango.com
