@@ -28,3 +28,7 @@ gh rykcbaoolNEW    # 2026-12-03 review: "duck" repo serves a duckmath games SVG 
 gh CaptainCSS      # 2026-12-04 review: "i-love-studying-v7" proxy SVG loaders (Cherri, Lucide, Onyx, StudyHub) and the "mossie" loader
 gh debugfr         # 2026-12-04 review: "wurstxb2" repo serves an EaglercraftX (Minecraft) hacked-client build
 gh ioB-ybbolB      # 2026-12-04 review: "NHL27-97" repo serves an EmulatorJS Sega Genesis game page
+gh fidgetsetc      # 2026-12-14 review: Scratch-packaged game repos, one disguised as "Math Practice"; many confirmed game files
+gh srcxs           # 2026-12-14 review: "Greed" Scramjet/Wisp proxy SVG loader (jcytech.github.io repo); srcxs.github.io already blocked
+npm @dogesploitdev # 2026-12-14 review: Dogesploit proxy packages (gn-math "Workspace", Browser.js Wisp proxy front end)
+npm dogesploitdev-browserjs-launcher  # 2026-12-14 review: Browser.js Wisp proxy launcher by the same author

@@ -172,3 +172,12 @@ dr-ge-laoshi.global.ssl.fastly.net # 2026-12-10 review: kept blocked (seeds/conf
 cdn:gh/mathissofun137/scramjet/packages/core/rewriter/native/flamegraph.svg   # 2026-12-11 review: profiler flame graph in a Scramjet proxy repo, not a loader; owner gh mathissofun137 already blocked
 githubgames.silkandpepper.com      # 2026-12-11 review: kept blocked (seeds/confirmed.txt)
 rehan-profile.github.io            # 2026-12-11 review: kept blocked (seeds/confirmed.txt)
+# 2026-12-14 review
+cdn:gh/fidgetsetc/mathpractice1482/index.html   # 2026-12-14 review: Scratch game titled "Math Practice"; owner gh fidgetsetc now in cdn-owners-block.txt
+cdn:gh/srcxs/jcytech.github.io/embed-30d3123.svg   # 2026-12-14 review: live Scramjet proxy SVG loader; owner gh srcxs now in cdn-owners-block.txt
+cdn:gh/zaka13alt/wg/gd/index.html   # 2026-12-14 review: Geometry Dash game page; owner gh zaka13alt already in cdn-owners-block.txt
+cdn:npm/@dogesploitdev/browserjs-standalone/index.html   # 2026-12-14 review: Wisp proxy front end; npm @dogesploitdev now in cdn-owners-block.txt
+cdn:npm/dogesploitdev-browserjs-launcher/index.html   # 2026-12-14 review: Wisp proxy launcher; package now in cdn-owners-block.txt
+moth-radio-night-band.fondagate65.chatgpt.site   # 2026-12-14 review: interactive radio/story piece, not a game or proxy
+playabstractgames.com              # 2026-12-14 review: kept blocked (seeds/confirmed.txt)
+splash.best                        # 2026-12-14 review: kept blocked (seeds/confirmed.txt)

@@ -140,3 +140,8 @@ notexistsen.www.nuihythe.m8ne.kozow.com        # 2026-12-11 review: same IXL-dis
 m8ne.kozow.com                                 # 2026-12-11 review: base name of the IXL-disguised Ultraviolet proxy above (wildcard DNS, dedicated host)
 githubgames.silkandpepper.com                  # 2026-12-11 review: "githubgames" game mirror; now a parked page, kept blocked in case it returns
 rehan-profile.github.io                        # 2026-12-11 review: github.io host serving only a browser endless-runner game (root is empty); fingerprint lapsed, kept blocked
+# 2026-12-14 review
+linha-de-mare-arcade.hycept.chatgpt.site       # 2026-12-14 review: "Nitro Shift" 3D racing game app on chatgpt.site
+play-v121.workspace-999917.chatgpt.site        # 2026-12-14 review: canvas browser game app ("ブラウザゲーム") on chatgpt.site
+playabstractgames.com              # 2026-12-14 review: free online strategy-games site (38 games); fingerprint lapsed, kept blocked
+splash.best                        # 2026-12-14 review: "SPLASH" web proxy with game pages; fingerprint lapsed, kept blocked
