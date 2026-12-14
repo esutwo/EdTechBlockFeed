@@ -248,6 +248,9 @@ published_within_days = 7     # date-ordered searches: videos uploaded in the la
 max_videos_per_query = 50
 max_extra_pages = 5           # second result page for queries that come back full of new videos
 paginate_min_new = 10         # ...only when the first page had at least this many unseen videos
+# Seconds between searches. The API limits searches per minute as well as per
+# day; a search that is still refused after waiting is retried on the next run.
+search_pause_seconds = 2
 comments = true               # also read the top comments (pinned links); 1 unit per video
 max_comments_per_video = 20
 max_links_per_video = 15

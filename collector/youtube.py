@@ -32,6 +32,7 @@ import gzip
 import json
 import os
 import re
+import time
 import urllib.error
 import urllib.parse
 from pathlib import Path
@@ -186,13 +187,32 @@ class QuotaExceeded(Exception):
     pass
 
 
+# The API also limits requests per minute (HTTP 429, separate from the daily
+# quota). Wait and try again a few times before giving a request up.
+RATE_LIMIT_WAITS = (20, 40, 60)
+_sleep = time.sleep  # replaced in tests
+
+
 def _call(http_get, endpoint: str, params: dict, key: str, log, metrics: dict, cost: int):
     params = dict(params, key=key)
     url = API + endpoint + "?" + urllib.parse.urlencode(params)
     metrics["youtube_quota_units"] += cost
-    try:
-        data, _ = http_get(url, timeout=30, headers={"Accept": "application/json"})
-    except urllib.error.HTTPError as e:
+    err = None
+    for wait in RATE_LIMIT_WAITS + (None,):
+        try:
+            data, _ = http_get(url, timeout=30, headers={"Accept": "application/json"})
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or wait is None:
+                err = e
+                break
+            metrics["youtube_rate_limit_waits"] += 1
+            _sleep(wait)
+        except Exception as e:  # noqa: BLE001
+            log(f"[youtube] {endpoint}: {e}")
+            return None
+    if err is not None:
+        e = err
         body = ""
         try:
             raw = e.read()
@@ -216,10 +236,9 @@ def _call(http_get, endpoint: str, params: dict, key: str, log, metrics: dict, c
             # channel deleted or has no public uploads
             metrics["youtube_channels_unavailable"] += 1
             return None
-        log(f"[youtube] {endpoint}: HTTP {e.code} {reason or body[:120]}")
-        return None
-    except Exception as e:  # noqa: BLE001
-        log(f"[youtube] {endpoint}: {e}")
+        if e.code == 429:
+            metrics["youtube_rate_limited"] += 1
+        log(f"[youtube] {endpoint}: HTTP {e.code} {reason or body[:200]}")
         return None
     try:
         return json.loads(data)
@@ -315,7 +334,12 @@ def discover(cfg: dict, state: dict, http_get, log, metrics: dict,
                 seeded_channels.add(handles[h])
 
         # --- 2. searches (once a day) ---------------------------------------
-        if _hours_since(state.get("youtube_search_last"), now) >= y.get("search_interval_hours", 24):
+        # A search that failed (rate limit, network) is kept in
+        # youtube_search_retry and tried again on the next run, without
+        # waiting for the next daily sweep.
+        sweep = _hours_since(state.get("youtube_search_last"), now) >= y.get("search_interval_hours", 24)
+        retry = [tuple(r) for r in state.get("youtube_search_retry", []) if len(r) == 3]
+        if sweep or retry:
             core = expand_queries(y.get("queries", []), now.date())
             rotating = expand_queries(y.get("rotating_queries", []), now.date())
             n_rot = min(len(rotating), int(y.get("rotate_per_sweep", 3)))
@@ -325,11 +349,16 @@ def discover(cfg: dict, state: dict, http_get, log, metrics: dict,
             relevance = expand_queries(y.get("relevance_queries", []), now.date())
             plan = ([(q, "date", "core") for q in core] + [(q, "date", "rotating") for q in picked]
                     + [(q, "relevance", "relevance") for q in relevance])
+            if not sweep:
+                plan = retry
+                log(f"[youtube] retrying {len(retry)} search(es) that failed last run")
+            failed: list[tuple[str, str, str]] = []
+            pause = float(y.get("search_pause_seconds", 2))
             after_date = (now - dt.timedelta(days=int(y.get("published_within_days", 7)))).strftime("%Y-%m-%dT%H:%M:%SZ")
             after_rel = (now - dt.timedelta(days=int(y.get("relevance_published_within_days", 30)))).strftime("%Y-%m-%dT%H:%M:%SZ")
             extra_pages = int(y.get("max_extra_pages", 5))
             page_min_new = int(y.get("paginate_min_new", 10))
-            for q, order, kind in plan:
+            for n, (q, order, kind) in enumerate(plan):
                 if not left(100):
                     log(f"[youtube] quota budget {budget} reached; stopping searches")
                     break
@@ -339,6 +368,9 @@ def discover(cfg: dict, state: dict, http_get, log, metrics: dict,
                 st["runs"] += 1
                 st["last_run"] = today
                 token, page, got, fresh_n = None, 0, 0, 0
+                limited_before = metrics["youtube_rate_limited"]
+                if metrics["youtube_searches"] and pause > 0:
+                    _sleep(pause)
                 while True:
                     params = {"part": "id", "type": "video", "order": order, "maxResults": per_query,
                               "publishedAfter": after_date if order == "date" else after_rel,
@@ -347,7 +379,9 @@ def discover(cfg: dict, state: dict, http_get, log, metrics: dict,
                         params["pageToken"] = token
                     res = _call(http_get, "search", params, key, log, metrics, cost=100)
                     metrics["youtube_searches"] += 1
-                    if not res:
+                    if res is None:
+                        if page == 0:
+                            failed.append((q, order, kind))
                         break
                     ids = [it["id"]["videoId"] for it in res.get("items", []) if it.get("id", {}).get("videoId")]
                     fresh = [i for i in ids if i not in videos and i not in todo]
@@ -364,12 +398,24 @@ def discover(cfg: dict, state: dict, http_get, log, metrics: dict,
                         break
                     extra_pages -= 1
                     metrics["youtube_search_extra_pages"] += 1
+                if failed and failed[-1] == (q, order, kind):
+                    st["runs"] -= 1  # no answer from the API: not a run with no results
+                    log(f"[youtube] {label!r}: search failed; will retry next run")
+                    if metrics["youtube_rate_limited"] > limited_before:
+                        # Still limited after the waits: leave the rest for the next run.
+                        failed.extend(plan[n + 1:])
+                        log(f"[youtube] rate limited; {len(plan) - n - 1} more search(es) left for the next run")
+                        break
+                    continue
                 st["videos"] += got
                 st["new"] += fresh_n
                 if fresh_n:
                     st["last_new"] = today
                 log(f"[youtube] {label!r}: {got} videos, {fresh_n} new")
-            state["youtube_search_last"] = now.isoformat(timespec="seconds")
+            state["youtube_search_retry"] = [list(f) for f in failed]
+            metrics["youtube_searches_failed"] += len(failed)
+            if sweep:
+                state["youtube_search_last"] = now.isoformat(timespec="seconds")
 
         # --- 3. uploads of channels already known to post bypass videos -----
         ch_min = int(y.get("channel_min_videos", 2))
