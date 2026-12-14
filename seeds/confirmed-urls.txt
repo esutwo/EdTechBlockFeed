@@ -29,3 +29,6 @@ s3.amazonaws.com/caddyprep
 caddyprep.s3.amazonaws.com
 # 2026-12-14 reported: path-style S3 bucket for the "educationate" bundle (same content as the npm package / GCS bucket)
 s3.amazonaws.com/educationate
+# 2026-12-14 reported: bypass app bucket on the S3 FIPS endpoint. The s3-fips host form is not recognised as a
+# bucket host yet (is_bucket_host), so *.amazonaws.com in allow.txt drops it from domains.txt; listed here until then.
+thinkbabyy.s3-fips.us-east-1.amazonaws.com
