@@ -145,3 +145,11 @@ linha-de-mare-arcade.hycept.chatgpt.site       # 2026-12-14 review: "Nitro Shift
 play-v121.workspace-999917.chatgpt.site        # 2026-12-14 review: canvas browser game app ("ブラウザゲーム") on chatgpt.site
 playabstractgames.com              # 2026-12-14 review: free online strategy-games site (38 games); fingerprint lapsed, kept blocked
 splash.best                        # 2026-12-14 review: "SPLASH" web proxy with game pages; fingerprint lapsed, kept blocked
+# 2026-12-14 reported: batch from a district bypass sheet, all seen allowed on student devices in firewall logs (not yet content-reviewed)
+farmlivestocksupplies.com          # 2026-12-14 reported: listed as "Fern AI" / proxy; farm-supply decoy domain rated Unrated
+rifleshockey.com                   # 2026-12-14 reported: listed as "Fern AI" / proxy; hockey-team decoy domain, clients look up regional relay subdomains
+disband.dev                        # 2026-12-14 reported: bypass site from the same sheet (www. and cdn. subdomains in use)
+*.disband.dev
+hiring.phire.ca                    # 2026-12-14 reported: bypass site on a hiring-page subdomain rated Business
+thinkbabyy.s3-fips.us-east-1.amazonaws.com   # 2026-12-14 reported: bypass app in its own S3 bucket, used alongside the two "Fern AI" domains
+educationate.storage.googleapis.com          # 2026-12-14 reported: "educationate" bundle (npm package already in urls.txt) served from its own GCS bucket
