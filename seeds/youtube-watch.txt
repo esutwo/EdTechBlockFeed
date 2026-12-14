@@ -1,0 +1,12 @@
+# YouTube videos and channels reported by a person (collector/youtube.py).
+# One per line; add a comment with the date and how it was found.
+#
+#   video     a watch / youtu.be / shorts URL, or the 11-character id
+#             -> read on the next run whatever its title says, re-read for a
+#                few days, and its channel starts counting toward being followed
+#   channel   a youtube.com/channel/UC... URL, a UC... id, or an @handle
+#             -> followed straight away: every new upload is read
+#
+# Example:
+#   https://www.youtube.com/watch?v=XXXXXXXXXXX   # 2026-12-14 student search "unblocked websites for school 2026 new"
+ncvlScX4ql8   # 2026-12-14 found via the search "Ublocked websites for school 2026 new"; already removed when checked

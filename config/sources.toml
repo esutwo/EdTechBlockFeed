@@ -242,24 +242,73 @@ urls = [
 
 [youtube]
 enabled = true
-interval_hours = 24           # one sweep per day
-published_within_days = 7     # only videos uploaded in the last N days
+interval_hours = 8            # cheap sweep: watch list, followed channels, re-reads
+search_interval_hours = 24    # searches (100 units each) run once a day
+published_within_days = 7     # date-ordered searches: videos uploaded in the last N days
 max_videos_per_query = 50
-comments = true               # also read the top comments (pinned links)
+max_extra_pages = 5           # second result page for queries that come back full of new videos
+paginate_min_new = 10         # ...only when the first page had at least this many unseen videos
+comments = true               # also read the top comments (pinned links); 1 unit per video
 max_comments_per_video = 20
 max_links_per_video = 15
-quota_budget = 4000           # stop searching past this many units per sweep
+quota_budget = 4500           # stop making calls past this many units per sweep
+# Videos are read again for this many days after first sight: links are often
+# pinned in a comment or added to the description after upload, and a video
+# that disappears is recorded in review/youtube.txt.
+recheck_days = 5
+recheck_interval_hours = 24
+# A channel that has posted this many relevant videos is followed: its upload
+# list is checked every sweep (1 unit), which finds new videos within hours
+# whatever they are titled. Dropped after channel_days without a relevant video.
+channel_min_videos = 2
+channel_max = 150
+channel_uploads = 10
+channel_days = 45
+# Title phrases seen on this many relevant videos, and not covered by a query
+# below, are listed in review/youtube.txt as suggested queries.
+suggest_min_videos = 4
+suggest_max = 25
+
+# Daily searches, newest first. Plain wording with "new" or the year is what
+# uploaders title these videos and what students type; {year} is filled in.
+# review/youtube.txt shows what each query finds: tune this list from it.
 queries = [
   "unblocked proxy", "unblocked proxy new link", "unblocked proxy school chromebook",
+  "unblocked games new site", "unblocked games {year}", "unblocked games chromebook",
+  "games unblocked at school", "how to unblock websites on school chromebook",
+  "unblocked youtube at school", "unblocked roblox school", "unblocked discord school",
+  "school proxy link in description", "bypass goguardian",
+  # 2026-12-14: "websites"/"sites"/"links" wording (a live student search was
+  # "Ublocked websites for school 2026 new").
+  "unblocked websites for school {year}", "unblocked sites for school chromebook",
+  "new unblocked links {year}",
+]
+
+# Low-yield queries: a named proxy or filter product (0-2 videos a day in the
+# 2026-12 sweeps), and wording variants that mostly return videos the daily
+# queries already found (2026-12-14 dry run). rotate_per_sweep of them run each
+# day, in turn.
+rotate_per_sweep = 3
+rotating_queries = [
   "scramjet proxy link", "ultraviolet proxy link", "interstellar proxy link",
   "nebula proxy link", "shadow proxy unblocked", "holy unblocker link",
-  "rammerhead proxy link", "unblocked games new site", "unblocked games 2026",
-  "unblocked games chromebook", "games unblocked at school", "ubg new link",
-  "how to unblock websites on school chromebook", "bypass goguardian",
-  "bypass securly", "bypass lightspeed filter", "bypass linewize",
-  "unblocked youtube at school", "unblocked discord school", "eaglercraft unblocked",
-  "gn math unblocked", "classroom 6x", "now.gg unblocked", "unblocked roblox school",
-  "unblocked tiktok school", "school proxy link in description",
+  "rammerhead proxy link", "ubg new link", "bypass securly",
+  "bypass lightspeed filter", "bypass linewize", "eaglercraft unblocked",
+  "gn math unblocked", "classroom 6x", "now.gg unblocked", "unblocked tiktok school",
+  "unblocked websites for school new", "ublocked websites for school",
+  "unbiocked websites for school", "unblocked browser for school",
+  "unblocker for school chromebook {year}",
+]
+
+# Relevance-ordered searches over a longer window: what a student typing the
+# query is actually shown, including videos older than a week. In the
+# 2026-12-14 dry run these found the most links per search by a wide margin.
+# The last three come from the most common title phrases on relevant videos.
+relevance_published_within_days = 30
+relevance_queries = [
+  "unblocked websites for school {year}", "unblocked games {year} new", "unblocked proxy {year}",
+  "unblocked websites for school chromebook {year}", "best unblocked games {year}",
+  "unblocker websites links {year}",
 ]
 
 # ---------------------------------------------------------------------------
