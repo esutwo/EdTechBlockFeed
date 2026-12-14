@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-14 18:05 UTC  
+Run: 2026-12-14 18:14 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -11,7 +11,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | List entries parsed and normalized | 16,350 |
 | GitHub repository searches | 29 |
 | GitHub repositories examined | 1,665 |
-| README files scanned for links | 23 |
+| README files scanned for links | 5 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,785 |
 | YouTube searches (video descriptions and comments) | 0 |
@@ -53,13 +53,13 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | CDN owner repositories listed | 0 |
 | CDN entry files found in owner repos | 0 |
 | GitHub code searches for loader files | 6 |
-| Loader-candidate files from code search | 574 |
-|   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
-| Links examined by the filters | 12,593 |
-|   dropped: allowlist | 4,813 |
-|   dropped: known non-game service | 88 |
+| Loader-candidate files from code search | 474 |
+|   code searches that failed (check CODE_SEARCH_TOKEN) | 1 |
+| Links examined by the filters | 9,269 |
+|   dropped: allowlist | 1,768 |
+|   dropped: known non-game service | 30 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 49 |
+|   dropped: README link with no game/bypass hint | 22 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 10 |
@@ -69,7 +69,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Repositories listed from watched GitHub orgs | 135 |
 | Script URLs from confirmed pages re-queued for mirror detection | 0 |
 | Game engines (GitHub owners) newly confirmed from page scripts | 0 |
-| Sites with domain-shadowing DNS signals | 1 |
+| Sites with domain-shadowing DNS signals | 0 |
 | Sites re-queued after a fingerprint upgrade | 0 |
 | Links with a CDN path shape on unknown hosts | 0 |
 | Unknown hosts tested for being a new CDN/mirror | 0 |
@@ -92,14 +92,12 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   servers excluded as shared hosting | 3 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 1 |
 |   proxy server IPs held for review | 0 |
-| Live checks performed this run | 3 |
+| Live checks performed this run | 0 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
-| host | dead | 1 |
-| host | game | 2 |
 
 ## Feed output
 
