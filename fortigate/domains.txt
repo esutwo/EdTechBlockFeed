@@ -8420,6 +8420,8 @@ risingstargames.com
 rivegames.com
 *.rivercombat.com
 rivercombat.com
+*.roadsterflygame.com
+roadsterflygame.com
 *.roblox.com
 roblox.com
 *.robloxcdn.com
