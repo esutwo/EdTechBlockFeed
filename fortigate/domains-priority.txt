@@ -2742,6 +2742,8 @@ bizogames.com
 *.bjjinwangame.com
 bjjinwangame.com
 hexgl.bkcore.com
+*.blackfish-defended.com
+blackfish-defended.com
 *.blackopsbrowser.com
 blackopsbrowser.com
 *.blackrobotgames.com

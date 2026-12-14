@@ -188,8 +188,7 @@ cdn.esm.sh/gh/kernel8901/ai-agent-skills-classification@*
 cdn.esm.sh/gh/kkudzu/*
 cdn.esm.sh/gh/ktxojdev/webportunion/*
 cdn.esm.sh/gh/ktxojdev/webportunion@*
-cdn.esm.sh/gh/lightspedfr/single/*
-cdn.esm.sh/gh/lightspedfr/single@*
+cdn.esm.sh/gh/lightspedfr/*
 cdn.esm.sh/gh/lolration/*
 cdn.esm.sh/gh/ltorl/*
 cdn.esm.sh/gh/lucideproxy/svg/*
@@ -452,8 +451,7 @@ cdn.githubraw.com/kernel8901/ai-agent-skills-classification@*
 cdn.githubraw.com/kkudzu/*
 cdn.githubraw.com/ktxojdev/webportunion/*
 cdn.githubraw.com/ktxojdev/webportunion@*
-cdn.githubraw.com/lightspedfr/single/*
-cdn.githubraw.com/lightspedfr/single@*
+cdn.githubraw.com/lightspedfr/*
 cdn.githubraw.com/lolration/*
 cdn.githubraw.com/ltorl/*
 cdn.githubraw.com/lucideproxy/svg/*
@@ -667,8 +665,7 @@ cdn.jsdelivr.net.cn/combine/gh/kernel8901/ai-agent-skills-classification@*
 cdn.jsdelivr.net.cn/combine/gh/kkudzu/*
 cdn.jsdelivr.net.cn/combine/gh/ktxojdev/webportunion/*
 cdn.jsdelivr.net.cn/combine/gh/ktxojdev/webportunion@*
-cdn.jsdelivr.net.cn/combine/gh/lightspedfr/single/*
-cdn.jsdelivr.net.cn/combine/gh/lightspedfr/single@*
+cdn.jsdelivr.net.cn/combine/gh/lightspedfr/*
 cdn.jsdelivr.net.cn/combine/gh/lolration/*
 cdn.jsdelivr.net.cn/combine/gh/ltorl/*
 cdn.jsdelivr.net.cn/combine/gh/lucideproxy/svg/*
@@ -881,8 +878,7 @@ cdn.jsdelivr.net.cn/gh/kernel8901/ai-agent-skills-classification@*
 cdn.jsdelivr.net.cn/gh/kkudzu/*
 cdn.jsdelivr.net.cn/gh/ktxojdev/webportunion/*
 cdn.jsdelivr.net.cn/gh/ktxojdev/webportunion@*
-cdn.jsdelivr.net.cn/gh/lightspedfr/single/*
-cdn.jsdelivr.net.cn/gh/lightspedfr/single@*
+cdn.jsdelivr.net.cn/gh/lightspedfr/*
 cdn.jsdelivr.net.cn/gh/lolration/*
 cdn.jsdelivr.net.cn/gh/ltorl/*
 cdn.jsdelivr.net.cn/gh/lucideproxy/svg/*
@@ -1189,8 +1185,7 @@ cdn.jsdelivr.net/combine/gh/kernel8901/ai-agent-skills-classification@*
 cdn.jsdelivr.net/combine/gh/kkudzu/*
 cdn.jsdelivr.net/combine/gh/ktxojdev/webportunion/*
 cdn.jsdelivr.net/combine/gh/ktxojdev/webportunion@*
-cdn.jsdelivr.net/combine/gh/lightspedfr/single/*
-cdn.jsdelivr.net/combine/gh/lightspedfr/single@*
+cdn.jsdelivr.net/combine/gh/lightspedfr/*
 cdn.jsdelivr.net/combine/gh/lolration/*
 cdn.jsdelivr.net/combine/gh/ltorl/*
 cdn.jsdelivr.net/combine/gh/lucideproxy/svg/*
@@ -1403,8 +1398,7 @@ cdn.jsdelivr.net/gh/kernel8901/ai-agent-skills-classification@*
 cdn.jsdelivr.net/gh/kkudzu/*
 cdn.jsdelivr.net/gh/ktxojdev/webportunion/*
 cdn.jsdelivr.net/gh/ktxojdev/webportunion@*
-cdn.jsdelivr.net/gh/lightspedfr/single/*
-cdn.jsdelivr.net/gh/lightspedfr/single@*
+cdn.jsdelivr.net/gh/lightspedfr/*
 cdn.jsdelivr.net/gh/lolration/*
 cdn.jsdelivr.net/gh/ltorl/*
 cdn.jsdelivr.net/gh/lucideproxy/svg/*
@@ -1713,8 +1707,7 @@ cdn.jsdmirror.com/combine/gh/kernel8901/ai-agent-skills-classification@*
 cdn.jsdmirror.com/combine/gh/kkudzu/*
 cdn.jsdmirror.com/combine/gh/ktxojdev/webportunion/*
 cdn.jsdmirror.com/combine/gh/ktxojdev/webportunion@*
-cdn.jsdmirror.com/combine/gh/lightspedfr/single/*
-cdn.jsdmirror.com/combine/gh/lightspedfr/single@*
+cdn.jsdmirror.com/combine/gh/lightspedfr/*
 cdn.jsdmirror.com/combine/gh/lolration/*
 cdn.jsdmirror.com/combine/gh/ltorl/*
 cdn.jsdmirror.com/combine/gh/lucideproxy/svg/*
@@ -1927,8 +1920,7 @@ cdn.jsdmirror.com/gh/kernel8901/ai-agent-skills-classification@*
 cdn.jsdmirror.com/gh/kkudzu/*
 cdn.jsdmirror.com/gh/ktxojdev/webportunion/*
 cdn.jsdmirror.com/gh/ktxojdev/webportunion@*
-cdn.jsdmirror.com/gh/lightspedfr/single/*
-cdn.jsdmirror.com/gh/lightspedfr/single@*
+cdn.jsdmirror.com/gh/lightspedfr/*
 cdn.jsdmirror.com/gh/lolration/*
 cdn.jsdmirror.com/gh/ltorl/*
 cdn.jsdmirror.com/gh/lucideproxy/svg/*
@@ -2235,8 +2227,7 @@ cdn.statically.io/gh/kernel8901/ai-agent-skills-classification@*
 cdn.statically.io/gh/kkudzu/*
 cdn.statically.io/gh/ktxojdev/webportunion/*
 cdn.statically.io/gh/ktxojdev/webportunion@*
-cdn.statically.io/gh/lightspedfr/single/*
-cdn.statically.io/gh/lightspedfr/single@*
+cdn.statically.io/gh/lightspedfr/*
 cdn.statically.io/gh/lolration/*
 cdn.statically.io/gh/ltorl/*
 cdn.statically.io/gh/lucideproxy/svg/*
@@ -2449,8 +2440,7 @@ cdn.staticdelivr.com/combine/gh/kernel8901/ai-agent-skills-classification@*
 cdn.staticdelivr.com/combine/gh/kkudzu/*
 cdn.staticdelivr.com/combine/gh/ktxojdev/webportunion/*
 cdn.staticdelivr.com/combine/gh/ktxojdev/webportunion@*
-cdn.staticdelivr.com/combine/gh/lightspedfr/single/*
-cdn.staticdelivr.com/combine/gh/lightspedfr/single@*
+cdn.staticdelivr.com/combine/gh/lightspedfr/*
 cdn.staticdelivr.com/combine/gh/lolration/*
 cdn.staticdelivr.com/combine/gh/ltorl/*
 cdn.staticdelivr.com/combine/gh/lucideproxy/svg/*
@@ -2663,8 +2653,7 @@ cdn.staticdelivr.com/gh/kernel8901/ai-agent-skills-classification@*
 cdn.staticdelivr.com/gh/kkudzu/*
 cdn.staticdelivr.com/gh/ktxojdev/webportunion/*
 cdn.staticdelivr.com/gh/ktxojdev/webportunion@*
-cdn.staticdelivr.com/gh/lightspedfr/single/*
-cdn.staticdelivr.com/gh/lightspedfr/single@*
+cdn.staticdelivr.com/gh/lightspedfr/*
 cdn.staticdelivr.com/gh/lolration/*
 cdn.staticdelivr.com/gh/ltorl/*
 cdn.staticdelivr.com/gh/lucideproxy/svg/*
@@ -2971,8 +2960,7 @@ code.webcache.cn/combine/gh/kernel8901/ai-agent-skills-classification@*
 code.webcache.cn/combine/gh/kkudzu/*
 code.webcache.cn/combine/gh/ktxojdev/webportunion/*
 code.webcache.cn/combine/gh/ktxojdev/webportunion@*
-code.webcache.cn/combine/gh/lightspedfr/single/*
-code.webcache.cn/combine/gh/lightspedfr/single@*
+code.webcache.cn/combine/gh/lightspedfr/*
 code.webcache.cn/combine/gh/lolration/*
 code.webcache.cn/combine/gh/ltorl/*
 code.webcache.cn/combine/gh/lucideproxy/svg/*
@@ -3185,8 +3173,7 @@ code.webcache.cn/gh/kernel8901/ai-agent-skills-classification@*
 code.webcache.cn/gh/kkudzu/*
 code.webcache.cn/gh/ktxojdev/webportunion/*
 code.webcache.cn/gh/ktxojdev/webportunion@*
-code.webcache.cn/gh/lightspedfr/single/*
-code.webcache.cn/gh/lightspedfr/single@*
+code.webcache.cn/gh/lightspedfr/*
 code.webcache.cn/gh/lolration/*
 code.webcache.cn/gh/ltorl/*
 code.webcache.cn/gh/lucideproxy/svg/*
@@ -3543,8 +3530,7 @@ esm.sh/gh/kernel8901/ai-agent-skills-classification@*
 esm.sh/gh/kkudzu/*
 esm.sh/gh/ktxojdev/webportunion/*
 esm.sh/gh/ktxojdev/webportunion@*
-esm.sh/gh/lightspedfr/single/*
-esm.sh/gh/lightspedfr/single@*
+esm.sh/gh/lightspedfr/*
 esm.sh/gh/lolration/*
 esm.sh/gh/ltorl/*
 esm.sh/gh/lucideproxy/svg/*
@@ -3808,8 +3794,7 @@ fastly.jsdelivr.net/combine/gh/kernel8901/ai-agent-skills-classification@*
 fastly.jsdelivr.net/combine/gh/kkudzu/*
 fastly.jsdelivr.net/combine/gh/ktxojdev/webportunion/*
 fastly.jsdelivr.net/combine/gh/ktxojdev/webportunion@*
-fastly.jsdelivr.net/combine/gh/lightspedfr/single/*
-fastly.jsdelivr.net/combine/gh/lightspedfr/single@*
+fastly.jsdelivr.net/combine/gh/lightspedfr/*
 fastly.jsdelivr.net/combine/gh/lolration/*
 fastly.jsdelivr.net/combine/gh/ltorl/*
 fastly.jsdelivr.net/combine/gh/lucideproxy/svg/*
@@ -4022,8 +4007,7 @@ fastly.jsdelivr.net/gh/kernel8901/ai-agent-skills-classification@*
 fastly.jsdelivr.net/gh/kkudzu/*
 fastly.jsdelivr.net/gh/ktxojdev/webportunion/*
 fastly.jsdelivr.net/gh/ktxojdev/webportunion@*
-fastly.jsdelivr.net/gh/lightspedfr/single/*
-fastly.jsdelivr.net/gh/lightspedfr/single@*
+fastly.jsdelivr.net/gh/lightspedfr/*
 fastly.jsdelivr.net/gh/lolration/*
 fastly.jsdelivr.net/gh/ltorl/*
 fastly.jsdelivr.net/gh/lucideproxy/svg/*
@@ -4330,8 +4314,7 @@ gcore.jsdelivr.net/combine/gh/kernel8901/ai-agent-skills-classification@*
 gcore.jsdelivr.net/combine/gh/kkudzu/*
 gcore.jsdelivr.net/combine/gh/ktxojdev/webportunion/*
 gcore.jsdelivr.net/combine/gh/ktxojdev/webportunion@*
-gcore.jsdelivr.net/combine/gh/lightspedfr/single/*
-gcore.jsdelivr.net/combine/gh/lightspedfr/single@*
+gcore.jsdelivr.net/combine/gh/lightspedfr/*
 gcore.jsdelivr.net/combine/gh/lolration/*
 gcore.jsdelivr.net/combine/gh/ltorl/*
 gcore.jsdelivr.net/combine/gh/lucideproxy/svg/*
@@ -4544,8 +4527,7 @@ gcore.jsdelivr.net/gh/kernel8901/ai-agent-skills-classification@*
 gcore.jsdelivr.net/gh/kkudzu/*
 gcore.jsdelivr.net/gh/ktxojdev/webportunion/*
 gcore.jsdelivr.net/gh/ktxojdev/webportunion@*
-gcore.jsdelivr.net/gh/lightspedfr/single/*
-gcore.jsdelivr.net/gh/lightspedfr/single@*
+gcore.jsdelivr.net/gh/lightspedfr/*
 gcore.jsdelivr.net/gh/lolration/*
 gcore.jsdelivr.net/gh/ltorl/*
 gcore.jsdelivr.net/gh/lucideproxy/svg/*
@@ -4852,8 +4834,7 @@ jsd.cdn.zzko.cn/combine/gh/kernel8901/ai-agent-skills-classification@*
 jsd.cdn.zzko.cn/combine/gh/kkudzu/*
 jsd.cdn.zzko.cn/combine/gh/ktxojdev/webportunion/*
 jsd.cdn.zzko.cn/combine/gh/ktxojdev/webportunion@*
-jsd.cdn.zzko.cn/combine/gh/lightspedfr/single/*
-jsd.cdn.zzko.cn/combine/gh/lightspedfr/single@*
+jsd.cdn.zzko.cn/combine/gh/lightspedfr/*
 jsd.cdn.zzko.cn/combine/gh/lolration/*
 jsd.cdn.zzko.cn/combine/gh/ltorl/*
 jsd.cdn.zzko.cn/combine/gh/lucideproxy/svg/*
@@ -5066,8 +5047,7 @@ jsd.cdn.zzko.cn/gh/kernel8901/ai-agent-skills-classification@*
 jsd.cdn.zzko.cn/gh/kkudzu/*
 jsd.cdn.zzko.cn/gh/ktxojdev/webportunion/*
 jsd.cdn.zzko.cn/gh/ktxojdev/webportunion@*
-jsd.cdn.zzko.cn/gh/lightspedfr/single/*
-jsd.cdn.zzko.cn/gh/lightspedfr/single@*
+jsd.cdn.zzko.cn/gh/lightspedfr/*
 jsd.cdn.zzko.cn/gh/lolration/*
 jsd.cdn.zzko.cn/gh/ltorl/*
 jsd.cdn.zzko.cn/gh/lucideproxy/svg/*
@@ -5374,8 +5354,7 @@ jsd.liiiu.cn/combine/gh/kernel8901/ai-agent-skills-classification@*
 jsd.liiiu.cn/combine/gh/kkudzu/*
 jsd.liiiu.cn/combine/gh/ktxojdev/webportunion/*
 jsd.liiiu.cn/combine/gh/ktxojdev/webportunion@*
-jsd.liiiu.cn/combine/gh/lightspedfr/single/*
-jsd.liiiu.cn/combine/gh/lightspedfr/single@*
+jsd.liiiu.cn/combine/gh/lightspedfr/*
 jsd.liiiu.cn/combine/gh/lolration/*
 jsd.liiiu.cn/combine/gh/ltorl/*
 jsd.liiiu.cn/combine/gh/lucideproxy/svg/*
@@ -5588,8 +5567,7 @@ jsd.liiiu.cn/gh/kernel8901/ai-agent-skills-classification@*
 jsd.liiiu.cn/gh/kkudzu/*
 jsd.liiiu.cn/gh/ktxojdev/webportunion/*
 jsd.liiiu.cn/gh/ktxojdev/webportunion@*
-jsd.liiiu.cn/gh/lightspedfr/single/*
-jsd.liiiu.cn/gh/lightspedfr/single@*
+jsd.liiiu.cn/gh/lightspedfr/*
 jsd.liiiu.cn/gh/lolration/*
 jsd.liiiu.cn/gh/ltorl/*
 jsd.liiiu.cn/gh/lucideproxy/svg/*
@@ -5896,8 +5874,7 @@ jsd.onmicrosoft.cn/combine/gh/kernel8901/ai-agent-skills-classification@*
 jsd.onmicrosoft.cn/combine/gh/kkudzu/*
 jsd.onmicrosoft.cn/combine/gh/ktxojdev/webportunion/*
 jsd.onmicrosoft.cn/combine/gh/ktxojdev/webportunion@*
-jsd.onmicrosoft.cn/combine/gh/lightspedfr/single/*
-jsd.onmicrosoft.cn/combine/gh/lightspedfr/single@*
+jsd.onmicrosoft.cn/combine/gh/lightspedfr/*
 jsd.onmicrosoft.cn/combine/gh/lolration/*
 jsd.onmicrosoft.cn/combine/gh/ltorl/*
 jsd.onmicrosoft.cn/combine/gh/lucideproxy/svg/*
@@ -6110,8 +6087,7 @@ jsd.onmicrosoft.cn/gh/kernel8901/ai-agent-skills-classification@*
 jsd.onmicrosoft.cn/gh/kkudzu/*
 jsd.onmicrosoft.cn/gh/ktxojdev/webportunion/*
 jsd.onmicrosoft.cn/gh/ktxojdev/webportunion@*
-jsd.onmicrosoft.cn/gh/lightspedfr/single/*
-jsd.onmicrosoft.cn/gh/lightspedfr/single@*
+jsd.onmicrosoft.cn/gh/lightspedfr/*
 jsd.onmicrosoft.cn/gh/lolration/*
 jsd.onmicrosoft.cn/gh/ltorl/*
 jsd.onmicrosoft.cn/gh/lucideproxy/svg/*
@@ -6418,8 +6394,7 @@ jsd.yizex.cn/combine/gh/kernel8901/ai-agent-skills-classification@*
 jsd.yizex.cn/combine/gh/kkudzu/*
 jsd.yizex.cn/combine/gh/ktxojdev/webportunion/*
 jsd.yizex.cn/combine/gh/ktxojdev/webportunion@*
-jsd.yizex.cn/combine/gh/lightspedfr/single/*
-jsd.yizex.cn/combine/gh/lightspedfr/single@*
+jsd.yizex.cn/combine/gh/lightspedfr/*
 jsd.yizex.cn/combine/gh/lolration/*
 jsd.yizex.cn/combine/gh/ltorl/*
 jsd.yizex.cn/combine/gh/lucideproxy/svg/*
@@ -6632,8 +6607,7 @@ jsd.yizex.cn/gh/kernel8901/ai-agent-skills-classification@*
 jsd.yizex.cn/gh/kkudzu/*
 jsd.yizex.cn/gh/ktxojdev/webportunion/*
 jsd.yizex.cn/gh/ktxojdev/webportunion@*
-jsd.yizex.cn/gh/lightspedfr/single/*
-jsd.yizex.cn/gh/lightspedfr/single@*
+jsd.yizex.cn/gh/lightspedfr/*
 jsd.yizex.cn/gh/lolration/*
 jsd.yizex.cn/gh/ltorl/*
 jsd.yizex.cn/gh/lucideproxy/svg/*
@@ -6940,8 +6914,7 @@ jsdelivr.b-cdn.net/combine/gh/kernel8901/ai-agent-skills-classification@*
 jsdelivr.b-cdn.net/combine/gh/kkudzu/*
 jsdelivr.b-cdn.net/combine/gh/ktxojdev/webportunion/*
 jsdelivr.b-cdn.net/combine/gh/ktxojdev/webportunion@*
-jsdelivr.b-cdn.net/combine/gh/lightspedfr/single/*
-jsdelivr.b-cdn.net/combine/gh/lightspedfr/single@*
+jsdelivr.b-cdn.net/combine/gh/lightspedfr/*
 jsdelivr.b-cdn.net/combine/gh/lolration/*
 jsdelivr.b-cdn.net/combine/gh/ltorl/*
 jsdelivr.b-cdn.net/combine/gh/lucideproxy/svg/*
@@ -7154,8 +7127,7 @@ jsdelivr.b-cdn.net/gh/kernel8901/ai-agent-skills-classification@*
 jsdelivr.b-cdn.net/gh/kkudzu/*
 jsdelivr.b-cdn.net/gh/ktxojdev/webportunion/*
 jsdelivr.b-cdn.net/gh/ktxojdev/webportunion@*
-jsdelivr.b-cdn.net/gh/lightspedfr/single/*
-jsdelivr.b-cdn.net/gh/lightspedfr/single@*
+jsdelivr.b-cdn.net/gh/lightspedfr/*
 jsdelivr.b-cdn.net/gh/lolration/*
 jsdelivr.b-cdn.net/gh/ltorl/*
 jsdelivr.b-cdn.net/gh/lucideproxy/svg/*
@@ -7462,8 +7434,7 @@ originfastly.jsdelivr.net/combine/gh/kernel8901/ai-agent-skills-classification@*
 originfastly.jsdelivr.net/combine/gh/kkudzu/*
 originfastly.jsdelivr.net/combine/gh/ktxojdev/webportunion/*
 originfastly.jsdelivr.net/combine/gh/ktxojdev/webportunion@*
-originfastly.jsdelivr.net/combine/gh/lightspedfr/single/*
-originfastly.jsdelivr.net/combine/gh/lightspedfr/single@*
+originfastly.jsdelivr.net/combine/gh/lightspedfr/*
 originfastly.jsdelivr.net/combine/gh/lolration/*
 originfastly.jsdelivr.net/combine/gh/ltorl/*
 originfastly.jsdelivr.net/combine/gh/lucideproxy/svg/*
@@ -7676,8 +7647,7 @@ originfastly.jsdelivr.net/gh/kernel8901/ai-agent-skills-classification@*
 originfastly.jsdelivr.net/gh/kkudzu/*
 originfastly.jsdelivr.net/gh/ktxojdev/webportunion/*
 originfastly.jsdelivr.net/gh/ktxojdev/webportunion@*
-originfastly.jsdelivr.net/gh/lightspedfr/single/*
-originfastly.jsdelivr.net/gh/lightspedfr/single@*
+originfastly.jsdelivr.net/gh/lightspedfr/*
 originfastly.jsdelivr.net/gh/lolration/*
 originfastly.jsdelivr.net/gh/ltorl/*
 originfastly.jsdelivr.net/gh/lucideproxy/svg/*
@@ -7984,8 +7954,7 @@ quantil.jsdelivr.net/combine/gh/kernel8901/ai-agent-skills-classification@*
 quantil.jsdelivr.net/combine/gh/kkudzu/*
 quantil.jsdelivr.net/combine/gh/ktxojdev/webportunion/*
 quantil.jsdelivr.net/combine/gh/ktxojdev/webportunion@*
-quantil.jsdelivr.net/combine/gh/lightspedfr/single/*
-quantil.jsdelivr.net/combine/gh/lightspedfr/single@*
+quantil.jsdelivr.net/combine/gh/lightspedfr/*
 quantil.jsdelivr.net/combine/gh/lolration/*
 quantil.jsdelivr.net/combine/gh/ltorl/*
 quantil.jsdelivr.net/combine/gh/lucideproxy/svg/*
@@ -8198,8 +8167,7 @@ quantil.jsdelivr.net/gh/kernel8901/ai-agent-skills-classification@*
 quantil.jsdelivr.net/gh/kkudzu/*
 quantil.jsdelivr.net/gh/ktxojdev/webportunion/*
 quantil.jsdelivr.net/gh/ktxojdev/webportunion@*
-quantil.jsdelivr.net/gh/lightspedfr/single/*
-quantil.jsdelivr.net/gh/lightspedfr/single@*
+quantil.jsdelivr.net/gh/lightspedfr/*
 quantil.jsdelivr.net/gh/lolration/*
 quantil.jsdelivr.net/gh/ltorl/*
 quantil.jsdelivr.net/gh/lucideproxy/svg/*
@@ -8550,8 +8518,7 @@ raw.esm.sh/gh/kernel8901/ai-agent-skills-classification@*
 raw.esm.sh/gh/kkudzu/*
 raw.esm.sh/gh/ktxojdev/webportunion/*
 raw.esm.sh/gh/ktxojdev/webportunion@*
-raw.esm.sh/gh/lightspedfr/single/*
-raw.esm.sh/gh/lightspedfr/single@*
+raw.esm.sh/gh/lightspedfr/*
 raw.esm.sh/gh/lolration/*
 raw.esm.sh/gh/ltorl/*
 raw.esm.sh/gh/lucideproxy/svg/*
@@ -8815,8 +8782,7 @@ raw.githack.com/kernel8901/ai-agent-skills-classification@*
 raw.githack.com/kkudzu/*
 raw.githack.com/ktxojdev/webportunion/*
 raw.githack.com/ktxojdev/webportunion@*
-raw.githack.com/lightspedfr/single/*
-raw.githack.com/lightspedfr/single@*
+raw.githack.com/lightspedfr/*
 raw.githack.com/lolration/*
 raw.githack.com/lolration/svg*
 raw.githack.com/ltorl/*
@@ -9032,8 +8998,7 @@ rawcdn.githack.com/kernel8901/ai-agent-skills-classification@*
 rawcdn.githack.com/kkudzu/*
 rawcdn.githack.com/ktxojdev/webportunion/*
 rawcdn.githack.com/ktxojdev/webportunion@*
-rawcdn.githack.com/lightspedfr/single/*
-rawcdn.githack.com/lightspedfr/single@*
+rawcdn.githack.com/lightspedfr/*
 rawcdn.githack.com/lolration/*
 rawcdn.githack.com/ltorl/*
 rawcdn.githack.com/lucideproxy/svg/*
@@ -9277,8 +9242,7 @@ s4.zstatic.net/combine/gh/kernel8901/ai-agent-skills-classification@*
 s4.zstatic.net/combine/gh/kkudzu/*
 s4.zstatic.net/combine/gh/ktxojdev/webportunion/*
 s4.zstatic.net/combine/gh/ktxojdev/webportunion@*
-s4.zstatic.net/combine/gh/lightspedfr/single/*
-s4.zstatic.net/combine/gh/lightspedfr/single@*
+s4.zstatic.net/combine/gh/lightspedfr/*
 s4.zstatic.net/combine/gh/lolration/*
 s4.zstatic.net/combine/gh/ltorl/*
 s4.zstatic.net/combine/gh/lucideproxy/svg/*
@@ -9491,8 +9455,7 @@ s4.zstatic.net/gh/kernel8901/ai-agent-skills-classification@*
 s4.zstatic.net/gh/kkudzu/*
 s4.zstatic.net/gh/ktxojdev/webportunion/*
 s4.zstatic.net/gh/ktxojdev/webportunion@*
-s4.zstatic.net/gh/lightspedfr/single/*
-s4.zstatic.net/gh/lightspedfr/single@*
+s4.zstatic.net/gh/lightspedfr/*
 s4.zstatic.net/gh/lolration/*
 s4.zstatic.net/gh/ltorl/*
 s4.zstatic.net/gh/lucideproxy/svg/*
@@ -9861,8 +9824,7 @@ testingcf.jsdelivr.net/combine/gh/kernel8901/ai-agent-skills-classification@*
 testingcf.jsdelivr.net/combine/gh/kkudzu/*
 testingcf.jsdelivr.net/combine/gh/ktxojdev/webportunion/*
 testingcf.jsdelivr.net/combine/gh/ktxojdev/webportunion@*
-testingcf.jsdelivr.net/combine/gh/lightspedfr/single/*
-testingcf.jsdelivr.net/combine/gh/lightspedfr/single@*
+testingcf.jsdelivr.net/combine/gh/lightspedfr/*
 testingcf.jsdelivr.net/combine/gh/lolration/*
 testingcf.jsdelivr.net/combine/gh/ltorl/*
 testingcf.jsdelivr.net/combine/gh/lucideproxy/svg/*
@@ -10075,8 +10037,7 @@ testingcf.jsdelivr.net/gh/kernel8901/ai-agent-skills-classification@*
 testingcf.jsdelivr.net/gh/kkudzu/*
 testingcf.jsdelivr.net/gh/ktxojdev/webportunion/*
 testingcf.jsdelivr.net/gh/ktxojdev/webportunion@*
-testingcf.jsdelivr.net/gh/lightspedfr/single/*
-testingcf.jsdelivr.net/gh/lightspedfr/single@*
+testingcf.jsdelivr.net/gh/lightspedfr/*
 testingcf.jsdelivr.net/gh/lolration/*
 testingcf.jsdelivr.net/gh/ltorl/*
 testingcf.jsdelivr.net/gh/lucideproxy/svg/*
