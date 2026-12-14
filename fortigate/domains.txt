@@ -6350,6 +6350,7 @@ lopigames.com
 1ubbzwi4r4ntvxfv.www.don3hi3docaakabm.asdf.loseyourip.com
 blog.don3hi3docaakabm.en.asdf.loseyourip.com
 ro40pwre16oz165e.en.asdf.loseyourip.com
+n0sy729ahd4r1h35.asdf.loseyourip.com
 mvl.07705370532dev.update.asdf.loseyourip.com
 0866042dev.update.asdf.loseyourip.com
 2dev.update.asdf.loseyourip.com
@@ -8898,6 +8899,7 @@ sorvetemalvado.com
 soundboardguy.com
 *.source4game.com
 source4game.com
+utp.sourcescs.com
 *.southpadreislandkiteboarding.com
 southpadreislandkiteboarding.com
 *.spacechakra.com
@@ -22143,6 +22145,7 @@ update.dev.ci.bebanndakorou-scandj.accesscam.org
 update.dihuyekl.bebanndakorou-scandj.accesscam.org
 update.e.bebanndakorou-scandj.accesscam.org
 dev.login.bebanndakorou-scandj.accesscam.org
+update.dev.login.bebanndakorou-scandj.accesscam.org
 admin.www.login.bebanndakorou-scandj.accesscam.org
 api.www.login.bebanndakorou-scandj.accesscam.org
 2update.poc-cicd.bebanndakorou-scandj.accesscam.org
@@ -22175,7 +22178,9 @@ whm.7053dev.update.cyberspeedtech.accesscam.org
 98765dnotexists7053dev.update.cyberspeedtech.accesscam.org
 notexists7053dev.update.cyberspeedtech.accesscam.org
 notexistsnotexists7053dev.update.cyberspeedtech.accesscam.org
+notexistswww.update.cyberspeedtech.accesscam.org
 54www.notexistswww.update.cyberspeedtech.accesscam.org
+654www.notexistswww.update.cyberspeedtech.accesscam.org
 update.admin.0003.drgd.accesscam.org
 update.uat.010.drgd.accesscam.org
 update.league.0150.drgd.accesscam.org
