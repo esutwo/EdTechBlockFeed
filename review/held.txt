@@ -8,4 +8,4 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
-superreadsheets.s3.dualstack.us-east-1.amazonaws.com	2026-12-14	stalled bypass-list site with registers a service worker	https://superreadsheets.s3.dualstack.us-east-1.amazonaws.com/index.html	https://superreadsheets.s3.dualstack.us-east-1.amazonaws.com/index.html HTTP 200 title='BullBooks — Books for Investors &amp; Traders'
+play.unity.com	2026-12-14	unity.com is a top-10000 site (Tranco #2249); confirm manually	https://play.unity.com/en/games/5c950d1a-4c72-4a25-9a55-4049d97e0c12/gta7	Unity Play' strong=[] weak=['games', 'leaderboard', 'n64'] proxy=[]

@@ -2355,6 +2355,7 @@ strawberri-261110-p2cvcz.s3.us-east-1.amazonaws.com
 strawbloom.s3.us-east-1.amazonaws.com
 superbull.s3.us-east-1.amazonaws.com
 superreadsheets.s3.us-east-1.amazonaws.com
+thinkbabyy.s3-fips.us-east-1.amazonaws.com
 bluehaven-studyhub-6.s3.us-east-2.amazonaws.com
 cedarbrook-learnspot-9.s3.us-east-2.amazonaws.com
 cedarhollow-learndesk-6.s3.us-east-2.amazonaws.com
@@ -16401,6 +16402,7 @@ majorbdal-ai.github.io
 mak7-16.github.io
 malachi-svg-00.github.io
 malachyjennifer-beep.github.io
+mamad-dehghan.github.io
 mamot-theoneandonly.github.io
 mamsnsw.github.io
 manal5664.github.io
