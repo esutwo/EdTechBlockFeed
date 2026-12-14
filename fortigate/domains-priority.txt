@@ -11,6 +11,7 @@ zgames.ae
 play.afl
 *.airbotix.ai
 airbotix.ai
+openassets.antgames.ai
 *.arcadelab.ai
 arcadelab.ai
 *.beacons.ai
@@ -627,6 +628,7 @@ eagservers.vercel.app
 easy-anura.vercel.app
 edgellm-bench.vercel.app
 edu-games.vercel.app
+eight-fronts.vercel.app
 eliio-alpha.vercel.app
 embergrove-games-studio.vercel.app
 emberhold-games.vercel.app
@@ -6353,6 +6355,7 @@ whm.40207705370532dev.update.asdf.loseyourip.com
 54370532dev.update.asdf.loseyourip.com
 66042dev.update.asdf.loseyourip.com
 whm.70532dev.update.asdf.loseyourip.com
+6d5tx3m6x95nnqpc.b4qell1puxkxbt4k.update.asdf.loseyourip.com
 nbepwwhm.dev.update.asdf.loseyourip.com
 m05atbkv40hy1g6y.update.asdf.loseyourip.com
 whm.update.asdf.loseyourip.com
@@ -10713,6 +10716,8 @@ xhodon.de
 xn--solitrspider-kcb.de
 *.yucata.de
 yucata.de
+*.agentgames.dev
+agentgames.dev
 super3t.aggiovato.dev
 *.amountle.dev
 amountle.dev
@@ -10750,6 +10755,7 @@ given-lavender-wrbdpf3u-dpcijfpasa2m.edgeone.dev
 lecky-movies-dprj2augruvv.edgeone.dev
 lecky-os123-dpa74iyw8mib.edgeone.dev
 mathpractice-hub42-dpgqz5e1ax8f.edgeone.dev
+mathstemstudiesbio-dpukb0yh4w5p.edgeone.dev
 medieval-white-8cfmyend-dp8ibdquu1we.edgeone.dev
 mrs-tomatogames-dpi107mnzm49.edgeone.dev
 noble-maroon-8vftdev7-dpepvy73o1nv.edgeone.dev
@@ -10757,6 +10763,8 @@ panicky-blush-tkr6nsui-dpleo3tpef28.edgeone.dev
 poki-hu-es-dpkon2u8plwj.edgeone.dev
 powerful-violet-yuqisylo-dp3sctuh9hva.edgeone.dev
 prime-fuchsia-hddpy9wu-dppud9yoyyyh.edgeone.dev
+prism-dp63xdjn4h2h.edgeone.dev
+prismdevlopment123-dpcnkld2cnxx.edgeone.dev
 regulatory-red-bfhkyxm1-dpcqj1ltial6.edgeone.dev
 remote-cyan-qpy21kmu-dpktgg3xj75l.edgeone.dev
 schoolmath-dpi39nntz4qp.edgeone.dev
@@ -11305,6 +11313,7 @@ keystone-middle-school-roblox.pages.dev
 kidsafe-games.pages.dev
 kingmidas-games-merc.pages.dev
 ko-games.pages.dev
+koharu-village.pages.dev
 kouriounblocked.pages.dev
 l1games.pages.dev
 landingbeastgames.pages.dev
@@ -15340,6 +15349,7 @@ dlfma1985.github.io
 dluxz09.github.io
 dmccuk.github.io
 dmg013.github.io
+dmoliveira.github.io
 dndnoob.github.io
 docternachos.github.io
 doddoreul.github.io
@@ -17306,6 +17316,7 @@ suika-game-online.github.io
 suikaunblocked.github.io
 sujitchhetri.github.io
 sukidukinn.github.io
+sukrudurak.github.io
 sunny-son-sahur.github.io
 sunrise-public-school.github.io
 supboiii552.github.io
@@ -17418,6 +17429,7 @@ themimicartist.github.io
 theminescout.github.io
 themonkeexe.github.io
 themyprintspeople.github.io
+theolundqvist.github.io
 theoneand33.github.io
 theooofficial.github.io
 thepizzaedition-games.github.io
@@ -20200,9 +20212,11 @@ d139khpwsw1rlp.cloudfront.net
 d17bjo1w105jgx.cloudfront.net
 d17nx4g3fstbb9.cloudfront.net
 d182tful7jn2eq.cloudfront.net
+d19rpxbov1cm40.cloudfront.net
 d1ayloh2acu2ga.cloudfront.net
 d1b37nav7ubkpu.cloudfront.net
 d1b8zsan60tues.cloudfront.net
+d1czbqnmg1zv5y.cloudfront.net
 d1imv5hmyw4kfp.cloudfront.net
 d1kex5co58tux1.cloudfront.net
 d1ljihqku73jk2.cloudfront.net
@@ -20214,7 +20228,9 @@ d1tmbzjih4bfq6.cloudfront.net
 d1tpxtk5zfdapv.cloudfront.net
 d1ubu4nywcy8no.cloudfront.net
 d1vo9e44ozbmkw.cloudfront.net
+d1wfr79vb5q9bh.cloudfront.net
 d1wnrmoe2jrw0g.cloudfront.net
+d202l62z6jcm25.cloudfront.net
 d21u3ic0kp9e91.cloudfront.net
 d239rcypmdrr3x.cloudfront.net
 d24elk6869ngmz.cloudfront.net
@@ -20225,11 +20241,13 @@ d2e69ruz364kme.cloudfront.net
 d2f6m7iljdd0z6.cloudfront.net
 d2gid9ydi5u955.cloudfront.net
 d2gve52fz9syn8.cloudfront.net
+d2lsurvbs0iffa.cloudfront.net
 d2nz5cnyijiuet.cloudfront.net
 d2qoh9xq1neos5.cloudfront.net
 d2smlxs3unap8j.cloudfront.net
 d2vf22km7u4b9e.cloudfront.net
 d2xwcv6le5oreh.cloudfront.net
+d2yxzf1jqcjimt.cloudfront.net
 d30qtox6ouy7dv.cloudfront.net
 d322cqt584bo4o.cloudfront.net
 d32ios4n4x92rk.cloudfront.net
@@ -20240,6 +20258,7 @@ d39syz90mj03qm.cloudfront.net
 d3b4yo2b5lbfy.cloudfront.net
 d3j2fw3nov9m2w.cloudfront.net
 d3j9h66py48dt2.cloudfront.net
+d3jlmewtg0zask.cloudfront.net
 d3mapax0c3izpi.cloudfront.net
 d3pq9rb6wsqeiw.cloudfront.net
 d3qubjunifc70f.cloudfront.net
@@ -20253,11 +20272,13 @@ defbxup1hx29y.cloudfront.net
 dg09bbdka95md.cloudfront.net
 dgdpxrbgp4v67.cloudfront.net
 dh6ilmeoglmn1.cloudfront.net
+dizdsv1hydhav.cloudfront.net
 dj334tuxfntx2.cloudfront.net
 dlobaeybcelhg.cloudfront.net
 dnrweqffuwjtx.cloudfront.net
 dntimje5ox7f3.cloudfront.net
 dosl6rc74a8u6.cloudfront.net
+dtv4i5fuw7r64.cloudfront.net
 dzuoaemof16w7.cloudfront.net
 gointerstellar.cloudwatch.net
 *.cloverpit.net
@@ -21538,6 +21559,7 @@ xn--31byd1i.net
 y8.net
 *.y8games.net
 y8games.net
+games.yakton.net
 *.yoka.net
 yoka.net
 *.yukonsolitaire.net
@@ -21942,6 +21964,8 @@ plantsvszombies.online
 play4games.online
 *.playemulator.online
 playemulator.online
+*.playkoharu.online
+playkoharu.online
 *.playlolgames.online
 playlolgames.online
 *.playmonkeymart.online
@@ -22125,9 +22149,11 @@ update.wwwwww.wwwnkins.bebanndakorou-scandj.accesscam.org
 update.wwwwwportal.bebanndakorou-scandj.accesscam.org
 whm.097update.cyberspeedtech.accesscam.org
 210dev.cyberspeedtech.accesscam.org
+43update.cyberspeedtech.accesscam.org
 7update.cyberspeedtech.accesscam.org
 9update.staging.cloudfart.cyberspeedtech.accesscam.org
 mvd.www.en.cyberspeedtech.accesscam.org
+ihgnotexists097update.cyberspeedtech.accesscam.org
 0notexistsdev.update.cyberspeedtech.accesscam.org
 6www.10notexistswww.update.cyberspeedtech.accesscam.org
 65notexistsmvl.3dev.update.cyberspeedtech.accesscam.org
@@ -22546,6 +22572,8 @@ db.exampredictor.org
 db2.exampredictor.org
 duck.exampredictor.org
 maddox.exampredictor.org
+*.excellencelibrary.org
+excellencelibrary.org
 apstudyhub-xyz.explosionlearning.org
 *.fireboyandwatergirl.org
 fireboyandwatergirl.org
@@ -23893,6 +23921,7 @@ wokgame.ru
 yandex.ru
 *.yuplay.ru
 yuplay.ru
+shadow-war-1.cloud.run
 *.dinodasher.run
 dinodasher.run
 4e5uwe.mimo.run

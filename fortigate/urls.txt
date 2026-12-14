@@ -9110,6 +9110,7 @@ s3.amazonaws.com/bullmath*
 s3.amazonaws.com/bullproxmwah*
 s3.amazonaws.com/bullubg*
 s3.amazonaws.com/caddyprep*
+s3.amazonaws.com/chrisets*
 s3.amazonaws.com/deaganfern*
 s3.amazonaws.com/deltamath-demo*
 s3.amazonaws.com/educationate*
