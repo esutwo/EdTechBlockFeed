@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-14 16:33 UTC  
+Run: 2026-12-14 16:54 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -11,7 +11,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | List entries parsed and normalized | 16,350 |
 | GitHub repository searches | 29 |
 | GitHub repositories examined | 1,665 |
-| README files scanned for links | 73 |
+| README files scanned for links | 22 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,785 |
 | YouTube searches (video descriptions and comments) | 0 |
@@ -36,22 +36,22 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   already removed by npm (security holding package) | 0 |
 |   decoy words learned from confirmed names | 37 |
 |   changes feed unavailable | 0 |
-| Certificate Transparency queries | 0 |
+| Certificate Transparency queries | 16 |
 | Certificate names examined (last few days only) | 0 |
 |   names matching a keyword or look-alike term | 0 |
-|   certificate-log source unreachable this run (skipped) | 1 |
+|   certificate-log source unreachable this run (skipped) | 0 |
 | CDN owners expanded (repo listings) | 3 |
 | CDN owner repositories listed | 0 |
 | CDN entry files found in owner repos | 0 |
 | GitHub code searches for loader files | 6 |
-| Loader-candidate files from code search | 374 |
-|   code searches that failed (check CODE_SEARCH_TOKEN) | 2 |
-| Links examined by the filters | 30,110 |
-|   dropped: allowlist | 18,928 |
-|   dropped: known non-game service | 230 |
+| Loader-candidate files from code search | 574 |
+|   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
+| Links examined by the filters | 10,769 |
+|   dropped: allowlist | 1,817 |
+|   dropped: known non-game service | 60 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 2,572 |
-|   dropped: CDN file that isn't a page (js/css/img) | 2 |
+|   dropped: README link with no game/bypass hint | 1,007 |
+|   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 9 |
 | urlscan.io searches (proxy framework files, page titles) | 5 |
@@ -83,18 +83,13 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   servers excluded as shared hosting | 3 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 1 |
 |   proxy server IPs held for review | 0 |
-| Live checks performed this run | 23 |
+| Live checks performed this run | 1 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
-| cdn | dead | 1 |
-| host | alive | 10 |
-| host | dead | 1 |
-| host | game | 5 |
-| host | loader | 4 |
-| host | proxy | 2 |
+| host | alive | 1 |
 
 ## Feed output
 
@@ -121,7 +116,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | cdn | rejected | 2,603 |
 | host | confirmed | 2,021 |
 | host | dismissed | 132 |
-| host | pending | 187 |
+| host | pending | 188 |
 | host | rejected | 7,751 |
 | url | confirmed | 99 |
 | url | rejected | 66 |
