@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-14 13:32 UTC  
+Run: 2026-12-14 13:36 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -11,7 +11,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | List entries parsed and normalized | 16,350 |
 | GitHub repository searches | 33 |
 | GitHub repositories examined | 2,004 |
-| README files scanned for links | 23 |
+| README files scanned for links | 13 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,785 |
 | YouTube searches (video descriptions and comments) | 0 |
@@ -36,21 +36,21 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   already removed by npm (security holding package) | 0 |
 |   decoy words learned from confirmed names | 0 |
 |   changes feed unavailable | 0 |
-| Certificate Transparency queries | 16 |
+| Certificate Transparency queries | 0 |
 | Certificate names examined (last few days only) | 0 |
 |   names matching a keyword or look-alike term | 0 |
-|   certificate-log source unreachable this run (skipped) | 0 |
+|   certificate-log source unreachable this run (skipped) | 1 |
 | CDN owners expanded (repo listings) | 3 |
 | CDN owner repositories listed | 0 |
 | CDN entry files found in owner repos | 0 |
 | GitHub code searches for loader files | 6 |
 | Loader-candidate files from code search | 474 |
 |   code searches that failed (check CODE_SEARCH_TOKEN) | 1 |
-| Links examined by the filters | 18,980 |
-|   dropped: allowlist | 1,959 |
-|   dropped: known non-game service | 128 |
+| Links examined by the filters | 9,656 |
+|   dropped: allowlist | 1,844 |
+|   dropped: known non-game service | 75 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 7,110 |
+|   dropped: README link with no game/bypass hint | 34 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 10 |
@@ -94,28 +94,28 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 
 | Item | Count |
 |---|---:|
-| `domains.txt` entries | 24,879 |
-| `domains-priority.txt` entries | 24,879 |
+| `domains.txt` entries | 24,881 |
+| `domains-priority.txt` entries | 24,881 |
 | `urls.txt` entries | 10,394 |
 | `proxyips.txt` entries (proxy server IPs) | 40 |
 | CDN owners blocked at owner level | 79 |
 | CDN repos blocked at repo level | 29 |
-| npm packages blocked | 46 |
-| Game engines blocked at owner level (learned + seeded) | 25 |
+| npm packages blocked | 44 |
+| Game engines blocked at owner level (learned + seeded) | 29 |
 | CDN mirror hosts covered | 25 |
-| Waiting for a human decision (`review/held.txt`) | 10 |
+| Waiting for a human decision (`review/held.txt`) | 0 |
 
 ## Tracked discoveries
 
 | Entry type | Status | Count |
 |---|---|---:|
-| cdn | confirmed | 1,949 |
-| cdn | dismissed | 59 |
+| cdn | confirmed | 1,944 |
+| cdn | dismissed | 64 |
 | cdn | pending | 59 |
 | cdn | rejected | 2,603 |
-| host | confirmed | 2,012 |
-| host | dismissed | 127 |
-| host | pending | 179 |
+| host | confirmed | 2,010 |
+| host | dismissed | 132 |
+| host | pending | 176 |
 | host | rejected | 7,751 |
 | url | confirmed | 99 |
 | url | rejected | 66 |
