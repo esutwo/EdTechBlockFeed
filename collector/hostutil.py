@@ -119,6 +119,7 @@ _BUCKET_HOST = re.compile(
     + _B + r"\.storage\.googleapis\.com"                                   # GCS
     + r"|" + _B + r"\.s3\.amazonaws\.com"                                   # S3 global
     + r"|" + _B + r"\.s3[.-](?:dualstack\.)?[a-z]{2}-[a-z]+-\d\.amazonaws\.com"   # S3 regional
+    + r"|" + _B + r"\.s3-fips\.(?:dualstack\.)?[a-z]{2}-[a-z]+-\d\.amazonaws\.com"  # S3 FIPS endpoint
     + r"|" + _B + r"\.s3-website[.-][a-z]{2}-[a-z]+-\d\.amazonaws\.com"     # S3 static site
     + r"|" + _B + r"\.[a-z]{2}-[a-z]+-\d\.linodeobjects\.com"               # Linode Object Storage
     + r"|" + _B + r"\.[a-z]{3}\d\.(?:cdn\.)?digitaloceanspaces\.com"        # DigitalOcean Spaces
