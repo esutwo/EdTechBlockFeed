@@ -41,7 +41,7 @@ def main() -> int:
     test = args.query + [q.strip() for q in os.environ.get("TEST_QUERIES", "").split("|") if q.strip()]
     if test:
         y["queries"], y["rotating_queries"], y["relevance_queries"] = test, [], []
-        y["quota_budget"] = max(int(y.get("quota_budget", 4500)), 100 * len(test) + 600)
+        print(f"note: each search uses one of the API's 100 search calls a day, shared with the live collector")
     elif args.queries:
         y["queries"] = y["queries"][: args.queries]
     state: dict = {}

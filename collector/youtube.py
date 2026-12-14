@@ -11,17 +11,18 @@ Videos are found four ways, cheapest first:
 
   watch list   seeds/youtube-watch.txt: videos and channels a person reported.
   channels     upload lists of channels that have already posted relevant
-               videos (1 quota unit per channel, against 100 for a search).
+               videos (1 quota unit per channel; searches are limited to 100 a day).
   re-reads     videos from the last few days are read again, because the link
                is often pinned in a comment or added to the description after
                upload. A video that has disappeared since is recorded.
-  searches     the configured queries, once a day: a daily core set, a
+  searches     the configured queries, twice a day: a core set, a
                rotating set of low-yield queries, and a few relevance-ordered
                searches (what a student typing the query actually sees).
 
 Needs the YouTube Data API v3 with an API key in YOUTUBE_API_KEY. Quota (free
-tier 10,000 units/day): search.list costs 100 units per page; videos.list,
-commentThreads.list, playlistItems.list and channels.list cost 1 per call.
+tier): search.list has its own allowance of 100 calls a day; videos.list,
+commentThreads.list, playlistItems.list and channels.list cost 1 unit per call
+against 10,000 units a day.
 
 Standard library only.
 """
@@ -187,10 +188,18 @@ class QuotaExceeded(Exception):
     pass
 
 
-# The API also limits requests per minute (HTTP 429, separate from the daily
-# quota). Wait and try again a few times before giving a request up.
-RATE_LIMIT_WAITS = (20, 40, 60)
+# Quota (since June 2026): searches have their own allowance of 100 calls a day;
+# every other call draws on 10,000 units a day. Both reset at midnight Pacific.
+# A refused search (HTTP 429) means the day's searches are used up.
 _sleep = time.sleep  # replaced in tests
+
+
+def _pacific_day(now: dt.datetime) -> str:
+    try:
+        from zoneinfo import ZoneInfo
+        return now.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
+    except Exception:  # noqa: BLE001  (no tz database: standard-time offset is close enough)
+        return (now - dt.timedelta(hours=8)).date().isoformat()
 
 
 def _call(http_get, endpoint: str, params: dict, key: str, log, metrics: dict, cost: int):
@@ -198,19 +207,13 @@ def _call(http_get, endpoint: str, params: dict, key: str, log, metrics: dict, c
     url = API + endpoint + "?" + urllib.parse.urlencode(params)
     metrics["youtube_quota_units"] += cost
     err = None
-    for wait in RATE_LIMIT_WAITS + (None,):
-        try:
-            data, _ = http_get(url, timeout=30, headers={"Accept": "application/json"})
-            break
-        except urllib.error.HTTPError as e:
-            if e.code != 429 or wait is None:
-                err = e
-                break
-            metrics["youtube_rate_limit_waits"] += 1
-            _sleep(wait)
-        except Exception as e:  # noqa: BLE001
-            log(f"[youtube] {endpoint}: {e}")
-            return None
+    try:
+        data, _ = http_get(url, timeout=30, headers={"Accept": "application/json"})
+    except urllib.error.HTTPError as e:
+        err = e
+    except Exception as e:  # noqa: BLE001
+        log(f"[youtube] {endpoint}: {e}")
+        return None
     if err is not None:
         e = err
         body = ""
@@ -309,6 +312,14 @@ def discover(cfg: dict, state: dict, http_get, log, metrics: dict,
     def left(cost: int) -> bool:
         return metrics["youtube_quota_units"] + cost <= budget
 
+    # Search calls made so far in the current Pacific day (the API's own day).
+    pday = _pacific_day(now)
+    sday = state.get("youtube_search_day") or {}
+    if sday.get("day") != pday:
+        sday = {"day": pday, "calls": 0}
+    state["youtube_search_day"] = sday
+    search_cap = int(y.get("search_calls_per_day", 90))
+
     # ids to read this sweep -> why ("watch", "channel", "recheck", or a query)
     todo: dict[str, str] = {}
     forced: set[str] = set()                   # skip the relevance gate
@@ -333,25 +344,33 @@ def discover(cfg: dict, state: dict, http_get, log, metrics: dict,
             if handles.get(h):
                 seeded_channels.add(handles[h])
 
-        # --- 2. searches (once a day) ---------------------------------------
-        # A search that failed (rate limit, network) is kept in
-        # youtube_search_retry and tried again on the next run, without
-        # waiting for the next daily sweep.
-        sweep = _hours_since(state.get("youtube_search_last"), now) >= y.get("search_interval_hours", 24)
+        # --- 2. searches (twice a day) --------------------------------------
+        # A search that did not get an answer (daily allowance used up,
+        # network) is kept in youtube_search_retry and tried again on a later
+        # run, without waiting for the next search sweep.
+        sweep = _hours_since(state.get("youtube_search_last"), now) >= y.get("search_interval_hours", 12)
         retry = [tuple(r) for r in state.get("youtube_search_retry", []) if len(r) == 3]
-        if sweep or retry:
+        if (sweep or retry) and sday["calls"] >= search_cap:
+            log(f"[youtube] {sday['calls']} search calls already made today (cap {search_cap}); "
+                f"searches wait for the next Pacific day")
+            metrics["youtube_search_cap_reached"] += 1
+        elif sweep or retry:
             core = expand_queries(y.get("queries", []), now.date())
             rotating = expand_queries(y.get("rotating_queries", []), now.date())
             n_rot = min(len(rotating), int(y.get("rotate_per_sweep", 3)))
             pos = int(state.get("youtube_rotate", 0)) % max(1, len(rotating))
             picked = [rotating[(pos + i) % len(rotating)] for i in range(n_rot)]
-            state["youtube_rotate"] = (pos + n_rot) % max(1, len(rotating))
+            if sweep:
+                state["youtube_rotate"] = (pos + n_rot) % max(1, len(rotating))
             relevance = expand_queries(y.get("relevance_queries", []), now.date())
             plan = ([(q, "date", "core") for q in core] + [(q, "date", "rotating") for q in picked]
                     + [(q, "relevance", "relevance") for q in relevance])
-            if not sweep:
+            if sweep:
+                # searches still owed from an earlier run go first, once each
+                plan = retry + [p for p in plan if p not in retry]
+            else:
                 plan = retry
-                log(f"[youtube] retrying {len(retry)} search(es) that failed last run")
+                log(f"[youtube] retrying {len(retry)} search(es) left from an earlier run")
             failed: list[tuple[str, str, str]] = []
             pause = float(y.get("search_pause_seconds", 2))
             after_date = (now - dt.timedelta(days=int(y.get("published_within_days", 7)))).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -359,8 +378,11 @@ def discover(cfg: dict, state: dict, http_get, log, metrics: dict,
             extra_pages = int(y.get("max_extra_pages", 5))
             page_min_new = int(y.get("paginate_min_new", 10))
             for n, (q, order, kind) in enumerate(plan):
-                if not left(100):
-                    log(f"[youtube] quota budget {budget} reached; stopping searches")
+                if sday["calls"] >= search_cap:
+                    failed.extend(plan[n:])
+                    log(f"[youtube] daily search cap {search_cap} reached; "
+                        f"{len(plan) - n} search(es) left for a later run")
+                    metrics["youtube_search_cap_reached"] += 1
                     break
                 label = q if order == "date" else f"{q} [relevance]"
                 st = qstats.setdefault(label, {"runs": 0, "videos": 0, "new": 0, "relevant": 0, "links": 0})
@@ -377,8 +399,9 @@ def discover(cfg: dict, state: dict, http_get, log, metrics: dict,
                               "q": q, "safeSearch": "none"}
                     if token:
                         params["pageToken"] = token
-                    res = _call(http_get, "search", params, key, log, metrics, cost=100)
+                    res = _call(http_get, "search", params, key, log, metrics, cost=0)
                     metrics["youtube_searches"] += 1
+                    sday["calls"] += 1
                     if res is None:
                         if page == 0:
                             failed.append((q, order, kind))
@@ -394,7 +417,7 @@ def discover(cfg: dict, state: dict, http_get, log, metrics: dict,
                     # A second page only when the first was full and mostly
                     # unseen: more new videos than one page can hold.
                     if not (token and page == 1 and len(ids) >= per_query and len(fresh) >= page_min_new
-                            and extra_pages > 0 and left(100)):
+                            and extra_pages > 0 and sday["calls"] < search_cap):
                         break
                     extra_pages -= 1
                     metrics["youtube_search_extra_pages"] += 1
@@ -402,9 +425,11 @@ def discover(cfg: dict, state: dict, http_get, log, metrics: dict,
                     st["runs"] -= 1  # no answer from the API: not a run with no results
                     log(f"[youtube] {label!r}: search failed; will retry next run")
                     if metrics["youtube_rate_limited"] > limited_before:
-                        # Still limited after the waits: leave the rest for the next run.
+                        # Refused: the day's search allowance is gone (other
+                        # users of the key, or dry runs). Stop until tomorrow.
+                        sday["calls"] = max(sday["calls"], search_cap)
                         failed.extend(plan[n + 1:])
-                        log(f"[youtube] rate limited; {len(plan) - n - 1} more search(es) left for the next run")
+                        log(f"[youtube] search allowance used up; {len(plan) - n - 1} more search(es) left for a later run")
                         break
                     continue
                 st["videos"] += got
@@ -538,11 +563,13 @@ def discover(cfg: dict, state: dict, http_get, log, metrics: dict,
         for p, _n in sorted(phrases.items(), key=lambda kv: kv[1])[: len(phrases) - 1000]:
             del phrases[p]
     state["youtube_last"] = now.isoformat(timespec="seconds")
+    metrics["youtube_search_calls_today"] = sday["calls"]
     metrics["youtube_channels_watched"] = len(watched)
     log(f"[youtube] {metrics['youtube_videos_examined']} new videos ({metrics['youtube_videos_relevant']} relevant), "
         f"{metrics['youtube_videos_reread']} re-read, {metrics['youtube_videos_removed']} removed, "
         f"{metrics['youtube_channels_checked']} channels, {len(links)} links, "
-        f"~{metrics['youtube_quota_units']} quota units")
+        f"~{metrics['youtube_quota_units']} quota units, "
+        f"{sday['calls']} search calls today")
     return links
 
 
