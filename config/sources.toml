@@ -277,31 +277,38 @@ queries = [
   "unblocked games new site", "unblocked games {year}", "unblocked games chromebook",
   "games unblocked at school", "how to unblock websites on school chromebook",
   "unblocked youtube at school", "unblocked roblox school", "unblocked discord school",
-  "unblocked tiktok school", "school proxy link in description", "bypass goguardian",
+  "school proxy link in description", "bypass goguardian",
   # 2026-12-14: "websites"/"sites"/"links" wording (a live student search was
-  # "Ublocked websites for school 2026 new"), and the usual misspelling.
-  "unblocked websites for school {year}", "unblocked websites for school new",
-  "ublocked websites for school", "unblocked sites for school chromebook",
-  "new unblocked links {year}", "unblocked browser for school",
-  "best unblocked websites {year}", "unblocker for school chromebook {year}",
+  # "Ublocked websites for school 2026 new").
+  "unblocked websites for school {year}", "unblocked sites for school chromebook",
+  "new unblocked links {year}",
 ]
 
-# Low-yield queries (a named proxy or filter product: 0-2 videos a day in the
-# 2026-12 sweeps). rotate_per_sweep of them run each day, in turn.
+# Low-yield queries: a named proxy or filter product (0-2 videos a day in the
+# 2026-12 sweeps), and wording variants that mostly return videos the daily
+# queries already found (2026-12-14 dry run). rotate_per_sweep of them run each
+# day, in turn.
 rotate_per_sweep = 3
 rotating_queries = [
   "scramjet proxy link", "ultraviolet proxy link", "interstellar proxy link",
   "nebula proxy link", "shadow proxy unblocked", "holy unblocker link",
   "rammerhead proxy link", "ubg new link", "bypass securly",
   "bypass lightspeed filter", "bypass linewize", "eaglercraft unblocked",
-  "gn math unblocked", "classroom 6x", "now.gg unblocked",
+  "gn math unblocked", "classroom 6x", "now.gg unblocked", "unblocked tiktok school",
+  "unblocked websites for school new", "ublocked websites for school",
+  "unbiocked websites for school", "unblocked browser for school",
+  "unblocker for school chromebook {year}",
 ]
 
 # Relevance-ordered searches over a longer window: what a student typing the
-# query is actually shown, including videos older than a week.
+# query is actually shown, including videos older than a week. In the
+# 2026-12-14 dry run these found the most links per search by a wide margin.
+# The last three come from the most common title phrases on relevant videos.
 relevance_published_within_days = 30
 relevance_queries = [
   "unblocked websites for school {year}", "unblocked games {year} new", "unblocked proxy {year}",
+  "unblocked websites for school chromebook {year}", "best unblocked games {year}",
+  "unblocker websites links {year}",
 ]
 
 # ---------------------------------------------------------------------------

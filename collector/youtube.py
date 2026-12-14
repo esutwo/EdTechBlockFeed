@@ -53,9 +53,10 @@ SKIP_HOSTS = (
 # Words in a title or description that make a video relevant to the feed.
 # Videos without one are skipped, so a query like "unblocked" that returns a
 # gaming-channel vlog costs no further quota. Includes the misspellings
-# uploaders use to get past moderation ("ublocked", "unblcked", "unbl0cked").
+# uploaders use to get past moderation ("ublocked", "unblcked", "unbl0cked",
+# "unbIocked" with a capital i).
 RELEVANT_RE = re.compile(
-    r"un-?bl[o0]ck|unblcked|unbloked|ublock|proxy|proxies|bypass|chromebook|school|goguardian|"
+    r"un-?b[l1i|][o0]ck|unblcked|unbloked|ublock|proxy|proxies|bypass|chromebook|school|goguardian|"
     r"securly|lightspeed|linewize|blocked|filter|ubg|unblok|games? (?:at|in|for) school", re.I)
 
 # De-obfuscation of the common tricks before URL extraction.
