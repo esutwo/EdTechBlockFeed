@@ -10,8 +10,8 @@ the collector finds.
 ```
 
 There is no orchestrator: the script runs first, the agent reads its output an
-hour later. Status: **not live**. Part A is to be built and tested on a local
-machine; part B is written but not yet applied.
+hour later. Status: **part A in burn-in** (set up and validated on a district
+workstation on 2026-12-15; see A8); part B is written but not yet applied.
 
 Nothing in this document is secret. The FortiAnalyzer address, ADOM, API key
 and policy names live only in local files on the extraction machine (A3, A4).
@@ -65,6 +65,7 @@ The script reads it from there and never prints it. Don't paste it into a chat o
   "adom": "<adom name>",
   "key_file": "~/.faz_key",
   "verify_tls": true,
+  "ca_file": "~/.config/esu-faz/faz-ca.pem",
   "site_label": "<district or ESU label>",
   "hours": 24,
   "page_size": 1000,
@@ -81,16 +82,21 @@ The script reads it from there and never prints it. Don't paste it into a chat o
 
 - The `catdesc` names must match the connector names on the FortiGates; check one log row in FortiAnalyzer.
 - If filtering by name doesn't work on your FortiAnalyzer version, filter by category number instead (`cat==200`, and so on; numbers differ per site).
+- `games_cdns` (the `urls.txt` list) can only match when the FortiGate sees the full URL, which for HTTPS needs deep inspection. With certificate inspection only, the firewall sees just the hostname, the path entries never match and this count stays at 0.
 - `unrated` only returns rows if those categories are set to **Monitor** (or Block) in the student web filter profile. Allowed traffic in an Allow category isn't logged. It's optional: remove that entry to skip it.
 - Set `verify_tls` to `false` only if FortiAnalyzer uses a self-signed certificate.
+- `ca_file` is optional. Use it when Python reports `CERTIFICATE_VERIFY_FAILED ... unable to get local issuer certificate` although a browser trusts the site: FortiAnalyzer is then not sending its intermediate certificate. Save the issuing certificates (intermediate and root, PEM, public) in that file and leave `verify_tls` on. The file has to be refreshed if the certificate authority changes its intermediate; the lasting fix is to install the full chain on FortiAnalyzer.
+- `stall_seconds` (default 600): a search that makes no progress for this long is recorded under `errors` instead of being counted short.
+- Filtering by name with `==` works on FortiAnalyzer 7.4 (checked 2026-12-15).
 
 ### A5. First runs (by hand)
 
-The script is a **draft**: the log-search calls follow FortiAnalyzer's JSON-RPC API (apiver 3) but haven't been run against your version yet.
+The script was validated against FortiAnalyzer 7.4 on 2026-12-15: for a fixed hour its counts matched FortiAnalyzer's own totals exactly. FortiAnalyzer scans lazily, so a page can come back short while the search is still running; the script waits for full pages and uses `total-count`. Repeat these steps on any other version.
 
 1. `python tools/faz_extract.py --check`
    One hour, at most 200 rows per query. It prints only counts and errors.
-2. Compare the counts with FortiAnalyzer's own log view for the same hour.
+2. Compare the counts with FortiAnalyzer's own log view for the same hour. For an exact comparison use a fixed window:
+   `python tools/faz_extract.py --start "2026-12-15 08:00:00" --end "2026-12-15 08:59:59" --out C:\temp\faz-hour.json`
 3. If a query fails, fix it in the config (filter syntax, ADOM name) or the script (API call shape). Check against the FortiAnalyzer JSON-RPC reference for your firmware.
 4. Full run to a scratch file:
    `python tools/faz_extract.py --out C:\temp\faz-test.json`
@@ -120,7 +126,23 @@ Devices are counted with a salt that exists only for one run, so a count can't b
 
 ### A7. Nightly job
 
-The wrapper runs the extraction and pushes the file. Windows example, saved as `C:\ESU\faz-nightly.cmd`:
+A full run takes 35 to 40 minutes for a day of roughly 130,000 web blocks and 180,000 unrated hits (FortiAnalyzer returns about 15,000 rows a minute), so it is finished before the 07:13 review. If the day's volume grows much past that, move the job earlier or drop the `unrated` query.
+
+Run one extraction at a time with a given API user. Other log searches by the same user while it runs (a second copy, a manual test) made searches fail with "No permission for the resource" or "Access denied" on 2026-12-15; a run on its own had no errors.
+
+Error text is cleaned before it is written: account names, addresses, URLs and the ADOM name that FortiAnalyzer puts in its messages are removed.
+
+In the telemetry clone only, point Git at the repository-limited credential so the job cannot push anywhere else (run once, then `git fetch` and paste the token when asked):
+
+```bat
+cd /d C:\ESU\EdTechBlockFeed-telemetry
+git config --local --replace-all credential.https://github.com.helper ""
+git config --local --add credential.https://github.com.helper manager
+git config --local credential.https://github.com.useHttpPath true
+git config --local credential.gitHubAuthModes pat
+```
+
+The wrapper runs the extraction and pushes the file. Windows example, saved as `C:\ESU\faz-nightly.cmd` (add `>> C:\ESU\faz-nightly.log 2>&1` to each line to keep a log):
 
 ```bat
 @echo off
