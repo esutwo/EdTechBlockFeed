@@ -1098,6 +1098,7 @@ def learn_from_scripts(page: str, scripts: list, state: dict, owner_allow: set[s
 # README > Scope): lists set with scope = "bypass" in config/sources.toml.
 # Ordinary game sites from them are left to the FortiGates' Games category.
 SCOPED_SOURCES: set[str] = set()
+SCOPED_HOSTS: set[str] = set()  # every host an eval-first list carries
 BYPASS_SCOPE = re.compile(
     r"unbl[o0]c?k|\bubg|ubg\d|eagler|selenite|gn-?math|truffled|frogie|\b3kh0\b|"
     r"chromebook|for[\s-]*school|4school|classroom|\b(?:6x|66|76|77|911)\b|proxy|bypass|"
@@ -1251,7 +1252,8 @@ def verify(cands: Candidates, state: dict, settings: dict, do_verify: bool) -> N
             if (res.verdict == "alive" and e["kind"] == "url"
                     and e["source"].startswith("aggregator:")):
                 res.verdict = "listed"
-            if (res.verdict == "alive" and e["kind"] == "host" and e["source"] in SCOPED_SOURCES
+            if (res.verdict == "alive" and e["kind"] == "host"
+                    and (e["source"] in SCOPED_SOURCES or k in SCOPED_HOSTS)
                     and BYPASS_NAME.search(k) and not too_popular(k)):
                 res.verdict = "listed"  # names itself a bypass site; the list vouches for it
                 METRICS["scoped_list_by_name"] += 1
@@ -1570,6 +1572,9 @@ def main() -> int:
     # Untrusted lists feed discovery; trusted lists go straight to the feed.
     SCOPED_SOURCES.update(f"list:{src['name']}" for src in cfg.get("lists", [])
                           if src.get("scope") == "bypass")
+    for src in cfg.get("lists", []):
+        if src.get("scope") == "bypass" and src["name"] in lists:
+            SCOPED_HOSTS.update(lists[src["name"]][1])
     if not args.no_discovery:
         for name, (_, hosts, trusted) in lists.items():
             if not trusted:
