@@ -155,4 +155,3 @@ gofund.me
 *.padlet.com                      # classroom collaboration boards
 *.makecode.com                    # Microsoft MakeCode coding lessons
 *.typeracer.com                   # typing practice
-*.instructure.com                 # Canvas LMS (protective: impostor copies on other domains stay blocked)
