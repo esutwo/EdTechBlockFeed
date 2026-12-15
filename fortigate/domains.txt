@@ -1631,6 +1631,8 @@ flver.montanalibre.cl
 ford.setto.cl
 adds.vaizer.cl
 h3206dd.wechchile.cl
+*.bitlife.click
+bitlife.click
 *.cargames.click
 cargames.click
 *.cpstest.click
@@ -4924,6 +4926,8 @@ goodkidsgame.com
 goodoldtetris.com
 canvas-lms.storage.googleapis.com
 educationate.storage.googleapis.com
+gclassroom.storage.googleapis.com
+opiumbest.storage.googleapis.com
 *.googledoodle-games.com
 googledoodle-games.com
 *.googlesnake.com
@@ -8850,6 +8854,7 @@ calcsolver.us.com
 classroom6x.us.com
 contexto.us.com
 geometrydash.us.com
+motox3m.us.com
 poki.us.com
 tetris.us.com
 thearchive.us.com
@@ -10861,6 +10866,7 @@ selenite.skysthelimit.dev
 source64.dev
 *.unblockedgames.dev
 unblockedgames.dev
+eaglercraft.vexr.dev
 eaglercraft-launcher.vexr.dev
 larp.vexr.dev
 tihu.4564hkg7jt.workers.dev
