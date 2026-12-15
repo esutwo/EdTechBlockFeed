@@ -99,7 +99,14 @@ name = "nuneze54-games"         # strong on github.io / onrender mirrors
 url = "https://raw.githubusercontent.com/nuneze54/Network-Lists/main/blocklist-games"
 format = "adblock"
 tier = "priority"
-trusted = true
+# 2026-12-15: eval-first. Its entries are checked live like any discovery and
+# only those that fingerprint as bypass-corridor sites (proxies, loaders,
+# unblocked/school-styled game mirrors, free-hosting game hubs) enter the feed.
+# Its unique hits were game platforms and app back ends (Steam, Xbox Live,
+# PlayFab, mobile studios) plus classroom-tool false positives; those are left
+# to FortiGuard's Games category. See README > Scope.
+trusted = false
+scope = "bypass"
 
 [[lists]]
 name = "gjohnpaull-games"       # UT1 games re-published in adblock form (+~2k); general gaming

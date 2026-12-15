@@ -149,3 +149,9 @@ gofund.me
 # 2026-12-15: GeoGuessr (geography game used in classes), including its API (api.geoguessr.com). Carried by the curated game lists.
 # Unofficial copies (geoguessr-unblocked.pages.dev, geoguessrfree.org) stay blocked.
 *.geoguessr.com
+# 2026-12-15: classroom and curriculum tools blocked through the nuneze54 / josuha game lists (district request)
+*.classwork.com                   # K-12 curriculum, assessment and data platform
+*.slideshare.net                  # presentation sharing
+*.padlet.com                      # classroom collaboration boards
+*.makecode.com                    # Microsoft MakeCode coding lessons
+*.typeracer.com                   # typing practice

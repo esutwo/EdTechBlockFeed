@@ -26,7 +26,8 @@ The collector (`collector/collect.py`) runs in GitHub Actions hourly during scho
 | Format parsing | Understands five formats: hosts file (`0.0.0.0 x`), adblock (`\|\|x^`), plain domains, the UT1 university tarball, and AdGuard's services JSON. |
 | Rule rejection (adblock) | Skips exception rules (`@@`), cosmetic and regex rules, and rules that only target one path (`\|\|host/path`), which can't be expressed as a whole-domain block. |
 | Normalization | Lowercases, strips schemes, ports, paths and `www.`, converts international names to ASCII, and rejects IP addresses, whole-TLD rules (`\|\|games^`) and malformed names. |
-| Trust tier | **Trusted** lists go straight to the feed. **Untrusted** lists (currently one stale gist) are sent to Stage 4 to be checked live first. |
+| Trust tier | **Trusted** lists go straight to the feed. **Untrusted** lists are sent to Stage 4 to be checked live first: a stale gist, and the nuneze54 list (eval-first since 2026-12-15). |
+| Scope check (eval-first lists) | A list set with `scope = "bypass"` only contributes sites in this feed's scope. Proxies and loaders always qualify; a game site qualifies only if it is on a free-hosting or tunnel platform, or names itself an unblocked, school or proxy site in its hostname, title or page markers. Ordinary game sites and game platforms are left out and recorded as "out of scope", for the FortiGates' Games category to handle. |
 | Dead-domain maintenance | See below. |
 
 Counted in latest-run.md as *Curated lists downloaded* and *List entries parsed and normalized*.
