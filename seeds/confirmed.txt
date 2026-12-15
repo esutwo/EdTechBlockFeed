@@ -175,3 +175,5 @@ shhnowisnottheti.me               # Eaglercraft relay/client host (ayunami2000);
 krillion.game                     # "Play Free Online & Unblocked" game site; 5 devices
 classroom-6x.io                   # Classroom 6x mirror (403 to scanners); 2 devices
 unblocked-games.s3.amazonaws.com  # unblocked-games S3 bucket (access denied to scanners); 5 devices
+# 2026-12-15: kept blocked by district request when the josuha list moved to eval-first (general game site, outside the bypass scope; 43 devices Dec 7-8)
+neal.fun
