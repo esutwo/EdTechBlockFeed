@@ -1094,6 +1094,30 @@ def learn_from_scripts(page: str, scripts: list, state: dict, owner_allow: set[s
 
 # ------------------------------------------------------------ verification
 
+# Sources whose finds must be in the feed's scope (the bypass corridor, see
+# README > Scope): lists set with scope = "bypass" in config/sources.toml.
+# Ordinary game sites from them are left to the FortiGates' Games category.
+SCOPED_SOURCES: set[str] = set()
+BYPASS_SCOPE = re.compile(
+    r"unbl[o0]c?k|\bubg\b|eagler|selenite|gn-?math|truffled|frogie|\b3kh0\b|"
+    r"chromebook|for[\s-]*school|classroom|school|\b(?:6x|66|76|77|911)\b|proxy|bypass|"
+    r"cloak|rammer|interstellar|ultraviolet|scramjet|nebula", re.I)
+
+
+def in_scope(key: str, res, platforms: set[str]) -> bool:
+    """Is a fingerprinted site part of the bypass corridor rather than an
+    ordinary game site? Proxies and loaders always are. A game site is when it
+    sits on a free-hosting / tunnel platform (student-built mirrors) or names
+    itself an unblocked / school / proxy site in its hostname, title or
+    page markers."""
+    if res.verdict in ("proxy", "loader"):
+        return True
+    if platform_apex(key, platforms):
+        return True
+    text = " ".join((key, getattr(res, "title", "") or "", res.evidence or ""))
+    return bool(BYPASS_SCOPE.search(text))
+
+
 def verify(cands: Candidates, state: dict, settings: dict, do_verify: bool) -> None:
     """Merge candidates into state and fingerprint a budgeted batch."""
     entries = state.setdefault("entries", {})
@@ -1212,6 +1236,17 @@ def verify(cands: Candidates, state: dict, settings: dict, do_verify: bool) -> N
             if (res.verdict == "alive" and e["kind"] == "url"
                     and e["source"].startswith("aggregator:")):
                 res.verdict = "listed"
+            if (res.verdict in ("game", "proxy", "loader") and e["source"] in SCOPED_SOURCES
+                    and not in_scope(k, res, platforms)):
+                # General gaming from an eval-first list: out of this feed's
+                # scope; the FortiGates' Games category handles it.
+                e.update(status="rejected", resolution="out of scope: ordinary game site")
+                e.pop("hold", None)
+                e.pop("needs_review", None)
+                METRICS["scoped_list_out_of_scope"] += 1
+                continue
+            if res.verdict in ("game", "proxy", "loader") and e["source"] in SCOPED_SOURCES:
+                METRICS["scoped_list_in_scope"] += 1
             if res.verdict in ("game", "proxy", "loader") and e["kind"] == "host":
                 if pr := too_popular(k):
                     hold(e, f"{pr[0]} is a top-{top} site (Tranco #{pr[1]}); confirm manually",
@@ -1514,6 +1549,8 @@ def main() -> int:
         log(f"[discovery] {len(cands.items)} candidate entries")
 
     # Untrusted lists feed discovery; trusted lists go straight to the feed.
+    SCOPED_SOURCES.update(f"list:{src['name']}" for src in cfg.get("lists", [])
+                          if src.get("scope") == "bypass")
     if not args.no_discovery:
         for name, (_, hosts, trusted) in lists.items():
             if not trusted:
@@ -1813,6 +1850,8 @@ def write_run_report(stats: dict, entries: dict) -> None:
         ("  failing, not yet dropped (need 3 checks over 14 days)", g("liveness_watching")),
         ("  came back to life and returned to the feed", g("liveness_revived")),
         ("Held sites re-checked because the allowlist no longer covers them", g("review_allowlist_requeued")),
+        ("Eval-first list sites confirmed as bypass-corridor sites", g("scoped_list_in_scope")),
+        ("  left out as ordinary game sites (FortiGate Games category)", g("scoped_list_out_of_scope")),
         ("Hostnames resolved for proxy-server detection", g("proxyips_hosts_resolved")),
         ("  servers excluded as shared hosting", g("proxyips_shared_excluded")),
         ("  servers excluded by network owner (cloud, CDN, parking, shared)", g("proxyips_owner_excluded")),
