@@ -8,4 +8,5 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+mdtowerz.itch.io	2026-12-15	itch.io is a top-10000 site (Tranco #700); confirm manually	https://mdtowerz.itch.io/apesvshelium	https://mdtowerz.itch.io/apesvshelium title='Apes VS Helium by 𝙈𝘿𝙏𝙊𝙒𝙀𝙍𝙕 𝙂𝘼𝙈𝙀𝙎' strong=['/games/avhport/index.html', 'truffled'] weak=['bloons', 'games'] proxy=[]
 play.unity.com	2026-12-14	unity.com is a top-10000 site (Tranco #2249); confirm manually	https://play.unity.com/en/games/5c950d1a-4c72-4a25-9a55-4049d97e0c12/gta7	Unity Play' strong=[] weak=['games', 'leaderboard', 'n64'] proxy=[]

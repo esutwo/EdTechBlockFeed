@@ -34,27 +34,41 @@ unblocker websites links 2026 [relevance]	relevance	1	0	0	0	0	-
 # Suggested queries: phrases from the titles of relevant videos that no
 # configured query covers. To use one, add it to queries in sources.toml.
 # phrase	videos
+school chromebook games	20
+opens school chromebook games	16
+calculator secret opens school	6
+calculator trick opens school	6
+secret opens school chromebook	6
+trick opens school chromebook	6
+play at school	6
 unblocked games for school	5
 links unblocked websites	5
 school chromebook gaming	5
+school {year} new	5
 websites links unblocked	5
+calculator code opens school	4
 chromebook gaming browsing etc	4
+code opens school chromebook	4
 school chromebook gaming browsing	4
+unlocks school chromebook games	4
+unblocked gameplay preview	4
+school chromebooks	4
 secret unblocked	4
+unblocked gaming	4
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
+UCKq_bSh9ZFERcv6YVPWdE_Q	12	2026-12-15	caynine
+UCMN7quPhlO_GuN5YA4nmpvg	12	2026-12-15	Unblock Site
+UCY1l4dll-5eJLywZLwJo3ow	9	2026-12-15	Xcloud (Ink Network)
+UC8cyf8lem5M2R40vQ9uEp4w	7	2026-12-15	Macrolo
+UCj7OncPzm-B2TLUiu4P4Hsw	7	2026-12-15	Yakton Games
+UC6u6TM1sfl_gKwkJOnTaOnw	5	2026-12-15	Unblocked Games Classroom
 UCgP0qBMt1XMHPMY-vlHBYxg	5	2026-12-14	TeddiTechz
+UC7p7x4e5EFtblmqQe3smvRA	4	2026-12-15	Unblocked Arcade
+UCpo2WYwG2Xge-1nfuVb8Tbw	4	2026-12-15	Larp Legend
 UC-gRgwT_CRn-SP5vMKDzDMg	3	2026-12-14	Bull-33
-UC6u6TM1sfl_gKwkJOnTaOnw	3	2026-12-14	Unblocked Games Classroom
-UC7p7x4e5EFtblmqQe3smvRA	3	2026-12-14	Unblocked Arcade
-UCKq_bSh9ZFERcv6YVPWdE_Q	3	2026-12-14	caynine
-UC8cyf8lem5M2R40vQ9uEp4w	2	2026-12-14	Macrolo
 UCJ6-81NVuKHUAZllOcygTGA	2	2026-12-14	Playmap Gaming
-UCMN7quPhlO_GuN5YA4nmpvg	2	2026-12-14	Unblock Site
-UCY1l4dll-5eJLywZLwJo3ow	2	2026-12-14	Xcloud (Ink Network)
-UCj7OncPzm-B2TLUiu4P4Hsw	2	2026-12-14	Yakton Games
-UCpo2WYwG2Xge-1nfuVb8Tbw	2	2026-12-14	Larp Legend
 UCrn27wbkGa_32-APv4EzZxQ	2	2026-12-14	Canguro Math
 
 # Videos removed after the collector read them (deleted, private or taken down).
