@@ -155,3 +155,6 @@ gofund.me
 *.padlet.com                      # classroom collaboration boards
 *.makecode.com                    # Microsoft MakeCode coding lessons
 *.typeracer.com                   # typing practice
+# 2026-12-15: major game platforms are left to the FortiGates' Games category (feed scope: bypass corridor). Carried by the josuha list.
+*.epicgames.com                   # Epic Games (store, launcher, Fortnite accounts)
+*.xbox.com                        # Xbox
