@@ -648,6 +648,7 @@ gamivox-green.vercel.app
 gdg-cv-arcade.vercel.app
 geometry-dash-unblocked.vercel.app
 geometry-dash-unblocked-nine.vercel.app
+ghoogle.vercel.app
 giant-leap.vercel.app
 glimpse-game.vercel.app
 glitchnest.vercel.app
@@ -898,6 +899,7 @@ tabletop-games.vercel.app
 tambayan-arcade.vercel.app
 tarcadegames.vercel.app
 tejagamehub.vercel.app
+test380.vercel.app
 tetris-unblocked.vercel.app
 tharun9772.vercel.app
 tharun9772gaming.vercel.app
@@ -1098,6 +1100,7 @@ unblocked-games-66.web.app
 volleyrandom.web.app
 warbrokers.web.app
 wavedash.web.app
+welding-game.web.app
 *.worldofsolitaire.app
 worldofsolitaire.app
 *.ysgs.app
@@ -1669,6 +1672,8 @@ softboiled.club
 sprunkiphase.club
 *.teamgames.club
 teamgames.club
+*.violentegg.club
+violentegg.club
 poki.com.cm
 *.friv.cm
 friv.cm
@@ -2134,6 +2139,7 @@ bulliscute.s3.amazonaws.com
 bullproxmwah.s3.amazonaws.com
 cedarprep.s3.amazonaws.com
 chemistryworkshop.s3.amazonaws.com
+chridec.s3.amazonaws.com
 cleverlearning.s3.amazonaws.com
 fern-261203-fequiy.s3.amazonaws.com
 fklarpers.s3.amazonaws.com
@@ -2144,6 +2150,7 @@ notehaven.s3.amazonaws.com
 opiumbest.s3.amazonaws.com
 pinepractice.s3.amazonaws.com
 quillstudy.s3.amazonaws.com
+st3lla.s3.amazonaws.com
 strawberri-261207-0dev11.s3.amazonaws.com
 strawbloom.s3.amazonaws.com
 studydock.s3.amazonaws.com
@@ -2157,29 +2164,35 @@ utopiaweb.s3.amazonaws.com
 fern-261203-fequiy.s3-us-west-1.amazonaws.com
 strawberri-261207-0dev11.s3-us-west-1.amazonaws.com
 bullbstlol.s3.dualstack.us-east-1.amazonaws.com
+chridec.s3.dualstack.us-east-1.amazonaws.com
 fklarpers.s3.dualstack.us-east-1.amazonaws.com
 forsurereading.s3.dualstack.us-east-1.amazonaws.com
 lessonloft.s3.dualstack.us-east-1.amazonaws.com
 maplelearn.s3.dualstack.us-east-1.amazonaws.com
 mathkit.s3.dualstack.us-east-1.amazonaws.com
+st3lla.s3.dualstack.us-east-1.amazonaws.com
 strawberri-261110-p2cvcz.s3.dualstack.us-east-1.amazonaws.com
 strawbloom.s3.dualstack.us-east-1.amazonaws.com
 superbull.s3.dualstack.us-east-1.amazonaws.com
+st3lla.s3-fips.dualstack.us-east-1.amazonaws.com
 thinkbabyy.s3-fips.dualstack.us-east-1.amazonaws.com
 bullbstlol.s3.us-east-1.amazonaws.com
 bulliscute.s3.us-east-1.amazonaws.com
 bullproxmwah.s3.us-east-1.amazonaws.com
+chridec.s3.us-east-1.amazonaws.com
 fklarpers.s3.us-east-1.amazonaws.com
 ilybull.s3.us-east-1.amazonaws.com
 lessonloft.s3.us-east-1.amazonaws.com
 maplelearn.s3.us-east-1.amazonaws.com
 mathkit.s3.us-east-1.amazonaws.com
 schoolwork5.s3.us-east-1.amazonaws.com
+st3lla.s3.us-east-1.amazonaws.com
 strawberri-261110-p2cvcz.s3.us-east-1.amazonaws.com
 strawbloom.s3.us-east-1.amazonaws.com
 superbull.s3.us-east-1.amazonaws.com
 superreadsheets.s3.us-east-1.amazonaws.com
 thinkbabyy.s3.us-east-1.amazonaws.com
+st3lla.s3-fips.us-east-1.amazonaws.com
 thinkbabyy.s3-fips.us-east-1.amazonaws.com
 bluehaven-studyhub-6.s3.us-east-2.amazonaws.com
 cedarbrook-learnspot-9.s3.us-east-2.amazonaws.com
@@ -5561,6 +5574,8 @@ jugarcallofduty.com
 jugarconjuegos.com
 *.jugarcounterstrike.com
 jugarcounterstrike.com
+*.julgames.com
+julgames.com
 *.just-fall.com
 just-fall.com
 *.justbuild-lol.com
@@ -7700,6 +7715,7 @@ scarymazegameworld.com
 scaryshawarmakiosk.com
 *.scaryteacher.com
 scaryteacher.com
+dirty.schillingcompanies.com
 *.schoolgamesfree.com
 schoolgamesfree.com
 wiki.schooloqy.com
@@ -7800,6 +7816,7 @@ simulationgameso.com
 sinistersquidward.com
 *.sisigames.com
 sisigames.com
+lease.sixxysensations.com
 *.skate3-browser.com
 skate3-browser.com
 *.skate3browser.com
@@ -8825,6 +8842,8 @@ upjers.com
 eag-docs.uplandustries.com
 *.uplayonline.com
 uplayonline.com
+*.urbanegger.com
+urbanegger.com
 studyhub.urdunva.com
 sumi.urdunva.com
 voya.urdunva.com
@@ -10372,6 +10391,7 @@ popcat-clicker.pages.dev
 popular-roblox-car-games.pages.dev
 ppsspp-game-football.pages.dev
 ppsspp-simulation-games.pages.dev
+precisionclient-88k.pages.dev
 primata-arcade.pages.dev
 protypinggames.pages.dev
 psc-games.pages.dev
@@ -10985,6 +11005,8 @@ blockblastonline.es
 boing.es
 *.calcsolver.es
 calcsolver.es
+*.cheezgam.es
+cheezgam.es
 coolmathgames.com.es
 crazygames.com.es
 pokiplay.com.es
@@ -13276,6 +13298,7 @@ akilesh-him.github.io
 akshun-akxe.github.io
 al652025.github.io
 alberto2005-coder.github.io
+alblasgaming.github.io
 aldifadhilah72-eng.github.io
 ale-newport.github.io
 aleex-penguin.github.io
@@ -13660,6 +13683,7 @@ c333s-wq.github.io
 cadawnofthedead.github.io
 caerulav.github.io
 cainsoto460-lab.github.io
+cakegamesa.github.io
 calcsolver.github.io
 calculatorgames.github.io
 caleb012711.github.io
@@ -13953,6 +13977,7 @@ doodman6741.github.io
 doodoolove.github.io
 dorianadebowale-gif.github.io
 dorukctnn-rgb.github.io
+dotsiounblocked.github.io
 doublee-games.github.io
 dragonblade12.github.io
 dragonforgegames.github.io
@@ -14890,6 +14915,7 @@ majorbdal-ai.github.io
 mak7-16.github.io
 malachi-svg-00.github.io
 malachyjennifer-beep.github.io
+maltsoup.github.io
 mamad-dehghan.github.io
 mamot-theoneandonly.github.io
 mamsnsw.github.io
@@ -14977,6 +15003,7 @@ minecraft-unblocked6x.github.io
 minecraftoneblockonline.github.io
 minegold3.github.io
 minesweeper-unblocked.github.io
+minibattles.github.io
 minidiamonddev.github.io
 minikettle36.github.io
 minjia-hu.github.io
@@ -15009,6 +15036,7 @@ monkeymagix123.github.io
 monkeymart-online.github.io
 monsterminister.github.io
 monstertruckdestroyer.github.io
+monstertruckvszombie.github.io
 moo3123187-del.github.io
 mookistewkewl.github.io
 mooseygooseyy.github.io
@@ -15097,6 +15125,7 @@ needlestack.github.io
 neilbauman21-hub.github.io
 nenadalm.github.io
 neonovo-8820974782970892322338253827813.github.io
+neonracergame.github.io
 neosphereubg.github.io
 neoxminecraft.github.io
 nerdle-online.github.io
@@ -15340,6 +15369,7 @@ polytrackunblocked.github.io
 polytrackunblockedgame.github.io
 polytrackunblockedgames.github.io
 polyyuu.github.io
+popcorn483.github.io
 poppyplaytimegames.github.io
 poppytime.github.io
 populardoodlegames.github.io
@@ -15473,6 +15503,7 @@ retrobowlubg.github.io
 retrobowlunblocked.github.io
 retrobowlunblocked6x.github.io
 retroromrunner.github.io
+reunbozdo.github.io
 revisionformaths.github.io
 rexrobinson82-png.github.io
 reyanshsankhyan.github.io
@@ -16001,6 +16032,8 @@ tpsreports2.github.io
 trafficcontrolunblocked.github.io
 trafficrider-online.github.io
 traffictom.github.io
+trainsio.github.io
+transportersiounblocked.github.io
 travisdeal291-debug.github.io
 trickjoker312.github.io
 tridev-ops.github.io
@@ -16050,6 +16083,7 @@ ubg-gplus.github.io
 ubg-hyper.github.io
 ubg100.github.io
 ubg100game.github.io
+ubg11.github.io
 ubg17.github.io
 ubg2028.github.io
 ubg33.github.io
@@ -16060,6 +16094,7 @@ ubg423.github.io
 ubg44.github.io
 ubg47.github.io
 ubg6.github.io
+ubg61.github.io
 ubg66.github.io
 ubg67.github.io
 ubg6767.github.io
@@ -17892,8 +17927,12 @@ science.cthulhu.li
 what.cthulhu.li
 *.vrg.li
 vrg.li
+*.deathegg.life
+deathegg.life
 *.hardboiled.life
 hardboiled.life
+*.hardshell.life
+hardshell.life
 *.mathdrills.life
 mathdrills.life
 *.mathstutor.life
@@ -18064,6 +18103,8 @@ driftboss.me
 drifthunters.me
 *.drivemad.me
 drivemad.me
+*.eggboy.me
+eggboy.me
 *.eggycarunblocked.me
 eggycarunblocked.me
 *.emuparadise.me
@@ -18160,6 +18201,8 @@ tutor.bad.mn
 gamesclub.mobi
 *.ddlc.moe
 ddlc.moe
+*.geometry.monster
+geometry.monster
 *.fnaf.com.mx
 fnaf.com.mx
 *.funnygames.com.mx
@@ -18448,6 +18491,7 @@ d1ljihqku73jk2.cloudfront.net
 d1pgfzxl8xljfg.cloudfront.net
 d1qh2ou2210k6v.cloudfront.net
 d1rfp96tsy4brs.cloudfront.net
+d1sjxq8pnwjv9j.cloudfront.net
 d1tmbzjih4bfq6.cloudfront.net
 d1tpxtk5zfdapv.cloudfront.net
 d1tqnocz0lgdeg.cloudfront.net
@@ -18498,6 +18542,7 @@ d3j9h66py48dt2.cloudfront.net
 d3jlmewtg0zask.cloudfront.net
 d3kua6r3wlxxjl.cloudfront.net
 d3mapax0c3izpi.cloudfront.net
+d3ob81qgfs16jg.cloudfront.net
 d3or697j9f4xqe.cloudfront.net
 d3pipexg0xx7ql.cloudfront.net
 d3pq9rb6wsqeiw.cloudfront.net
@@ -19707,8 +19752,12 @@ axis.wild1.net
 ball.wild1.net
 calculus91138.z13.web.core.windows.net
 debate75633.z13.web.core.windows.net
+deskhaven.z13.web.core.windows.net
 french79619.z13.web.core.windows.net
 geometry11765.z13.web.core.windows.net
+inkhaven.z13.web.core.windows.net
+mgefc2db30.z13.web.core.windows.net
+notelark.z13.web.core.windows.net
 nutrition80874.z13.web.core.windows.net
 robotics58512.z13.web.core.windows.net
 speech21031.z13.web.core.windows.net
@@ -20840,6 +20889,8 @@ geometryarrowgame.org
 geometrydash-unblocked.org
 *.geometrydashgames.org
 geometrydashgames.org
+*.geometrydashliteio.org
+geometrydashliteio.org
 *.geometrydashunblocked.org
 geometrydashunblocked.org
 *.geometrydashworld.org
@@ -21405,6 +21456,8 @@ theforgegames.org
 thekingiswatching.org
 *.themarzlibrary.org
 themarzlibrary.org
+*.themodernmethod.org
+themodernmethod.org
 *.thepolytrackunblocked.org
 thepolytrackunblocked.org
 *.tiny-fishing.org
@@ -21779,6 +21832,8 @@ plutonium.pw
 *.yolk.quest
 yolk.quest
 play.fatal.racing
+*.geometry.report
+geometry.report
 *.mexi.rest
 mexi.rest
 *.wasm.rip
@@ -21818,6 +21873,8 @@ triburile.ro
 mathfun.rocks
 *.theshovel.rocks
 theshovel.rocks
+*.yolk.rocks
+yolk.rocks
 *.igrice123.rs
 igrice123.rs
 play.sonicthefighte.rs
@@ -22213,6 +22270,8 @@ gamepoint.tech
 grames.jogr.tech
 *.scrambled.tech
 scrambled.tech
+*.yolk.tech
+yolk.tech
 entrance.epind.tk
 *.crazygames.to
 crazygames.to
@@ -22714,6 +22773,8 @@ main1.macbooksuck.xyz
 mahjong-online.xyz
 *.mariogames.xyz
 mariogames.xyz
+*.mathactivity.xyz
+mathactivity.xyz
 *.mcdub3.xyz
 mcdub3.xyz
 *.monkeymart.xyz

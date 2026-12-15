@@ -239,6 +239,8 @@ cdn.esm.sh/gh/prisberg/prisberg@*
 cdn.esm.sh/gh/prismdev3/*
 cdn.esm.sh/gh/qixeley/unblocked-games-site/*
 cdn.esm.sh/gh/qixeley/unblocked-games-site@*
+cdn.esm.sh/gh/qsnt/cozypebble14/*
+cdn.esm.sh/gh/qsnt/cozypebble14@*
 cdn.esm.sh/gh/rainS-IM/*
 cdn.esm.sh/gh/rains-im/*
 cdn.esm.sh/gh/rishiruparelia/*
@@ -511,6 +513,8 @@ cdn.githubraw.com/prisberg/prisberg@*
 cdn.githubraw.com/prismdev3/*
 cdn.githubraw.com/qixeley/unblocked-games-site/*
 cdn.githubraw.com/qixeley/unblocked-games-site@*
+cdn.githubraw.com/qsnt/cozypebble14/*
+cdn.githubraw.com/qsnt/cozypebble14@*
 cdn.githubraw.com/rainS-IM/*
 cdn.githubraw.com/rains-im/*
 cdn.githubraw.com/rishiruparelia/*
@@ -734,6 +738,8 @@ cdn.jsdelivr.net.cn/combine/gh/prisberg/prisberg@*
 cdn.jsdelivr.net.cn/combine/gh/prismdev3/*
 cdn.jsdelivr.net.cn/combine/gh/qixeley/unblocked-games-site/*
 cdn.jsdelivr.net.cn/combine/gh/qixeley/unblocked-games-site@*
+cdn.jsdelivr.net.cn/combine/gh/qsnt/cozypebble14/*
+cdn.jsdelivr.net.cn/combine/gh/qsnt/cozypebble14@*
 cdn.jsdelivr.net.cn/combine/gh/rainS-IM/*
 cdn.jsdelivr.net.cn/combine/gh/rains-im/*
 cdn.jsdelivr.net.cn/combine/gh/rishiruparelia/*
@@ -956,6 +962,8 @@ cdn.jsdelivr.net.cn/gh/prisberg/prisberg@*
 cdn.jsdelivr.net.cn/gh/prismdev3/*
 cdn.jsdelivr.net.cn/gh/qixeley/unblocked-games-site/*
 cdn.jsdelivr.net.cn/gh/qixeley/unblocked-games-site@*
+cdn.jsdelivr.net.cn/gh/qsnt/cozypebble14/*
+cdn.jsdelivr.net.cn/gh/qsnt/cozypebble14@*
 cdn.jsdelivr.net.cn/gh/rainS-IM/*
 cdn.jsdelivr.net.cn/gh/rains-im/*
 cdn.jsdelivr.net.cn/gh/rishiruparelia/*
@@ -1272,6 +1280,8 @@ cdn.jsdelivr.net/combine/gh/prisberg/prisberg@*
 cdn.jsdelivr.net/combine/gh/prismdev3/*
 cdn.jsdelivr.net/combine/gh/qixeley/unblocked-games-site/*
 cdn.jsdelivr.net/combine/gh/qixeley/unblocked-games-site@*
+cdn.jsdelivr.net/combine/gh/qsnt/cozypebble14/*
+cdn.jsdelivr.net/combine/gh/qsnt/cozypebble14@*
 cdn.jsdelivr.net/combine/gh/rainS-IM/*
 cdn.jsdelivr.net/combine/gh/rains-im/*
 cdn.jsdelivr.net/combine/gh/rishiruparelia/*
@@ -1494,6 +1504,8 @@ cdn.jsdelivr.net/gh/prisberg/prisberg@*
 cdn.jsdelivr.net/gh/prismdev3/*
 cdn.jsdelivr.net/gh/qixeley/unblocked-games-site/*
 cdn.jsdelivr.net/gh/qixeley/unblocked-games-site@*
+cdn.jsdelivr.net/gh/qsnt/cozypebble14/*
+cdn.jsdelivr.net/gh/qsnt/cozypebble14@*
 cdn.jsdelivr.net/gh/rainS-IM/*
 cdn.jsdelivr.net/gh/rains-im/*
 cdn.jsdelivr.net/gh/rishiruparelia/*
@@ -1812,6 +1824,8 @@ cdn.jsdmirror.com/combine/gh/prisberg/prisberg@*
 cdn.jsdmirror.com/combine/gh/prismdev3/*
 cdn.jsdmirror.com/combine/gh/qixeley/unblocked-games-site/*
 cdn.jsdmirror.com/combine/gh/qixeley/unblocked-games-site@*
+cdn.jsdmirror.com/combine/gh/qsnt/cozypebble14/*
+cdn.jsdmirror.com/combine/gh/qsnt/cozypebble14@*
 cdn.jsdmirror.com/combine/gh/rainS-IM/*
 cdn.jsdmirror.com/combine/gh/rains-im/*
 cdn.jsdmirror.com/combine/gh/rishiruparelia/*
@@ -2034,6 +2048,8 @@ cdn.jsdmirror.com/gh/prisberg/prisberg@*
 cdn.jsdmirror.com/gh/prismdev3/*
 cdn.jsdmirror.com/gh/qixeley/unblocked-games-site/*
 cdn.jsdmirror.com/gh/qixeley/unblocked-games-site@*
+cdn.jsdmirror.com/gh/qsnt/cozypebble14/*
+cdn.jsdmirror.com/gh/qsnt/cozypebble14@*
 cdn.jsdmirror.com/gh/rainS-IM/*
 cdn.jsdmirror.com/gh/rains-im/*
 cdn.jsdmirror.com/gh/rishiruparelia/*
@@ -2350,6 +2366,8 @@ cdn.statically.io/gh/prisberg/prisberg@*
 cdn.statically.io/gh/prismdev3/*
 cdn.statically.io/gh/qixeley/unblocked-games-site/*
 cdn.statically.io/gh/qixeley/unblocked-games-site@*
+cdn.statically.io/gh/qsnt/cozypebble14/*
+cdn.statically.io/gh/qsnt/cozypebble14@*
 cdn.statically.io/gh/rainS-IM/*
 cdn.statically.io/gh/rains-im/*
 cdn.statically.io/gh/rishiruparelia/*
@@ -2572,6 +2590,8 @@ cdn.staticdelivr.com/combine/gh/prisberg/prisberg@*
 cdn.staticdelivr.com/combine/gh/prismdev3/*
 cdn.staticdelivr.com/combine/gh/qixeley/unblocked-games-site/*
 cdn.staticdelivr.com/combine/gh/qixeley/unblocked-games-site@*
+cdn.staticdelivr.com/combine/gh/qsnt/cozypebble14/*
+cdn.staticdelivr.com/combine/gh/qsnt/cozypebble14@*
 cdn.staticdelivr.com/combine/gh/rainS-IM/*
 cdn.staticdelivr.com/combine/gh/rains-im/*
 cdn.staticdelivr.com/combine/gh/rishiruparelia/*
@@ -2794,6 +2814,8 @@ cdn.staticdelivr.com/gh/prisberg/prisberg@*
 cdn.staticdelivr.com/gh/prismdev3/*
 cdn.staticdelivr.com/gh/qixeley/unblocked-games-site/*
 cdn.staticdelivr.com/gh/qixeley/unblocked-games-site@*
+cdn.staticdelivr.com/gh/qsnt/cozypebble14/*
+cdn.staticdelivr.com/gh/qsnt/cozypebble14@*
 cdn.staticdelivr.com/gh/rainS-IM/*
 cdn.staticdelivr.com/gh/rains-im/*
 cdn.staticdelivr.com/gh/rishiruparelia/*
@@ -3110,6 +3132,8 @@ code.webcache.cn/combine/gh/prisberg/prisberg@*
 code.webcache.cn/combine/gh/prismdev3/*
 code.webcache.cn/combine/gh/qixeley/unblocked-games-site/*
 code.webcache.cn/combine/gh/qixeley/unblocked-games-site@*
+code.webcache.cn/combine/gh/qsnt/cozypebble14/*
+code.webcache.cn/combine/gh/qsnt/cozypebble14@*
 code.webcache.cn/combine/gh/rainS-IM/*
 code.webcache.cn/combine/gh/rains-im/*
 code.webcache.cn/combine/gh/rishiruparelia/*
@@ -3332,6 +3356,8 @@ code.webcache.cn/gh/prisberg/prisberg@*
 code.webcache.cn/gh/prismdev3/*
 code.webcache.cn/gh/qixeley/unblocked-games-site/*
 code.webcache.cn/gh/qixeley/unblocked-games-site@*
+code.webcache.cn/gh/qsnt/cozypebble14/*
+code.webcache.cn/gh/qsnt/cozypebble14@*
 code.webcache.cn/gh/rainS-IM/*
 code.webcache.cn/gh/rains-im/*
 code.webcache.cn/gh/rishiruparelia/*
@@ -3698,6 +3724,8 @@ esm.sh/gh/prisberg/prisberg@*
 esm.sh/gh/prismdev3/*
 esm.sh/gh/qixeley/unblocked-games-site/*
 esm.sh/gh/qixeley/unblocked-games-site@*
+esm.sh/gh/qsnt/cozypebble14/*
+esm.sh/gh/qsnt/cozypebble14@*
 esm.sh/gh/rainS-IM/*
 esm.sh/gh/rains-im/*
 esm.sh/gh/rishiruparelia/*
@@ -3971,6 +3999,8 @@ fastly.jsdelivr.net/combine/gh/prisberg/prisberg@*
 fastly.jsdelivr.net/combine/gh/prismdev3/*
 fastly.jsdelivr.net/combine/gh/qixeley/unblocked-games-site/*
 fastly.jsdelivr.net/combine/gh/qixeley/unblocked-games-site@*
+fastly.jsdelivr.net/combine/gh/qsnt/cozypebble14/*
+fastly.jsdelivr.net/combine/gh/qsnt/cozypebble14@*
 fastly.jsdelivr.net/combine/gh/rainS-IM/*
 fastly.jsdelivr.net/combine/gh/rains-im/*
 fastly.jsdelivr.net/combine/gh/rishiruparelia/*
@@ -4193,6 +4223,8 @@ fastly.jsdelivr.net/gh/prisberg/prisberg@*
 fastly.jsdelivr.net/gh/prismdev3/*
 fastly.jsdelivr.net/gh/qixeley/unblocked-games-site/*
 fastly.jsdelivr.net/gh/qixeley/unblocked-games-site@*
+fastly.jsdelivr.net/gh/qsnt/cozypebble14/*
+fastly.jsdelivr.net/gh/qsnt/cozypebble14@*
 fastly.jsdelivr.net/gh/rainS-IM/*
 fastly.jsdelivr.net/gh/rains-im/*
 fastly.jsdelivr.net/gh/rishiruparelia/*
@@ -4509,6 +4541,8 @@ gcore.jsdelivr.net/combine/gh/prisberg/prisberg@*
 gcore.jsdelivr.net/combine/gh/prismdev3/*
 gcore.jsdelivr.net/combine/gh/qixeley/unblocked-games-site/*
 gcore.jsdelivr.net/combine/gh/qixeley/unblocked-games-site@*
+gcore.jsdelivr.net/combine/gh/qsnt/cozypebble14/*
+gcore.jsdelivr.net/combine/gh/qsnt/cozypebble14@*
 gcore.jsdelivr.net/combine/gh/rainS-IM/*
 gcore.jsdelivr.net/combine/gh/rains-im/*
 gcore.jsdelivr.net/combine/gh/rishiruparelia/*
@@ -4731,6 +4765,8 @@ gcore.jsdelivr.net/gh/prisberg/prisberg@*
 gcore.jsdelivr.net/gh/prismdev3/*
 gcore.jsdelivr.net/gh/qixeley/unblocked-games-site/*
 gcore.jsdelivr.net/gh/qixeley/unblocked-games-site@*
+gcore.jsdelivr.net/gh/qsnt/cozypebble14/*
+gcore.jsdelivr.net/gh/qsnt/cozypebble14@*
 gcore.jsdelivr.net/gh/rainS-IM/*
 gcore.jsdelivr.net/gh/rains-im/*
 gcore.jsdelivr.net/gh/rishiruparelia/*
@@ -5047,6 +5083,8 @@ jsd.cdn.zzko.cn/combine/gh/prisberg/prisberg@*
 jsd.cdn.zzko.cn/combine/gh/prismdev3/*
 jsd.cdn.zzko.cn/combine/gh/qixeley/unblocked-games-site/*
 jsd.cdn.zzko.cn/combine/gh/qixeley/unblocked-games-site@*
+jsd.cdn.zzko.cn/combine/gh/qsnt/cozypebble14/*
+jsd.cdn.zzko.cn/combine/gh/qsnt/cozypebble14@*
 jsd.cdn.zzko.cn/combine/gh/rainS-IM/*
 jsd.cdn.zzko.cn/combine/gh/rains-im/*
 jsd.cdn.zzko.cn/combine/gh/rishiruparelia/*
@@ -5269,6 +5307,8 @@ jsd.cdn.zzko.cn/gh/prisberg/prisberg@*
 jsd.cdn.zzko.cn/gh/prismdev3/*
 jsd.cdn.zzko.cn/gh/qixeley/unblocked-games-site/*
 jsd.cdn.zzko.cn/gh/qixeley/unblocked-games-site@*
+jsd.cdn.zzko.cn/gh/qsnt/cozypebble14/*
+jsd.cdn.zzko.cn/gh/qsnt/cozypebble14@*
 jsd.cdn.zzko.cn/gh/rainS-IM/*
 jsd.cdn.zzko.cn/gh/rains-im/*
 jsd.cdn.zzko.cn/gh/rishiruparelia/*
@@ -5585,6 +5625,8 @@ jsd.liiiu.cn/combine/gh/prisberg/prisberg@*
 jsd.liiiu.cn/combine/gh/prismdev3/*
 jsd.liiiu.cn/combine/gh/qixeley/unblocked-games-site/*
 jsd.liiiu.cn/combine/gh/qixeley/unblocked-games-site@*
+jsd.liiiu.cn/combine/gh/qsnt/cozypebble14/*
+jsd.liiiu.cn/combine/gh/qsnt/cozypebble14@*
 jsd.liiiu.cn/combine/gh/rainS-IM/*
 jsd.liiiu.cn/combine/gh/rains-im/*
 jsd.liiiu.cn/combine/gh/rishiruparelia/*
@@ -5807,6 +5849,8 @@ jsd.liiiu.cn/gh/prisberg/prisberg@*
 jsd.liiiu.cn/gh/prismdev3/*
 jsd.liiiu.cn/gh/qixeley/unblocked-games-site/*
 jsd.liiiu.cn/gh/qixeley/unblocked-games-site@*
+jsd.liiiu.cn/gh/qsnt/cozypebble14/*
+jsd.liiiu.cn/gh/qsnt/cozypebble14@*
 jsd.liiiu.cn/gh/rainS-IM/*
 jsd.liiiu.cn/gh/rains-im/*
 jsd.liiiu.cn/gh/rishiruparelia/*
@@ -6123,6 +6167,8 @@ jsd.onmicrosoft.cn/combine/gh/prisberg/prisberg@*
 jsd.onmicrosoft.cn/combine/gh/prismdev3/*
 jsd.onmicrosoft.cn/combine/gh/qixeley/unblocked-games-site/*
 jsd.onmicrosoft.cn/combine/gh/qixeley/unblocked-games-site@*
+jsd.onmicrosoft.cn/combine/gh/qsnt/cozypebble14/*
+jsd.onmicrosoft.cn/combine/gh/qsnt/cozypebble14@*
 jsd.onmicrosoft.cn/combine/gh/rainS-IM/*
 jsd.onmicrosoft.cn/combine/gh/rains-im/*
 jsd.onmicrosoft.cn/combine/gh/rishiruparelia/*
@@ -6345,6 +6391,8 @@ jsd.onmicrosoft.cn/gh/prisberg/prisberg@*
 jsd.onmicrosoft.cn/gh/prismdev3/*
 jsd.onmicrosoft.cn/gh/qixeley/unblocked-games-site/*
 jsd.onmicrosoft.cn/gh/qixeley/unblocked-games-site@*
+jsd.onmicrosoft.cn/gh/qsnt/cozypebble14/*
+jsd.onmicrosoft.cn/gh/qsnt/cozypebble14@*
 jsd.onmicrosoft.cn/gh/rainS-IM/*
 jsd.onmicrosoft.cn/gh/rains-im/*
 jsd.onmicrosoft.cn/gh/rishiruparelia/*
@@ -6661,6 +6709,8 @@ jsd.yizex.cn/combine/gh/prisberg/prisberg@*
 jsd.yizex.cn/combine/gh/prismdev3/*
 jsd.yizex.cn/combine/gh/qixeley/unblocked-games-site/*
 jsd.yizex.cn/combine/gh/qixeley/unblocked-games-site@*
+jsd.yizex.cn/combine/gh/qsnt/cozypebble14/*
+jsd.yizex.cn/combine/gh/qsnt/cozypebble14@*
 jsd.yizex.cn/combine/gh/rainS-IM/*
 jsd.yizex.cn/combine/gh/rains-im/*
 jsd.yizex.cn/combine/gh/rishiruparelia/*
@@ -6883,6 +6933,8 @@ jsd.yizex.cn/gh/prisberg/prisberg@*
 jsd.yizex.cn/gh/prismdev3/*
 jsd.yizex.cn/gh/qixeley/unblocked-games-site/*
 jsd.yizex.cn/gh/qixeley/unblocked-games-site@*
+jsd.yizex.cn/gh/qsnt/cozypebble14/*
+jsd.yizex.cn/gh/qsnt/cozypebble14@*
 jsd.yizex.cn/gh/rainS-IM/*
 jsd.yizex.cn/gh/rains-im/*
 jsd.yizex.cn/gh/rishiruparelia/*
@@ -7199,6 +7251,8 @@ jsdelivr.b-cdn.net/combine/gh/prisberg/prisberg@*
 jsdelivr.b-cdn.net/combine/gh/prismdev3/*
 jsdelivr.b-cdn.net/combine/gh/qixeley/unblocked-games-site/*
 jsdelivr.b-cdn.net/combine/gh/qixeley/unblocked-games-site@*
+jsdelivr.b-cdn.net/combine/gh/qsnt/cozypebble14/*
+jsdelivr.b-cdn.net/combine/gh/qsnt/cozypebble14@*
 jsdelivr.b-cdn.net/combine/gh/rainS-IM/*
 jsdelivr.b-cdn.net/combine/gh/rains-im/*
 jsdelivr.b-cdn.net/combine/gh/rishiruparelia/*
@@ -7421,6 +7475,8 @@ jsdelivr.b-cdn.net/gh/prisberg/prisberg@*
 jsdelivr.b-cdn.net/gh/prismdev3/*
 jsdelivr.b-cdn.net/gh/qixeley/unblocked-games-site/*
 jsdelivr.b-cdn.net/gh/qixeley/unblocked-games-site@*
+jsdelivr.b-cdn.net/gh/qsnt/cozypebble14/*
+jsdelivr.b-cdn.net/gh/qsnt/cozypebble14@*
 jsdelivr.b-cdn.net/gh/rainS-IM/*
 jsdelivr.b-cdn.net/gh/rains-im/*
 jsdelivr.b-cdn.net/gh/rishiruparelia/*
@@ -7737,6 +7793,8 @@ originfastly.jsdelivr.net/combine/gh/prisberg/prisberg@*
 originfastly.jsdelivr.net/combine/gh/prismdev3/*
 originfastly.jsdelivr.net/combine/gh/qixeley/unblocked-games-site/*
 originfastly.jsdelivr.net/combine/gh/qixeley/unblocked-games-site@*
+originfastly.jsdelivr.net/combine/gh/qsnt/cozypebble14/*
+originfastly.jsdelivr.net/combine/gh/qsnt/cozypebble14@*
 originfastly.jsdelivr.net/combine/gh/rainS-IM/*
 originfastly.jsdelivr.net/combine/gh/rains-im/*
 originfastly.jsdelivr.net/combine/gh/rishiruparelia/*
@@ -7959,6 +8017,8 @@ originfastly.jsdelivr.net/gh/prisberg/prisberg@*
 originfastly.jsdelivr.net/gh/prismdev3/*
 originfastly.jsdelivr.net/gh/qixeley/unblocked-games-site/*
 originfastly.jsdelivr.net/gh/qixeley/unblocked-games-site@*
+originfastly.jsdelivr.net/gh/qsnt/cozypebble14/*
+originfastly.jsdelivr.net/gh/qsnt/cozypebble14@*
 originfastly.jsdelivr.net/gh/rainS-IM/*
 originfastly.jsdelivr.net/gh/rains-im/*
 originfastly.jsdelivr.net/gh/rishiruparelia/*
@@ -8275,6 +8335,8 @@ quantil.jsdelivr.net/combine/gh/prisberg/prisberg@*
 quantil.jsdelivr.net/combine/gh/prismdev3/*
 quantil.jsdelivr.net/combine/gh/qixeley/unblocked-games-site/*
 quantil.jsdelivr.net/combine/gh/qixeley/unblocked-games-site@*
+quantil.jsdelivr.net/combine/gh/qsnt/cozypebble14/*
+quantil.jsdelivr.net/combine/gh/qsnt/cozypebble14@*
 quantil.jsdelivr.net/combine/gh/rainS-IM/*
 quantil.jsdelivr.net/combine/gh/rains-im/*
 quantil.jsdelivr.net/combine/gh/rishiruparelia/*
@@ -8497,6 +8559,8 @@ quantil.jsdelivr.net/gh/prisberg/prisberg@*
 quantil.jsdelivr.net/gh/prismdev3/*
 quantil.jsdelivr.net/gh/qixeley/unblocked-games-site/*
 quantil.jsdelivr.net/gh/qixeley/unblocked-games-site@*
+quantil.jsdelivr.net/gh/qsnt/cozypebble14/*
+quantil.jsdelivr.net/gh/qsnt/cozypebble14@*
 quantil.jsdelivr.net/gh/rainS-IM/*
 quantil.jsdelivr.net/gh/rains-im/*
 quantil.jsdelivr.net/gh/rishiruparelia/*
@@ -8857,6 +8921,8 @@ raw.esm.sh/gh/prisberg/prisberg@*
 raw.esm.sh/gh/prismdev3/*
 raw.esm.sh/gh/qixeley/unblocked-games-site/*
 raw.esm.sh/gh/qixeley/unblocked-games-site@*
+raw.esm.sh/gh/qsnt/cozypebble14/*
+raw.esm.sh/gh/qsnt/cozypebble14@*
 raw.esm.sh/gh/rainS-IM/*
 raw.esm.sh/gh/rains-im/*
 raw.esm.sh/gh/rishiruparelia/*
@@ -9131,6 +9197,8 @@ raw.githack.com/prisberg/prisberg@*
 raw.githack.com/prismdev3/*
 raw.githack.com/qixeley/unblocked-games-site/*
 raw.githack.com/qixeley/unblocked-games-site@*
+raw.githack.com/qsnt/cozypebble14/*
+raw.githack.com/qsnt/cozypebble14@*
 raw.githack.com/rainS-IM/*
 raw.githack.com/rains-im/*
 raw.githack.com/rishiruparelia/*
@@ -9355,6 +9423,8 @@ rawcdn.githack.com/prisberg/prisberg@*
 rawcdn.githack.com/prismdev3/*
 rawcdn.githack.com/qixeley/unblocked-games-site/*
 rawcdn.githack.com/qixeley/unblocked-games-site@*
+rawcdn.githack.com/qsnt/cozypebble14/*
+rawcdn.githack.com/qsnt/cozypebble14@*
 rawcdn.githack.com/rainS-IM/*
 rawcdn.githack.com/rains-im/*
 rawcdn.githack.com/rishiruparelia/*
@@ -9611,6 +9681,8 @@ s4.zstatic.net/combine/gh/prisberg/prisberg@*
 s4.zstatic.net/combine/gh/prismdev3/*
 s4.zstatic.net/combine/gh/qixeley/unblocked-games-site/*
 s4.zstatic.net/combine/gh/qixeley/unblocked-games-site@*
+s4.zstatic.net/combine/gh/qsnt/cozypebble14/*
+s4.zstatic.net/combine/gh/qsnt/cozypebble14@*
 s4.zstatic.net/combine/gh/rainS-IM/*
 s4.zstatic.net/combine/gh/rains-im/*
 s4.zstatic.net/combine/gh/rishiruparelia/*
@@ -9833,6 +9905,8 @@ s4.zstatic.net/gh/prisberg/prisberg@*
 s4.zstatic.net/gh/prismdev3/*
 s4.zstatic.net/gh/qixeley/unblocked-games-site/*
 s4.zstatic.net/gh/qixeley/unblocked-games-site@*
+s4.zstatic.net/gh/qsnt/cozypebble14/*
+s4.zstatic.net/gh/qsnt/cozypebble14@*
 s4.zstatic.net/gh/rainS-IM/*
 s4.zstatic.net/gh/rains-im/*
 s4.zstatic.net/gh/rishiruparelia/*
@@ -10211,6 +10285,8 @@ testingcf.jsdelivr.net/combine/gh/prisberg/prisberg@*
 testingcf.jsdelivr.net/combine/gh/prismdev3/*
 testingcf.jsdelivr.net/combine/gh/qixeley/unblocked-games-site/*
 testingcf.jsdelivr.net/combine/gh/qixeley/unblocked-games-site@*
+testingcf.jsdelivr.net/combine/gh/qsnt/cozypebble14/*
+testingcf.jsdelivr.net/combine/gh/qsnt/cozypebble14@*
 testingcf.jsdelivr.net/combine/gh/rainS-IM/*
 testingcf.jsdelivr.net/combine/gh/rains-im/*
 testingcf.jsdelivr.net/combine/gh/rishiruparelia/*
@@ -10433,6 +10509,8 @@ testingcf.jsdelivr.net/gh/prisberg/prisberg@*
 testingcf.jsdelivr.net/gh/prismdev3/*
 testingcf.jsdelivr.net/gh/qixeley/unblocked-games-site/*
 testingcf.jsdelivr.net/gh/qixeley/unblocked-games-site@*
+testingcf.jsdelivr.net/gh/qsnt/cozypebble14/*
+testingcf.jsdelivr.net/gh/qsnt/cozypebble14@*
 testingcf.jsdelivr.net/gh/rainS-IM/*
 testingcf.jsdelivr.net/gh/rains-im/*
 testingcf.jsdelivr.net/gh/rishiruparelia/*
