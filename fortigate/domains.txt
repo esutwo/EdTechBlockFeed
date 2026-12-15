@@ -2925,6 +2925,7 @@ boredbro.com
 boredbutton.com
 *.boredomgames.com
 boredomgames.com
+ztw.born2host.com
 *.bouncybasketball.com
 bouncybasketball.com
 *.box10.com
@@ -13345,6 +13346,8 @@ cloudgames.gg
 cookieclicker.gg
 *.crazygames.gg
 crazygames.gg
+*.dawn.gg
+dawn.gg
 *.dino3d.gg
 dino3d.gg
 *.dinogame.gg
@@ -19232,6 +19235,7 @@ sprunkionline.io
 sprunkiretake.io
 *.sprunkygames.io
 sprunkygames.io
+lt-algebraurbr9.108-181-184-179.sslip.io
 lt-algebra0l2go.157-173-199-182.sslip.io
 lt-elaggf7i.157-173-199-182.sslip.io
 lt-ssx53ar.157-173-199-182.sslip.io
@@ -22963,6 +22967,8 @@ geometryarrowgame.org
 geometrydash-unblocked.org
 *.geometrydashgames.org
 geometrydashgames.org
+*.geometrydashliteio.org
+geometrydashliteio.org
 *.geometrydashunblocked.org
 geometrydashunblocked.org
 *.geometrydashworld.org
