@@ -167,3 +167,6 @@ communitycollegesinusa.com         # 2026-12-14: proxy front found via YouTube d
 *.communitycollegesinusa.com
 maps-mali.com                      # 2026-12-14: proxy front found via YouTube descriptions; identical "Notes and study tools" student-portal page shared across this group
 *.maps-mali.com
+# 2026-12-15 review
+lt-algebraurbr9.108-181-184-179.sslip.io   # 2026-12-15 review: "TGLSC - Education" decoy math page whose service worker loads a Scramjet web proxy (Psychz VPS 108.181.184.179)
+ztw.born2host.com                  # 2026-12-15 review: same "TGLSC - Education" decoy page and Scramjet service worker on the same Psychz server

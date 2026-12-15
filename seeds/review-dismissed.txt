@@ -181,3 +181,5 @@ cdn:npm/dogesploitdev-browserjs-launcher/index.html   # 2026-12-14 review: Wisp 
 moth-radio-night-band.fondagate65.chatgpt.site   # 2026-12-14 review: interactive radio/story piece, not a game or proxy
 playabstractgames.com              # 2026-12-14 review: kept blocked (seeds/confirmed.txt)
 splash.best                        # 2026-12-14 review: kept blocked (seeds/confirmed.txt)
+# 2026-12-15 review
+mdtowerz.itch.io                   # 2026-12-15 review: itch.io game page; *.itch.io already blocked
