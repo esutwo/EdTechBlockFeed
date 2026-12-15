@@ -5,73 +5,85 @@
 # Query yield since tracking began. A query with runs but no 'new' for weeks
 # belongs in rotating_queries (or can be removed).
 # query	kind	runs	videos_returned	new_videos	relevant	links	last_new
-unblocked games new site	core	1	100	15	15	75	2026-12-14
-unblocked games 2026 new [relevance]	relevance	1	50	14	14	23	2026-12-14
+unblocked games new site	core	2	150	21	21	78	2026-12-15
+unblocked games 2026 new [relevance]	relevance	2	100	14	14	23	2026-12-14
+unblocked games 2026	core	2	100	12	12	12	2026-12-15
 unblocked proxy	core	2	97	11	11	48	2026-12-15
-unblocked games 2026	core	1	50	8	8	10	2026-12-14
-best unblocked games 2026 [relevance]	relevance	1	50	4	4	19	2026-12-14
-how to unblock websites on school chromebook	core	1	50	4	4	3	2026-12-14
-unblocked games chromebook	core	1	50	3	3	15	2026-12-14
+how to unblock websites on school chromebook	core	2	100	6	6	4	2026-12-15
+unblocked websites for school 2026 [relevance]	relevance	2	50	6	6	28	2026-12-15
+unblocker websites links 2026 [relevance]	relevance	2	50	6	6	51	2026-12-15
+best unblocked games 2026 [relevance]	relevance	2	100	5	5	20	2026-12-15
+unblocked games chromebook	core	2	100	5	5	22	2026-12-15
+unblocked proxy 2026 [relevance]	relevance	2	50	5	5	23	2026-12-15
+unblocked sites for school chromebook	core	2	100	3	3	4	2026-12-15
+unblocked websites for school chromebook 2026 [relevance]	relevance	2	50	3	3	3	2026-12-15
+new unblocked links 2026	core	2	50	2	2	15	2026-12-15
 unblocked proxy new link	core	2	55	2	2	30	2026-12-15
-unblocked sites for school chromebook	core	1	50	2	2	4	2026-12-14
-unblocked websites for school 2026	core	1	50	2	2	1	2026-12-14
-games unblocked at school	core	1	50	1	1	4	2026-12-14
-bypass goguardian	core	1	7	0	0	0	-
+unblocked websites for school 2026	core	2	100	2	2	1	2026-12-14
+games unblocked at school	core	2	100	1	1	4	2026-12-14
+unblocked proxy school chromebook	core	2	78	1	1	2	2026-12-15
+unblocked roblox school	core	2	50	1	1	0	2026-12-15
+unblocked youtube at school	core	2	50	1	1	2	2026-12-15
+bypass goguardian	core	2	14	0	0	0	-
+holy unblocker link	rotating	1	1	0	0	0	-
 interstellar proxy link	rotating	1	0	0	0	0	-
-new unblocked links 2026	core	1	0	0	0	0	-
-school proxy link in description	core	1	0	0	0	0	-
+nebula proxy link	rotating	1	2	0	0	0	-
+school proxy link in description	core	2	6	0	0	0	-
 scramjet proxy link	rotating	1	0	0	0	0	-
+shadow proxy unblocked	rotating	1	0	0	0	0	-
 ultraviolet proxy link	rotating	1	0	0	0	0	-
-unblocked discord school	core	1	0	0	0	0	-
-unblocked proxy 2026 [relevance]	relevance	1	0	0	0	0	-
-unblocked proxy school chromebook	core	1	42	0	0	0	-
-unblocked roblox school	core	1	0	0	0	0	-
-unblocked websites for school 2026 [relevance]	relevance	1	0	0	0	0	-
-unblocked websites for school chromebook 2026 [relevance]	relevance	1	0	0	0	0	-
-unblocked youtube at school	core	1	0	0	0	0	-
-unblocker websites links 2026 [relevance]	relevance	1	0	0	0	0	-
+unblocked discord school	core	2	20	0	0	0	-
 
 # Suggested queries: phrases from the titles of relevant videos that no
 # configured query covers. To use one, add it to queries in sources.toml.
 # phrase	videos
 school chromebook games	20
 opens school chromebook games	16
+links unblocked websites	9
+websites links unblocked	9
+unblocked games for school	8
+school chromebook gaming	8
+school chromebook gaming browsing	7
+school chromebook {year} new	7
+unblocker websites links unblocked	7
+school chromebooks	7
 calculator secret opens school	6
 calculator trick opens school	6
+chromebook gaming browsing etc	6
+mystery unblocker websites links	6
+new mystery unblocker websites	6
 secret opens school chromebook	6
 trick opens school chromebook	6
-links unblocked websites	6
 play at school	6
-websites links unblocked	6
-unblocked games for school	5
-school chromebook gaming	5
+links for school	5
 school {year} new	5
+secret unblocked	5
 calculator code opens school	4
-chromebook gaming browsing etc	4
 code opens school chromebook	4
-mystery unblocker websites links	4
-new mystery unblocker websites	4
-school chromebook gaming browsing	4
-unblocker websites links unblocked	4
+games for school {year}	4
 unlocks school chromebook games	4
-unblocked gameplay preview	4
-school chromebooks	4
-secret unblocked	4
-unblocked gaming	4
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
-UCKq_bSh9ZFERcv6YVPWdE_Q	12	2026-12-15	caynine
+UCKq_bSh9ZFERcv6YVPWdE_Q	14	2026-12-15	caynine
 UCMN7quPhlO_GuN5YA4nmpvg	12	2026-12-15	Unblock Site
 UCY1l4dll-5eJLywZLwJo3ow	9	2026-12-15	Xcloud (Ink Network)
+UCj7OncPzm-B2TLUiu4P4Hsw	8	2026-12-15	Yakton Games
 UC8cyf8lem5M2R40vQ9uEp4w	7	2026-12-15	Macrolo
-UCj7OncPzm-B2TLUiu4P4Hsw	7	2026-12-15	Yakton Games
+UCgP0qBMt1XMHPMY-vlHBYxg	6	2026-12-15	TeddiTechz
+UC-gRgwT_CRn-SP5vMKDzDMg	5	2026-12-15	Bull-33
 UC6u6TM1sfl_gKwkJOnTaOnw	5	2026-12-15	Unblocked Games Classroom
-UCgP0qBMt1XMHPMY-vlHBYxg	5	2026-12-14	TeddiTechz
-UC7p7x4e5EFtblmqQe3smvRA	4	2026-12-15	Unblocked Arcade
-UCpo2WYwG2Xge-1nfuVb8Tbw	4	2026-12-15	Larp Legend
-UC-gRgwT_CRn-SP5vMKDzDMg	3	2026-12-14	Bull-33
+UC7p7x4e5EFtblmqQe3smvRA	5	2026-12-15	Unblocked Arcade
+UCpo2WYwG2Xge-1nfuVb8Tbw	5	2026-12-15	Larp Legend
+UCgvvRo1zM_yTbueTaoBKSVw	3	2026-12-15	UnblockedGamesLegend
+UC3KyvEjjNDj-4StVLDs5DdA	2	2026-12-15	I Wanna Be Famous
+UCCSvKT14g-wgydKV8L36AEQ	2	2026-12-15	square hippo
+UCISu3TDDGnDX1C9IzqC3p6Q	2	2026-12-15	Cruzeprods!
 UCJ6-81NVuKHUAZllOcygTGA	2	2026-12-14	Playmap Gaming
+UCLDQA3YABup_PkBPc9VQDkQ	2	2026-12-15	WireKaz - Best unblocked games 
+UCShAj8m6NNiAZPY4ToqSK-w	2	2026-12-15	Tech insider 
+UClRfhbf3Er6Br4RkEuz0k4g	2	2026-12-15	Teddo 
+UCnE2iGXPlsgJJnvZscD3TYA	2	2026-12-15	AIGAMESNET
 UCrn27wbkGa_32-APv4EzZxQ	2	2026-12-14	Canguro Math
 
 # Videos removed after the collector read them (deleted, private or taken down).

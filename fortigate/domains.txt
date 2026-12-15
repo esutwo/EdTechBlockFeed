@@ -2333,6 +2333,7 @@ studyorbit.s3.amazonaws.com
 sumimath.s3.amazonaws.com
 superbull.s3.amazonaws.com
 superreadsheets.s3.amazonaws.com
+thinkbabyy.s3.amazonaws.com
 unblocked-games.s3.amazonaws.com
 utopiaweb.s3.amazonaws.com
 fern-261203-fequiy.s3-us-west-1.amazonaws.com
@@ -2346,6 +2347,7 @@ mathkit.s3.dualstack.us-east-1.amazonaws.com
 strawberri-261110-p2cvcz.s3.dualstack.us-east-1.amazonaws.com
 strawbloom.s3.dualstack.us-east-1.amazonaws.com
 superbull.s3.dualstack.us-east-1.amazonaws.com
+thinkbabyy.s3-fips.dualstack.us-east-1.amazonaws.com
 bulliscute.s3.us-east-1.amazonaws.com
 bullproxmwah.s3.us-east-1.amazonaws.com
 fklarpers.s3.us-east-1.amazonaws.com
@@ -2358,6 +2360,7 @@ strawberri-261110-p2cvcz.s3.us-east-1.amazonaws.com
 strawbloom.s3.us-east-1.amazonaws.com
 superbull.s3.us-east-1.amazonaws.com
 superreadsheets.s3.us-east-1.amazonaws.com
+thinkbabyy.s3.us-east-1.amazonaws.com
 thinkbabyy.s3-fips.us-east-1.amazonaws.com
 bluehaven-studyhub-6.s3.us-east-2.amazonaws.com
 cedarbrook-learnspot-9.s3.us-east-2.amazonaws.com
@@ -3077,6 +3080,8 @@ cardgameklondike.com
 cardgameparade.com
 *.cardgamepatience.com
 cardgamepatience.com
+*.cardgamescafe.com
+cardgamescafe.com
 *.cardgamesolitaire.com
 cardgamesolitaire.com
 *.cardgamespidersolitaire.com
@@ -6349,6 +6354,7 @@ lessondesk.us-lax-4.linodeobjects.com
 notegrid.us-lax-4.linodeobjects.com
 notewell.us-lax-4.linodeobjects.com
 quizdesk.us-lax-4.linodeobjects.com
+rook.us-lax-4.linodeobjects.com
 rookexam.us-lax-4.linodeobjects.com
 rookgrade.us-lax-4.linodeobjects.com
 rooknote.us-lax-4.linodeobjects.com
@@ -7832,6 +7838,8 @@ playfridaynightfunkin.com
 playfruitninja.com
 *.playfun-games.com
 playfun-games.com
+*.playfurious.com
+playfurious.com
 *.playgama.com
 playgama.com
 *.playgamespro.com
@@ -11639,6 +11647,7 @@ retro-bowl-unblocked-games.pages.dev
 retro-game-center.pages.dev
 retrobowl-game.pages.dev
 retrobowlunblocked.pages.dev
+rival-unblocker-help.pages.dev
 roblox-admin2.pages.dev
 roblox-animation-exporter-tool.pages.dev
 roblox-anime-upcoming-games.pages.dev
@@ -12101,6 +12110,7 @@ ubg.bucket-ported.workers.dev
 figurecc.cine-softwares.workers.dev
 shar-wasm.cjoseph.workers.dev
 vortex.damarkerxd.workers.dev
+uichrome.dawerraza068.workers.dev
 winf-dictionary.dk-ubg.workers.dev
 wirestone-park.helpful-learning.workers.dev
 kantmicrogames.lohyapkant.workers.dev
@@ -12727,6 +12737,8 @@ monkey-mart.fun
 neal.fun
 *.ogame.fun
 ogame.fun
+*.pikto.fun
+pikto.fun
 *.plaingame.fun
 plaingame.fun
 *.playgamesonline.fun
@@ -13582,6 +13594,7 @@ poki.co.in
 education.despla.in
 *.doxplay.in
 doxplay.in
+games.duodev.in
 *.eaglercraft.in
 eaglercraft.in
 *.gamenation.in
@@ -14135,6 +14148,8 @@ cellgame.io
 chaingames.io
 *.checkersonline.io
 checkersonline.io
+*.chiby.io
+chiby.io
 *.chickenclicker.io
 chickenclicker.io
 *.chillguyclicker.io
@@ -18911,6 +18926,8 @@ puzzle-games.io
 puzzlegames.io
 *.puzzlegamesonline.io
 puzzlegamesonline.io
+*.quizio.io
+quizio.io
 nimogames.qzz.io
 ubg.sixiex.qzz.io
 launcher.verxus.qzz.io
@@ -19479,6 +19496,8 @@ webcatalog.io
 webgamer.io
 *.webgames.io
 webgames.io
+*.whodrew.io
+whodrew.io
 *.wildcastle.io
 wildcastle.io
 *.wilds.io
@@ -20368,12 +20387,15 @@ d202l62z6jcm25.cloudfront.net
 d21u3ic0kp9e91.cloudfront.net
 d239rcypmdrr3x.cloudfront.net
 d24elk6869ngmz.cloudfront.net
+d26cbsj8um1ici.cloudfront.net
 d294gk6z3w9l13.cloudfront.net
 d29nzunukwpbhb.cloudfront.net
 d2akpib8xistlj.cloudfront.net
 d2b4cttsht5mgv.cloudfront.net
+d2dqerhwqxradi.cloudfront.net
 d2e69ruz364kme.cloudfront.net
 d2f6m7iljdd0z6.cloudfront.net
+d2fw3yqm2h1jva.cloudfront.net
 d2gid9ydi5u955.cloudfront.net
 d2gve52fz9syn8.cloudfront.net
 d2hfu7ri16xcc9.cloudfront.net
@@ -20382,10 +20404,12 @@ d2nz5cnyijiuet.cloudfront.net
 d2qoh9xq1neos5.cloudfront.net
 d2sbkzoihr0ox4.cloudfront.net
 d2smlxs3unap8j.cloudfront.net
+d2upqxebgddmrs.cloudfront.net
 d2vf22km7u4b9e.cloudfront.net
 d2wrgv73b8q5r2.cloudfront.net
 d2xwcv6le5oreh.cloudfront.net
 d2yxzf1jqcjimt.cloudfront.net
+d2zlw84lqlxzic.cloudfront.net
 d30qtox6ouy7dv.cloudfront.net
 d322cqt584bo4o.cloudfront.net
 d326ftpa2j9l5n.cloudfront.net
@@ -20430,6 +20454,7 @@ dntimje5ox7f3.cloudfront.net
 dosl6rc74a8u6.cloudfront.net
 dq9p2q0f232z6.cloudfront.net
 dtv4i5fuw7r64.cloudfront.net
+dxi6kxkjfsswh.cloudfront.net
 dzuoaemof16w7.cloudfront.net
 gointerstellar.cloudwatch.net
 *.cloverpit.net
@@ -21218,6 +21243,8 @@ ilyon.net
 imperiojuegos.net
 *.impossiblequiz.net
 impossiblequiz.net
+*.impostergame.net
+impostergame.net
 *.incrediboxsprunkiphase.net
 incrediboxsprunkiphase.net
 *.infinite-craft.net
@@ -22719,6 +22746,8 @@ electrondashgame.org
 emulatorgame.org
 *.emulatorjs.org
 emulatorjs.org
+*.endiseducation.org
+endiseducation.org
 *.escape-road.org
 escape-road.org
 *.escaperoad.org
@@ -23687,6 +23716,7 @@ support.www.u.104-243-38-18.plesk.page
 15-204-247-166.plesk.page
 cc84434bb2299629.www.da.198-251-83-251.plesk.page
 51-222-206-184.plesk.page
+ntauhupdate.en.89-58-60-184.plesk.page
 update.www.en.89-58-60-184.plesk.page
 ksfgpwhm.test.www.89-58-60-184.plesk.page
 handbook-lantern-alley.tripo.page

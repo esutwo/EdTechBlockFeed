@@ -9381,6 +9381,7 @@ s3.us-east-1.amazonaws.com/bullpxbklol*
 s3.us-east-1.amazonaws.com/strawbloom*
 s3.us-east-1.amazonaws.com/studyorbit*
 s3.us-east-1.amazonaws.com/superbull*
+s3.us-west-1.amazonaws.com/ivory-yard-g0ehzl*
 s3.us-west-1.amazonaws.com/strawberri-261207-0dev11*
 s4.zstatic.net/combine/gh/2hz4kjwbr5-ux/*
 s4.zstatic.net/combine/gh/619amandagaiser-del/*
