@@ -170,3 +170,8 @@ maps-mali.com                      # 2026-12-14: proxy front found via YouTube d
 # 2026-12-15 review
 lt-algebraurbr9.108-181-184-179.sslip.io   # 2026-12-15 review: "TGLSC - Education" decoy math page whose service worker loads a Scramjet web proxy (Psychz VPS 108.181.184.179)
 ztw.born2host.com                  # 2026-12-15 review: same "TGLSC - Education" decoy page and Scramjet service worker on the same Psychz server
+# 2026-12-15: josuha eval-first switch-over. On-mission sites students reached (FortiAnalyzer, Dec 7-8) that a live check can't confirm from their page:
+shhnowisnottheti.me               # Eaglercraft relay/client host (ayunami2000); 16 devices
+krillion.game                     # "Play Free Online & Unblocked" game site; 5 devices
+classroom-6x.io                   # Classroom 6x mirror (403 to scanners); 2 devices
+unblocked-games.s3.amazonaws.com  # unblocked-games S3 bucket (access denied to scanners); 5 devices
