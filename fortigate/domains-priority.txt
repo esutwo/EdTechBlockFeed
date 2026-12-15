@@ -3623,8 +3623,6 @@ enjoy4fun.com
 enjoydressup.com
 *.enyaar.com
 enyaar.com
-*.epicgames.com
-epicgames.com
 *.epiconlinegames.com
 epiconlinegames.com
 naoxink.epizy.com
@@ -9136,8 +9134,6 @@ x-kings.com
 jogos.x3mmoto.com
 *.xbitlabs.com
 xbitlabs.com
-*.xbox.com
-xbox.com
 *.xcloudgame.com
 xcloudgame.com
 *.xdgame.com
