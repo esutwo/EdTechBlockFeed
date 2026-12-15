@@ -5389,8 +5389,6 @@ jeuxzoo.com
 jgames.com
 *.jigsaw365.com
 jigsaw365.com
-*.jigsawplanet.com
-jigsawplanet.com
 *.jigsawpuzzleweb.com
 jigsawpuzzleweb.com
 *.jigzone.com

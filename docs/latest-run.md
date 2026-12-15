@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-15 17:27 UTC  
+Run: 2026-12-15 17:48 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -14,36 +14,36 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | README files scanned for links | 15 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,790 |
-| YouTube searches (video descriptions and comments) | 26 |
-|   extra result pages fetched for full queries | 1 |
-|   channels followed | 20 |
-|   channel upload lists checked | 20 |
-|   new videos found through followed channels | 9 |
-|   videos examined | 42 |
-|   videos relevant (bypass wording in title/description) | 40 |
+| YouTube searches (video descriptions and comments) | 0 |
+|   extra result pages fetched for full queries | 0 |
+|   channels followed | 0 |
+|   channel upload lists checked | 0 |
+|   new videos found through followed channels | 0 |
+|   videos examined | 0 |
+|   videos relevant (bypass wording in title/description) | 0 |
 |   videos re-read for links added after upload | 0 |
 |   videos removed since they were first read | 0 |
-|   links harvested | 159 |
-|     from titles and descriptions | 159 |
+|   links harvested | 0 |
+|     from titles and descriptions | 0 |
 |     from comments only | 0 |
 |     added after the first read | 0 |
-|   videos with comments disabled or unavailable | 5 |
-|   API quota units used, searches excluded (10,000/day) | 61 |
-|   search calls so far today (100/day) | 49 |
+|   videos with comments disabled or unavailable | 0 |
+|   API quota units used, searches excluded (10,000/day) | 0 |
+|   search calls so far today (100/day) | 0 |
 |   searches left for a later run (daily search cap) | 0 |
 |   skipped: YOUTUBE_API_KEY not set | 0 |
 |   daily quota exhausted | 0 |
-| npm registry: publishes scanned from the changes feed | 10,001 |
-|   name hits in the changes feed | 120 |
-|   registry searches (seed words, learned words, maintainers) | 21 |
+| npm registry: publishes scanned from the changes feed | 0 |
+|   name hits in the changes feed | 0 |
+|   registry searches (seed words, learned words, maintainers) | 0 |
 |   maintainer accounts expanded | 0 |
 |   maintainer accounts skipped (company-sized, >100 packages) | 0 |
-|   packages triaged (packument + file listing) | 15 |
-|   rejected at triage: listed but no page-like file inside | 12 |
+|   packages triaged (packument + file listing) | 0 |
+|   rejected at triage: listed but no page-like file inside | 0 |
 |   rejected at triage: pages only under test/example/docs | 0 |
 |   rejected at triage: generic word (game, math...) without a static-site shape | 0 |
 |   rejected at triage: no file listing and not static-shaped | 0 |
-|   candidates handed to the fingerprint | 1 |
+|   candidates handed to the fingerprint | 0 |
 |   already removed by npm (security holding package) | 0 |
 |   decoy words learned from confirmed names | 0 |
 |   changes feed unavailable | 0 |
@@ -51,20 +51,20 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Certificate names examined (last few days only) | 0 |
 |   names matching a keyword or look-alike term | 0 |
 |   certificate-log source unreachable this run (skipped) | 0 |
-| CDN owners expanded (repo listings) | 4 |
-| CDN owner repositories listed | 39 |
-| CDN entry files found in owner repos | 117 |
+| CDN owners expanded (repo listings) | 3 |
+| CDN owner repositories listed | 0 |
+| CDN entry files found in owner repos | 0 |
 | GitHub code searches for loader files | 6 |
-| Loader-candidate files from code search | 390 |
-|   code searches that failed (check CODE_SEARCH_TOKEN) | 2 |
-| Links examined by the filters | 12,431 |
-|   dropped: allowlist | 1,930 |
-|   dropped: known non-game service | 73 |
+| Loader-candidate files from code search | 574 |
+|   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
+| Links examined by the filters | 21,573 |
+|   dropped: allowlist | 4,668 |
+|   dropped: known non-game service | 110 |
 |   dropped: bare hosting-platform domain | 2 |
-|   dropped: README link with no game/bypass hint | 87 |
+|   dropped: README link with no game/bypass hint | 5,588 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
-|   dropped: CDN file in a test/fixture folder | 9 |
+|   dropped: CDN file in a test/fixture folder | 10 |
 | urlscan.io searches (proxy framework files, page titles) | 0 |
 |   urlscan.io results examined | 0 |
 |   skipped as wildcard-DNS noise | 0 |
@@ -80,7 +80,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Discovered sites held for review: top-ranked domain | 0 |
 | Discovered sites held for review: established site, only a sub-page is a game | 0 |
 | Discovered sites held for review: possible domain shadowing | 0 |
-| Stalled bypass-list sites blocked as clones of known bypass pages | 13 |
+| Stalled bypass-list sites blocked as clones of known bypass pages | 0 |
 | Stalled bypass-list sites blocked for impersonating a known service | 0 |
 | Stalled bypass-list sites held for review (second signal) | 0 |
 | List domains checked in DNS for dead-domain maintenance | 24 |
@@ -98,21 +98,19 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   servers excluded as shared hosting | 3 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 4 |
 |   proxy server IPs held for review | 0 |
-| Live checks performed this run | 117 |
+| Live checks performed this run | 0 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
-| cdn | alive | 79 |
-| cdn | loader | 38 |
 
 ## Feed output
 
 | Item | Count |
 |---|---:|
-| `domains.txt` entries | 22,822 |
-| `domains-priority.txt` entries | 22,822 |
+| `domains.txt` entries | 22,820 |
+| `domains-priority.txt` entries | 22,820 |
 | `urls.txt` entries | 10,787 |
 | `proxyips.txt` entries (proxy server IPs) | 45 |
 | CDN owners blocked at owner level | 81 |
