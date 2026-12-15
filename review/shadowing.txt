@@ -235,6 +235,7 @@ dreams.night.int.yt	confirmed	different-servers-than-parent	aggregator:https://r
 duck.freezenova.chat	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 duck.revenuegames.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 dvv8mouqp2.72745.com	confirmed	different-servers-than-parent	youtube:4hxVmGem9IQ
+edge.steam-dns.top.comcast.net	pending	different-servers-than-parent	list:nuneze54-games
 edu.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 edu.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 edu4u.dyndns.berlin	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -281,7 +282,9 @@ frog.hpsschools.org	confirmed	different-servers-than-parent	aggregator:https://r
 fsdoifasfiao.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 full.boxathome.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 fyxogsit.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+game-backend.apps.com.tr	pending	different-servers-than-parent	list:nuneze54-games
 game.holymolly.ai	pending	different-servers-than-parent	github-readme:momozi1996/awesome-gpt-6.3-astra-games
+gameplayapi.intel.com	pending	different-servers-than-parent	list:nuneze54-games
 games.abdullahbinfahad.info	confirmed	cname->abdullahbinfahad.github.io	github:abdullahbinfahad/Online-Fun-Games
 games.algobear.ai	pending	different-servers-than-parent	github-readme:no7z/awesome-built-games
 games.duodev.in	confirmed	different-servers-than-parent	github-readme:drewbitt/browser-game-night
@@ -368,6 +371,7 @@ mail.portal.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:file
 makes.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 mango.inmobiliariamardelplata.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 masterenglish.zmengames.com	confirmed	different-servers-than-parent	youtube:h_OgHGklLRo
+mat.uc.pt	pending	different-servers-than-parent	list:nuneze54-games
 math-sch.inmobiliariamardelplata.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 math-school.dila.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 math.bellschedule.lol	confirmed	different-servers-than-parent	youtube:Fu5-REbcvIs
@@ -436,12 +440,14 @@ palette.stoop.games	confirmed	different-servers-than-parent	github-readme:ryvius
 paloalto.oneuniversity.info	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 partners.gamepix.com	confirmed	different-servers-than-parent	redirect:company.gamepix.com
 pcroomsir.art-motel.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+pes22-game.cs.konami.net	pending	cname->pes22-prd-lb-1361062069.us-west-2.elb.amazonaws.com	list:nuneze54-games
 play.deck-to-go.com	pending	different-servers-than-parent	github-readme:drewbitt/browser-game-night
 play.jiogames.com	confirmed	different-servers-than-parent	github-readme:Playgama/bridge-unity
 play.lakera.ai	confirmed	different-servers-than-parent	github-readme:nilveryboring/awesome-ai-browser-games
 play.mint.gg	confirmed	different-servers-than-parent	github:mintdotgg/mint-playground
 play.unity.com	pending	different-servers-than-parent	github-readme:german-krasnikov/biome-html
 play.woodle.today	confirmed	cname->d244qxv724hj4j.cloudfront.net,different-servers-than-parent	github-readme:ryviuszero/awesome-daily-games
+play.zing.vn	pending	different-servers-than-parent	list:nuneze54-games
 poemspractice.atlconsultings.com	confirmed	different-servers-than-parent	youtube:h_OgHGklLRo
 portal.eu.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 pote-shadow01.swanndvr.net	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -491,6 +497,7 @@ shopping.elemporio.ar	confirmed	different-servers-than-parent	aggregator:https:/
 sinceregrammar.stofcheck-ballinger.com	confirmed	different-servers-than-parent	youtube:4S2ONHpA2HM
 sirmathgood.art-motel.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 siryessir.srivaishnavam.org.au	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+skool-world.translate.goog	pending	different-servers-than-parent	aggregator:https://gist.githubusercontent.com/eddy-22/2cdfad
 sky.gameanything.cc	pending	different-servers-than-parent	github-readme:HKUDS/Game-Anything
 sky.haze.bumon.ar	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 slopcade.agnostify.com	confirmed	different-servers-than-parent	github-readme:agnostify/bitcade
@@ -500,6 +507,9 @@ sni.educations.mytunnel.org	confirmed	different-servers-than-parent	aggregator:h
 solara.hciledcloud.com	confirmed	different-servers-than-parent	youtube:sNAYOD26SEE
 solara.magmaproject.net	confirmed	different-servers-than-parent	youtube:RoqnmXnpoeU
 sparklygames.lgbt.sh	confirmed	cname->mutualstand2187.github.io	github:MutualStand2187/MutualStand2187.github.io
+spiele.krone.at	pending	cname->d3pq5gl1mer4v2.cloudfront.net,different-servers-than-parent	list:nuneze54-games
+spiele.kurier.at	pending	cname->pg3-lb-904289634.eu-central-1.elb.amazonaws.com,different-servers-than-parent	list:nuneze54-games
+spiele.rtl.de	pending	different-servers-than-parent	list:nuneze54-games
 staging.7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 staging.capi.hgkf01001-fukuharakokihakami-sh1.camdvr.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 stockbloc.ai.studio	confirmed	different-servers-than-parent	github-readme:punkpeye/awesome-remote-mcp-servers
@@ -521,6 +531,7 @@ studyv2.bumon.ar	confirmed	different-servers-than-parent	aggregator:https://raw.
 subg.strandedclone.space	confirmed	cname->nicknookneo.github.io,different-servers-than-parent	redirect:nicknookneo.github.io
 sumi.syn-ack.eu	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 super.churchofsaintjohn.cfd	confirmed	different-servers-than-parent	youtube:5JmatdERrHw
+szhong.4399.com	pending	different-servers-than-parent	list:nuneze54-games
 test.aproposmarine.com	confirmed	different-servers-than-parent	youtube:5JmatdERrHw
 test.dev.en.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 test.e.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
