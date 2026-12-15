@@ -146,3 +146,6 @@ gofund.me
 *.elevenlabs.io
 # 2026-12-14: Fandango (movie listings), linked in passing from a video description
 *.fandango.com
+# 2026-12-15: GeoGuessr (geography game used in classes), including its API (api.geoguessr.com). Carried by the curated game lists.
+# Unofficial copies (geoguessr-unblocked.pages.dev, geoguessrfree.org) stay blocked.
+*.geoguessr.com
