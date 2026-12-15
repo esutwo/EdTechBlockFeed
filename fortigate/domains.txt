@@ -2640,6 +2640,7 @@ bestonlineplaygames.blogspot.com
 espurnescomplementos.blogspot.com
 flashgamesonline1.blogspot.com
 futurebyte55.blogspot.com
+games-76-danya.blogspot.com
 games76-walker.blogspot.com
 gamesgizmo.blogspot.com
 grajzadarmo.blogspot.com
@@ -2780,6 +2781,7 @@ browsergameshub.com
 browsergamesworld.com
 *.bsgonlinegames.com
 bsgonlinegames.com
+play.btownbrief.com
 *.bubbbly.com
 bubbbly.com
 *.bubble-shooter-free.com
@@ -3631,6 +3633,8 @@ enyaar.com
 *.epiconlinegames.com
 epiconlinegames.com
 naoxink.epizy.com
+*.equalinformation.com
+equalinformation.com
 *.erepublik.com
 erepublik.com
 *.erikarena.com
@@ -4889,6 +4893,8 @@ glazegames.com
 globalgameh5.com
 *.globalguessr.com
 globalguessr.com
+*.glorpmath.com
+glorpmath.com
 *.go-get-games.com
 go-get-games.com
 *.goalergame.com
@@ -5842,6 +5848,7 @@ mvl.07705370532dev.update.asdf.loseyourip.com
 0866042dev.update.asdf.loseyourip.com
 2dev.update.asdf.loseyourip.com
 mvd.370532dev.update.asdf.loseyourip.com
+mvd.40207705370532dev.update.asdf.loseyourip.com
 whm.40207705370532dev.update.asdf.loseyourip.com
 54370532dev.update.asdf.loseyourip.com
 66042dev.update.asdf.loseyourip.com
@@ -20351,6 +20358,7 @@ update.admin.0003.drgd.accesscam.org
 update.uat.010.drgd.accesscam.org
 update.league.0150.drgd.accesscam.org
 update.60.drgd.accesscam.org
+update.www.60.drgd.accesscam.org
 dev.www.kokokokokokokokokokokkoookok.drgd.accesscam.org
 update.eu.testaaa.drgd.accesscam.org
 7en.update.axekqshr.scantemeh23ye32yeh.accesscam.org
@@ -21112,6 +21120,7 @@ neal-fun.org
 *.nealfun.org
 nealfun.org
 eaglercraftub.neocities.org
+hypernovagamed.neocities.org
 mizipi.neocities.org
 niksid09.neocities.org
 slopegamefree.neocities.org
@@ -22169,6 +22178,8 @@ games.lauta.site
 mka.lauta.site
 nfsmwested.lauta.site
 vh-prod-math-class-main-6f638f-09230ec8.livemy.site
+cnotexistsytonmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
+mlkfedcbanotexists321notexistsosjs.shadow.nanashi.site
 qponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
 gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
 llm.gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
@@ -22467,6 +22478,7 @@ leveldevil.co.uk
 mahjong.co.uk
 *.match3.co.uk
 match3.co.uk
+aug66.mathematicsgcseguide.co.uk
 *.midnight-mafia.co.uk
 midnight-mafia.co.uk
 games.mirror.co.uk
