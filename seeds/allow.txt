@@ -162,3 +162,7 @@ gofund.me
 *.jigsawplanet.com
 # 2026-12-15: Symbaloo (teacher bookmark pages / start pages, used on classroom smartboards). Was carried by the nuneze54 list; protective.
 *.symbaloo.com
+# 2026-12-15: Steam Community; major game platforms are left to the FortiGates' Games category. Carried by the josuha list.
+*.steamcommunity.com
+steam.global.ssl.fastly.net       # 2026-12-15: Valve's own Fastly entry point for the Steam store (serves the real store page). Carried by the josuha list.
+steam.freetls.fastly.net          # 2026-12-15: same, Fastly's other TLS hostname for the Steam store
