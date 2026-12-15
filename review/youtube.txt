@@ -37,52 +37,52 @@ unblocked discord school	core	2	20	0	0	0	-
 # Suggested queries: phrases from the titles of relevant videos that no
 # configured query covers. To use one, add it to queries in sources.toml.
 # phrase	videos
-school chromebook games	20
-opens school chromebook games	16
-links unblocked websites	9
-websites links unblocked	9
+school chromebook games	26
+opens school chromebook games	19
+links unblocked websites	16
+websites links unblocked	16
+school chromebook {year} new	14
+unblocker websites links unblocked	14
+mystery unblocker websites links	13
+new mystery unblocker websites	13
+calculator secret opens school	8
+secret opens school chromebook	8
 unblocked games for school	8
 school chromebook gaming	8
+calculator trick opens school	7
 school chromebook gaming browsing	7
-school chromebook {year} new	7
-unblocker websites links unblocked	7
+trick opens school chromebook	7
+unlocks school chromebook games	7
 school chromebooks	7
-calculator secret opens school	6
-calculator trick opens school	6
 chromebook gaming browsing etc	6
-mystery unblocker websites links	6
-new mystery unblocker websites	6
-secret opens school chromebook	6
-trick opens school chromebook	6
 play at school	6
 links for school	5
 school {year} new	5
+unblocked gameplay preview	5
 secret unblocked	5
 calculator code opens school	4
-code opens school chromebook	4
-games for school {year}	4
-unlocks school chromebook games	4
+calculator code unlocks school	4
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
-UCKq_bSh9ZFERcv6YVPWdE_Q	14	2026-12-15	caynine
-UCMN7quPhlO_GuN5YA4nmpvg	12	2026-12-15	Unblock Site
+UCKq_bSh9ZFERcv6YVPWdE_Q	16	2026-12-15	caynine
+UCMN7quPhlO_GuN5YA4nmpvg	14	2026-12-15	Unblock Site
+UCCSvKT14g-wgydKV8L36AEQ	9	2026-12-15	square hippo
 UCY1l4dll-5eJLywZLwJo3ow	9	2026-12-15	Xcloud (Ink Network)
 UCj7OncPzm-B2TLUiu4P4Hsw	8	2026-12-15	Yakton Games
+UC7p7x4e5EFtblmqQe3smvRA	7	2026-12-15	Unblocked Arcade
 UC8cyf8lem5M2R40vQ9uEp4w	7	2026-12-15	Macrolo
+UC6u6TM1sfl_gKwkJOnTaOnw	6	2026-12-15	Unblocked Games Classroom
 UCgP0qBMt1XMHPMY-vlHBYxg	6	2026-12-15	TeddiTechz
+UCpo2WYwG2Xge-1nfuVb8Tbw	6	2026-12-15	Larp Legend
 UC-gRgwT_CRn-SP5vMKDzDMg	5	2026-12-15	Bull-33
-UC6u6TM1sfl_gKwkJOnTaOnw	5	2026-12-15	Unblocked Games Classroom
-UC7p7x4e5EFtblmqQe3smvRA	5	2026-12-15	Unblocked Arcade
-UCpo2WYwG2Xge-1nfuVb8Tbw	5	2026-12-15	Larp Legend
+UCISu3TDDGnDX1C9IzqC3p6Q	4	2026-12-15	Cruzeprods!
+UCLDQA3YABup_PkBPc9VQDkQ	4	2026-12-15	WireKaz - Best unblocked games 
+UClRfhbf3Er6Br4RkEuz0k4g	4	2026-12-15	Teddo 
+UC3KyvEjjNDj-4StVLDs5DdA	3	2026-12-15	I Wanna Be Famous
 UCgvvRo1zM_yTbueTaoBKSVw	3	2026-12-15	UnblockedGamesLegend
-UC3KyvEjjNDj-4StVLDs5DdA	2	2026-12-15	I Wanna Be Famous
-UCCSvKT14g-wgydKV8L36AEQ	2	2026-12-15	square hippo
-UCISu3TDDGnDX1C9IzqC3p6Q	2	2026-12-15	Cruzeprods!
 UCJ6-81NVuKHUAZllOcygTGA	2	2026-12-14	Playmap Gaming
-UCLDQA3YABup_PkBPc9VQDkQ	2	2026-12-15	WireKaz - Best unblocked games 
 UCShAj8m6NNiAZPY4ToqSK-w	2	2026-12-15	Tech insider 
-UClRfhbf3Er6Br4RkEuz0k4g	2	2026-12-15	Teddo 
 UCnE2iGXPlsgJJnvZscD3TYA	2	2026-12-15	AIGAMESNET
 UCrn27wbkGa_32-APv4EzZxQ	2	2026-12-14	Canguro Math
 

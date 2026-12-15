@@ -1242,6 +1242,7 @@ irunblocked.asia
 larp.asia
 *.online-games.asia
 online-games.asia
+tung.sarkargroup.asia
 *.tribalwars.asia
 tribalwars.asia
 *.1001spiele.at
@@ -2326,9 +2327,11 @@ maplelearn.s3.amazonaws.com
 mathkit.s3.amazonaws.com
 notehaven.s3.amazonaws.com
 opiumbest.s3.amazonaws.com
+pinepractice.s3.amazonaws.com
 quillstudy.s3.amazonaws.com
 strawberri-261207-0dev11.s3.amazonaws.com
 strawbloom.s3.amazonaws.com
+studydock.s3.amazonaws.com
 studyorbit.s3.amazonaws.com
 sumimath.s3.amazonaws.com
 superbull.s3.amazonaws.com
@@ -8553,6 +8556,10 @@ royalarkgames.com
 *.rpgbattle.com
 rpgbattle.com
 the-west.ru.com
+lunar.rublconxray.com
+studyhub.rublconxray.com
+tungtung.rublconxray.com
+utopia.rublconxray.com
 *.rufflegames.com
 rufflegames.com
 *.ruinergame.com
@@ -9690,6 +9697,10 @@ trollquests.com
 truegames.com
 *.truemythgames.com
 truemythgames.com
+lunar.trustpty.com
+studyhub.trustpty.com
+tungtung.trustpty.com
+utopia.trustpty.com
 *.tryarcade.com
 tryarcade.com
 *.trynowgames.com
@@ -10526,6 +10537,7 @@ bubbleshooterfun.de
 cartoonnetwork.de
 *.catanuniverse.de
 catanuniverse.de
+tung.catnode.de
 *.fnaf.com.de
 fnaf.com.de
 *.game-game.com.de
@@ -16605,6 +16617,7 @@ mouseminded.github.io
 moyaimoment.github.io
 mpopa8192-cyber.github.io
 mpowell95.github.io
+mrbasuraj.github.io
 mrbev02.github.io
 mrbigbrain30.github.io
 mrcoki1.github.io
@@ -20404,6 +20417,7 @@ d2nz5cnyijiuet.cloudfront.net
 d2qoh9xq1neos5.cloudfront.net
 d2sbkzoihr0ox4.cloudfront.net
 d2smlxs3unap8j.cloudfront.net
+d2stkrd586kxhh.cloudfront.net
 d2upqxebgddmrs.cloudfront.net
 d2vf22km7u4b9e.cloudfront.net
 d2wrgv73b8q5r2.cloudfront.net
@@ -20421,6 +20435,7 @@ d37ji9khy9zypl.cloudfront.net
 d3803b01c4c5b5.cloudfront.net
 d39syz90mj03qm.cloudfront.net
 d3b4yo2b5lbfy.cloudfront.net
+d3ff66h1gfilcx.cloudfront.net
 d3ibccrnysoogk.cloudfront.net
 d3j2fw3nov9m2w.cloudfront.net
 d3j9h66py48dt2.cloudfront.net
@@ -20439,11 +20454,13 @@ dareypamv3a16.cloudfront.net
 dbdb8oq1j5mbu.cloudfront.net
 dbzfherunw3ob.cloudfront.net
 dcxxzja60hx3x.cloudfront.net
+dd1hfh01dlqgu.cloudfront.net
 defbxup1hx29y.cloudfront.net
 degmq9zvvb44q.cloudfront.net
 dg09bbdka95md.cloudfront.net
 dgdpxrbgp4v67.cloudfront.net
 dh6ilmeoglmn1.cloudfront.net
+ditupte2jpfq5.cloudfront.net
 dizdsv1hydhav.cloudfront.net
 dj334tuxfntx2.cloudfront.net
 dk6ijbdjs7v13.cloudfront.net
@@ -20454,6 +20471,7 @@ dntimje5ox7f3.cloudfront.net
 dosl6rc74a8u6.cloudfront.net
 dq9p2q0f232z6.cloudfront.net
 dtv4i5fuw7r64.cloudfront.net
+duccucm47tqtd.cloudfront.net
 dxi6kxkjfsswh.cloudfront.net
 dzuoaemof16w7.cloudfront.net
 gointerstellar.cloudwatch.net
@@ -21325,6 +21343,7 @@ lum.livive.net
 lolgames.net
 *.lovemaniac.net
 lovemaniac.net
+solara.magmaproject.net
 *.mahjong.net
 mahjong.net
 *.mahjong-online.net
@@ -24076,6 +24095,8 @@ kamnigame.ru
 lagged.ru
 *.landofgames.ru
 landofgames.ru
+flver.malenkiy-karavan.ru
+voya.malenkiy-karavan.ru
 *.min2win.ru
 min2win.ru
 *.mojaderewnja.ru
@@ -24306,6 +24327,7 @@ wildfold.l-cundric.chatgpt.site
 solstice-lantern-drift.multiballer.chatgpt.site
 changfeng-guizang.op7418.chatgpt.site
 afterlight-piscine-des-ormes.openai.chatgpt.site
+velora-vol-musical.pulssart.chatgpt.site
 vertical-tower-rpn.rpn24.chatgpt.site
 trader-life-studio.scalygem256.chatgpt.site
 jozi-rush-by-thami.thami.chatgpt.site
