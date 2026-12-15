@@ -160,3 +160,5 @@ gofund.me
 *.xbox.com                        # Xbox
 # 2026-12-15: Jigsaw Planet (jigsaw puzzles; used by districts). Carried by the josuha list.
 *.jigsawplanet.com
+# 2026-12-15: Symbaloo (teacher bookmark pages / start pages, used on classroom smartboards). Was carried by the nuneze54 list; protective.
+*.symbaloo.com
