@@ -833,6 +833,7 @@ play-gta5.vercel.app
 play-time-past.vercel.app
 playforge-games-jwqz.vercel.app
 playgtav.vercel.app
+playitall.vercel.app
 playscramble.vercel.app
 playsunblocked.vercel.app
 playvault-black.vercel.app
@@ -6924,6 +6925,8 @@ myabandonware.com
 myfreefarm.com
 *.myfreezoo.com
 myfreezoo.com
+*.mygamecloset.com
+mygamecloset.com
 *.mygames4girls.com
 mygames4girls.com
 *.mygamesh5.com
@@ -7506,6 +7509,8 @@ padlessbox.com
 padlet.com
 *.padletusercontent.com
 padletusercontent.com
+*.pair2play.com
+pair2play.com
 *.paisdelosjuegos.com
 paisdelosjuegos.com
 *.paixnidia.com
@@ -12696,6 +12701,8 @@ headsoccer.fun
 holeio.fun
 *.iogames.fun
 iogames.fun
+*.izzit.fun
+izzit.fun
 *.jklm.fun
 jklm.fun
 *.kinda.fun
@@ -13004,6 +13011,8 @@ geometryarrow.games
 girlgames.games
 *.glatic.games
 glatic.games
+*.goarcade.games
+goarcade.games
 *.goodshepherd.games
 goodshepherd.games
 *.goood.games
@@ -16090,6 +16099,7 @@ jafrithejuicer.github.io
 jah-pyre.github.io
 jaimejangles-adventures.github.io
 jaineil32624.github.io
+jakehoogwerf.github.io
 jakester-lol.github.io
 jakksson.github.io
 jaklynkrox-apps.github.io
@@ -16598,6 +16608,7 @@ mrtemusworkspace-gif.github.io
 mrvaporwave25.github.io
 mryang67.github.io
 msduvert08.github.io
+msibragimov.github.io
 msn-21.github.io
 msn-21-unblocked.github.io
 mudman1986.github.io
@@ -18592,6 +18603,8 @@ luckyblocks.io
 lurkers.io
 *.madalinstuntcars2.io
 madalinstuntcars2.io
+*.mafiagame.io
+mafiagame.io
 *.mageclash.io
 mageclash.io
 *.magickeyboard.io
@@ -18732,6 +18745,8 @@ ofree.io
 ohgames.io
 *.oib.io
 oib.io
+*.omnistew.io
+omnistew.io
 *.one.io
 one.io
 *.online-games.io
@@ -18792,6 +18807,8 @@ paperiogame.io
 paperioonline.io
 *.paperminecraft.io
 paperminecraft.io
+*.partyhall.io
+partyhall.io
 *.penaltyshooters.io
 penaltyshooters.io
 *.permainan.io
@@ -18826,6 +18843,8 @@ play2048.io
 play2048game.io
 *.playagame.io
 playagame.io
+*.playcatapult.io
+playcatapult.io
 *.playdapp.io
 playdapp.io
 *.playeggycar.io
@@ -18834,6 +18853,8 @@ playeggycar.io
 playgames.io
 *.playingcards.io
 playingcards.io
+*.playito.io
+playito.io
 *.playlnk.io
 playlnk.io
 *.playslope.io
@@ -19472,8 +19493,12 @@ woogames.io
 woogles.io
 *.wordban.io
 wordban.io
+*.wordfrontier.io
+wordfrontier.io
 *.wordle2.io
 wordle2.io
+*.wordledash.io
+wordledash.io
 *.worldboss.io
 worldboss.io
 *.worldlegame.io
@@ -19814,6 +19839,8 @@ melonplayground.lol
 nexus-unblocked.lol
 *.parkour.lol
 parkour.lol
+*.partybox.lol
+partybox.lol
 *.petz.lol
 petz.lol
 *.playunblocked.lol
@@ -20141,12 +20168,19 @@ creativepoems.b-cdn.net
 d22cacc37ef3cc12d1ff.b-cdn.net
 duck-math.b-cdn.net
 educationals.b-cdn.net
+erdtgegsdregrs.b-cdn.net
+esrglvlewsrgg.b-cdn.net
+ewshrgwsr.b-cdn.net
 fable4.b-cdn.net
+fgdkheo4rtkl.b-cdn.net
 flare7.b-cdn.net
 flint12.b-cdn.net
 flint5.b-cdn.net
 frogfrog.b-cdn.net
+fththfdrhtddhtgr.b-cdn.net
 fusion-formula.b-cdn.net
+fvsedgrdtgerrt.b-cdn.net
+ghfdrsd.b-cdn.net
 gsmedia.b-cdn.net
 ivory11.b-cdn.net
 learnspace9.b-cdn.net
@@ -20161,11 +20195,13 @@ revisionpad.b-cdn.net
 sable8.b-cdn.net
 science-v1.b-cdn.net
 science-v2.b-cdn.net
+sefgsesgr.b-cdn.net
 silver15.b-cdn.net
 solar1.b-cdn.net
 solar6.b-cdn.net
 timber2.b-cdn.net
 uni-class.b-cdn.net
+wekrigwseprikn.b-cdn.net
 xycts.b-cdn.net
 xylo.b-cdn.net
 xylorr.b-cdn.net
@@ -24236,6 +24272,7 @@ crocsandalligators.footballwars.chatgpt.site
 linha-de-mare-arcade.hycept.chatgpt.site
 starlight-route.inwardcanopy1.chatgpt.site
 echo-bat-afterlight.kbanc.chatgpt.site
+wildfold.l-cundric.chatgpt.site
 solstice-lantern-drift.multiballer.chatgpt.site
 changfeng-guizang.op7418.chatgpt.site
 afterlight-piscine-des-ormes.openai.chatgpt.site
@@ -24247,6 +24284,7 @@ blackrain-last-district-7gz.tokengremlin.chatgpt.site
 hollow-wake.tokengremlin.chatgpt.site
 foundry-shift.vraserx.chatgpt.site
 play-v121.workspace-999917.chatgpt.site
+riptide-freedive.zhanshi-wang.chatgpt.site
 *.classroom-6x.site
 classroom-6x.site
 *.cookieclickerunblocked.site
@@ -24374,6 +24412,8 @@ st4rf1re.space
 subg.strandedclone.space
 *.synthia.space
 synthia.space
+*.takeabreak.space
+takeabreak.space
 *.testersoulja.space
 testersoulja.space
 *.warin.space

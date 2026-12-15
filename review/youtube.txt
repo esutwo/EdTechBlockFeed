@@ -7,15 +7,15 @@
 # query	kind	runs	videos_returned	new_videos	relevant	links	last_new
 unblocked games new site	core	1	100	15	15	75	2026-12-14
 unblocked games 2026 new [relevance]	relevance	1	50	14	14	23	2026-12-14
+unblocked proxy	core	2	97	11	11	48	2026-12-15
 unblocked games 2026	core	1	50	8	8	10	2026-12-14
-unblocked proxy	core	1	47	8	8	35	2026-12-14
 best unblocked games 2026 [relevance]	relevance	1	50	4	4	19	2026-12-14
 how to unblock websites on school chromebook	core	1	50	4	4	3	2026-12-14
 unblocked games chromebook	core	1	50	3	3	15	2026-12-14
+unblocked proxy new link	core	2	55	2	2	30	2026-12-15
 unblocked sites for school chromebook	core	1	50	2	2	4	2026-12-14
 unblocked websites for school 2026	core	1	50	2	2	1	2026-12-14
 games unblocked at school	core	1	50	1	1	4	2026-12-14
-unblocked proxy new link	core	1	27	1	1	15	2026-12-14
 bypass goguardian	core	1	7	0	0	0	-
 interstellar proxy link	rotating	1	0	0	0	0	-
 new unblocked links 2026	core	1	0	0	0	0	-
@@ -40,16 +40,19 @@ calculator secret opens school	6
 calculator trick opens school	6
 secret opens school chromebook	6
 trick opens school chromebook	6
+links unblocked websites	6
 play at school	6
+websites links unblocked	6
 unblocked games for school	5
-links unblocked websites	5
 school chromebook gaming	5
 school {year} new	5
-websites links unblocked	5
 calculator code opens school	4
 chromebook gaming browsing etc	4
 code opens school chromebook	4
+mystery unblocker websites links	4
+new mystery unblocker websites	4
 school chromebook gaming browsing	4
+unblocker websites links unblocked	4
 unlocks school chromebook games	4
 unblocked gameplay preview	4
 school chromebooks	4
