@@ -2315,11 +2315,13 @@ amazinggamesnetwork.com
 algebranotebook.s3.amazonaws.com
 atlasgeography.s3.amazonaws.com
 biologyworkbook.s3.amazonaws.com
+bullbstlol.s3.amazonaws.com
 bulliscute.s3.amazonaws.com
 bullproxmwah.s3.amazonaws.com
 cedarprep.s3.amazonaws.com
 chemistryworkshop.s3.amazonaws.com
 cleverlearning.s3.amazonaws.com
+fern-261203-fequiy.s3.amazonaws.com
 fklarpers.s3.amazonaws.com
 lessonloft.s3.amazonaws.com
 lichgames.s3.amazonaws.com
@@ -2351,6 +2353,7 @@ strawberri-261110-p2cvcz.s3.dualstack.us-east-1.amazonaws.com
 strawbloom.s3.dualstack.us-east-1.amazonaws.com
 superbull.s3.dualstack.us-east-1.amazonaws.com
 thinkbabyy.s3-fips.dualstack.us-east-1.amazonaws.com
+bullbstlol.s3.us-east-1.amazonaws.com
 bulliscute.s3.us-east-1.amazonaws.com
 bullproxmwah.s3.us-east-1.amazonaws.com
 fklarpers.s3.us-east-1.amazonaws.com
@@ -2379,6 +2382,7 @@ silvergate-classzone-5.s3.us-east-2.amazonaws.com
 stonebridge-classwork-9.s3.us-east-2.amazonaws.com
 fern-261203-fequiy.s3.dualstack.us-west-1.amazonaws.com
 amber-creek-ptlam7.s3.us-west-1.amazonaws.com
+fern-261203-fequiy.s3.us-west-1.amazonaws.com
 ivory-yard-g0ehzl.s3.us-west-1.amazonaws.com
 strawberri-261207-0dev11.s3.us-west-1.amazonaws.com
 urban-yard-h7v7dt.s3.us-west-1.amazonaws.com

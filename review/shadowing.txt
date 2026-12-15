@@ -78,6 +78,7 @@ amazingtt.krepche.com	confirmed	different-servers-than-parent	aggregator:https:/
 amir.johanson.ee	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 ammo.demoteam.ch	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 amps.lovefilm.com.br	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+android.googleblog.com	pending	different-servers-than-parent	github-readme:Ditectrev/Awesome-ASO-Book-Course-App-Store-Op
 anon.allisons.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 api.15-204-116-29.my.local-ip.co	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 api.infocommthailand.com	confirmed	different-servers-than-parent	youtube:u1wni4sErDQ
@@ -223,6 +224,7 @@ dev.www.kokokokokokokokokokokkoookok.drgd.accesscam.org	confirmed	different-serv
 dev.www.mw.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.www.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.xwsqagwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+developer.amazon.com	pending	cname->d3a04zxyxapy6z.cloudfront.net,different-servers-than-parent	github-readme:Ditectrev/Awesome-ASO-Book-Course-App-Store-Op
 developer.playgama.com	confirmed	different-servers-than-parent	github-readme:Playgama/bridge-unity
 dgzfgfyfz.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 docs.crllect.dev	confirmed	cname->proxdocs.pages.dev,different-servers-than-parent	github:crllect/ProxDocs
@@ -328,9 +330,11 @@ i9qwzrudg1l97v34.rl615loxluq1d1d7.orbqmhavpa5ye8sl.fooooooooo.api64.de	confirmed
 idk-w.dpdenton.com	confirmed	different-servers-than-parent	youtube:AqAjpSn37r8
 ihgnotexists097update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 infinityfreeisactuallypeakbutnotfast.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+instructure.storage.googleapis.com	pending	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 internet.isageek.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 interstellar.catnode.de	pending	different-servers-than-parent	youtube:4iP6TQswis4
 interstellar.malenkiy-karavan.ru	pending	different-servers-than-parent	youtube:6uy4YXrmGEY
+ixlwork.storage.googleapis.com	pending	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 j4lm55jgca.e1racecar.com	confirmed	different-servers-than-parent	youtube:4hxVmGem9IQ
 jagjy.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 julianis67.artycom.ru	pending	different-servers-than-parent	youtube:xORV7ef2jNM
