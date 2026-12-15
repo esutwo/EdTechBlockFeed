@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-15 14:20 UTC  
+Run: 2026-12-15 14:29 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -10,10 +10,10 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Curated lists downloaded | 6 |
 | List entries parsed and normalized | 16,352 |
 | GitHub repository searches | 33 |
-| GitHub repositories examined | 2,013 |
-| README files scanned for links | 32 |
+| GitHub repositories examined | 2,014 |
+| README files scanned for links | 13 |
 | Student link-list pages scanned | 8 |
-| Links harvested from link lists | 6,785 |
+| Links harvested from link lists | 6,790 |
 | YouTube searches (video descriptions and comments) | 0 |
 |   extra result pages fetched for full queries | 0 |
 |   channels followed | 0 |
@@ -57,12 +57,12 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | GitHub code searches for loader files | 6 |
 | Loader-candidate files from code search | 574 |
 |   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
-| Links examined by the filters | 11,057 |
-|   dropped: allowlist | 2,659 |
-|   dropped: known non-game service | 117 |
+| Links examined by the filters | 9,773 |
+|   dropped: allowlist | 1,827 |
+|   dropped: known non-game service | 62 |
 |   dropped: bare hosting-platform domain | 1 |
-|   dropped: README link with no game/bypass hint | 301 |
-|   dropped: CDN file that isn't a page (js/css/img) | 6 |
+|   dropped: README link with no game/bypass hint | 73 |
+|   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 10 |
 | urlscan.io searches (proxy framework files, page titles) | 0 |
@@ -80,30 +80,29 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Discovered sites held for review: top-ranked domain | 2 |
 | Discovered sites held for review: established site, only a sub-page is a game | 0 |
 | Discovered sites held for review: possible domain shadowing | 0 |
-| Stalled bypass-list sites blocked as clones of known bypass pages | 2 |
-| Stalled bypass-list sites blocked for impersonating a known service | 2 |
-| Stalled bypass-list sites held for review (second signal) | 4 |
-| List domains checked in DNS for dead-domain maintenance | 44 |
+| Stalled bypass-list sites blocked as clones of known bypass pages | 0 |
+| Stalled bypass-list sites blocked for impersonating a known service | 0 |
+| Stalled bypass-list sites held for review (second signal) | 0 |
+| List domains checked in DNS for dead-domain maintenance | 42 |
 |   no answer / inconclusive (re-checked later) | 42 |
 |   answered 'does not exist' (NXDOMAIN) | 0 |
 |   DNS check skipped (resolvers unreachable) | 0 |
 | Dead list domains kept out of the feed | 204 |
 |   failing, not yet dropped (need 3 checks over 14 days) | 44 |
 |   came back to life and returned to the feed | 0 |
-| Held sites re-checked because the allowlist no longer covers them | 10 |
-| Hostnames resolved for proxy-server detection | 0 |
+| Held sites re-checked because the allowlist no longer covers them | 0 |
+| Hostnames resolved for proxy-server detection | 1 |
 |   servers excluded as shared hosting | 3 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 4 |
 |   proxy server IPs held for review | 0 |
-| Live checks performed this run | 14 |
+| Live checks performed this run | 3 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
-| host | alive | 12 |
+| host | alive | 2 |
 | host | game | 1 |
-| host | loader | 1 |
 
 ## Feed output
 
@@ -128,9 +127,9 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | cdn | dismissed | 64 |
 | cdn | pending | 136 |
 | cdn | rejected | 2,640 |
-| host | confirmed | 2,173 |
+| host | confirmed | 2,174 |
 | host | dismissed | 126 |
-| host | pending | 351 |
+| host | pending | 353 |
 | host | rejected | 7,827 |
 | url | confirmed | 102 |
 | url | pending | 13 |

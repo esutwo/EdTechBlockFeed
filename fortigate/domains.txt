@@ -5172,8 +5172,6 @@ geo-fs.com
 geodashunblocked.com
 *.geofungames.com
 geofungames.com
-*.geoguessr.com
-geoguessr.com
 waves.geologycontest.com
 *.geometry-arrow.com
 geometry-arrow.com
@@ -19987,6 +19985,8 @@ gamesnight.me
 gartic.me
 *.geometry-dash.me
 geometry-dash.me
+*.geometryweb.me
+geometryweb.me
 *.getawayshootout.me
 getawayshootout.me
 a-karen-is-tricky-to-an-employee-to-understand.glitch.me
