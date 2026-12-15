@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-15 17:48 UTC  
+Run: 2026-12-15 18:08 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -47,22 +47,22 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   already removed by npm (security holding package) | 0 |
 |   decoy words learned from confirmed names | 0 |
 |   changes feed unavailable | 0 |
-| Certificate Transparency queries | 16 |
+| Certificate Transparency queries | 0 |
 | Certificate names examined (last few days only) | 0 |
 |   names matching a keyword or look-alike term | 0 |
-|   certificate-log source unreachable this run (skipped) | 0 |
+|   certificate-log source unreachable this run (skipped) | 1 |
 | CDN owners expanded (repo listings) | 3 |
 | CDN owner repositories listed | 0 |
 | CDN entry files found in owner repos | 0 |
 | GitHub code searches for loader files | 6 |
 | Loader-candidate files from code search | 574 |
 |   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
-| Links examined by the filters | 21,573 |
-|   dropped: allowlist | 4,668 |
-|   dropped: known non-game service | 110 |
+| Links examined by the filters | 12,642 |
+|   dropped: allowlist | 1,891 |
+|   dropped: known non-game service | 52 |
 |   dropped: bare hosting-platform domain | 2 |
-|   dropped: README link with no game/bypass hint | 5,588 |
-|   dropped: CDN file that isn't a page (js/css/img) | 1 |
+|   dropped: README link with no game/bypass hint | 37 |
+|   dropped: CDN file that isn't a page (js/css/img) | 2 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 10 |
 | urlscan.io searches (proxy framework files, page titles) | 0 |
@@ -98,12 +98,13 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   servers excluded as shared hosting | 3 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 4 |
 |   proxy server IPs held for review | 0 |
-| Live checks performed this run | 0 |
+| Live checks performed this run | 5 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
+| host | alive | 5 |
 
 ## Feed output
 
@@ -130,7 +131,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | cdn | rejected | 2,640 |
 | host | confirmed | 2,359 |
 | host | dismissed | 126 |
-| host | pending | 1,675 |
+| host | pending | 1,680 |
 | host | rejected | 8,045 |
 | url | confirmed | 102 |
 | url | pending | 16 |
