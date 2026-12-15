@@ -48,59 +48,61 @@ school chromebook {year} new	18
 unblocker websites links unblocked	18
 mystery unblocker websites links	17
 new mystery unblocker websites	17
-school chromebook gaming	10
+unblocked games for school	12
+school chromebook gaming	11
+school chromebook gaming browsing	10
 calculator secret opens school	9
-school chromebook gaming browsing	9
 secret opens school chromebook	9
-unblocked games for school	9
+unblocked gameplay preview	9
 calculator trick opens school	8
 chromebook gaming browsing etc	8
+games for school {year}	8
 trick opens school chromebook	8
 unlocks school chromebook games	8
-links for school	7
+links for school	8
 school chromebooks	7
 play at school	6
 calculator code unlocks school	5
 code unlocks school chromebook	5
-games for school {year}	5
 school {year} new	5
-unblocked gameplay preview	5
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
 UCKq_bSh9ZFERcv6YVPWdE_Q	17	2026-12-15	caynine
 UCMN7quPhlO_GuN5YA4nmpvg	15	2026-12-15	Unblock Site
+UC6u6TM1sfl_gKwkJOnTaOnw	13	2026-12-15	Unblocked Games Classroom
+UCnE2iGXPlsgJJnvZscD3TYA	10	2026-12-15	AIGAMESNET
 UCCSvKT14g-wgydKV8L36AEQ	9	2026-12-15	square hippo
 UCY1l4dll-5eJLywZLwJo3ow	9	2026-12-15	Xcloud (Ink Network)
 UCj7OncPzm-B2TLUiu4P4Hsw	9	2026-12-15	Yakton Games
 UC7p7x4e5EFtblmqQe3smvRA	8	2026-12-15	Unblocked Arcade
-UCnE2iGXPlsgJJnvZscD3TYA	8	2026-12-15	AIGAMESNET
 UC8cyf8lem5M2R40vQ9uEp4w	7	2026-12-15	Macrolo
+UCpo2WYwG2Xge-1nfuVb8Tbw	7	2026-12-15	Larp Legend
+UCrKXHzMylZnNPcIRF2MoebQ	7	2026-12-15	Luck44🍀
 UC-gRgwT_CRn-SP5vMKDzDMg	6	2026-12-15	Bull-33
-UC6u6TM1sfl_gKwkJOnTaOnw	6	2026-12-15	Unblocked Games Classroom
 UCgP0qBMt1XMHPMY-vlHBYxg	6	2026-12-15	TeddiTechz
-UCpo2WYwG2Xge-1nfuVb8Tbw	6	2026-12-15	Larp Legend
+UCjsLgkS_hPHz0cBAzu7gMEw	5	2026-12-15	Highway Hesi
 UCISu3TDDGnDX1C9IzqC3p6Q	4	2026-12-15	Cruzeprods!
 UCLDQA3YABup_PkBPc9VQDkQ	4	2026-12-15	WireKaz - Best unblocked games 
 UClRfhbf3Er6Br4RkEuz0k4g	4	2026-12-15	Teddo 
 UC3KyvEjjNDj-4StVLDs5DdA	3	2026-12-15	I Wanna Be Famous
+UC51uj1OPvyMjxkfOXqcx7xA	3	2026-12-15	cromebook 1
 UCJ6-81NVuKHUAZllOcygTGA	3	2026-12-15	Playmap Gaming
 UCShAj8m6NNiAZPY4ToqSK-w	3	2026-12-15	Tech insider 
+UCW7-y5r0IrqTOTPGIMQTh6A	3	2026-12-15	Historias Mafiosas
 UCgvvRo1zM_yTbueTaoBKSVw	3	2026-12-15	UnblockedGamesLegend
 UCrn27wbkGa_32-APv4EzZxQ	3	2026-12-15	Canguro Math
 UC1huXyQF0nXQqdlM8Zxy00g	2	2026-12-15	Cromebook 1
-UC51uj1OPvyMjxkfOXqcx7xA	2	2026-12-15	cromebook 1
 UCTfPtnKzvF4RqXOLCfvpUeA	2	2026-12-15	HH GRACE
-UCW7-y5r0IrqTOTPGIMQTh6A	2	2026-12-15	Historias Mafiosas
 UCb7rllTPaHB2VGOylr0NvnQ	2	2026-12-15	Christopher 2U
 UChh8vqxQYBmwrBNV-LOlSXA	2	2026-12-15	Unblocked Game Galaxy
 UCiCWHHXzUZNlw236ee43dHw	2	2026-12-15	Sk Techh
-UCjsLgkS_hPHz0cBAzu7gMEw	2	2026-12-15	Highway Hesi
-UCrKXHzMylZnNPcIRF2MoebQ	2	2026-12-15	Rappers bros
 UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 UCvt2HBVcz-d6Fa5vW8vD8Zg	2	2026-12-15	ManiMan
 
 # Videos removed after the collector read them (deleted, private or taken down).
 # Their links were already handed to the filters.
 # removed	video_id	first_seen	channel_id	title	hosts
+2026-12-15	NLG6Vz4Nrr4	2026-12-14	UCAdI3_U4CiRsAbqBrHvM6lQ	40+ New Fresh Unblocked Working Links for School chromebook	elffix.com
+2026-12-15	GycVFFFXHnk	2026-12-14	UC-1KTwta78RVudrL8pQJ_JQ	How To Play Roblox Without Downloading It 2026	elffix.com
 2026-12-14	ncvlScX4ql8			(reported; already removed)	

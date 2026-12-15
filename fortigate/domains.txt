@@ -2150,6 +2150,7 @@ maplelearn.s3.amazonaws.com
 mathkit.s3.amazonaws.com
 notehaven.s3.amazonaws.com
 opiumbest.s3.amazonaws.com
+opiumbull.s3.amazonaws.com
 pinepractice.s3.amazonaws.com
 quillstudy.s3.amazonaws.com
 st3lla.s3.amazonaws.com
@@ -2180,6 +2181,7 @@ st3lla.s3-fips.dualstack.us-east-1.amazonaws.com
 thinkbabyy.s3-fips.dualstack.us-east-1.amazonaws.com
 bullbstlol.s3.us-east-1.amazonaws.com
 bulliscute.s3.us-east-1.amazonaws.com
+bullmwah.s3.us-east-1.amazonaws.com
 bullproxmwah.s3.us-east-1.amazonaws.com
 chridec.s3.us-east-1.amazonaws.com
 fklarpers.s3.us-east-1.amazonaws.com
@@ -2749,6 +2751,7 @@ braintle.com
 brainzilla.com
 *.breakoutgames.com
 breakoutgames.com
+eglgf34oqk.brianneburnell.com
 vacation.briaquaticcabinets.com
 *.brickbrag.com
 brickbrag.com
@@ -6098,6 +6101,7 @@ metrothegame.com
 meyagames.com
 *.mglgamez.com
 mglgamez.com
+pkrao7dxx1.michiganbowling.com
 games.mickykharbanda.com
 *.midnight-mafia.com
 midnight-mafia.com
@@ -6105,6 +6109,8 @@ midnight-mafia.com
 mili-tary.com
 *.mimshacks.com
 mimshacks.com
+*.minamisoft.com
+minamisoft.com
 *.mindgames.com
 mindgames.com
 *.minecraft.com
@@ -6470,6 +6476,7 @@ nonogramgame.com
 nonstopfreegames.com
 *.nopeway.com
 nopeway.com
+z6ofyqwbgd.nosdisparus.com
 *.notcoingame.com
 notcoingame.com
 *.notesbylex.com
@@ -7365,6 +7372,7 @@ ps1fun.com
 pspflashgaming.com
 *.psychogoldfish.com
 psychogoldfish.com
+e0pnwikc9j.psychology48.com
 berg.ptgrowthasia.com
 *.pudugame.com
 pudugame.com
@@ -8398,6 +8406,7 @@ teagames.com
 teamkillmedia.com
 *.techgrapple.com
 techgrapple.com
+bull.techmaxasia.com
 *.temple-run.com
 temple-run.com
 *.temple-run-2.com
@@ -16765,6 +16774,7 @@ wordlegame-unblocked.gitlab.io
 wtfgame.gitlab.io
 yunfannas.gitlab.io
 zap-games.gitlab.io
+2playergames.gitsites.io
 *.gladihoppers.io
 gladihoppers.io
 *.globlegame.io
@@ -19314,6 +19324,7 @@ bait.hbmc.net
 heardlegame.net
 *.highwayracer.net
 highwayracer.net
+fdi6qjze47.hjshop.net
 gbz0dtl907.hjshop.net
 *.hoopgame.net
 hoopgame.net
@@ -21074,6 +21085,8 @@ mlgame.org
 monkeymart.org
 *.monkeymartonline.org
 monkeymartonline.org
+tzbhumlbqj.montanapetroleum.org
+ug6yo8ajzy.montanapetroleum.org
 *.moreorlessgame.org
 moreorlessgame.org
 *.moto-x3m.org
@@ -21599,6 +21612,7 @@ cc84434bb2299629.www.da.198-251-83-251.plesk.page
 ntauhupdate.en.89-58-60-184.plesk.page
 update.www.en.89-58-60-184.plesk.page
 ksfgpwhm.test.www.89-58-60-184.plesk.page
+games.stephens.page
 handbook-lantern-alley.tripo.page
 handbook-pit-nine.tripo.page
 handbook-snowdrift-dash.tripo.page
