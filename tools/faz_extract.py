@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Nightly FortiAnalyzer extraction for the feed review (DRAFT: validate on
-the first runs; see docs/faz-review-runbook.md).
+"""Nightly FortiAnalyzer extraction for the feed review (validated against
+FortiAnalyzer 7.4 on 2026-12-15; see docs/faz-review-runbook.md).
 
 Runs on a machine inside the district network that can reach FortiAnalyzer.
 Pulls the last N hours of logs for the ESU feeds, reduces them to counts, and
@@ -23,6 +23,7 @@ import datetime as dt
 import hashlib
 import json
 import os
+import re
 import ssl
 import sys
 import time
@@ -58,7 +59,10 @@ class FAZ:
         self._key = key_path.read_text().strip()
         self.adom = cfg.get("adom", "root")
         self.page = cfg["page_size"]
+        self.stall = cfg.get("stall_seconds", 600)  # give up on a search with no progress for this long
         self.ctx = ssl.create_default_context()
+        if cfg.get("ca_file"):  # extra issuing certificates (PEM), e.g. when the server omits its intermediate
+            self.ctx.load_verify_locations(os.path.expanduser(cfg["ca_file"]))
         if not cfg["verify_tls"]:  # only for a self-signed FortiAnalyzer certificate
             self.ctx.check_hostname = False
             self.ctx.verify_mode = ssl.CERT_NONE
@@ -92,23 +96,34 @@ class FAZ:
         tid = res.get("tid")
         if tid is None:
             raise RuntimeError(f"no task id for {logtype} search: {res}")
-        offset, seen = 0, 0
+        # FortiAnalyzer scans lazily: while "percentage" is below 100 a page can
+        # come back short (or empty) and "total-count" is still growing. Ask for
+        # the same page again until it is full or the scan has finished, and
+        # fail loudly if the scan stops making progress, so a slow search is
+        # reported as an error instead of a silent undercount.
+        offset = 0
         try:
-            while seen < limit_rows:
-                page = self.call("get", {"url": f"{base}/{tid}", "apiver": 3,
-                                         "offset": offset, "limit": self.page})
-                rows = page.get("data") or []
-                pct = page.get("percentage", 100)
-                if not rows:
-                    if pct >= 100:
-                        return
-                    time.sleep(2)  # search still running
-                    continue
-                for row in rows:
+            while offset < limit_rows:
+                progress, since = None, time.monotonic()
+                while True:
+                    page = self.call("get", {"url": f"{base}/{tid}", "apiver": 3,
+                                             "offset": offset, "limit": self.page})
+                    rows = page.get("data") or []
+                    pct = page.get("percentage", 100)
+                    total = page.get("total-count", 0)
+                    if len(rows) >= self.page or pct >= 100:
+                        break
+                    now_progress = (pct, total, page.get("scanned-logs"), len(rows))
+                    if now_progress != progress:
+                        progress, since = now_progress, time.monotonic()
+                    elif time.monotonic() - since > self.stall:
+                        raise RuntimeError(f"search stalled at {pct}% after {offset + len(rows)} of "
+                                           f"at least {total} rows")
+                    time.sleep(2)
+                for row in rows[: limit_rows - offset]:
                     yield row
-                seen += len(rows)
                 offset += len(rows)
-                if pct >= 100 and offset >= page.get("total-lines", offset):
+                if not rows or (pct >= 100 and offset >= total):
                     return
         finally:
             try:
@@ -160,6 +175,15 @@ class Tally:
         }
 
 
+def scrub(msg: str) -> str:
+    """Error text goes into the output file: drop account names and addresses
+    that FortiAnalyzer puts in its messages."""
+    msg = re.sub(r"\b(user|userfrom|adminuser|login)=[^\s,.;]+", r"\1=<removed>", msg, flags=re.I)
+    msg = re.sub(r"/adom/[^/\s]+", "/adom/<adom>", msg)
+    msg = re.sub(r"\b\d{1,3}(?:\.\d{1,3}){3}\b", "<ip>", msg)
+    return re.sub(r"https?://[^\s'\">]+", "<url>", msg)[:300]
+
+
 def host_of(row: dict) -> str:
     for f in HOST_FIELDS:
         v = row.get(f)
@@ -182,6 +206,8 @@ def main() -> int:
     ap.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     ap.add_argument("--out", type=Path)
     ap.add_argument("--check", action="store_true", help="test connection with one small query")
+    ap.add_argument("--start", help='fixed window start, "YYYY-MM-DD HH:MM:SS" (with --end; for validation or a re-run)')
+    ap.add_argument("--end", help="fixed window end, same format")
     args = ap.parse_args()
     cfg = load_config(args.config)
     faz = FAZ(cfg)
@@ -190,6 +216,8 @@ def main() -> int:
     start = end - dt.timedelta(hours=cfg["hours"] if not args.check else 1)
     fmt = "%Y-%m-%d %H:%M:%S"
     s, e = start.strftime(fmt), end.strftime(fmt)
+    if args.start and args.end:
+        s, e = args.start, args.end
     limit = cfg["max_rows_per_query"] if not args.check else 200
 
     # One search per signal. Filters come from the config so they can be
@@ -204,7 +232,7 @@ def main() -> int:
             for row in faz.search(q["logtype"], q["filter"], s, e, limit):
                 t.add(row, url_prefix(row) if kind == "url" else host_of(row))
         except Exception as ex:  # noqa: BLE001  keep going; the review reports it
-            out["errors"].append(f"{name}: {str(ex)[:300]}")
+            out["errors"].append(f"{name}: {scrub(str(ex))}")
         summ = t.summary(cfg["top_n"])
         if name == "unrated":
             out["unrated"] = summ
