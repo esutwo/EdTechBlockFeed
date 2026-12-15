@@ -158,3 +158,5 @@ gofund.me
 # 2026-12-15: major game platforms are left to the FortiGates' Games category (feed scope: bypass corridor). Carried by the josuha list.
 *.epicgames.com                   # Epic Games (store, launcher, Fortnite accounts)
 *.xbox.com                        # Xbox
+# 2026-12-15: Jigsaw Planet (jigsaw puzzles; used by districts). Carried by the josuha list.
+*.jigsawplanet.com
