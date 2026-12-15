@@ -8206,8 +8206,6 @@ stealabrainrot3d.com
 stealbrainrot2.com
 *.stealbrainrotgame.com
 stealbrainrotgame.com
-*.steamcommunity.com
-steamcommunity.com
 *.steppedupdle.com
 steppedupdle.com
 *.stick-war-2.com
@@ -18883,7 +18881,6 @@ snowstorm.freetls.fastly.net
 socks.freetls.fastly.net
 solstice.freetls.fastly.net
 soups.freetls.fastly.net
-steam.freetls.fastly.net
 stretch.freetls.fastly.net
 stuff.freetls.fastly.net
 surfers.freetls.fastly.net
@@ -19128,7 +19125,6 @@ snowstorm.global.ssl.fastly.net
 socks.global.ssl.fastly.net
 solstice.global.ssl.fastly.net
 soups.global.ssl.fastly.net
-steam.global.ssl.fastly.net
 stretch.global.ssl.fastly.net
 stuff.global.ssl.fastly.net
 surfers.global.ssl.fastly.net
