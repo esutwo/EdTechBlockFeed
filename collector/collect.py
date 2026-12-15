@@ -1099,22 +1099,37 @@ def learn_from_scripts(page: str, scripts: list, state: dict, owner_allow: set[s
 # Ordinary game sites from them are left to the FortiGates' Games category.
 SCOPED_SOURCES: set[str] = set()
 BYPASS_SCOPE = re.compile(
-    r"unbl[o0]c?k|\bubg\b|eagler|selenite|gn-?math|truffled|frogie|\b3kh0\b|"
-    r"chromebook|for[\s-]*school|classroom|school|\b(?:6x|66|76|77|911)\b|proxy|bypass|"
+    r"unbl[o0]c?k|\bubg|ubg\d|eagler|selenite|gn-?math|truffled|frogie|\b3kh0\b|"
+    r"chromebook|for[\s-]*school|4school|classroom|\b(?:6x|66|76|77|911)\b|proxy|bypass|"
     r"cloak|rammer|interstellar|ultraviolet|scramjet|nebula", re.I)
+# A hostname that names itself a bypass site: enough on its own for a live
+# site from an eval-first list, even when its page shows no markers (sites
+# that load everything by script, or hide behind a decoy).
+BYPASS_NAME = re.compile(
+    r"unbl[o0]c?k|\bubg|ubg\d|eagler|interstellar|rammer|scramjet|ultraviolet|proxy|bypass", re.I)
+# Proxy markers that are ordinary words (a space game, a TV listing) rather
+# than framework code; on their own they don't make a site a proxy.
+_PLAIN_PROXY_WORDS = {"interstellar", "ultraviolet"}
+
+
+def _markers(evidence: str, kind: str) -> list[str]:
+    m = re.search(kind + r"=\[([^\]]*)\]", evidence or "")
+    return re.findall(r"'([^']*)'", m.group(1)) if m else []
 
 
 def in_scope(key: str, res, platforms: set[str]) -> bool:
     """Is a fingerprinted site part of the bypass corridor rather than an
-    ordinary game site? Proxies and loaders always are. A game site is when it
-    sits on a free-hosting / tunnel platform (student-built mirrors) or names
-    itself an unblocked / school / proxy site in its hostname, title or
-    page markers."""
-    if res.verdict in ("proxy", "loader"):
+    ordinary game site? Loaders and framework-level proxies always are. A
+    game site is when it sits on a free-hosting / tunnel platform
+    (student-built mirrors), or its hostname, title or strong page markers
+    name it an unblocked / school / proxy site."""
+    if res.verdict == "loader":
+        return True
+    if res.verdict == "proxy" and set(_markers(res.evidence, "proxy")) - _PLAIN_PROXY_WORDS:
         return True
     if platform_apex(key, platforms):
         return True
-    text = " ".join((key, getattr(res, "title", "") or "", res.evidence or ""))
+    text = " ".join([key, getattr(res, "title", "") or ""] + _markers(res.evidence, "strong"))
     return bool(BYPASS_SCOPE.search(text))
 
 
@@ -1236,6 +1251,10 @@ def verify(cands: Candidates, state: dict, settings: dict, do_verify: bool) -> N
             if (res.verdict == "alive" and e["kind"] == "url"
                     and e["source"].startswith("aggregator:")):
                 res.verdict = "listed"
+            if (res.verdict == "alive" and e["kind"] == "host" and e["source"] in SCOPED_SOURCES
+                    and BYPASS_NAME.search(k) and not too_popular(k)):
+                res.verdict = "listed"  # names itself a bypass site; the list vouches for it
+                METRICS["scoped_list_by_name"] += 1
             if (res.verdict in ("game", "proxy", "loader") and e["source"] in SCOPED_SOURCES
                     and not in_scope(k, res, platforms)):
                 # General gaming from an eval-first list: out of this feed's
@@ -1851,6 +1870,7 @@ def write_run_report(stats: dict, entries: dict) -> None:
         ("  came back to life and returned to the feed", g("liveness_revived")),
         ("Held sites re-checked because the allowlist no longer covers them", g("review_allowlist_requeued")),
         ("Eval-first list sites confirmed as bypass-corridor sites", g("scoped_list_in_scope")),
+        ("  live sites that name themselves bypass sites (no page markers)", g("scoped_list_by_name")),
         ("  left out as ordinary game sites (FortiGate Games category)", g("scoped_list_out_of_scope")),
         ("Hostnames resolved for proxy-server detection", g("proxyips_hosts_resolved")),
         ("  servers excluded as shared hosting", g("proxyips_shared_excluded")),
