@@ -1527,11 +1527,19 @@ def main() -> int:
     # allows it (seeds/allow.txt) or dismisses it: stop re-checking it.
     decided_block = {h for h in (normalize_host(x) for x in read_list(ROOT / "seeds" / "confirmed.txt")) if h}
     for k, e in state.get("entries", {}).items():
-        if e.get("hold") and e["status"] == "pending" and (k in decided_block or allow.matches(k)):
+        if e.get("hold") and e["status"] == "pending" and (k in decided_block or allowed(allow, k)):
             e.update(status="dismissed", needs_review=False,
                      resolution="blocked by reviewer" if k in decided_block else "allowlisted")
             e.pop("hold", None)
             METRICS["review_resolved_applied"] += 1
+        # Undo "allowlisted" resolutions the allowlist no longer supports (an
+        # entry was removed, or a broad rule such as *.amazonaws.com used to
+        # cover a single storage bucket): check the site again from scratch.
+        elif (e["status"] == "dismissed" and e.get("resolution") == "allowlisted"
+              and k.lower() not in dismissed and not allowed(allow, k)):
+            e.update(status="new", attempts=0)
+            e.pop("resolution", None)
+            METRICS["review_allowlist_requeued"] += 1
     for k, e in state.get("entries", {}).items():
         if k.lower() in dismissed and e["status"] != "dismissed":
             e.update(status="dismissed", needs_review=False)
@@ -1583,7 +1591,7 @@ def main() -> int:
     lcfg = cfg.get("liveness", {})
     if lcfg.get("enabled", True):
         check = {h for h in listed - confirmed_seed - disc_hosts
-                 if not allow.matches(h) and h not in platforms}
+                 if not allowed(allow, h) and h not in platforms}
         dead = liveness.maintain(state, check, lcfg, TODAY, METRICS, log)
         listed = listed - dead
         priority_lists = priority_lists - dead
@@ -1804,6 +1812,7 @@ def write_run_report(stats: dict, entries: dict) -> None:
         ("Dead list domains kept out of the feed", g("liveness_pruned")),
         ("  failing, not yet dropped (need 3 checks over 14 days)", g("liveness_watching")),
         ("  came back to life and returned to the feed", g("liveness_revived")),
+        ("Held sites re-checked because the allowlist no longer covers them", g("review_allowlist_requeued")),
         ("Hostnames resolved for proxy-server detection", g("proxyips_hosts_resolved")),
         ("  servers excluded as shared hosting", g("proxyips_shared_excluded")),
         ("  servers excluded by network owner (cloud, CDN, parking, shared)", g("proxyips_owner_excluded")),
