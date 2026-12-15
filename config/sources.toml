@@ -18,6 +18,9 @@
 discovered_max_age_days = 60
 # Live verification budget per run (hosts / Google URLs, and CDN files).
 verify_max_hosts = 1500
+# At most this many unchecked entries from an eval-first list per run, so its
+# backlog can't crowd out new discoveries and re-checks.
+eval_first_max_per_run = 900
 verify_max_cdn = 1500
 verify_workers = 32
 verify_timeout = 10
@@ -62,7 +65,15 @@ name = "josuha-games"          # ~12.7k, updated daily; CC BY-NC-SA 4.0
 url = "https://raw.githubusercontent.com/JosuhaSanhueza/BlockList/main/GamesBlockList_hosts.txt"
 format = "hosts"
 tier = "priority"
+# 2026-12-15: moving to eval-first (as nuneze54). It is the main list source of
+# bypass hits, but most of its entries are general gaming (Roblox, Steam, Epic,
+# Xbox, game portals) and it was the source of recurring false positives across
+# districts. Switch-over period: trusted = true + scope = "bypass" keeps its
+# entries in the feed while the collector checks them (docs/latest-run.md shows
+# the backlog). When the backlog reaches 0, set trusted = false and run the
+# workflow once with allow_shrink.
 trusted = true
+scope = "bypass"
 
 [[lists]]
 name = "cascas2-mega"           # CC0, built for schools

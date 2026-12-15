@@ -42,6 +42,7 @@ from fingerprint import FINGERPRINT_VERSION, classify  # noqa: E402
 from hostutil import (  # noqa: E402
     Matcher,
     allowed,
+    is_bucket_host,
     extract_urls,
     normalize_host,
     platform_apex,
@@ -226,6 +227,10 @@ def popular_rank(host: str, platforms: set[str]) -> tuple[str, int] | None:
     platform's own rank doesn't count."""
     if platform_apex(host, platforms) or host in cdn.CDN_HOSTS:
         return None
+    if is_bucket_host(host):
+        # One storage bucket is its own site; googleapis.com / amazonaws.com's
+        # rank says nothing about it.
+        return (host, POPULAR[host]) if host in POPULAR else None
     parts = host.split(".")
     for i in range(len(parts) - 1):
         d = ".".join(parts[i:])
@@ -1107,7 +1112,8 @@ BYPASS_SCOPE = re.compile(
 # site from an eval-first list, even when its page shows no markers (sites
 # that load everything by script, or hide behind a decoy).
 BYPASS_NAME = re.compile(
-    r"unbl[o0]c?k|\bubg|ubg\d|eagler|interstellar|rammer|scramjet|ultraviolet|proxy|bypass", re.I)
+    r"unbl[o0]c?k|\bubg|ubg\d|eagler|interstellar|rammer|scramjet|ultraviolet|proxy|bypass|"
+    r"classrooms?[\W_]*\d*x\b|\d+x[\W_]*classroom", re.I)
 # Proxy markers that are ordinary words (a space game, a TV listing) rather
 # than framework code; on their own they don't make a site a proxy.
 _PLAIN_PROXY_WORDS = {"interstellar", "ultraviolet"}
@@ -1174,7 +1180,14 @@ def verify(cands: Candidates, state: dict, settings: dict, do_verify: bool) -> N
     # CDN files are cheap single fetches; give them their own budget so a big
     # host backlog can't starve them.
     cdn_todo = [kv for kv in todo if kv[1]["kind"] == "cdn"][: settings.get("verify_max_cdn", 1500)]
-    todo = [kv for kv in todo if kv[1]["kind"] != "cdn"][: settings.get("verify_max_hosts", 400)] + cdn_todo
+    hosts_todo = [kv for kv in todo if kv[1]["kind"] != "cdn"]
+    cap = settings.get("eval_first_max_per_run", 900)
+    scoped_new = [kv for kv in hosts_todo if kv[1]["status"] == "new" and kv[1]["source"] in SCOPED_SOURCES]
+    METRICS["eval_first_backlog"] = len(scoped_new)
+    if len(scoped_new) > cap:
+        skip = {k for k, _ in scoped_new[cap:]}
+        hosts_todo = [kv for kv in hosts_todo if kv[0] not in skip]
+    todo = hosts_todo[: settings.get("verify_max_hosts", 400)] + cdn_todo
     log(f"[verify] checking {len(todo)} of {len(entries)} tracked entries")
     timeout = settings.get("verify_timeout", 10)
 
@@ -1581,7 +1594,16 @@ def main() -> int:
                 for h in hosts:
                     cands.add(f"https://{h}/", f"list:{name}", priority=2)
     listed = set().union(*(h for _, h, t in lists.values() if t)) if lists else set()
-    for k in [k for k, c in cands.items.items() if c["kind"] == "host" and k in listed]:
+    # Eval-first lists still marked trusted are in their switch-over period:
+    # their hosts stay in the feed AND are checked like discoveries, so the
+    # list can be untrusted once the backlog is done without a coverage gap.
+    if not args.no_discovery:
+        for src in cfg.get("lists", []):
+            if src.get("scope") == "bypass" and src.get("trusted", True) and src["name"] in lists:
+                for h in lists[src["name"]][1]:
+                    cands.add(f"https://{h}/", f"list:{src['name']}", priority=1)
+    for k in [k for k, c in cands.items.items()
+              if c["kind"] == "host" and k in listed and k not in SCOPED_HOSTS]:
         del cands.items[k]
 
     # A held item is resolved once a reviewer blocks it (seeds/confirmed.txt),
@@ -1874,6 +1896,7 @@ def write_run_report(stats: dict, entries: dict) -> None:
         ("  failing, not yet dropped (need 3 checks over 14 days)", g("liveness_watching")),
         ("  came back to life and returned to the feed", g("liveness_revived")),
         ("Held sites re-checked because the allowlist no longer covers them", g("review_allowlist_requeued")),
+        ("Eval-first list sites not yet checked (backlog)", g("eval_first_backlog")),
         ("Eval-first list sites confirmed as bypass-corridor sites", g("scoped_list_in_scope")),
         ("  live sites that name themselves bypass sites (no page markers)", g("scoped_list_by_name")),
         ("  left out as ordinary game sites (FortiGate Games category)", g("scoped_list_out_of_scope")),
