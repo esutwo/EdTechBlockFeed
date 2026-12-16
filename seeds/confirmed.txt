@@ -177,3 +177,8 @@ classroom-6x.io                   # Classroom 6x mirror (403 to scanners); 2 dev
 unblocked-games.s3.amazonaws.com  # unblocked-games S3 bucket (access denied to scanners); 5 devices
 # 2026-12-15: kept blocked by district request when the josuha list moved to eval-first (general game site, outside the bypass scope; 43 devices Dec 7-8)
 neal.fun
+yqe2pdradlcstftsdlgu6ytvwq0egtvc.lambda-url.us-east-2.on.aws   # 2026-12-16 reported: "Nexora" bypass site (games catalogue + service-worker proxy) on an AWS Lambda function URL; four identical copies
+xnndgxyrwqu5mywn7dmflhsrsm0dlyms.lambda-url.us-east-2.on.aws   # 2026-12-16 reported: "Nexora" bypass site (games catalogue + service-worker proxy) on an AWS Lambda function URL; four identical copies
+nkvh5kmu5rxw223dljmz2jxwdu0phzir.lambda-url.us-east-2.on.aws   # 2026-12-16 reported: "Nexora" bypass site (games catalogue + service-worker proxy) on an AWS Lambda function URL; four identical copies
+nqwlrybqaoigjfvqcndtmk2oh40wozpx.lambda-url.us-east-2.on.aws   # 2026-12-16 reported: "Nexora" bypass site (games catalogue + service-worker proxy) on an AWS Lambda function URL; four identical copies
+bxqolepj4ygqc4rb2l6pbfsgo40howoy.lambda-url.us-east-2.on.aws   # 2026-12-16: "Link Finder" page that finds a working bypass link per filter product; AWS Lambda function URL
