@@ -7753,6 +7753,8 @@ duck.scienceunblocked.com
 *.scorenga.com
 scorenga.com
 truth.scottbaptist.com
+*.scottgames.com
+scottgames.com
 *.seagames-joy.com
 seagames-joy.com
 *.seapusher.com
@@ -16799,6 +16801,7 @@ wtfgame.gitlab.io
 yunfannas.gitlab.io
 zap-games.gitlab.io
 2playergames.gitsites.io
+unblockedgameswtf.gitsites.io
 *.gladihoppers.io
 gladihoppers.io
 *.globlegame.io
@@ -17351,6 +17354,8 @@ run3.io
 run3-online.io
 *.run3dgame.io
 run3dgame.io
+*.run3unblocked.io
+run3unblocked.io
 *.saascity.io
 saascity.io
 *.saltyseas.io
