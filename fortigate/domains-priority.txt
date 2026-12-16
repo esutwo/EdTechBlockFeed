@@ -1283,6 +1283,8 @@ playeagler.blog
 polytrack.blog
 *.gamers.bo
 gamers.bo
+*.hir-foundation.bond
+hir-foundation.bond
 *.1001jogos.com.br
 1001jogos.com.br
 *.atrativa.com.br
@@ -2202,6 +2204,7 @@ strawberri-261110-p2cvcz.s3.dualstack.us-east-1.amazonaws.com
 strawbloom.s3.dualstack.us-east-1.amazonaws.com
 sumimath.s3.dualstack.us-east-1.amazonaws.com
 superbull.s3.dualstack.us-east-1.amazonaws.com
+willumarrymebull.s3.dualstack.us-east-1.amazonaws.com
 st3lla.s3-fips.dualstack.us-east-1.amazonaws.com
 sumimath.s3-fips.dualstack.us-east-1.amazonaws.com
 thinkbabyy.s3-fips.dualstack.us-east-1.amazonaws.com
@@ -2747,6 +2750,8 @@ bombitjuegos.com
 bonk-io.com
 *.bontegames.com
 bontegames.com
+*.boomcreators.com
+boomcreators.com
 *.boosteroid.com
 boosteroid.com
 *.booty-master.com
@@ -5127,8 +5132,13 @@ hazmobfps.com
 hcemobile.com
 cinera.hciledcloud.com
 flvr.hciledcloud.com
+lunr.hciledcloud.com
+onyx.hciledcloud.com
 qasar.hciledcloud.com
+shub.hciledcloud.com
 solara.hciledcloud.com
+space.hciledcloud.com
+ttt.hciledcloud.com
 utopia.hciledcloud.com
 voya.hciledcloud.com
 *.hdgames.com
@@ -8935,6 +8945,7 @@ geometrydash.us.com
 motox3m.us.com
 papasgames.us.com
 poki.us.com
+snowrider3d.us.com
 tetris.us.com
 thearchive.us.com
 *.usaunblockedgames.com
@@ -12522,6 +12533,7 @@ mvd.0dev.update.104-243-38-18.backname.io
 0uxsocen.update.104-243-38-18.backname.io
 3w8eu7tf2t29z0iw.update.104-243-38-18.backname.io
 4020dev.update.104-243-38-18.backname.io
+4notexistsen.update.104-243-38-18.backname.io
 650whm.update.104-243-38-18.backname.io
 whm.dev.update.104-243-38-18.backname.io
 en.update.104-243-38-18.backname.io
@@ -15721,6 +15733,7 @@ schoology-1v1lol.github.io
 schoology-unblocked.github.io
 schoology-unblocked-10x.github.io
 schoolwork-dotcom.github.io
+schoolwork04.github.io
 scorchediv.github.io
 scpshowcases.github.io
 sdjclassroom.github.io
@@ -18408,18 +18421,23 @@ uohlqsfi2d4.map.azionedge.net
 delightful-pebble-0477dc310.6.azurestaticapps.net
 green-sea-0d3c6490f.6.azurestaticapps.net
 anchor3.b-cdn.net
+atlas49.b-cdn.net
 bloom13.b-cdn.net
+brook50.b-cdn.net
 cedar9.b-cdn.net
 classnotes9.b-cdn.net
 creativepoems.b-cdn.net
+cxvvxsvxszxdvsvd.b-cdn.net
 d22cacc37ef3cc12d1ff.b-cdn.net
 dfffffgwsrfrg.b-cdn.net
 dfgvsdfg.b-cdn.net
+drift45.b-cdn.net
 duck-math.b-cdn.net
 educationals.b-cdn.net
 erdtgegsdregrs.b-cdn.net
 esrglvlewsrgg.b-cdn.net
 ewshrgwsr.b-cdn.net
+ewsw.b-cdn.net
 fable4.b-cdn.net
 fgdkheo4rtkl.b-cdn.net
 flare7.b-cdn.net
@@ -18427,6 +18445,7 @@ flint12.b-cdn.net
 flint5.b-cdn.net
 frdsgsrg.b-cdn.net
 frogfrog.b-cdn.net
+frost47.b-cdn.net
 fththfdrhtddhtgr.b-cdn.net
 fusion-formula.b-cdn.net
 fvsedgrdtgerrt.b-cdn.net
@@ -20302,6 +20321,8 @@ skribblio.online
 slimerancher.online
 *.slitherio.online
 slitherio.online
+*.slope2game.online
+slope2game.online
 *.slopeonline.online
 slopeonline.online
 *.snake-game.online
@@ -20457,6 +20478,7 @@ notexistswww.update.cyberspeedtech.accesscam.org
 54www.notexistswww.update.cyberspeedtech.accesscam.org
 654www.notexistswww.update.cyberspeedtech.accesscam.org
 update.admin.0003.drgd.accesscam.org
+accounting.0081.drgd.accesscam.org
 update.uat.010.drgd.accesscam.org
 update.league.0150.drgd.accesscam.org
 update.60.drgd.accesscam.org
@@ -22226,6 +22248,8 @@ adguard-sem-vds.site
 agregadorteste.site
 *.amongusonline.site
 amongusonline.site
+*.anthonyisgooningat3am.site
+anthonyisgooningat3am.site
 *.basketballbros.site
 basketballbros.site
 *.bitlifeunblocked.site
@@ -22352,6 +22376,8 @@ the-west.sk
 wemakegames.sk
 *.napplet.soy
 napplet.soy
+*.anthonyisgooningat3am.space
+anthonyisgooningat3am.space
 *.arthis.space
 arthis.space
 chem.blitzlearning.space

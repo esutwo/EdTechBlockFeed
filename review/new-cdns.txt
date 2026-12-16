@@ -18,6 +18,7 @@ circleci.com	watch	jsdelivr	2026-11-20	2	1	0		https://circleci.com/gh/emscripten
 clerk.marimo.io	watch	jsdelivr	2026-11-26	1	1	0		https://clerk.marimo.io/npm/@clerk/clerk-js@6/dist/clerk.browser.js
 clerk.mint.gg	watch	jsdelivr	2026-12-08	1	1	0		https://clerk.mint.gg/npm/@clerk/clerk-js@6/dist/clerk.browser.js
 clerk.playaholics.com	watch	jsdelivr	2026-12-16	1	1	0		https://clerk.playaholics.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js
+clerk.retrogamesnexus.com	watch	jsdelivr	2026-12-16	1	1	0		https://clerk.retrogamesnexus.com/npm/@clerk/clerk-js@5/dist/clerk.browser.js
 clerk.www.patchesgame.org	watch	jsdelivr	2026-12-16	1	1	0		https://clerk.www.patchesgame.org/npm/@clerk/clerk-js@6/dist/clerk.browser.js
 clerk.www.playsumbreak.com	watch	jsdelivr	2026-12-08	1	1	0		https://clerk.www.playsumbreak.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js
 clerk.www.playwendgame.com	watch	jsdelivr	2026-12-16	1	1	0		https://clerk.www.playwendgame.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js
