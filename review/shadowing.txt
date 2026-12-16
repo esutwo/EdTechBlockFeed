@@ -539,6 +539,7 @@ qasar.syn-ack.eu	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 qasar.urrutia.us	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 qfjun.dpdenton.com	confirmed	different-servers-than-parent	youtube:CYr_s5UjomA
 qponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+quantum.physicscontest.com	pending	cname->d207lozxhva0h1.cloudfront.net,different-servers-than-parent	list:josuha-games
 quotes.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 rammer.nana.englishrealm.ca	pending	different-servers-than-parent	youtube:xORV7ef2jNM
 rammer.nana.fenix-soft.ru	pending	different-servers-than-parent	youtube:xORV7ef2jNM
@@ -552,8 +553,11 @@ rawrwoariapwriaw.educationlearningcollege.lovestoblog.com	confirmed	different-se
 rc-1207.shiwo.org	pending	different-servers-than-parent	youtube:xORV7ef2jNM
 readinglog-107-172-75-192.xip.lhjmmc.cn	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 readisfun.localization.ee	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+realhack101sunblockedunq.webnode.page	pending	different-servers-than-parent	list:josuha-games
 reviewscience.irispermuyaforkontheroad.com	confirmed	different-servers-than-parent	youtube:h_OgHGklLRo
+rivnya.vermilion.net.ua	pending	cname->rivnya.pages.dev,different-servers-than-parent	list:josuha-games
 ro40pwre16oz165e.en.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+roblox.qq.com	pending	different-servers-than-parent	list:josuha-games
 rollingsky.3kh0.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/Carter54git/Ult
 rook.catnode.de	pending	different-servers-than-parent	youtube:4iP6TQswis4
 rxjeve.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -762,7 +766,7 @@ zlami.unibutton.com	confirmed	different-servers-than-parent	aggregator:https://r
 
 # Parent domains with 3+ discovered subdomains in the last 14 days:
 # parent	subdomains	examples
-bitbucket.io	61	1v1-lol-unblocked.bitbucket.io 1v1lol-unblocked.bitbucket.io 3kh0.bitbucket.io 67clicker.bitbucket.io 6x-classroom.bitbucket.io
+bitbucket.io	70	1v1-lol-unblocked.bitbucket.io 1v1lol-unblocked.bitbucket.io 3kh0.bitbucket.io 67clicker.bitbucket.io 6x-classroom.bitbucket.io
 accesscam.org	44	0notexistsdev.update.cyberspeedtech.accesscam.org 210dev.cyberspeedtech.accesscam.org 2update.poc-cicd.bebanndakorou-scandj.accesscam.org 43staging.7053dev.update.cyberspeedtech.accesscam.org 43update.cyberspeedtech.accesscam.org
 vpn64.de	42	a.yuzu-4.vpn64.de au.yuzu-4.vpn64.de beta.e.yuzu-4.vpn64.de blog.da.yuzu-4.vpn64.de dev.gwwea.yuzu-4.vpn64.de
 com.ar	21	afsimracing.com.ar basejuegos.com.ar bonatik.com.ar bull.leonbenasayag.com.ar canutoregala.com.ar

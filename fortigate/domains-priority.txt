@@ -2184,8 +2184,12 @@ superreadsheets.s3.amazonaws.com
 thinkbabyy.s3.amazonaws.com
 unblocked-games.s3.amazonaws.com
 utopiaweb.s3.amazonaws.com
+amber-creek-ptlam7.s3-us-west-1.amazonaws.com
 fern-261203-fequiy.s3-us-west-1.amazonaws.com
+ivory-yard-g0ehzl.s3-us-west-1.amazonaws.com
 strawberri-261207-0dev11.s3-us-west-1.amazonaws.com
+urban-yard-h7v7dt.s3-us-west-1.amazonaws.com
+warm-quartz-v9ta45.s3-us-west-1.amazonaws.com
 bullbstlol.s3.dualstack.us-east-1.amazonaws.com
 chridec.s3.dualstack.us-east-1.amazonaws.com
 fklarpers.s3.dualstack.us-east-1.amazonaws.com
@@ -7416,6 +7420,8 @@ prototypegame.com
 ps1fun.com
 *.pspflashgaming.com
 pspflashgaming.com
+*.psychard.com
+psychard.com
 *.psychogoldfish.com
 psychogoldfish.com
 e0pnwikc9j.psychology48.com
@@ -18589,6 +18595,7 @@ d1b8zsan60tues.cloudfront.net
 d1bb3w1h8fhcci.cloudfront.net
 d1czbqnmg1zv5y.cloudfront.net
 d1e2zo084cz3w4.cloudfront.net
+d1h4k1vme5sw1h.cloudfront.net
 d1imv5hmyw4kfp.cloudfront.net
 d1kex5co58tux1.cloudfront.net
 d1ljihqku73jk2.cloudfront.net
@@ -18634,6 +18641,8 @@ d322cqt584bo4o.cloudfront.net
 d326ftpa2j9l5n.cloudfront.net
 d32ios4n4x92rk.cloudfront.net
 d33hpawf66ez1i.cloudfront.net
+d34lrzi53hlhqm.cloudfront.net
+d34sov1mcu3i46.cloudfront.net
 d36l8uvdr9o0bm.cloudfront.net
 d36yrfrbgi2kuu.cloudfront.net
 d37ji9khy9zypl.cloudfront.net
@@ -18658,6 +18667,7 @@ d6lbcec5d412s.cloudfront.net
 dareypamv3a16.cloudfront.net
 dbdb8oq1j5mbu.cloudfront.net
 dbzfherunw3ob.cloudfront.net
+dci9lbq2mmf2k.cloudfront.net
 dcxxzja60hx3x.cloudfront.net
 dd1hfh01dlqgu.cloudfront.net
 defbxup1hx29y.cloudfront.net
@@ -21942,6 +21952,8 @@ skap.nightly.pw
 petridish.pw
 *.plutonium.pw
 plutonium.pw
+*.ptd.quest
+ptd.quest
 *.yolk.quest
 yolk.quest
 play.fatal.racing
