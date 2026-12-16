@@ -177,3 +177,11 @@ classroom-6x.io                   # Classroom 6x mirror (403 to scanners); 2 dev
 unblocked-games.s3.amazonaws.com  # unblocked-games S3 bucket (access denied to scanners); 5 devices
 # 2026-12-15: kept blocked by district request when the josuha list moved to eval-first (general game site, outside the bypass scope; 43 devices Dec 7-8)
 neal.fun
+# 2026-12-16 review
+bullbk.s3.amazonaws.com                                   # 2026-12-16 review: "fern" web proxy front end (service worker + wisp transport) in its own S3 bucket
+frnsobk.s3.amazonaws.com                                  # 2026-12-16 review: same "fern" wisp proxy page, byte-identical to bullbk bucket
+bullproxmwah.s3.dualstack.us-east-1.amazonaws.com         # 2026-12-16 review: "BullBooks" decoy page that registers a service worker and runs a wisp proxy; bucket's s3.amazonaws.com name already blocked
+superreadsheets.s3.dualstack.us-east-1.amazonaws.com      # 2026-12-16 review: same "BullBooks" decoy wisp proxy page, byte-identical to bullproxmwah
+gremlin-child-studios.my.canva.site                       # 2026-12-16 review: Canva site titled "Unblocked Games Made Avalible" linking Eaglercraft, Roblox and game lists
+instructure.storage.googleapis.com                        # 2026-12-16 review: GCS bucket named after Canvas's vendor serving an SVG foreignObject loader that boots a bucket-hosted mirror; fingerprint lapsed, kept blocked
+ixlwork.storage.googleapis.com                            # 2026-12-16 review: GCS bucket named after IXL holding a game/proxy bundle (Scramjet, bare-mux, gn-math, Selenite); kept blocked
