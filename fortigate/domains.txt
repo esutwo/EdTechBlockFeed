@@ -1859,6 +1859,8 @@ stickypiston.co
 stumble-guys.co
 *.sudoku.co
 sudoku.co
+*.tbg95.co
+tbg95.co
 *.tinyfishing.co
 tinyfishing.co
 *.totallyscience.co
@@ -9748,6 +9750,8 @@ game-vault.dev
 gaminglab.dev
 *.gn-math.dev
 gn-math.dev
+*.gptgames.dev
+gptgames.dev
 albertoortiz.is-a.dev
 nafis.is-a.dev
 overline.is-a.dev
@@ -17713,6 +17717,8 @@ swordbattle.io
 swordmasters.io
 *.swordz.io
 swordz.io
+*.tag-game.io
+tag-game.io
 *.taming.io
 taming.io
 *.tankwars.io
