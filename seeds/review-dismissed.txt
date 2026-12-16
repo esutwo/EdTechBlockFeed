@@ -183,3 +183,10 @@ playabstractgames.com              # 2026-12-14 review: kept blocked (seeds/conf
 splash.best                        # 2026-12-14 review: kept blocked (seeds/confirmed.txt)
 # 2026-12-15 review
 mdtowerz.itch.io                   # 2026-12-15 review: itch.io game page; *.itch.io already blocked
+# 2026-12-16 review
+friv.com                           # 2026-12-16 review: general game portal; already listed in fortigate/domains.txt
+poki.us.org                        # 2026-12-16 review: Poki look-alike game site; already listed in fortigate/domains.txt (us.org now in platforms.txt)
+play.unity.com                     # 2026-12-16 review: Unity Play, Unity's hosting for user-made games; major platform, left to the FortiGates' Games category
+ip:142.180.236.249                 # 2026-12-16 review: Bell Canada line running one operator's WordPress sites; ordinary unblocked-game sites (no proxy/decoy naming), every game name already blocked by domain, and the IP also serves the operator's non-game blogs
+instructure.storage.googleapis.com # 2026-12-16 review: kept blocked (seeds/confirmed.txt)
+ixlwork.storage.googleapis.com     # 2026-12-16 review: kept blocked (seeds/confirmed.txt)
