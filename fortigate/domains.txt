@@ -1576,6 +1576,8 @@ math.sealiesarcade.cfd
 *.bubble-shooter.ch
 bubble-shooter.ch
 abc.cfedrer.cloudns.ch
+*.conradical.ch
+conradical.ch
 ammo.demoteam.ch
 *.dreiplay.ch
 dreiplay.ch
@@ -3023,6 +3025,8 @@ classroom30x.com
 classroom4x.com
 *.classroom60x.com
 classroom60x.com
+*.classroom6x.com
+classroom6x.com
 *.classroom6x-game.com
 classroom6x-game.com
 *.classroom80x.com
