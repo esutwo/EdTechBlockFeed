@@ -711,6 +711,7 @@ maruwa-drive.vercel.app
 masons1v1.vercel.app
 math-class.vercel.app
 math-lessons.vercel.app
+mathawesome-sauce.vercel.app
 mathclass-pi.vercel.app
 mathdefenders.vercel.app
 merge-conflict-drab.vercel.app
@@ -2179,8 +2180,10 @@ mathkit.s3.dualstack.us-east-1.amazonaws.com
 st3lla.s3.dualstack.us-east-1.amazonaws.com
 strawberri-261110-p2cvcz.s3.dualstack.us-east-1.amazonaws.com
 strawbloom.s3.dualstack.us-east-1.amazonaws.com
+sumimath.s3.dualstack.us-east-1.amazonaws.com
 superbull.s3.dualstack.us-east-1.amazonaws.com
 st3lla.s3-fips.dualstack.us-east-1.amazonaws.com
+sumimath.s3-fips.dualstack.us-east-1.amazonaws.com
 thinkbabyy.s3-fips.dualstack.us-east-1.amazonaws.com
 bullbstlol.s3.us-east-1.amazonaws.com
 bulliscute.s3.us-east-1.amazonaws.com
@@ -2196,10 +2199,12 @@ schoolwork5.s3.us-east-1.amazonaws.com
 st3lla.s3.us-east-1.amazonaws.com
 strawberri-261110-p2cvcz.s3.us-east-1.amazonaws.com
 strawbloom.s3.us-east-1.amazonaws.com
+sumimath.s3.us-east-1.amazonaws.com
 superbull.s3.us-east-1.amazonaws.com
 superreadsheets.s3.us-east-1.amazonaws.com
 thinkbabyy.s3.us-east-1.amazonaws.com
 st3lla.s3-fips.us-east-1.amazonaws.com
+sumimath.s3-fips.us-east-1.amazonaws.com
 thinkbabyy.s3-fips.us-east-1.amazonaws.com
 bluehaven-studyhub-6.s3.us-east-2.amazonaws.com
 cedarbrook-learnspot-9.s3.us-east-2.amazonaws.com
@@ -3435,7 +3440,10 @@ doublespeakgames.com
 doublewordle.com
 *.downandoutgames.com
 downandoutgames.com
+cvv.dpdenton.com
 idk-w.dpdenton.com
+qfjun.dpdenton.com
+wnpt.dpdenton.com
 *.dragonawaken.com
 dragonawaken.com
 *.dragonsprophetthegame.com
@@ -7920,6 +7928,8 @@ slopegamefree.com
 slopegameonline.com
 *.slopeonline3d.com
 slopeonline3d.com
+frogiee.slpssupersearch.com
+math.slpssupersearch.com
 *.sm64games.com
 sm64games.com
 playroom.smartgames.com
@@ -8515,6 +8525,8 @@ acyl.thesqueakandoilchart.com
 thetexttospeech.com
 *.thetinyfishing.com
 thetinyfishing.com
+desync.thevoiceexchange.com
+ext.thevoiceexchange.com
 santaxmas.thevoiceexchange.com
 *.thewebsitesbridge.com
 thewebsitesbridge.com
@@ -16842,6 +16854,7 @@ grow-agarden.io
 growden.io
 *.gulper.io
 gulper.io
+arcade.happylight.io
 *.hazmobfps.io
 hazmobfps.io
 *.head-soccer.io
@@ -21309,7 +21322,9 @@ roblox.org
 roblox-unblocked.org
 *.robloxunblocked.org
 robloxunblocked.org
+lightworks.rockinghameducationalfoundation.org
 meoww.rockinghameducationalfoundation.org
+woah.rockinghameducationalfoundation.org
 *.rollingball.org
 rollingball.org
 *.run3.org
@@ -22185,6 +22200,7 @@ crazygamesunblocked.site
 cutedressup.site
 *.dylanclient.site
 dylanclient.site
+wages-amount-56232105.figma.site
 *.fireboyandwatergirl.site
 fireboyandwatergirl.site
 *.freeplays.site

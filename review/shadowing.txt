@@ -227,6 +227,7 @@ creativeidea.segvlab.com	confirmed	different-servers-than-parent	youtube:4S2ONHp
 cs.nostalgia.ar	pending	different-servers-than-parent	list:josuha-games
 curiousphysics.paken.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 curiousscience.garoli.com.mx	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+cvv.dpdenton.com	confirmed	different-servers-than-parent	youtube:CYr_s5UjomA
 cyber-steel.ai.studio	confirmed	different-servers-than-parent	github-readme:no7z/awesome-built-games
 dauafupdate.104-243-38-18.backname.io	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dauafwww.update.www.104-243-38-18.backname.io	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -243,6 +244,7 @@ db2.statisticscontest.com	pending	cname->dxfs8oudtue2e.cloudfront.net	list:josuh
 db2.theducklair.com	pending	cname->d23a4iouv6tlkq.cloudfront.net,different-servers-than-parent	list:josuha-games
 deend.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 deephook.mobx.games	confirmed	cname->d7r6vx111wgoq.cloudfront.net,different-servers-than-parent	github-readme:JefferyLee/awesome-vibe-coded-apps
+desync.thevoiceexchange.com	confirmed	different-servers-than-parent	youtube:CYr_s5UjomA
 dev.gwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.login.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.nwww.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -295,6 +297,7 @@ english.rusticrivergear.com	confirmed	different-servers-than-parent	aggregator:h
 entrance.epind.tk	confirmed	different-servers-than-parent	youtube:uTyED8gM6JQ
 estra.daterchips.com	confirmed	different-servers-than-parent	youtube:mya3dlVGafU
 eta.tozsugianto.com	confirmed	different-servers-than-parent	youtube:0QWi8UAr2gA
+ext.thevoiceexchange.com	confirmed	different-servers-than-parent	youtube:CYr_s5UjomA
 fablelist.000ooo.ooo	confirmed	cname->fengyiqicoder.github.io	github:fengyiqicoder/awesome-fable-5.2
 family.touchgrassnow.org	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 faya.togetherings.org	pending	cname->togetherings-org.github.io,different-servers-than-parent	github:togetherings-org/edugame-kit
@@ -341,9 +344,11 @@ garden.gameanything.cc	pending	different-servers-than-parent	github-readme:HKUDS
 gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 gbz0dtl907.hjshop.net	confirmed	different-servers-than-parent	youtube:Eco6Cyw83ZA
 gclassroom.storage.googleapis.com	confirmed	different-servers-than-parent	youtube:G5OEb1P0lhs
+gdwasm.xcv.cx	pending	different-servers-than-parent	list:josuha-games
 gfufgf.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 gfufgfgth.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 ggjfs.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+gitlab.io-games.com	pending	different-servers-than-parent	list:josuha-games
 giving.learn-turbo.org	confirmed	different-servers-than-parent	youtube:h_OgHGklLRo
 goguardian.g2g.asia	confirmed	different-servers-than-parent	youtube:cXGAb01fshw
 goguardian2.g2g.asia	confirmed	different-servers-than-parent	youtube:cXGAb01fshw
@@ -355,6 +360,7 @@ goodmathsir.srivaishnavam.org.au	confirmed	different-servers-than-parent	aggrega
 goodmathsirok.srivaishnavam.org.au	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 goodtung.roje.com.br	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 googmamdir.parcomunica.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+got.gtarcade.com	pending	different-servers-than-parent	list:josuha-games
 grames.jogr.tech	confirmed	different-servers-than-parent	github:joshgrul/grames
 greenlight.tanenbaumchat.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 grove.cloud.suliaotongwang.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -514,12 +520,16 @@ q3.pieter.com	pending	different-servers-than-parent	aggregator:https://raw.githu
 qasar.hciledcloud.com	confirmed	different-servers-than-parent	youtube:PxWs2C12u2M
 qasar.syn-ack.eu	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 qasar.urrutia.us	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
+qfjun.dpdenton.com	confirmed	different-servers-than-parent	youtube:CYr_s5UjomA
 qponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 quotes.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+rammer.nana.englishrealm.ca	pending	different-servers-than-parent	youtube:xORV7ef2jNM
 rammer.nana.fenix-soft.ru	pending	different-servers-than-parent	youtube:xORV7ef2jNM
+rammer.nana.ghettohotels.com	pending	different-servers-than-parent	youtube:xORV7ef2jNM
 rammer.nana.null-t.org	pending	different-servers-than-parent	youtube:xORV7ef2jNM
 rammer.nana.petefield.com	pending	different-servers-than-parent	youtube:xORV7ef2jNM
 rammer.nana.shluhi-msk.xyz	pending	different-servers-than-parent	youtube:xORV7ef2jNM
+rammer.nana.spoofomatic.com	pending	different-servers-than-parent	youtube:xORV7ef2jNM
 rawoprrrrawirpoeiwafazzz.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 rawrwoariapwriaw.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 rc-1207.shiwo.org	pending	different-servers-than-parent	youtube:xORV7ef2jNM
@@ -672,6 +682,7 @@ vps.15-204-116-29.my.local-ip.co	confirmed	different-servers-than-parent	aggrega
 vrdtesucksatfortnite.clicademia.com	confirmed	different-servers-than-parent	youtube:26zKZ7pqrFs
 vu0f9yd9.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 w.afba2694552b4a73.2ww63sh5zc1fkxwt.website123.giize.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+wages-amount-56232105.figma.site	confirmed	different-servers-than-parent	youtube:sHIUpDqqkpY
 web.pocketparty.app	confirmed	cname->pocket-party-dev.web.app	github-readme:drewbitt/browser-game-night
 wee.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 well.roje.com.br	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -689,6 +700,7 @@ whm.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:f
 whm.uwqmdau.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 whm.www.update.104-243-38-18.backname.io	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 whm.wwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+wnpt.dpdenton.com	confirmed	different-servers-than-parent	youtube:CYr_s5UjomA
 wordpress.dev.yuzu-1.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 words.gandhinagar.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 work.casaskrater.cl	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
@@ -697,11 +709,10 @@ work.grilli.cl	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 work.joe-ac-lawsuit.info	confirmed	different-servers-than-parent	youtube:5JmatdERrHw
 work.raps.net.au	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 work.webinfinite.com	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
-worship.saintpatricahealth.xyz	pending	different-servers-than-parent	youtube:fQwb-qCc6v4
 wp.nmyjjas.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+wreck-it.gameanything.cc	pending	different-servers-than-parent	github-readme:HKUDS/Game-Anything
 wwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 x5kzw0j7k1.shadowsushi.com	confirmed	different-servers-than-parent	youtube:0QWi8UAr2gA
-xcloud.inknetworks.site	pending	different-servers-than-parent	youtube:OcoTh-ghHJs
 xoeand.glamourfreaks.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 yd0yf9ydpyr.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 ydmcwapp.hikaru.wan64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -718,8 +729,8 @@ zlami.unibutton.com	confirmed	different-servers-than-parent	aggregator:https://r
 
 # Parent domains with 3+ discovered subdomains in the last 14 days:
 # parent	subdomains	examples
-accesscam.org	45	0notexistsdev.update.cyberspeedtech.accesscam.org 210dev.cyberspeedtech.accesscam.org 2update.poc-cicd.bebanndakorou-scandj.accesscam.org 43staging.7053dev.update.cyberspeedtech.accesscam.org 43update.cyberspeedtech.accesscam.org
-bitbucket.io	41	1v1-lol-unblocked.bitbucket.io 1v1lol-unblocked.bitbucket.io 3kh0.bitbucket.io 67clicker.bitbucket.io 6x-classroom.bitbucket.io
+bitbucket.io	46	1v1-lol-unblocked.bitbucket.io 1v1lol-unblocked.bitbucket.io 3kh0.bitbucket.io 67clicker.bitbucket.io 6x-classroom.bitbucket.io
+accesscam.org	44	0notexistsdev.update.cyberspeedtech.accesscam.org 210dev.cyberspeedtech.accesscam.org 2update.poc-cicd.bebanndakorou-scandj.accesscam.org 43staging.7053dev.update.cyberspeedtech.accesscam.org 43update.cyberspeedtech.accesscam.org
 vpn64.de	41	a.yuzu-4.vpn64.de au.yuzu-4.vpn64.de beta.e.yuzu-4.vpn64.de blog.da.yuzu-4.vpn64.de dev.gwwea.yuzu-4.vpn64.de
 backname.io	13	0dev.update.104-243-38-18.backname.io 0uxsocen.update.104-243-38-18.backname.io 10whm.whm.update.104-243-38-18.backname.io 3w8eu7tf2t29z0iw.update.104-243-38-18.backname.io 650update.104-243-38-18.backname.io
 com.ar	12	afsimracing.com.ar basejuegos.com.ar bonatik.com.ar bull.leonbenasayag.com.ar canutoregala.com.ar
@@ -730,6 +741,8 @@ hciledcloud.com	6	cinera.hciledcloud.com flvr.hciledcloud.com qasar.hciledcloud.
 syn-ack.eu	5	flver.syn-ack.eu kite.syn-ack.eu qasar.syn-ack.eu studyhub.syn-ack.eu sumi.syn-ack.eu
 g2g.asia	5	goguardian.g2g.asia goguardian2.g2g.asia goguardian3.g2g.asia goguardian4.g2g.asia goguardian5.g2g.asia
 clicademia.com	5	hotdog.clicademia.com hotdoggoodatfortnite.clicademia.com hotdoggy.clicademia.com vdrtes.clicademia.com vrdtesucksatfortnite.clicademia.com
+pantaleonsoft.com	4	activenotebook.pantaleonsoft.com bees.pantaleonsoft.com day.pantaleonsoft.com educationaljobs.pantaleonsoft.com
+dpdenton.com	4	cvv.dpdenton.com idk-w.dpdenton.com qfjun.dpdenton.com wnpt.dpdenton.com
 googleapis.com	4	gclassroom.storage.googleapis.com instructure.storage.googleapis.com ixlwork.storage.googleapis.com opiumbest.storage.googleapis.com
 rublconxray.com	4	lunar.rublconxray.com studyhub.rublconxray.com tungtung.rublconxray.com utopia.rublconxray.com
 trustpty.com	4	lunar.trustpty.com studyhub.trustpty.com tungtung.trustpty.com utopia.trustpty.com
@@ -738,10 +751,13 @@ hardinmt.com	3	cancer.hardinmt.com cancerhealth.hardinmt.com health.hardinmt.com
 alltutors.org	3	db.alltutors.org db2.alltutors.org duck.alltutors.org
 exampredictor.org	3	db.exampredictor.org db2.exampredictor.org duck.exampredictor.org
 quackprep.com	3	db.quackprep.com db2.quackprep.com duck.quackprep.com
+thevoiceexchange.com	3	desync.thevoiceexchange.com ext.thevoiceexchange.com santaxmas.thevoiceexchange.com
 catnode.de	3	dodge.catnode.de interstellar.catnode.de tung.catnode.de
 72745.com	3	dvv8mouqp2.72745.com lhwwvliajg.72745.com lpirl68qlb.72745.com
 com.co	3	eaglecraft.com.co eaglercraft.com.co gombis.com.co
 vexr.dev	3	eaglercraft-launcher.vexr.dev eaglercraft.vexr.dev larp.vexr.dev
+slpssupersearch.com	3	education.slpssupersearch.com frogiee.slpssupersearch.com math.slpssupersearch.com
 malenkiy-karavan.ru	3	flver.malenkiy-karavan.ru interstellar.malenkiy-karavan.ru voya.malenkiy-karavan.ru
 urrutia.us	3	flver.urrutia.us kite.urrutia.us qasar.urrutia.us
+rockinghameducationalfoundation.org	3	lightworks.rockinghameducationalfoundation.org meoww.rockinghameducationalfoundation.org woah.rockinghameducationalfoundation.org
 urdunva.com	3	studyhub.urdunva.com sumi.urdunva.com voya.urdunva.com
