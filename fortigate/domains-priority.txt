@@ -199,6 +199,7 @@ drivemad.netlify.app
 drivemadgame.netlify.app
 duck-math.netlify.app
 eaglercraft-26-2.netlify.app
+eaglercraftcentral.netlify.app
 eduquests.netlify.app
 efgames.netlify.app
 elitegameshmo.netlify.app
@@ -949,6 +950,7 @@ v0-v0-games-blond.vercel.app
 v2-disaster-arena-poki-unblocked.vercel.app
 v2steam.vercel.app
 vault-ubg.vercel.app
+vector-wake.vercel.app
 vercel-nine-wheat.vercel.app
 vertex-arcades.vercel.app
 vesperborn.vercel.app
@@ -1218,6 +1220,11 @@ thankssir.srivaishnavam.org.au
 chevrolet.autos
 *.strawberry.autos
 strawberry.autos
+bxqolepj4ygqc4rb2l6pbfsgo40howoy.lambda-url.us-east-2.on.aws
+nkvh5kmu5rxw223dljmz2jxwdu0phzir.lambda-url.us-east-2.on.aws
+nqwlrybqaoigjfvqcndtmk2oh40wozpx.lambda-url.us-east-2.on.aws
+xnndgxyrwqu5mywn7dmflhsrsm0dlyms.lambda-url.us-east-2.on.aws
+yqe2pdradlcstftsdlgu6ytvwq0egtvc.lambda-url.us-east-2.on.aws
 *.crazygames.be
 crazygames.be
 *.funnygames.be
@@ -1230,6 +1237,8 @@ kinderspelletjes.be
 mariogames.be
 *.smbgames.be
 smbgames.be
+*.catbox.beer
+catbox.beer
 edu4u.dyndns.berlin
 use.dyndns.berlin
 *.algebra.best
@@ -8918,6 +8927,7 @@ classroom6x.us.com
 contexto.us.com
 geometrydash.us.com
 motox3m.us.com
+papasgames.us.com
 poki.us.com
 tetris.us.com
 thearchive.us.com
@@ -9723,6 +9733,7 @@ gaminglab.dev
 gn-math.dev
 albertoortiz.is-a.dev
 nafis.is-a.dev
+overline.is-a.dev
 xrompf.is-a.dev
 *.learnbybuilding.dev
 learnbybuilding.dev
@@ -9828,6 +9839,7 @@ bchs.pages.dev
 beachboxingsimulator.pages.dev
 beast-games-tickets-roblox.pages.dev
 beginner-friendly-roblox-games.pages.dev
+bench-portal.pages.dev
 beras11-games.pages.dev
 best-casual-games-roblox.pages.dev
 best-couple-roblox-games.pages.dev
@@ -10962,6 +10974,7 @@ eaglercraft.nyasys.workers.dev
 nexaplay.online-nexaplay.workers.dev
 theunblockedinitiative.p2pgames.workers.dev
 gotok-beta.parepmah000.workers.dev
+titanic.polyworld.workers.dev
 bloxcraft-ubg-worker-js.rnkiddo.workers.dev
 thegoat.rnkiddo.workers.dev
 cloudgamer.sansiscool58170.workers.dev
@@ -13052,6 +13065,8 @@ ferals.io
 fightz.io
 *.filmlink.io
 filmlink.io
+*.finalboss.io
+finalboss.io
 *.fireboy-and-watergirl.io
 fireboy-and-watergirl.io
 *.fireboy-andwatergirl.io
@@ -14517,6 +14532,8 @@ helloiamarealperson.github.io
 hellomrgoodie2-eng.github.io
 hellopir2.github.io
 helpmeid.github.io
+henrik-seebach.github.io
+henrystov.github.io
 herbert2809.github.io
 herfbug.github.io
 hermes98761234.github.io
@@ -14933,6 +14950,7 @@ lin4cre.github.io
 linckers70-gif.github.io
 linglingmaster889.github.io
 linkingtechnologies.github.io
+linuskon.github.io
 lion-games.github.io
 lionroar28.github.io
 liotabib2006-lgtm.github.io
@@ -22207,11 +22225,14 @@ calcsolverpro.site
 gremlin-child-studios.my.canva.site
 *.cargames.site
 cargames.site
+nightline-coast-drive.basicdough1.chatgpt.site
 pokemon-follower-snake.bknepprath.chatgpt.site
+nordschleife-time-attack.davidiach.chatgpt.site
 crocsandalligators.footballwars.chatgpt.site
 linha-de-mare-arcade.hycept.chatgpt.site
 starlight-route.inwardcanopy1.chatgpt.site
 echo-bat-afterlight.kbanc.chatgpt.site
+voltitan-arcade.kenyax.chatgpt.site
 wildfold.l-cundric.chatgpt.site
 solstice-lantern-drift.multiballer.chatgpt.site
 changfeng-guizang.op7418.chatgpt.site
