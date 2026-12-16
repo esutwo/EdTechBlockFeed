@@ -50,6 +50,8 @@ teleplay.ai
 apateon.app
 *.arcadiagames.app
 arcadiagames.app
+*.artcoding-game.app
+artcoding-game.app
 *.base44.app
 base44.app
 *.basketballstars.app
@@ -2154,6 +2156,7 @@ cleverlearning.s3.amazonaws.com
 fern-261203-fequiy.s3.amazonaws.com
 fklarpers.s3.amazonaws.com
 lessonloft.s3.amazonaws.com
+lightspeeds.s3.amazonaws.com
 maplelearn.s3.amazonaws.com
 mathkit.s3.amazonaws.com
 notehaven.s3.amazonaws.com
@@ -5923,6 +5926,8 @@ ludoliminal.com
 ludorex.com
 *.ludoteka.com
 ludoteka.com
+*.lullwoodgame.com
+lullwoodgame.com
 *.lululataupe.com
 lululataupe.com
 *.lupzogames.com
@@ -18563,6 +18568,7 @@ d19rpxbov1cm40.cloudfront.net
 d1ayloh2acu2ga.cloudfront.net
 d1b37nav7ubkpu.cloudfront.net
 d1b8zsan60tues.cloudfront.net
+d1bb3w1h8fhcci.cloudfront.net
 d1czbqnmg1zv5y.cloudfront.net
 d1e2zo084cz3w4.cloudfront.net
 d1imv5hmyw4kfp.cloudfront.net
@@ -18776,6 +18782,8 @@ escaperoad.net
 escaperoad2.net
 *.evowars.net
 evowars.net
+*.explorersmap.net
+explorersmap.net
 *.extreme-games.net
 extreme-games.net
 *.farmerama.net
