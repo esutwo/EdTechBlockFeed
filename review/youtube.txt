@@ -44,16 +44,17 @@ unblocked discord school	core	4	57	0	0	0	-
 # configured query covers. To use one, add it to queries in sources.toml.
 # phrase	videos
 school chromebook games	29
-links unblocked websites	25
-websites links unblocked	22
+links unblocked websites	26
+websites links unblocked	23
 opens school chromebook games	21
-school chromebook {year} new	18
-unblocker websites links unblocked	18
-mystery unblocker websites links	17
-new mystery unblocker websites	17
+school chromebook {year} new	19
+unblocker websites links unblocked	19
+mystery unblocker websites links	18
+new mystery unblocker websites	18
 unblocked games for school	12
 school chromebook gaming	11
 school chromebook gaming browsing	10
+links for school	10
 calculator secret opens school	9
 secret opens school chromebook	9
 unblocked gameplay preview	9
@@ -62,12 +63,11 @@ chromebook gaming browsing etc	8
 games for school {year}	8
 trick opens school chromebook	8
 unlocks school chromebook games	8
-links for school	8
 school chromebooks	8
+unblockers websites links	7
 play at school	6
 unblocked games website	6
 unblocked game	6
-calculator code unlocks school	5
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
@@ -89,6 +89,7 @@ UCLDQA3YABup_PkBPc9VQDkQ	5	2026-12-16	WireKaz - Best unblocked games
 UCjsLgkS_hPHz0cBAzu7gMEw	5	2026-12-15	Highway Hesi
 UC51uj1OPvyMjxkfOXqcx7xA	4	2026-12-16	cromebook 1
 UCISu3TDDGnDX1C9IzqC3p6Q	4	2026-12-15	Cruzeprods!
+UCShAj8m6NNiAZPY4ToqSK-w	4	2026-12-16	Tech insider 
 UCW7-y5r0IrqTOTPGIMQTh6A	4	2026-12-16	Historias Mafiosas
 UClRfhbf3Er6Br4RkEuz0k4g	4	2026-12-15	Teddo 
 UC1huXyQF0nXQqdlM8Zxy00g	3	2026-12-16	Cromebook 1
@@ -96,15 +97,14 @@ UC3KyvEjjNDj-4StVLDs5DdA	3	2026-12-15	I Wanna Be Famous
 UC86j9uxiHpWDBCU4foYS7LQ	3	2026-12-16	Arcadino
 UCJ6-81NVuKHUAZllOcygTGA	3	2026-12-15	Playmap Gaming
 UCLRM_PfQi2BGFsqVyDgH7Sg	3	2026-12-16	Bloom Therapy
-UCShAj8m6NNiAZPY4ToqSK-w	3	2026-12-15	Tech insider 
+UCb7rllTPaHB2VGOylr0NvnQ	3	2026-12-16	Christopher 2U
 UCgvvRo1zM_yTbueTaoBKSVw	3	2026-12-15	UnblockedGamesLegend
+UChh8vqxQYBmwrBNV-LOlSXA	3	2026-12-16	Unblocked Game Galaxy
+UCiCWHHXzUZNlw236ee43dHw	3	2026-12-16	Sk Techh
 UCrn27wbkGa_32-APv4EzZxQ	3	2026-12-15	Canguro Math
 UC-DnYDWN8ejz2TQIykwskfg	2	2026-12-16	shushlad
 UCFZ4dstHXlZrTMU2R5AAMEQ	2	2026-12-16	robloxdevhelp
 UCTfPtnKzvF4RqXOLCfvpUeA	2	2026-12-15	HH GRACE
-UCb7rllTPaHB2VGOylr0NvnQ	2	2026-12-15	Christopher 2U
-UChh8vqxQYBmwrBNV-LOlSXA	2	2026-12-15	Unblocked Game Galaxy
-UCiCWHHXzUZNlw236ee43dHw	2	2026-12-15	Sk Techh
 UCmWtD5sHS8qX3vihY-D0gTw	2	2026-12-16	Z3RO
 UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 UCvt2HBVcz-d6Fa5vW8vD8Zg	2	2026-12-15	ManiMan

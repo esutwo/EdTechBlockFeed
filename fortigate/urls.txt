@@ -167,8 +167,7 @@ cdn.esm.sh/gh/gn-math/*
 cdn.esm.sh/gh/googleaccountuser/myfirstrepo/*
 cdn.esm.sh/gh/googleaccountuser/myfirstrepo@*
 cdn.esm.sh/gh/grilledcheesehub/*
-cdn.esm.sh/gh/hameslabybu-web/svg/*
-cdn.esm.sh/gh/hameslabybu-web/svg@*
+cdn.esm.sh/gh/hameslabybu-web/*
 cdn.esm.sh/gh/hr9041139-source/*
 cdn.esm.sh/gh/humid-mouse48/*
 cdn.esm.sh/gh/ielevy/yllw/*
@@ -442,8 +441,7 @@ cdn.githubraw.com/gn-math/*
 cdn.githubraw.com/googleaccountuser/myfirstrepo/*
 cdn.githubraw.com/googleaccountuser/myfirstrepo@*
 cdn.githubraw.com/grilledcheesehub/*
-cdn.githubraw.com/hameslabybu-web/svg/*
-cdn.githubraw.com/hameslabybu-web/svg@*
+cdn.githubraw.com/hameslabybu-web/*
 cdn.githubraw.com/hr9041139-source/*
 cdn.githubraw.com/humid-mouse48/*
 cdn.githubraw.com/ielevy/yllw/*
@@ -668,8 +666,7 @@ cdn.jsdelivr.net.cn/combine/gh/gn-math/*
 cdn.jsdelivr.net.cn/combine/gh/googleaccountuser/myfirstrepo/*
 cdn.jsdelivr.net.cn/combine/gh/googleaccountuser/myfirstrepo@*
 cdn.jsdelivr.net.cn/combine/gh/grilledcheesehub/*
-cdn.jsdelivr.net.cn/combine/gh/hameslabybu-web/svg/*
-cdn.jsdelivr.net.cn/combine/gh/hameslabybu-web/svg@*
+cdn.jsdelivr.net.cn/combine/gh/hameslabybu-web/*
 cdn.jsdelivr.net.cn/combine/gh/hr9041139-source/*
 cdn.jsdelivr.net.cn/combine/gh/humid-mouse48/*
 cdn.jsdelivr.net.cn/combine/gh/ielevy/yllw/*
@@ -893,8 +890,7 @@ cdn.jsdelivr.net.cn/gh/gn-math/*
 cdn.jsdelivr.net.cn/gh/googleaccountuser/myfirstrepo/*
 cdn.jsdelivr.net.cn/gh/googleaccountuser/myfirstrepo@*
 cdn.jsdelivr.net.cn/gh/grilledcheesehub/*
-cdn.jsdelivr.net.cn/gh/hameslabybu-web/svg/*
-cdn.jsdelivr.net.cn/gh/hameslabybu-web/svg@*
+cdn.jsdelivr.net.cn/gh/hameslabybu-web/*
 cdn.jsdelivr.net.cn/gh/hr9041139-source/*
 cdn.jsdelivr.net.cn/gh/humid-mouse48/*
 cdn.jsdelivr.net.cn/gh/ielevy/yllw/*
@@ -1212,8 +1208,7 @@ cdn.jsdelivr.net/combine/gh/gn-math/*
 cdn.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo/*
 cdn.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo@*
 cdn.jsdelivr.net/combine/gh/grilledcheesehub/*
-cdn.jsdelivr.net/combine/gh/hameslabybu-web/svg/*
-cdn.jsdelivr.net/combine/gh/hameslabybu-web/svg@*
+cdn.jsdelivr.net/combine/gh/hameslabybu-web/*
 cdn.jsdelivr.net/combine/gh/hr9041139-source/*
 cdn.jsdelivr.net/combine/gh/humid-mouse48/*
 cdn.jsdelivr.net/combine/gh/ielevy/yllw/*
@@ -1437,8 +1432,7 @@ cdn.jsdelivr.net/gh/gn-math/*
 cdn.jsdelivr.net/gh/googleaccountuser/myfirstrepo/*
 cdn.jsdelivr.net/gh/googleaccountuser/myfirstrepo@*
 cdn.jsdelivr.net/gh/grilledcheesehub/*
-cdn.jsdelivr.net/gh/hameslabybu-web/svg/*
-cdn.jsdelivr.net/gh/hameslabybu-web/svg@*
+cdn.jsdelivr.net/gh/hameslabybu-web/*
 cdn.jsdelivr.net/gh/hr9041139-source/*
 cdn.jsdelivr.net/gh/humid-mouse48/*
 cdn.jsdelivr.net/gh/ielevy/yllw/*
@@ -1758,8 +1752,7 @@ cdn.jsdmirror.com/combine/gh/gn-math/*
 cdn.jsdmirror.com/combine/gh/googleaccountuser/myfirstrepo/*
 cdn.jsdmirror.com/combine/gh/googleaccountuser/myfirstrepo@*
 cdn.jsdmirror.com/combine/gh/grilledcheesehub/*
-cdn.jsdmirror.com/combine/gh/hameslabybu-web/svg/*
-cdn.jsdmirror.com/combine/gh/hameslabybu-web/svg@*
+cdn.jsdmirror.com/combine/gh/hameslabybu-web/*
 cdn.jsdmirror.com/combine/gh/hr9041139-source/*
 cdn.jsdmirror.com/combine/gh/humid-mouse48/*
 cdn.jsdmirror.com/combine/gh/ielevy/yllw/*
@@ -1983,8 +1976,7 @@ cdn.jsdmirror.com/gh/gn-math/*
 cdn.jsdmirror.com/gh/googleaccountuser/myfirstrepo/*
 cdn.jsdmirror.com/gh/googleaccountuser/myfirstrepo@*
 cdn.jsdmirror.com/gh/grilledcheesehub/*
-cdn.jsdmirror.com/gh/hameslabybu-web/svg/*
-cdn.jsdmirror.com/gh/hameslabybu-web/svg@*
+cdn.jsdmirror.com/gh/hameslabybu-web/*
 cdn.jsdmirror.com/gh/hr9041139-source/*
 cdn.jsdmirror.com/gh/humid-mouse48/*
 cdn.jsdmirror.com/gh/ielevy/yllw/*
@@ -2302,8 +2294,7 @@ cdn.statically.io/gh/gn-math/*
 cdn.statically.io/gh/googleaccountuser/myfirstrepo/*
 cdn.statically.io/gh/googleaccountuser/myfirstrepo@*
 cdn.statically.io/gh/grilledcheesehub/*
-cdn.statically.io/gh/hameslabybu-web/svg/*
-cdn.statically.io/gh/hameslabybu-web/svg@*
+cdn.statically.io/gh/hameslabybu-web/*
 cdn.statically.io/gh/hr9041139-source/*
 cdn.statically.io/gh/humid-mouse48/*
 cdn.statically.io/gh/ielevy/yllw/*
@@ -2527,8 +2518,7 @@ cdn.staticdelivr.com/combine/gh/gn-math/*
 cdn.staticdelivr.com/combine/gh/googleaccountuser/myfirstrepo/*
 cdn.staticdelivr.com/combine/gh/googleaccountuser/myfirstrepo@*
 cdn.staticdelivr.com/combine/gh/grilledcheesehub/*
-cdn.staticdelivr.com/combine/gh/hameslabybu-web/svg/*
-cdn.staticdelivr.com/combine/gh/hameslabybu-web/svg@*
+cdn.staticdelivr.com/combine/gh/hameslabybu-web/*
 cdn.staticdelivr.com/combine/gh/hr9041139-source/*
 cdn.staticdelivr.com/combine/gh/humid-mouse48/*
 cdn.staticdelivr.com/combine/gh/ielevy/yllw/*
@@ -2752,8 +2742,7 @@ cdn.staticdelivr.com/gh/gn-math/*
 cdn.staticdelivr.com/gh/googleaccountuser/myfirstrepo/*
 cdn.staticdelivr.com/gh/googleaccountuser/myfirstrepo@*
 cdn.staticdelivr.com/gh/grilledcheesehub/*
-cdn.staticdelivr.com/gh/hameslabybu-web/svg/*
-cdn.staticdelivr.com/gh/hameslabybu-web/svg@*
+cdn.staticdelivr.com/gh/hameslabybu-web/*
 cdn.staticdelivr.com/gh/hr9041139-source/*
 cdn.staticdelivr.com/gh/humid-mouse48/*
 cdn.staticdelivr.com/gh/ielevy/yllw/*
@@ -3071,8 +3060,7 @@ code.webcache.cn/combine/gh/gn-math/*
 code.webcache.cn/combine/gh/googleaccountuser/myfirstrepo/*
 code.webcache.cn/combine/gh/googleaccountuser/myfirstrepo@*
 code.webcache.cn/combine/gh/grilledcheesehub/*
-code.webcache.cn/combine/gh/hameslabybu-web/svg/*
-code.webcache.cn/combine/gh/hameslabybu-web/svg@*
+code.webcache.cn/combine/gh/hameslabybu-web/*
 code.webcache.cn/combine/gh/hr9041139-source/*
 code.webcache.cn/combine/gh/humid-mouse48/*
 code.webcache.cn/combine/gh/ielevy/yllw/*
@@ -3296,8 +3284,7 @@ code.webcache.cn/gh/gn-math/*
 code.webcache.cn/gh/googleaccountuser/myfirstrepo/*
 code.webcache.cn/gh/googleaccountuser/myfirstrepo@*
 code.webcache.cn/gh/grilledcheesehub/*
-code.webcache.cn/gh/hameslabybu-web/svg/*
-code.webcache.cn/gh/hameslabybu-web/svg@*
+code.webcache.cn/gh/hameslabybu-web/*
 code.webcache.cn/gh/hr9041139-source/*
 code.webcache.cn/gh/humid-mouse48/*
 code.webcache.cn/gh/ielevy/yllw/*
@@ -3665,8 +3652,7 @@ esm.sh/gh/gn-math/*
 esm.sh/gh/googleaccountuser/myfirstrepo/*
 esm.sh/gh/googleaccountuser/myfirstrepo@*
 esm.sh/gh/grilledcheesehub/*
-esm.sh/gh/hameslabybu-web/svg/*
-esm.sh/gh/hameslabybu-web/svg@*
+esm.sh/gh/hameslabybu-web/*
 esm.sh/gh/hr9041139-source/*
 esm.sh/gh/humid-mouse48/*
 esm.sh/gh/ielevy/yllw/*
@@ -3941,8 +3927,7 @@ fastly.jsdelivr.net/combine/gh/gn-math/*
 fastly.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo/*
 fastly.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo@*
 fastly.jsdelivr.net/combine/gh/grilledcheesehub/*
-fastly.jsdelivr.net/combine/gh/hameslabybu-web/svg/*
-fastly.jsdelivr.net/combine/gh/hameslabybu-web/svg@*
+fastly.jsdelivr.net/combine/gh/hameslabybu-web/*
 fastly.jsdelivr.net/combine/gh/hr9041139-source/*
 fastly.jsdelivr.net/combine/gh/humid-mouse48/*
 fastly.jsdelivr.net/combine/gh/ielevy/yllw/*
@@ -4166,8 +4151,7 @@ fastly.jsdelivr.net/gh/gn-math/*
 fastly.jsdelivr.net/gh/googleaccountuser/myfirstrepo/*
 fastly.jsdelivr.net/gh/googleaccountuser/myfirstrepo@*
 fastly.jsdelivr.net/gh/grilledcheesehub/*
-fastly.jsdelivr.net/gh/hameslabybu-web/svg/*
-fastly.jsdelivr.net/gh/hameslabybu-web/svg@*
+fastly.jsdelivr.net/gh/hameslabybu-web/*
 fastly.jsdelivr.net/gh/hr9041139-source/*
 fastly.jsdelivr.net/gh/humid-mouse48/*
 fastly.jsdelivr.net/gh/ielevy/yllw/*
@@ -4485,8 +4469,7 @@ gcore.jsdelivr.net/combine/gh/gn-math/*
 gcore.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo/*
 gcore.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo@*
 gcore.jsdelivr.net/combine/gh/grilledcheesehub/*
-gcore.jsdelivr.net/combine/gh/hameslabybu-web/svg/*
-gcore.jsdelivr.net/combine/gh/hameslabybu-web/svg@*
+gcore.jsdelivr.net/combine/gh/hameslabybu-web/*
 gcore.jsdelivr.net/combine/gh/hr9041139-source/*
 gcore.jsdelivr.net/combine/gh/humid-mouse48/*
 gcore.jsdelivr.net/combine/gh/ielevy/yllw/*
@@ -4710,8 +4693,7 @@ gcore.jsdelivr.net/gh/gn-math/*
 gcore.jsdelivr.net/gh/googleaccountuser/myfirstrepo/*
 gcore.jsdelivr.net/gh/googleaccountuser/myfirstrepo@*
 gcore.jsdelivr.net/gh/grilledcheesehub/*
-gcore.jsdelivr.net/gh/hameslabybu-web/svg/*
-gcore.jsdelivr.net/gh/hameslabybu-web/svg@*
+gcore.jsdelivr.net/gh/hameslabybu-web/*
 gcore.jsdelivr.net/gh/hr9041139-source/*
 gcore.jsdelivr.net/gh/humid-mouse48/*
 gcore.jsdelivr.net/gh/ielevy/yllw/*
@@ -5029,8 +5011,7 @@ jsd.cdn.zzko.cn/combine/gh/gn-math/*
 jsd.cdn.zzko.cn/combine/gh/googleaccountuser/myfirstrepo/*
 jsd.cdn.zzko.cn/combine/gh/googleaccountuser/myfirstrepo@*
 jsd.cdn.zzko.cn/combine/gh/grilledcheesehub/*
-jsd.cdn.zzko.cn/combine/gh/hameslabybu-web/svg/*
-jsd.cdn.zzko.cn/combine/gh/hameslabybu-web/svg@*
+jsd.cdn.zzko.cn/combine/gh/hameslabybu-web/*
 jsd.cdn.zzko.cn/combine/gh/hr9041139-source/*
 jsd.cdn.zzko.cn/combine/gh/humid-mouse48/*
 jsd.cdn.zzko.cn/combine/gh/ielevy/yllw/*
@@ -5254,8 +5235,7 @@ jsd.cdn.zzko.cn/gh/gn-math/*
 jsd.cdn.zzko.cn/gh/googleaccountuser/myfirstrepo/*
 jsd.cdn.zzko.cn/gh/googleaccountuser/myfirstrepo@*
 jsd.cdn.zzko.cn/gh/grilledcheesehub/*
-jsd.cdn.zzko.cn/gh/hameslabybu-web/svg/*
-jsd.cdn.zzko.cn/gh/hameslabybu-web/svg@*
+jsd.cdn.zzko.cn/gh/hameslabybu-web/*
 jsd.cdn.zzko.cn/gh/hr9041139-source/*
 jsd.cdn.zzko.cn/gh/humid-mouse48/*
 jsd.cdn.zzko.cn/gh/ielevy/yllw/*
@@ -5573,8 +5553,7 @@ jsd.liiiu.cn/combine/gh/gn-math/*
 jsd.liiiu.cn/combine/gh/googleaccountuser/myfirstrepo/*
 jsd.liiiu.cn/combine/gh/googleaccountuser/myfirstrepo@*
 jsd.liiiu.cn/combine/gh/grilledcheesehub/*
-jsd.liiiu.cn/combine/gh/hameslabybu-web/svg/*
-jsd.liiiu.cn/combine/gh/hameslabybu-web/svg@*
+jsd.liiiu.cn/combine/gh/hameslabybu-web/*
 jsd.liiiu.cn/combine/gh/hr9041139-source/*
 jsd.liiiu.cn/combine/gh/humid-mouse48/*
 jsd.liiiu.cn/combine/gh/ielevy/yllw/*
@@ -5798,8 +5777,7 @@ jsd.liiiu.cn/gh/gn-math/*
 jsd.liiiu.cn/gh/googleaccountuser/myfirstrepo/*
 jsd.liiiu.cn/gh/googleaccountuser/myfirstrepo@*
 jsd.liiiu.cn/gh/grilledcheesehub/*
-jsd.liiiu.cn/gh/hameslabybu-web/svg/*
-jsd.liiiu.cn/gh/hameslabybu-web/svg@*
+jsd.liiiu.cn/gh/hameslabybu-web/*
 jsd.liiiu.cn/gh/hr9041139-source/*
 jsd.liiiu.cn/gh/humid-mouse48/*
 jsd.liiiu.cn/gh/ielevy/yllw/*
@@ -6117,8 +6095,7 @@ jsd.onmicrosoft.cn/combine/gh/gn-math/*
 jsd.onmicrosoft.cn/combine/gh/googleaccountuser/myfirstrepo/*
 jsd.onmicrosoft.cn/combine/gh/googleaccountuser/myfirstrepo@*
 jsd.onmicrosoft.cn/combine/gh/grilledcheesehub/*
-jsd.onmicrosoft.cn/combine/gh/hameslabybu-web/svg/*
-jsd.onmicrosoft.cn/combine/gh/hameslabybu-web/svg@*
+jsd.onmicrosoft.cn/combine/gh/hameslabybu-web/*
 jsd.onmicrosoft.cn/combine/gh/hr9041139-source/*
 jsd.onmicrosoft.cn/combine/gh/humid-mouse48/*
 jsd.onmicrosoft.cn/combine/gh/ielevy/yllw/*
@@ -6342,8 +6319,7 @@ jsd.onmicrosoft.cn/gh/gn-math/*
 jsd.onmicrosoft.cn/gh/googleaccountuser/myfirstrepo/*
 jsd.onmicrosoft.cn/gh/googleaccountuser/myfirstrepo@*
 jsd.onmicrosoft.cn/gh/grilledcheesehub/*
-jsd.onmicrosoft.cn/gh/hameslabybu-web/svg/*
-jsd.onmicrosoft.cn/gh/hameslabybu-web/svg@*
+jsd.onmicrosoft.cn/gh/hameslabybu-web/*
 jsd.onmicrosoft.cn/gh/hr9041139-source/*
 jsd.onmicrosoft.cn/gh/humid-mouse48/*
 jsd.onmicrosoft.cn/gh/ielevy/yllw/*
@@ -6661,8 +6637,7 @@ jsd.yizex.cn/combine/gh/gn-math/*
 jsd.yizex.cn/combine/gh/googleaccountuser/myfirstrepo/*
 jsd.yizex.cn/combine/gh/googleaccountuser/myfirstrepo@*
 jsd.yizex.cn/combine/gh/grilledcheesehub/*
-jsd.yizex.cn/combine/gh/hameslabybu-web/svg/*
-jsd.yizex.cn/combine/gh/hameslabybu-web/svg@*
+jsd.yizex.cn/combine/gh/hameslabybu-web/*
 jsd.yizex.cn/combine/gh/hr9041139-source/*
 jsd.yizex.cn/combine/gh/humid-mouse48/*
 jsd.yizex.cn/combine/gh/ielevy/yllw/*
@@ -6886,8 +6861,7 @@ jsd.yizex.cn/gh/gn-math/*
 jsd.yizex.cn/gh/googleaccountuser/myfirstrepo/*
 jsd.yizex.cn/gh/googleaccountuser/myfirstrepo@*
 jsd.yizex.cn/gh/grilledcheesehub/*
-jsd.yizex.cn/gh/hameslabybu-web/svg/*
-jsd.yizex.cn/gh/hameslabybu-web/svg@*
+jsd.yizex.cn/gh/hameslabybu-web/*
 jsd.yizex.cn/gh/hr9041139-source/*
 jsd.yizex.cn/gh/humid-mouse48/*
 jsd.yizex.cn/gh/ielevy/yllw/*
@@ -7205,8 +7179,7 @@ jsdelivr.b-cdn.net/combine/gh/gn-math/*
 jsdelivr.b-cdn.net/combine/gh/googleaccountuser/myfirstrepo/*
 jsdelivr.b-cdn.net/combine/gh/googleaccountuser/myfirstrepo@*
 jsdelivr.b-cdn.net/combine/gh/grilledcheesehub/*
-jsdelivr.b-cdn.net/combine/gh/hameslabybu-web/svg/*
-jsdelivr.b-cdn.net/combine/gh/hameslabybu-web/svg@*
+jsdelivr.b-cdn.net/combine/gh/hameslabybu-web/*
 jsdelivr.b-cdn.net/combine/gh/hr9041139-source/*
 jsdelivr.b-cdn.net/combine/gh/humid-mouse48/*
 jsdelivr.b-cdn.net/combine/gh/ielevy/yllw/*
@@ -7430,8 +7403,7 @@ jsdelivr.b-cdn.net/gh/gn-math/*
 jsdelivr.b-cdn.net/gh/googleaccountuser/myfirstrepo/*
 jsdelivr.b-cdn.net/gh/googleaccountuser/myfirstrepo@*
 jsdelivr.b-cdn.net/gh/grilledcheesehub/*
-jsdelivr.b-cdn.net/gh/hameslabybu-web/svg/*
-jsdelivr.b-cdn.net/gh/hameslabybu-web/svg@*
+jsdelivr.b-cdn.net/gh/hameslabybu-web/*
 jsdelivr.b-cdn.net/gh/hr9041139-source/*
 jsdelivr.b-cdn.net/gh/humid-mouse48/*
 jsdelivr.b-cdn.net/gh/ielevy/yllw/*
@@ -7749,8 +7721,7 @@ originfastly.jsdelivr.net/combine/gh/gn-math/*
 originfastly.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo/*
 originfastly.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo@*
 originfastly.jsdelivr.net/combine/gh/grilledcheesehub/*
-originfastly.jsdelivr.net/combine/gh/hameslabybu-web/svg/*
-originfastly.jsdelivr.net/combine/gh/hameslabybu-web/svg@*
+originfastly.jsdelivr.net/combine/gh/hameslabybu-web/*
 originfastly.jsdelivr.net/combine/gh/hr9041139-source/*
 originfastly.jsdelivr.net/combine/gh/humid-mouse48/*
 originfastly.jsdelivr.net/combine/gh/ielevy/yllw/*
@@ -7974,8 +7945,7 @@ originfastly.jsdelivr.net/gh/gn-math/*
 originfastly.jsdelivr.net/gh/googleaccountuser/myfirstrepo/*
 originfastly.jsdelivr.net/gh/googleaccountuser/myfirstrepo@*
 originfastly.jsdelivr.net/gh/grilledcheesehub/*
-originfastly.jsdelivr.net/gh/hameslabybu-web/svg/*
-originfastly.jsdelivr.net/gh/hameslabybu-web/svg@*
+originfastly.jsdelivr.net/gh/hameslabybu-web/*
 originfastly.jsdelivr.net/gh/hr9041139-source/*
 originfastly.jsdelivr.net/gh/humid-mouse48/*
 originfastly.jsdelivr.net/gh/ielevy/yllw/*
@@ -8293,8 +8263,7 @@ quantil.jsdelivr.net/combine/gh/gn-math/*
 quantil.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo/*
 quantil.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo@*
 quantil.jsdelivr.net/combine/gh/grilledcheesehub/*
-quantil.jsdelivr.net/combine/gh/hameslabybu-web/svg/*
-quantil.jsdelivr.net/combine/gh/hameslabybu-web/svg@*
+quantil.jsdelivr.net/combine/gh/hameslabybu-web/*
 quantil.jsdelivr.net/combine/gh/hr9041139-source/*
 quantil.jsdelivr.net/combine/gh/humid-mouse48/*
 quantil.jsdelivr.net/combine/gh/ielevy/yllw/*
@@ -8518,8 +8487,7 @@ quantil.jsdelivr.net/gh/gn-math/*
 quantil.jsdelivr.net/gh/googleaccountuser/myfirstrepo/*
 quantil.jsdelivr.net/gh/googleaccountuser/myfirstrepo@*
 quantil.jsdelivr.net/gh/grilledcheesehub/*
-quantil.jsdelivr.net/gh/hameslabybu-web/svg/*
-quantil.jsdelivr.net/gh/hameslabybu-web/svg@*
+quantil.jsdelivr.net/gh/hameslabybu-web/*
 quantil.jsdelivr.net/gh/hr9041139-source/*
 quantil.jsdelivr.net/gh/humid-mouse48/*
 quantil.jsdelivr.net/gh/ielevy/yllw/*
@@ -8881,8 +8849,7 @@ raw.esm.sh/gh/gn-math/*
 raw.esm.sh/gh/googleaccountuser/myfirstrepo/*
 raw.esm.sh/gh/googleaccountuser/myfirstrepo@*
 raw.esm.sh/gh/grilledcheesehub/*
-raw.esm.sh/gh/hameslabybu-web/svg/*
-raw.esm.sh/gh/hameslabybu-web/svg@*
+raw.esm.sh/gh/hameslabybu-web/*
 raw.esm.sh/gh/hr9041139-source/*
 raw.esm.sh/gh/humid-mouse48/*
 raw.esm.sh/gh/ielevy/yllw/*
@@ -9157,8 +9124,7 @@ raw.githack.com/gn-math/*
 raw.githack.com/googleaccountuser/myfirstrepo/*
 raw.githack.com/googleaccountuser/myfirstrepo@*
 raw.githack.com/grilledcheesehub/*
-raw.githack.com/hameslabybu-web/svg/*
-raw.githack.com/hameslabybu-web/svg@*
+raw.githack.com/hameslabybu-web/*
 raw.githack.com/hr9041139-source/*
 raw.githack.com/humid-mouse48/*
 raw.githack.com/ielevy/yllw/*
@@ -9385,8 +9351,7 @@ rawcdn.githack.com/gn-math/*
 rawcdn.githack.com/googleaccountuser/myfirstrepo/*
 rawcdn.githack.com/googleaccountuser/myfirstrepo@*
 rawcdn.githack.com/grilledcheesehub/*
-rawcdn.githack.com/hameslabybu-web/svg/*
-rawcdn.githack.com/hameslabybu-web/svg@*
+rawcdn.githack.com/hameslabybu-web/*
 rawcdn.githack.com/hr9041139-source/*
 rawcdn.githack.com/humid-mouse48/*
 rawcdn.githack.com/ielevy/yllw/*
@@ -9647,8 +9612,7 @@ s4.zstatic.net/combine/gh/gn-math/*
 s4.zstatic.net/combine/gh/googleaccountuser/myfirstrepo/*
 s4.zstatic.net/combine/gh/googleaccountuser/myfirstrepo@*
 s4.zstatic.net/combine/gh/grilledcheesehub/*
-s4.zstatic.net/combine/gh/hameslabybu-web/svg/*
-s4.zstatic.net/combine/gh/hameslabybu-web/svg@*
+s4.zstatic.net/combine/gh/hameslabybu-web/*
 s4.zstatic.net/combine/gh/hr9041139-source/*
 s4.zstatic.net/combine/gh/humid-mouse48/*
 s4.zstatic.net/combine/gh/ielevy/yllw/*
@@ -9872,8 +9836,7 @@ s4.zstatic.net/gh/gn-math/*
 s4.zstatic.net/gh/googleaccountuser/myfirstrepo/*
 s4.zstatic.net/gh/googleaccountuser/myfirstrepo@*
 s4.zstatic.net/gh/grilledcheesehub/*
-s4.zstatic.net/gh/hameslabybu-web/svg/*
-s4.zstatic.net/gh/hameslabybu-web/svg@*
+s4.zstatic.net/gh/hameslabybu-web/*
 s4.zstatic.net/gh/hr9041139-source/*
 s4.zstatic.net/gh/humid-mouse48/*
 s4.zstatic.net/gh/ielevy/yllw/*
@@ -10253,8 +10216,7 @@ testingcf.jsdelivr.net/combine/gh/gn-math/*
 testingcf.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo/*
 testingcf.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo@*
 testingcf.jsdelivr.net/combine/gh/grilledcheesehub/*
-testingcf.jsdelivr.net/combine/gh/hameslabybu-web/svg/*
-testingcf.jsdelivr.net/combine/gh/hameslabybu-web/svg@*
+testingcf.jsdelivr.net/combine/gh/hameslabybu-web/*
 testingcf.jsdelivr.net/combine/gh/hr9041139-source/*
 testingcf.jsdelivr.net/combine/gh/humid-mouse48/*
 testingcf.jsdelivr.net/combine/gh/ielevy/yllw/*
@@ -10478,8 +10440,7 @@ testingcf.jsdelivr.net/gh/gn-math/*
 testingcf.jsdelivr.net/gh/googleaccountuser/myfirstrepo/*
 testingcf.jsdelivr.net/gh/googleaccountuser/myfirstrepo@*
 testingcf.jsdelivr.net/gh/grilledcheesehub/*
-testingcf.jsdelivr.net/gh/hameslabybu-web/svg/*
-testingcf.jsdelivr.net/gh/hameslabybu-web/svg@*
+testingcf.jsdelivr.net/gh/hameslabybu-web/*
 testingcf.jsdelivr.net/gh/hr9041139-source/*
 testingcf.jsdelivr.net/gh/humid-mouse48/*
 testingcf.jsdelivr.net/gh/ielevy/yllw/*

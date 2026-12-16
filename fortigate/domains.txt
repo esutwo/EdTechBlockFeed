@@ -590,6 +590,7 @@ fahrun.vercel.app
 fal-video-to-game.vercel.app
 falling-sand-game.vercel.app
 falling-sand-game-one.vercel.app
+featherlauncher.vercel.app
 fire-boy-water-girl.vercel.app
 fireboy-and-watergirl-peach.vercel.app
 fireboy-watergirl-game.vercel.app
@@ -922,6 +923,7 @@ ubg100.vercel.app
 ubg88.vercel.app
 ubggames.vercel.app
 ubgtuff.vercel.app
+unblocked-classroom-resources.vercel.app
 unblocked-games.vercel.app
 unblocked-games-96.vercel.app
 unblocked-games-alex.vercel.app
@@ -2092,6 +2094,8 @@ agarioio.com
 agariomoddedserver.com
 *.agarz.com
 agarz.com
+*.ageegaming.com
+ageegaming.com
 atlas.agmlabs.com
 *.agnostify.com
 agnostify.com
@@ -7692,10 +7696,15 @@ royalarkgames.com
 *.rpgbattle.com
 rpgbattle.com
 the-west.ru.com
+kite.rublconxray.com
 lunar.rublconxray.com
+space.rublconxray.com
+stroberri.rublconxray.com
 studyhub.rublconxray.com
+triplethd.rublconxray.com
 tungtung.rublconxray.com
 utopia.rublconxray.com
+voya.rublconxray.com
 *.rufflegames.com
 rufflegames.com
 *.ruinergame.com
@@ -8683,10 +8692,16 @@ trollquests.com
 truegames.com
 *.truemythgames.com
 truemythgames.com
+kite.trustpty.com
 lunar.trustpty.com
+solara.trustpty.com
+space.trustpty.com
+stroberri.trustpty.com
 studyhub.trustpty.com
+triplethd.trustpty.com
 tungtung.trustpty.com
 utopia.trustpty.com
+voya.trustpty.com
 *.tryarcade.com
 tryarcade.com
 *.trynowgames.com
@@ -9388,6 +9403,7 @@ adwebture.de
 aktionspiele.de
 *.ameisengame.de
 ameisengame.de
+1bbdhxyf23pa9zy6emso23.fooooooooo.api64.de
 5vtyq51o2g6vaade.fooooooooo.api64.de
 i9qwzrudg1l97v34.rl615loxluq1d1d7.orbqmhavpa5ye8sl.fooooooooo.api64.de
 *.bestebrowsergames.de
@@ -9405,7 +9421,11 @@ brettspielnetz.de
 browsergame-base.de
 *.browsergames.de
 browsergames.de
+cinera.catnode.de
+strob.catnode.de
+studyhub.catnode.de
 tung.catnode.de
+voya.catnode.de
 *.fnaf.com.de
 fnaf.com.de
 *.damoria.de
@@ -9572,6 +9592,7 @@ www.en.yuzu-2.vpn64.de
 dev.www.en.yuzu-2.vpn64.de
 mvd.yuzu-2.vpn64.de
 www.mvd.yuzu-2.vpn64.de
+nwww.yuzu-2.vpn64.de
 dev.nwww.yuzu-2.vpn64.de
 a.yuzu-4.vpn64.de
 en.a.yuzu-4.vpn64.de
@@ -9870,6 +9891,7 @@ career-sim.pages.dev
 cargamesunblocked-click.pages.dev
 catalogo-board-games.pages.dev
 cc-party.pages.dev
+challengeskillarena.pages.dev
 champion-island.pages.dev
 checkers-vip.pages.dev
 chess-unblocked.pages.dev
@@ -13475,6 +13497,7 @@ ats-the-coder.github.io
 atzmael.github.io
 aug66.github.io
 austin9361.github.io
+automation4operations.github.io
 avijitbwas.github.io
 avp86fr-jpg.github.io
 avyansatija-crypto.github.io
@@ -14091,6 +14114,7 @@ eaglercraftfan.github.io
 eaglercraftfree.github.io
 eaglercraftgame.github.io
 eaglercrafthub.github.io
+eaglercraftlaunchers.github.io
 eaglercraftminecraft.github.io
 eaglercraftx.github.io
 eaglercraftx1-8.github.io
@@ -14132,6 +14156,7 @@ elcamargo.github.io
 elfexds.github.io
 elfinglitter706.github.io
 elgharibakram-star.github.io
+elhemsho.github.io
 eliasbarrett2029-hue.github.io
 elite4r.github.io
 eljaybulawan.github.io
@@ -14453,6 +14478,7 @@ hackercat-git.github.io
 hackergamer9399-lgtm.github.io
 hafizabdulrafay2010-hub.github.io
 haha64142.github.io
+haixin-zhang.github.io
 halopro5251.github.io
 hammadshakeelai.github.io
 hammerchen.github.io
@@ -21982,6 +22008,12 @@ kamnigame.ru
 *.landofgames.ru
 landofgames.ru
 flver.malenkiy-karavan.ru
+kite.malenkiy-karavan.ru
+lunr.malenkiy-karavan.ru
+space.malenkiy-karavan.ru
+strob.malenkiy-karavan.ru
+study.malenkiy-karavan.ru
+triplet.malenkiy-karavan.ru
 voya.malenkiy-karavan.ru
 *.min2win.ru
 min2win.ru
