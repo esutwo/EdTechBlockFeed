@@ -571,6 +571,7 @@ easy-anura.vercel.app
 edgellm-bench.vercel.app
 edu-games.vercel.app
 eight-fronts.vercel.app
+eli-io.vercel.app
 eliio-alpha.vercel.app
 embergrove-games-studio.vercel.app
 emberhold-games.vercel.app
@@ -3012,6 +3013,8 @@ classicwebgames.com
 classroom-6x-games.com
 *.classroom-6x-online.com
 classroom-6x-online.com
+*.classroom-center.com
+classroom-center.com
 duck.classroom-community.com
 *.classroom10x.com
 classroom10x.com
@@ -3482,6 +3485,8 @@ driftgameshub.com
 drifthunters.com
 *.drifthuntersfree.com
 drifthuntersfree.com
+*.drifthuntersplay.com
+drifthuntersplay.com
 *.drifthuntersunblocked.com
 drifthuntersunblocked.com
 *.driftunlocked.com
@@ -4940,6 +4945,8 @@ goodoldtetris.com
 canvas-lms.storage.googleapis.com
 educationate.storage.googleapis.com
 gclassroom.storage.googleapis.com
+instructure.storage.googleapis.com
+ixlwork.storage.googleapis.com
 opiumbest.storage.googleapis.com
 *.googledoodle-games.com
 googledoodle-games.com
@@ -5145,6 +5152,8 @@ higherlowergame.com
 higherorlowergame.com
 *.highschoolmathteachers.com
 highschoolmathteachers.com
+*.highwayhesi.com
+highwayhesi.com
 *.hihoy.com
 hihoy.com
 bird.hijaxdesigns.com
@@ -9587,6 +9596,7 @@ wwwea.yuzu-4.vpn64.de
 old.en.wwwea.yuzu-4.vpn64.de
 whm.wwwea.yuzu-4.vpn64.de
 dev.xwsqagwwea.yuzu-4.vpn64.de
+4yex45qhw9h7wt04k.hikaru.wan64.de
 ydmcwapp.hikaru.wan64.de
 *.warofdragons.de
 warofdragons.de
@@ -11769,6 +11779,8 @@ idev.games
 igre.games
 *.indieradar.games
 indieradar.games
+*.interstellars.games
+interstellars.games
 *.iogames.games
 iogames.games
 *.iospace.games
@@ -15047,6 +15059,7 @@ mohitsunu.github.io
 mojofrbro-boop.github.io
 molecularsstudio.github.io
 momachine3-9.github.io
+momozi1996.github.io
 moneyenr123.github.io
 moneygman72.github.io
 monkey-mart-games.github.io
@@ -18327,6 +18340,8 @@ cedar9.b-cdn.net
 classnotes9.b-cdn.net
 creativepoems.b-cdn.net
 d22cacc37ef3cc12d1ff.b-cdn.net
+dfffffgwsrfrg.b-cdn.net
+dfgvsdfg.b-cdn.net
 duck-math.b-cdn.net
 educationals.b-cdn.net
 erdtgegsdregrs.b-cdn.net
@@ -18337,6 +18352,7 @@ fgdkheo4rtkl.b-cdn.net
 flare7.b-cdn.net
 flint12.b-cdn.net
 flint5.b-cdn.net
+frdsgsrg.b-cdn.net
 frogfrog.b-cdn.net
 fththfdrhtddhtgr.b-cdn.net
 fusion-formula.b-cdn.net
@@ -18344,6 +18360,7 @@ fvsedgrdtgerrt.b-cdn.net
 ghfdrsd.b-cdn.net
 gsmedia.b-cdn.net
 ivory11.b-cdn.net
+kfmsdkm.b-cdn.net
 learnspace9.b-cdn.net
 math-a1.b-cdn.net
 math-a2.b-cdn.net
@@ -20321,6 +20338,7 @@ update.beta.ci.bebanndakorou-scandj.accesscam.org
 update.dev.ci.bebanndakorou-scandj.accesscam.org
 update.dihuyekl.bebanndakorou-scandj.accesscam.org
 update.e.bebanndakorou-scandj.accesscam.org
+8update.portal.jenkins.bebanndakorou-scandj.accesscam.org
 dev.login.bebanndakorou-scandj.accesscam.org
 update.dev.login.bebanndakorou-scandj.accesscam.org
 admin.www.login.bebanndakorou-scandj.accesscam.org
@@ -22183,8 +22201,11 @@ mka.lauta.site
 nfsmwested.lauta.site
 vh-prod-math-class-main-6f638f-09230ec8.livemy.site
 cnotexistsytonmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
+ihwvutsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
 mlkfedcbanotexists321notexistsosjs.shadow.nanashi.site
+profundis-wildcard-d842c0ed7ae7637ed214a474ec1eed73.shadow.nanashi.site
 qponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
+tonmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
 gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
 llm.gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
 *.neator.site
