@@ -199,7 +199,6 @@ cancer.hardinmt.com	confirmed	different-servers-than-parent	youtube:5oLyaGgu94Q
 cancerhealth.hardinmt.com	confirmed	different-servers-than-parent	youtube:5oLyaGgu94Q
 canvas.instructure.page.gd	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 cbuohhfopapp.we.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
-cdn.itcode.wiki	pending	different-servers-than-parent	youtube:xORV7ef2jNM
 cellmathsch.art-motel.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 chat.inmobiliariamardelplata.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 cheerfulpoems.kodkert.com	confirmed	different-servers-than-parent	youtube:4S2ONHpA2HM
@@ -375,13 +374,9 @@ greenlight.tanenbaumchat.org	confirmed	different-servers-than-parent	aggregator:
 grove.cloud.suliaotongwang.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 gsigdigs.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 gsyostos9t.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-h114a0e.htcengineers.com	pending	different-servers-than-parent	youtube:jZHzs_HEEow
-h118fb3.chloechu.com	pending	different-servers-than-parent	youtube:jZHzs_HEEow
 h2fdf5e.primebuildings.bg	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 h3206dd.wechchile.cl	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 h9161ce.badrag.net	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
-hb1ce54.htcengineers.com	pending	different-servers-than-parent	youtube:jZHzs_HEEow
-hb29e4f.branzcatarroja.com	pending	different-servers-than-parent	youtube:jZHzs_HEEow
 hba2335.adiwarna.id	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 health.hardinmt.com	confirmed	different-servers-than-parent	youtube:5oLyaGgu94Q
 hfogfuok.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -455,7 +450,6 @@ math.free-dyndns.org	confirmed	different-servers-than-parent	aggregator:https://
 math.next-education-learning.sbs	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 math.sealiesarcade.cfd	confirmed	different-servers-than-parent	youtube:Fu5-REbcvIs
 mathsri.krepche.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-mess.eu.org	pending	different-servers-than-parent	list:josuha-games
 mga-shadow-03.myaddr.dev	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 mhi.banglam.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 mizu.tastytaters.org	confirmed	different-servers-than-parent	youtube:5JmatdERrHw
@@ -552,7 +546,6 @@ rawoprrrrawirpoeiwafazzz.educationlearningcollege.lovestoblog.com	confirmed	diff
 rawrwoariapwriaw.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 readinglog-107-172-75-192.xip.lhjmmc.cn	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 readisfun.localization.ee	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-realhack101sunblockedunq.webnode.page	pending	different-servers-than-parent	list:josuha-games
 restorecheck.familyfungames.fun	pending	different-servers-than-parent	list:josuha-games
 reviewscience.irispermuyaforkontheroad.com	confirmed	different-servers-than-parent	youtube:h_OgHGklLRo
 rivnya.vermilion.net.ua	pending	cname->rivnya.pages.dev,different-servers-than-parent	list:josuha-games
@@ -577,7 +570,6 @@ science-tungtung.handfolding.com	confirmed	different-servers-than-parent	aggrega
 science-tungtung.shor.ch	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 science.cthulhu.li	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 scramjet.mercurywork.shop	confirmed	cname->mercuryworkshop.github.io,different-servers-than-parent	github:MercuryWorkshop/scramjet
-screaminginstoresprank.mooo.com	pending	different-servers-than-parent	list:josuha-games
 scubaaflowworks.invisiblephotography.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 securly.com.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 self.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -610,7 +602,6 @@ sparklygames.lgbt.sh	confirmed	cname->mutualstand2187.github.io	github:MutualSta
 staging.7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 staging.capi.hgkf01001-fukuharakokihakami-sh1.camdvr.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 staging.sudostudy.org	pending	different-servers-than-parent	github-readme:sudostudy-org/sudostudy-demo
-static.gamedistribution.com	pending	cname->dwpwjt2nlsvq5.cloudfront.net,different-servers-than-parent	github-readme:cy3329520/awesome-html5-game-portals
 stem.schooleducation.org	pending	cname->d207lozxhva0h1.cloudfront.net,different-servers-than-parent	list:josuha-games
 stockbloc.ai.studio	confirmed	different-servers-than-parent	github-readme:punkpeye/awesome-remote-mcp-servers
 stopchangingbyod.cfcentral.org	confirmed	different-servers-than-parent	youtube:u1wni4sErDQ
