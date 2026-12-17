@@ -459,6 +459,7 @@ n8ld2g1oyg.hotelconsuladoinn.com	confirmed	different-servers-than-parent	youtube
 narwhalnarwhalswimmingintheocean.mydiscussion.net	pending	different-servers-than-parent	list:josuha-games
 nathanmath.ultradec.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 nbepwwhm.dev.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+newsletter.stephens.page	confirmed	different-servers-than-parent	github-readme:JacobStephens2/games
 nichestudies.govt.hu	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 nickmathsir.art-motel.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 nmw.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -532,6 +533,7 @@ rawrwoariapwriaw.educationlearningcollege.lovestoblog.com	confirmed	different-se
 readinglog-107-172-75-192.xip.lhjmmc.cn	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 readisfun.localization.ee	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 realhack101sunblockedunq.webnode.page	pending	different-servers-than-parent	list:josuha-games
+restorecheck.familyfungames.fun	pending	different-servers-than-parent	list:josuha-games
 reviewscience.irispermuyaforkontheroad.com	confirmed	different-servers-than-parent	youtube:h_OgHGklLRo
 rivnya.vermilion.net.ua	pending	cname->rivnya.pages.dev,different-servers-than-parent	list:josuha-games
 ro40pwre16oz165e.en.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -769,6 +771,7 @@ api64.de	3	1bbdhxyf23pa9zy6emso23.fooooooooo.api64.de 5vtyq51o2g6vaade.foooooooo
 pantaleonsoft.com	3	activenotebook.pantaleonsoft.com day.pantaleonsoft.com educationaljobs.pantaleonsoft.com
 tozsugianto.com	3	appeal.tozsugianto.com eta.tozsugianto.com jzxgm.tozsugianto.com
 hardinmt.com	3	cancer.hardinmt.com cancerhealth.hardinmt.com health.hardinmt.com
+stephens.page	3	dashboard.stephens.page games.stephens.page newsletter.stephens.page
 alltutors.org	3	db.alltutors.org db2.alltutors.org duck.alltutors.org
 blogbott.com	3	db.blogbott.com db2.blogbott.com login-live.blogbott.com
 exampredictor.org	3	db.exampredictor.org db2.exampredictor.org duck.exampredictor.org

@@ -193,6 +193,8 @@ partygamehub.app
 web.pocketparty.app
 *.prinxy.app
 prinxy.app
+*.retrobowlgames.app
+retrobowlgames.app
 *.retsurf.app
 retsurf.app
 *.ripplegame.app
@@ -505,6 +507,7 @@ sudoku-online-free.vercel.app
 summit-valley.vercel.app
 surviv-io.vercel.app
 tabletop-games.vercel.app
+taimoor-amin.vercel.app
 tambayan-arcade.vercel.app
 tarcadegames.vercel.app
 tejagamehub.vercel.app
@@ -6473,6 +6476,8 @@ calcsolve.net
 cargamesunblocked.net
 vlr6ys2rs0tnh3mt.en.zx2lom.casacam.net
 kp.zx2lom.casacam.net
+*.charteredgame.net
+charteredgame.net
 *.classroom-games.net
 classroom-games.net
 *.classroom15x.net
@@ -7294,6 +7299,8 @@ basketballrandom.org
 *.basketrandom-unblocked.org
 basketrandom-unblocked.org
 w3cx-3of5.bauska.org
+*.bestdailygames.org
+bestdailygames.org
 *.bikesense.org
 bikesense.org
 *.billybobgames.org
@@ -7376,6 +7383,8 @@ paintbrush-journal-8500.dllontop.org
 worksheet-lanyard-2479.dllontop.org
 *.doodlegames.org
 doodlegames.org
+*.doomscrilliongame.org
+doomscrilliongame.org
 lt-algebra0l2go.157-173-199-182.ip.educationfr.dpdns.org
 lt-algebranz8pg.157-173-199-182.ip.educationfr.dpdns.org
 inkbrowser.dpdns.org
@@ -7765,6 +7774,7 @@ ntauhupdate.en.89-58-60-184.plesk.page
 update.www.en.89-58-60-184.plesk.page
 ksfgpwhm.test.www.89-58-60-184.plesk.page
 games.stephens.page
+newsletter.stephens.page
 handbook-lantern-alley.tripo.page
 handbook-pit-nine.tripo.page
 handbook-snowdrift-dash.tripo.page
@@ -7976,6 +7986,8 @@ onlygame.site
 shellshockers.site
 *.tinf0il.site
 tinf0il.site
+*.tryownd.site
+tryownd.site
 *.napplet.soy
 napplet.soy
 *.anthonyisgooningat3am.space
