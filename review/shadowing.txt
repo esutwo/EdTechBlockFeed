@@ -93,6 +93,7 @@ api.ortellsgrandal.org	confirmed	different-servers-than-parent	youtube:u1wni4sEr
 api.www.login.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 appeal.tozsugianto.com	confirmed	different-servers-than-parent	youtube:0QWi8UAr2gA
 arcade.nitsuah.io	confirmed	different-servers-than-parent	github:nitsuah/games
+arcade.ronkiehn.dev	pending	different-servers-than-parent	github-readme:JackChen-me/awesome-gpt-6.3-astra-games
 arco.heliumcola.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 arcs.largent.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 area.mantavyagajjar.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -341,6 +342,7 @@ game.giantshaft.com	pending	cname->ericfreeman.github.io,different-servers-than-
 games.abdullahbinfahad.info	confirmed	cname->abdullahbinfahad.github.io	github:abdullahbinfahad/Online-Fun-Games
 games.aiandsons.io	confirmed	different-servers-than-parent	github:LEnc95/games.aiandsons.io
 games.amc.com	pending	cname->d20ougspjprhli.cloudfront.net,different-servers-than-parent	list:josuha-games
+games.beginnersblog.org	confirmed	different-servers-than-parent	github-readme:JackChen-me/awesome-gpt-6.3-astra-games
 games.duodev.in	confirmed	different-servers-than-parent	github-readme:drewbitt/browser-game-night
 games.melihkarakelle.com	pending	different-servers-than-parent	github-readme:JackChen-me/awesome-gpt-6.3-astra-games
 games.mynewwish.com	confirmed	different-servers-than-parent	github:MyNewWish/games
@@ -357,6 +359,7 @@ gfufgfgth.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https:
 ggjfs.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 gitlab.io-games.com	pending	different-servers-than-parent	list:josuha-games
 giving.learn-turbo.org	confirmed	different-servers-than-parent	youtube:h_OgHGklLRo
+go.nordvpn.net	pending	different-servers-than-parent	youtube:j-oj8fpA5I8
 goguardian.g2g.asia	confirmed	different-servers-than-parent	youtube:cXGAb01fshw
 goguardian2.g2g.asia	confirmed	different-servers-than-parent	youtube:cXGAb01fshw
 goguardian3.g2g.asia	confirmed	different-servers-than-parent	youtube:cXGAb01fshw
@@ -608,7 +611,10 @@ stopchangingbyod.cfcentral.org	confirmed	different-servers-than-parent	youtube:u
 store.en.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 store.raidshadowlegends.com	confirmed	different-servers-than-parent	github-readme:odedkovach/awesome-web-games
 strob.catnode.de	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
+strob.maasrazinternational.com	confirmed	different-servers-than-parent	youtube:qO0soUa-WF8
 strob.malenkiy-karavan.ru	confirmed	different-servers-than-parent	youtube:6uy4YXrmGEY
+strob.nexvoltepcbd.com	confirmed	different-servers-than-parent	youtube:qO0soUa-WF8
+strob.proasist.cl	confirmed	different-servers-than-parent	youtube:qO0soUa-WF8
 stroberri.rublconxray.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 stroberri.trustpty.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 study-hub.inmobiliariamardelplata.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm

@@ -814,6 +814,7 @@ brad.kitayori.cl
 beni.loscantarostemuco.cl
 buff.loscantarostemuco.cl
 flver.montanalibre.cl
+strob.proasist.cl
 ford.setto.cl
 adds.vaizer.cl
 h3206dd.wechchile.cl
@@ -980,6 +981,7 @@ pinepractice.s3.amazonaws.com
 quillstudy.s3.amazonaws.com
 st3lla.s3.amazonaws.com
 strawberri-261207-0dev11.s3.amazonaws.com
+strawberrii.s3.amazonaws.com
 strawbloom.s3.amazonaws.com
 studydock.s3.amazonaws.com
 studyorbit.s3.amazonaws.com
@@ -1002,6 +1004,7 @@ forsurereading.s3.dualstack.us-east-1.amazonaws.com
 lessonloft.s3.dualstack.us-east-1.amazonaws.com
 maplelearn.s3.dualstack.us-east-1.amazonaws.com
 mathkit.s3.dualstack.us-east-1.amazonaws.com
+notehaven.s3.dualstack.us-east-1.amazonaws.com
 st3lla.s3.dualstack.us-east-1.amazonaws.com
 strawberri-261110-p2cvcz.s3.dualstack.us-east-1.amazonaws.com
 strawbloom.s3.dualstack.us-east-1.amazonaws.com
@@ -1046,8 +1049,11 @@ silvergate-classzone-5.s3.us-east-2.amazonaws.com
 stonebridge-classwork-9.s3.us-east-2.amazonaws.com
 fern-261203-fequiy.s3.dualstack.us-west-1.amazonaws.com
 amber-creek-ptlam7.s3.us-west-1.amazonaws.com
+amber-vista-7odydp.s3.us-west-1.amazonaws.com
 fern-261203-fequiy.s3.us-west-1.amazonaws.com
 ivory-yard-g0ehzl.s3.us-west-1.amazonaws.com
+river-meadow-z65apw.s3.us-west-1.amazonaws.com
+south-focus-mcgtys.s3.us-west-1.amazonaws.com
 strawberri-261207-0dev11.s3.us-west-1.amazonaws.com
 urban-yard-h7v7dt.s3.us-west-1.amazonaws.com
 warm-quartz-v9ta45.s3.us-west-1.amazonaws.com
@@ -1610,6 +1616,8 @@ funyoursgames.com
 g10games.com
 *.g7r.com
 g7r.com
+*.galigaligames.com
+galigaligames.com
 *.gamalod.com
 gamalod.com
 *.gamaverse.com
@@ -1963,6 +1971,7 @@ ludorex.com
 *.lullwoodgame.com
 lullwoodgame.com
 aircargo.maasrazinternational.com
+strob.maasrazinternational.com
 play.macappkit.com
 *.machita66.com
 machita66.com
@@ -2081,6 +2090,7 @@ newyokosuka.com
 nexkinproblog.com
 bull.education.nexvoltepcbd.com
 learn.more.nexvoltepcbd.com
+strob.nexvoltepcbd.com
 *.nicecargames.com
 nicecargames.com
 *.nicmath.com
@@ -3732,6 +3742,7 @@ vortex.damarkerxd.workers.dev
 uichrome.dawerraza068.workers.dev
 winf-dictionary.dk-ubg.workers.dev
 wirestone-park.helpful-learning.workers.dev
+kestrel-open-skies.kestrelstudios.workers.dev
 nexus-games.metricsmedia.workers.dev
 eaglercraft.nyasys.workers.dev
 nexaplay.online-nexaplay.workers.dev
@@ -6571,6 +6582,7 @@ d2zlw84lqlxzic.cloudfront.net
 d30qtox6ouy7dv.cloudfront.net
 d326ftpa2j9l5n.cloudfront.net
 d32ios4n4x92rk.cloudfront.net
+d32sqp2bxs0v1w.cloudfront.net
 d33hpawf66ez1i.cloudfront.net
 d34lrzi53hlhqm.cloudfront.net
 d34sov1mcu3i46.cloudfront.net
@@ -6584,6 +6596,7 @@ d3j2fw3nov9m2w.cloudfront.net
 d3j9h66py48dt2.cloudfront.net
 d3jlmewtg0zask.cloudfront.net
 d3kua6r3wlxxjl.cloudfront.net
+d3o6z6s3qpvfhj.cloudfront.net
 d3ob81qgfs16jg.cloudfront.net
 d3or697j9f4xqe.cloudfront.net
 d3pipexg0xx7ql.cloudfront.net
@@ -6602,6 +6615,7 @@ degmq9zvvb44q.cloudfront.net
 dg09bbdka95md.cloudfront.net
 dgdpxrbgp4v67.cloudfront.net
 dh6ilmeoglmn1.cloudfront.net
+dienadh7rsdr7.cloudfront.net
 ditupte2jpfq5.cloudfront.net
 dizdsv1hydhav.cloudfront.net
 dj334tuxfntx2.cloudfront.net
@@ -7337,6 +7351,7 @@ basketballrandom.org
 *.basketrandom-unblocked.org
 basketrandom-unblocked.org
 w3cx-3of5.bauska.org
+games.beginnersblog.org
 *.bestdailygames.org
 bestdailygames.org
 *.bikesense.org
@@ -7988,6 +8003,7 @@ nightline-coast-drive.basicdough1.chatgpt.site
 nordschleife-time-attack.davidiach.chatgpt.site
 linha-de-mare-arcade.hycept.chatgpt.site
 starlight-route.inwardcanopy1.chatgpt.site
+path-of-emi.jmica.chatgpt.site
 echo-bat-afterlight.kbanc.chatgpt.site
 voltitan-arcade.kenyax.chatgpt.site
 wildfold.l-cundric.chatgpt.site
@@ -7997,8 +8013,10 @@ afterlight-piscine-des-ormes.openai.chatgpt.site
 velora-vol-musical.pulssart.chatgpt.site
 vertical-tower-rpn.rpn24.chatgpt.site
 trader-life-studio.scalygem256.chatgpt.site
+sunfall-curse-of-the-nile.sholzie.chatgpt.site
 jozi-rush-by-thami.thami.chatgpt.site
 sunbreak-skate-bay.toastydish.chatgpt.site
+ashen-bell-iii.tokengremlin.chatgpt.site
 blackrain-last-district-7gz.tokengremlin.chatgpt.site
 hollow-wake.tokengremlin.chatgpt.site
 foundry-shift.vraserx.chatgpt.site
