@@ -66,21 +66,21 @@ calculator trick opens school	8
 games for school {year}	8
 trick opens school chromebook	8
 unlocks school chromebook games	8
+free unblocked	8
 school chromebooks	8
+free unblocked games	7
 unblockers websites links	7
-free unblocked	7
-free unblocked games	6
-play at school	6
+3 free unblocked games	6
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
 UCKq_bSh9ZFERcv6YVPWdE_Q	17	2026-12-15	caynine
 UCMN7quPhlO_GuN5YA4nmpvg	15	2026-12-15	Unblock Site
 UC6u6TM1sfl_gKwkJOnTaOnw	13	2026-12-15	Unblocked Games Classroom
-UCj7OncPzm-B2TLUiu4P4Hsw	10	2026-12-16	Yakton Games
+UCj7OncPzm-B2TLUiu4P4Hsw	11	2026-12-17	Yakton Games
+UCY1l4dll-5eJLywZLwJo3ow	10	2026-12-17	Xcloud (Ink Network)
 UCnE2iGXPlsgJJnvZscD3TYA	10	2026-12-15	AIGAMESNET
 UCCSvKT14g-wgydKV8L36AEQ	9	2026-12-15	square hippo
-UCY1l4dll-5eJLywZLwJo3ow	9	2026-12-15	Xcloud (Ink Network)
 UC56NNsXxRLgiAwkzgzl2rJA	8	2026-12-16	RandomNoobWasTaken
 UC7p7x4e5EFtblmqQe3smvRA	8	2026-12-15	Unblocked Arcade
 UCrKXHzMylZnNPcIRF2MoebQ	8	2026-12-16	Luck44🍀
@@ -88,20 +88,21 @@ UC8cyf8lem5M2R40vQ9uEp4w	7	2026-12-15	Macrolo
 UCpo2WYwG2Xge-1nfuVb8Tbw	7	2026-12-15	Larp Legend
 UC-gRgwT_CRn-SP5vMKDzDMg	6	2026-12-15	Bull-33
 UCgP0qBMt1XMHPMY-vlHBYxg	6	2026-12-15	TeddiTechz
+UCJ6-81NVuKHUAZllOcygTGA	5	2026-12-17	Playmap Gaming
 UCLDQA3YABup_PkBPc9VQDkQ	5	2026-12-16	WireKaz - Best unblocked games 
 UCjsLgkS_hPHz0cBAzu7gMEw	5	2026-12-15	Highway Hesi
 UC51uj1OPvyMjxkfOXqcx7xA	4	2026-12-16	cromebook 1
+UC86j9uxiHpWDBCU4foYS7LQ	4	2026-12-17	Arcadino
 UCISu3TDDGnDX1C9IzqC3p6Q	4	2026-12-15	Cruzeprods!
-UCJ6-81NVuKHUAZllOcygTGA	4	2026-12-16	Playmap Gaming
 UCShAj8m6NNiAZPY4ToqSK-w	4	2026-12-16	Tech insider 
 UCW7-y5r0IrqTOTPGIMQTh6A	4	2026-12-16	Historias Mafiosas
 UCbqjEcUqWhA9srHKwavvVHw	4	2026-12-16	Unblocked Links for YOU
 UClRfhbf3Er6Br4RkEuz0k4g	4	2026-12-15	Teddo 
+UCquMaheFiQxPeRelpcWOzeA	4	2026-12-17	Honex-49
 UCrn27wbkGa_32-APv4EzZxQ	4	2026-12-16	Canguro Math
 UCzd54wNuNpnFLGK4zsaM6cw	4	2026-12-16	MiniViral
 UC1huXyQF0nXQqdlM8Zxy00g	3	2026-12-16	Cromebook 1
 UC3KyvEjjNDj-4StVLDs5DdA	3	2026-12-15	I Wanna Be Famous
-UC86j9uxiHpWDBCU4foYS7LQ	3	2026-12-16	Arcadino
 UCFiUkIEgXLEzDxrgMYF2-ww	3	2026-12-16	--𝙴𝚡𝚊𝚜™--
 UCLRM_PfQi2BGFsqVyDgH7Sg	3	2026-12-16	Bloom Therapy
 UCTfPtnKzvF4RqXOLCfvpUeA	3	2026-12-16	HH GRACE
@@ -109,7 +110,6 @@ UCb7rllTPaHB2VGOylr0NvnQ	3	2026-12-16	Christopher 2U
 UCgvvRo1zM_yTbueTaoBKSVw	3	2026-12-15	UnblockedGamesLegend
 UChh8vqxQYBmwrBNV-LOlSXA	3	2026-12-16	Unblocked Game Galaxy
 UCiCWHHXzUZNlw236ee43dHw	3	2026-12-16	Sk Techh
-UCquMaheFiQxPeRelpcWOzeA	3	2026-12-16	Honex-49
 UCvt2HBVcz-d6Fa5vW8vD8Zg	3	2026-12-16	ManiMan
 UC-DnYDWN8ejz2TQIykwskfg	2	2026-12-16	shushlad
 UC82nXwK7s9B_SzC6B2MRIGQ	2	2026-12-16	iBellyGirl
