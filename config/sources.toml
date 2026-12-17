@@ -65,14 +65,14 @@ name = "josuha-games"          # ~12.7k, updated daily; CC BY-NC-SA 4.0
 url = "https://raw.githubusercontent.com/JosuhaSanhueza/BlockList/main/GamesBlockList_hosts.txt"
 format = "hosts"
 tier = "priority"
-# 2026-12-15: moving to eval-first (as nuneze54). It is the main list source of
-# bypass hits, but most of its entries are general gaming (Roblox, Steam, Epic,
-# Xbox, game portals) and it was the source of recurring false positives across
-# districts. Switch-over period: trusted = true + scope = "bypass" keeps its
-# entries in the feed while the collector checks them (docs/latest-run.md shows
-# the backlog). When the backlog reaches 0, set trusted = false and run the
-# workflow once with allow_shrink.
-trusted = true
+# 2026-12-17: eval-first (as nuneze54). It is the main list source of bypass
+# hits, but most of its entries are general gaming (Roblox, Steam, Epic, Xbox,
+# game portals) and it was the source of recurring false positives across
+# districts. Its entries are checked live and only bypass-corridor sites enter
+# the feed; ordinary game sites are left to the FortiGates' Games category.
+# Switch-over: checked while still trusted from 2026-12-15 until the backlog
+# reached 0 on 2026-12-17; first untrusted run started with allow_shrink.
+trusted = false
 scope = "bypass"
 
 [[lists]]
