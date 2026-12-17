@@ -4,6 +4,8 @@ airbotix.ai
 openassets.antgames.ai
 *.arcadelab.ai
 arcadelab.ai
+*.auraone.ai
+auraone.ai
 *.evonx.ai
 evonx.ai
 *.farcade.ai
@@ -25,6 +27,8 @@ playdrop.ai
 playgama.ai
 *.rosebud.ai
 rosebud.ai
+*.stillbound.ai
+stillbound.ai
 *.teleplay.ai
 teleplay.ai
 *.tyrbo.ai
@@ -2470,6 +2474,8 @@ slopegame.com
 slopegamebox.com
 *.slopegameonline.com
 slopegameonline.com
+*.slopewave.com
+slopewave.com
 frogiee.slpssupersearch.com
 math.slpssupersearch.com
 *.smash-karts.com
@@ -7968,6 +7974,8 @@ wages-amount-56232105.figma.site
 *.freeplays.site
 freeplays.site
 bloxy.goguardian.site
+*.johnnystudy.site
+johnnystudy.site
 pgis-wisp.joytree.site
 games.lauta.site
 mka.lauta.site

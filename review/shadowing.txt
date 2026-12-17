@@ -421,7 +421,6 @@ lunr.hciledcloud.com	confirmed	different-servers-than-parent	youtube:5fAwBDifDwk
 lunr.malenkiy-karavan.ru	confirmed	different-servers-than-parent	youtube:6uy4YXrmGEY
 m.en.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 m05atbkv40hy1g6y.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
-m3.material.io	pending	different-servers-than-parent	github-readme:LShen67/my-news
 mail.portal.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 makes.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 mango.inmobiliariamardelplata.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -439,7 +438,6 @@ mga-shadow-03.myaddr.dev	confirmed	different-servers-than-parent	urlscan:filenam
 mhi.banglam.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 mizu.tastytaters.org	confirmed	different-servers-than-parent	youtube:5JmatdERrHw
 mlkfedcbanotexists321notexistsosjs.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
-monastery.devpabs.io	pending	different-servers-than-parent	github-readme:GuoCoder/awesome-html-games
 mood.cthulhu.li	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 mrkultragood.parcomunica.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 musicschool.jms-audioware.com	confirmed	different-servers-than-parent	youtube:u1wni4sErDQ
@@ -505,7 +503,6 @@ partners.gamepix.com	confirmed	different-servers-than-parent	redirect:company.ga
 pcroomsir.art-motel.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 pgis.x10.mx	confirmed	different-servers-than-parent	github:0800WebDev/PGIS
 pkrao7dxx1.michiganbowling.com	confirmed	different-servers-than-parent	youtube:Eco6Cyw83ZA
-play.deck-to-go.com	pending	different-servers-than-parent	github-readme:drewbitt/browser-game-night
 play.jiogames.com	confirmed	different-servers-than-parent	github-readme:Playgama/bridge-unity
 play.lakera.ai	confirmed	different-servers-than-parent	github-readme:nilveryboring/awesome-ai-browser-games
 play.mint.gg	confirmed	different-servers-than-parent	github:mintdotgg/mint-playground
