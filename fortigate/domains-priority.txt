@@ -2445,6 +2445,8 @@ creativeidea.segvlab.com
 serpentinegame.com
 *.sesamo.com
 sesamo.com
+*.sevoke.com
+sevoke.com
 *.shadowbanradar.com
 shadowbanradar.com
 x5kzw0j7k1.shadowsushi.com

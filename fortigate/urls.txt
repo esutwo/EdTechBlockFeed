@@ -107,8 +107,7 @@ cdn.esm.sh/gh/Qixeley/unblocked-games-site/*
 cdn.esm.sh/gh/Qixeley/unblocked-games-site@*
 cdn.esm.sh/gh/RishiRuparelia/*
 cdn.esm.sh/gh/Skidware-osint-dc/*
-cdn.esm.sh/gh/Sm0keSkreen/selenite-svgs/*
-cdn.esm.sh/gh/Sm0keSkreen/selenite-svgs@*
+cdn.esm.sh/gh/Sm0keSkreen/*
 cdn.esm.sh/gh/SomeRandomFella/*
 cdn.esm.sh/gh/Stockable/*
 cdn.esm.sh/gh/TalonGames/*
@@ -253,8 +252,7 @@ cdn.esm.sh/gh/scientific-studying/svg@*
 cdn.esm.sh/gh/sealiee11/*
 cdn.esm.sh/gh/seattleschools/*
 cdn.esm.sh/gh/skidware-osint-dc/*
-cdn.esm.sh/gh/sm0keskreen/selenite-svgs/*
-cdn.esm.sh/gh/sm0keskreen/selenite-svgs@*
+cdn.esm.sh/gh/sm0keskreen/*
 cdn.esm.sh/gh/somerandomfella/*
 cdn.esm.sh/gh/spacelord42/gn-math/*
 cdn.esm.sh/gh/spacelord42/gn-math@*
@@ -389,8 +387,7 @@ cdn.githubraw.com/Qixeley/unblocked-games-site/*
 cdn.githubraw.com/Qixeley/unblocked-games-site@*
 cdn.githubraw.com/RishiRuparelia/*
 cdn.githubraw.com/Skidware-osint-dc/*
-cdn.githubraw.com/Sm0keSkreen/selenite-svgs/*
-cdn.githubraw.com/Sm0keSkreen/selenite-svgs@*
+cdn.githubraw.com/Sm0keSkreen/*
 cdn.githubraw.com/SomeRandomFella/*
 cdn.githubraw.com/Stockable/*
 cdn.githubraw.com/TalonGames/*
@@ -535,8 +532,7 @@ cdn.githubraw.com/scientific-studying/svg@*
 cdn.githubraw.com/sealiee11/*
 cdn.githubraw.com/seattleschools/*
 cdn.githubraw.com/skidware-osint-dc/*
-cdn.githubraw.com/sm0keskreen/selenite-svgs/*
-cdn.githubraw.com/sm0keskreen/selenite-svgs@*
+cdn.githubraw.com/sm0keskreen/*
 cdn.githubraw.com/somerandomfella/*
 cdn.githubraw.com/spacelord42/gn-math/*
 cdn.githubraw.com/spacelord42/gn-math@*
@@ -620,8 +616,7 @@ cdn.jsdelivr.net.cn/combine/gh/Qixeley/unblocked-games-site/*
 cdn.jsdelivr.net.cn/combine/gh/Qixeley/unblocked-games-site@*
 cdn.jsdelivr.net.cn/combine/gh/RishiRuparelia/*
 cdn.jsdelivr.net.cn/combine/gh/Skidware-osint-dc/*
-cdn.jsdelivr.net.cn/combine/gh/Sm0keSkreen/selenite-svgs/*
-cdn.jsdelivr.net.cn/combine/gh/Sm0keSkreen/selenite-svgs@*
+cdn.jsdelivr.net.cn/combine/gh/Sm0keSkreen/*
 cdn.jsdelivr.net.cn/combine/gh/SomeRandomFella/*
 cdn.jsdelivr.net.cn/combine/gh/Stockable/*
 cdn.jsdelivr.net.cn/combine/gh/TalonGames/*
@@ -766,8 +761,7 @@ cdn.jsdelivr.net.cn/combine/gh/scientific-studying/svg@*
 cdn.jsdelivr.net.cn/combine/gh/sealiee11/*
 cdn.jsdelivr.net.cn/combine/gh/seattleschools/*
 cdn.jsdelivr.net.cn/combine/gh/skidware-osint-dc/*
-cdn.jsdelivr.net.cn/combine/gh/sm0keskreen/selenite-svgs/*
-cdn.jsdelivr.net.cn/combine/gh/sm0keskreen/selenite-svgs@*
+cdn.jsdelivr.net.cn/combine/gh/sm0keskreen/*
 cdn.jsdelivr.net.cn/combine/gh/somerandomfella/*
 cdn.jsdelivr.net.cn/combine/gh/spacelord42/gn-math/*
 cdn.jsdelivr.net.cn/combine/gh/spacelord42/gn-math@*
@@ -850,8 +844,7 @@ cdn.jsdelivr.net.cn/gh/Qixeley/unblocked-games-site/*
 cdn.jsdelivr.net.cn/gh/Qixeley/unblocked-games-site@*
 cdn.jsdelivr.net.cn/gh/RishiRuparelia/*
 cdn.jsdelivr.net.cn/gh/Skidware-osint-dc/*
-cdn.jsdelivr.net.cn/gh/Sm0keSkreen/selenite-svgs/*
-cdn.jsdelivr.net.cn/gh/Sm0keSkreen/selenite-svgs@*
+cdn.jsdelivr.net.cn/gh/Sm0keSkreen/*
 cdn.jsdelivr.net.cn/gh/SomeRandomFella/*
 cdn.jsdelivr.net.cn/gh/Stockable/*
 cdn.jsdelivr.net.cn/gh/TalonGames/*
@@ -996,8 +989,7 @@ cdn.jsdelivr.net.cn/gh/scientific-studying/svg@*
 cdn.jsdelivr.net.cn/gh/sealiee11/*
 cdn.jsdelivr.net.cn/gh/seattleschools/*
 cdn.jsdelivr.net.cn/gh/skidware-osint-dc/*
-cdn.jsdelivr.net.cn/gh/sm0keskreen/selenite-svgs/*
-cdn.jsdelivr.net.cn/gh/sm0keskreen/selenite-svgs@*
+cdn.jsdelivr.net.cn/gh/sm0keskreen/*
 cdn.jsdelivr.net.cn/gh/somerandomfella/*
 cdn.jsdelivr.net.cn/gh/spacelord42/gn-math/*
 cdn.jsdelivr.net.cn/gh/spacelord42/gn-math@*
@@ -1176,8 +1168,7 @@ cdn.jsdelivr.net/combine/gh/Qixeley/unblocked-games-site/*
 cdn.jsdelivr.net/combine/gh/Qixeley/unblocked-games-site@*
 cdn.jsdelivr.net/combine/gh/RishiRuparelia/*
 cdn.jsdelivr.net/combine/gh/Skidware-osint-dc/*
-cdn.jsdelivr.net/combine/gh/Sm0keSkreen/selenite-svgs/*
-cdn.jsdelivr.net/combine/gh/Sm0keSkreen/selenite-svgs@*
+cdn.jsdelivr.net/combine/gh/Sm0keSkreen/*
 cdn.jsdelivr.net/combine/gh/SomeRandomFella/*
 cdn.jsdelivr.net/combine/gh/Stockable/*
 cdn.jsdelivr.net/combine/gh/TalonGames/*
@@ -1322,8 +1313,7 @@ cdn.jsdelivr.net/combine/gh/scientific-studying/svg@*
 cdn.jsdelivr.net/combine/gh/sealiee11/*
 cdn.jsdelivr.net/combine/gh/seattleschools/*
 cdn.jsdelivr.net/combine/gh/skidware-osint-dc/*
-cdn.jsdelivr.net/combine/gh/sm0keskreen/selenite-svgs/*
-cdn.jsdelivr.net/combine/gh/sm0keskreen/selenite-svgs@*
+cdn.jsdelivr.net/combine/gh/sm0keskreen/*
 cdn.jsdelivr.net/combine/gh/somerandomfella/*
 cdn.jsdelivr.net/combine/gh/spacelord42/gn-math/*
 cdn.jsdelivr.net/combine/gh/spacelord42/gn-math@*
@@ -1406,8 +1396,7 @@ cdn.jsdelivr.net/gh/Qixeley/unblocked-games-site/*
 cdn.jsdelivr.net/gh/Qixeley/unblocked-games-site@*
 cdn.jsdelivr.net/gh/RishiRuparelia/*
 cdn.jsdelivr.net/gh/Skidware-osint-dc/*
-cdn.jsdelivr.net/gh/Sm0keSkreen/selenite-svgs/*
-cdn.jsdelivr.net/gh/Sm0keSkreen/selenite-svgs@*
+cdn.jsdelivr.net/gh/Sm0keSkreen/*
 cdn.jsdelivr.net/gh/SomeRandomFella/*
 cdn.jsdelivr.net/gh/Stockable/*
 cdn.jsdelivr.net/gh/TalonGames/*
@@ -1552,8 +1541,7 @@ cdn.jsdelivr.net/gh/scientific-studying/svg@*
 cdn.jsdelivr.net/gh/sealiee11/*
 cdn.jsdelivr.net/gh/seattleschools/*
 cdn.jsdelivr.net/gh/skidware-osint-dc/*
-cdn.jsdelivr.net/gh/sm0keskreen/selenite-svgs/*
-cdn.jsdelivr.net/gh/sm0keskreen/selenite-svgs@*
+cdn.jsdelivr.net/gh/sm0keskreen/*
 cdn.jsdelivr.net/gh/somerandomfella/*
 cdn.jsdelivr.net/gh/spacelord42/gn-math/*
 cdn.jsdelivr.net/gh/spacelord42/gn-math@*
@@ -1734,8 +1722,7 @@ cdn.jsdmirror.cn/combine/gh/Qixeley/unblocked-games-site/*
 cdn.jsdmirror.cn/combine/gh/Qixeley/unblocked-games-site@*
 cdn.jsdmirror.cn/combine/gh/RishiRuparelia/*
 cdn.jsdmirror.cn/combine/gh/Skidware-osint-dc/*
-cdn.jsdmirror.cn/combine/gh/Sm0keSkreen/selenite-svgs/*
-cdn.jsdmirror.cn/combine/gh/Sm0keSkreen/selenite-svgs@*
+cdn.jsdmirror.cn/combine/gh/Sm0keSkreen/*
 cdn.jsdmirror.cn/combine/gh/SomeRandomFella/*
 cdn.jsdmirror.cn/combine/gh/Stockable/*
 cdn.jsdmirror.cn/combine/gh/TalonGames/*
@@ -1880,8 +1867,7 @@ cdn.jsdmirror.cn/combine/gh/scientific-studying/svg@*
 cdn.jsdmirror.cn/combine/gh/sealiee11/*
 cdn.jsdmirror.cn/combine/gh/seattleschools/*
 cdn.jsdmirror.cn/combine/gh/skidware-osint-dc/*
-cdn.jsdmirror.cn/combine/gh/sm0keskreen/selenite-svgs/*
-cdn.jsdmirror.cn/combine/gh/sm0keskreen/selenite-svgs@*
+cdn.jsdmirror.cn/combine/gh/sm0keskreen/*
 cdn.jsdmirror.cn/combine/gh/somerandomfella/*
 cdn.jsdmirror.cn/combine/gh/spacelord42/gn-math/*
 cdn.jsdmirror.cn/combine/gh/spacelord42/gn-math@*
@@ -1964,8 +1950,7 @@ cdn.jsdmirror.cn/gh/Qixeley/unblocked-games-site/*
 cdn.jsdmirror.cn/gh/Qixeley/unblocked-games-site@*
 cdn.jsdmirror.cn/gh/RishiRuparelia/*
 cdn.jsdmirror.cn/gh/Skidware-osint-dc/*
-cdn.jsdmirror.cn/gh/Sm0keSkreen/selenite-svgs/*
-cdn.jsdmirror.cn/gh/Sm0keSkreen/selenite-svgs@*
+cdn.jsdmirror.cn/gh/Sm0keSkreen/*
 cdn.jsdmirror.cn/gh/SomeRandomFella/*
 cdn.jsdmirror.cn/gh/Stockable/*
 cdn.jsdmirror.cn/gh/TalonGames/*
@@ -2110,8 +2095,7 @@ cdn.jsdmirror.cn/gh/scientific-studying/svg@*
 cdn.jsdmirror.cn/gh/sealiee11/*
 cdn.jsdmirror.cn/gh/seattleschools/*
 cdn.jsdmirror.cn/gh/skidware-osint-dc/*
-cdn.jsdmirror.cn/gh/sm0keskreen/selenite-svgs/*
-cdn.jsdmirror.cn/gh/sm0keskreen/selenite-svgs@*
+cdn.jsdmirror.cn/gh/sm0keskreen/*
 cdn.jsdmirror.cn/gh/somerandomfella/*
 cdn.jsdmirror.cn/gh/spacelord42/gn-math/*
 cdn.jsdmirror.cn/gh/spacelord42/gn-math@*
@@ -2290,8 +2274,7 @@ cdn.jsdmirror.com/combine/gh/Qixeley/unblocked-games-site/*
 cdn.jsdmirror.com/combine/gh/Qixeley/unblocked-games-site@*
 cdn.jsdmirror.com/combine/gh/RishiRuparelia/*
 cdn.jsdmirror.com/combine/gh/Skidware-osint-dc/*
-cdn.jsdmirror.com/combine/gh/Sm0keSkreen/selenite-svgs/*
-cdn.jsdmirror.com/combine/gh/Sm0keSkreen/selenite-svgs@*
+cdn.jsdmirror.com/combine/gh/Sm0keSkreen/*
 cdn.jsdmirror.com/combine/gh/SomeRandomFella/*
 cdn.jsdmirror.com/combine/gh/Stockable/*
 cdn.jsdmirror.com/combine/gh/TalonGames/*
@@ -2436,8 +2419,7 @@ cdn.jsdmirror.com/combine/gh/scientific-studying/svg@*
 cdn.jsdmirror.com/combine/gh/sealiee11/*
 cdn.jsdmirror.com/combine/gh/seattleschools/*
 cdn.jsdmirror.com/combine/gh/skidware-osint-dc/*
-cdn.jsdmirror.com/combine/gh/sm0keskreen/selenite-svgs/*
-cdn.jsdmirror.com/combine/gh/sm0keskreen/selenite-svgs@*
+cdn.jsdmirror.com/combine/gh/sm0keskreen/*
 cdn.jsdmirror.com/combine/gh/somerandomfella/*
 cdn.jsdmirror.com/combine/gh/spacelord42/gn-math/*
 cdn.jsdmirror.com/combine/gh/spacelord42/gn-math@*
@@ -2520,8 +2502,7 @@ cdn.jsdmirror.com/gh/Qixeley/unblocked-games-site/*
 cdn.jsdmirror.com/gh/Qixeley/unblocked-games-site@*
 cdn.jsdmirror.com/gh/RishiRuparelia/*
 cdn.jsdmirror.com/gh/Skidware-osint-dc/*
-cdn.jsdmirror.com/gh/Sm0keSkreen/selenite-svgs/*
-cdn.jsdmirror.com/gh/Sm0keSkreen/selenite-svgs@*
+cdn.jsdmirror.com/gh/Sm0keSkreen/*
 cdn.jsdmirror.com/gh/SomeRandomFella/*
 cdn.jsdmirror.com/gh/Stockable/*
 cdn.jsdmirror.com/gh/TalonGames/*
@@ -2666,8 +2647,7 @@ cdn.jsdmirror.com/gh/scientific-studying/svg@*
 cdn.jsdmirror.com/gh/sealiee11/*
 cdn.jsdmirror.com/gh/seattleschools/*
 cdn.jsdmirror.com/gh/skidware-osint-dc/*
-cdn.jsdmirror.com/gh/sm0keskreen/selenite-svgs/*
-cdn.jsdmirror.com/gh/sm0keskreen/selenite-svgs@*
+cdn.jsdmirror.com/gh/sm0keskreen/*
 cdn.jsdmirror.com/gh/somerandomfella/*
 cdn.jsdmirror.com/gh/spacelord42/gn-math/*
 cdn.jsdmirror.com/gh/spacelord42/gn-math@*
@@ -2846,8 +2826,7 @@ cdn.statically.io/gh/Qixeley/unblocked-games-site/*
 cdn.statically.io/gh/Qixeley/unblocked-games-site@*
 cdn.statically.io/gh/RishiRuparelia/*
 cdn.statically.io/gh/Skidware-osint-dc/*
-cdn.statically.io/gh/Sm0keSkreen/selenite-svgs/*
-cdn.statically.io/gh/Sm0keSkreen/selenite-svgs@*
+cdn.statically.io/gh/Sm0keSkreen/*
 cdn.statically.io/gh/SomeRandomFella/*
 cdn.statically.io/gh/Stockable/*
 cdn.statically.io/gh/TalonGames/*
@@ -2992,8 +2971,7 @@ cdn.statically.io/gh/scientific-studying/svg@*
 cdn.statically.io/gh/sealiee11/*
 cdn.statically.io/gh/seattleschools/*
 cdn.statically.io/gh/skidware-osint-dc/*
-cdn.statically.io/gh/sm0keskreen/selenite-svgs/*
-cdn.statically.io/gh/sm0keskreen/selenite-svgs@*
+cdn.statically.io/gh/sm0keskreen/*
 cdn.statically.io/gh/somerandomfella/*
 cdn.statically.io/gh/spacelord42/gn-math/*
 cdn.statically.io/gh/spacelord42/gn-math@*
@@ -3076,8 +3054,7 @@ cdn.staticdelivr.com/combine/gh/Qixeley/unblocked-games-site/*
 cdn.staticdelivr.com/combine/gh/Qixeley/unblocked-games-site@*
 cdn.staticdelivr.com/combine/gh/RishiRuparelia/*
 cdn.staticdelivr.com/combine/gh/Skidware-osint-dc/*
-cdn.staticdelivr.com/combine/gh/Sm0keSkreen/selenite-svgs/*
-cdn.staticdelivr.com/combine/gh/Sm0keSkreen/selenite-svgs@*
+cdn.staticdelivr.com/combine/gh/Sm0keSkreen/*
 cdn.staticdelivr.com/combine/gh/SomeRandomFella/*
 cdn.staticdelivr.com/combine/gh/Stockable/*
 cdn.staticdelivr.com/combine/gh/TalonGames/*
@@ -3222,8 +3199,7 @@ cdn.staticdelivr.com/combine/gh/scientific-studying/svg@*
 cdn.staticdelivr.com/combine/gh/sealiee11/*
 cdn.staticdelivr.com/combine/gh/seattleschools/*
 cdn.staticdelivr.com/combine/gh/skidware-osint-dc/*
-cdn.staticdelivr.com/combine/gh/sm0keskreen/selenite-svgs/*
-cdn.staticdelivr.com/combine/gh/sm0keskreen/selenite-svgs@*
+cdn.staticdelivr.com/combine/gh/sm0keskreen/*
 cdn.staticdelivr.com/combine/gh/somerandomfella/*
 cdn.staticdelivr.com/combine/gh/spacelord42/gn-math/*
 cdn.staticdelivr.com/combine/gh/spacelord42/gn-math@*
@@ -3306,8 +3282,7 @@ cdn.staticdelivr.com/gh/Qixeley/unblocked-games-site/*
 cdn.staticdelivr.com/gh/Qixeley/unblocked-games-site@*
 cdn.staticdelivr.com/gh/RishiRuparelia/*
 cdn.staticdelivr.com/gh/Skidware-osint-dc/*
-cdn.staticdelivr.com/gh/Sm0keSkreen/selenite-svgs/*
-cdn.staticdelivr.com/gh/Sm0keSkreen/selenite-svgs@*
+cdn.staticdelivr.com/gh/Sm0keSkreen/*
 cdn.staticdelivr.com/gh/SomeRandomFella/*
 cdn.staticdelivr.com/gh/Stockable/*
 cdn.staticdelivr.com/gh/TalonGames/*
@@ -3452,8 +3427,7 @@ cdn.staticdelivr.com/gh/scientific-studying/svg@*
 cdn.staticdelivr.com/gh/sealiee11/*
 cdn.staticdelivr.com/gh/seattleschools/*
 cdn.staticdelivr.com/gh/skidware-osint-dc/*
-cdn.staticdelivr.com/gh/sm0keskreen/selenite-svgs/*
-cdn.staticdelivr.com/gh/sm0keskreen/selenite-svgs@*
+cdn.staticdelivr.com/gh/sm0keskreen/*
 cdn.staticdelivr.com/gh/somerandomfella/*
 cdn.staticdelivr.com/gh/spacelord42/gn-math/*
 cdn.staticdelivr.com/gh/spacelord42/gn-math@*
@@ -3632,8 +3606,7 @@ code.webcache.cn/combine/gh/Qixeley/unblocked-games-site/*
 code.webcache.cn/combine/gh/Qixeley/unblocked-games-site@*
 code.webcache.cn/combine/gh/RishiRuparelia/*
 code.webcache.cn/combine/gh/Skidware-osint-dc/*
-code.webcache.cn/combine/gh/Sm0keSkreen/selenite-svgs/*
-code.webcache.cn/combine/gh/Sm0keSkreen/selenite-svgs@*
+code.webcache.cn/combine/gh/Sm0keSkreen/*
 code.webcache.cn/combine/gh/SomeRandomFella/*
 code.webcache.cn/combine/gh/Stockable/*
 code.webcache.cn/combine/gh/TalonGames/*
@@ -3778,8 +3751,7 @@ code.webcache.cn/combine/gh/scientific-studying/svg@*
 code.webcache.cn/combine/gh/sealiee11/*
 code.webcache.cn/combine/gh/seattleschools/*
 code.webcache.cn/combine/gh/skidware-osint-dc/*
-code.webcache.cn/combine/gh/sm0keskreen/selenite-svgs/*
-code.webcache.cn/combine/gh/sm0keskreen/selenite-svgs@*
+code.webcache.cn/combine/gh/sm0keskreen/*
 code.webcache.cn/combine/gh/somerandomfella/*
 code.webcache.cn/combine/gh/spacelord42/gn-math/*
 code.webcache.cn/combine/gh/spacelord42/gn-math@*
@@ -3862,8 +3834,7 @@ code.webcache.cn/gh/Qixeley/unblocked-games-site/*
 code.webcache.cn/gh/Qixeley/unblocked-games-site@*
 code.webcache.cn/gh/RishiRuparelia/*
 code.webcache.cn/gh/Skidware-osint-dc/*
-code.webcache.cn/gh/Sm0keSkreen/selenite-svgs/*
-code.webcache.cn/gh/Sm0keSkreen/selenite-svgs@*
+code.webcache.cn/gh/Sm0keSkreen/*
 code.webcache.cn/gh/SomeRandomFella/*
 code.webcache.cn/gh/Stockable/*
 code.webcache.cn/gh/TalonGames/*
@@ -4008,8 +3979,7 @@ code.webcache.cn/gh/scientific-studying/svg@*
 code.webcache.cn/gh/sealiee11/*
 code.webcache.cn/gh/seattleschools/*
 code.webcache.cn/gh/skidware-osint-dc/*
-code.webcache.cn/gh/sm0keskreen/selenite-svgs/*
-code.webcache.cn/gh/sm0keskreen/selenite-svgs@*
+code.webcache.cn/gh/sm0keskreen/*
 code.webcache.cn/gh/somerandomfella/*
 code.webcache.cn/gh/spacelord42/gn-math/*
 code.webcache.cn/gh/spacelord42/gn-math@*
@@ -4238,8 +4208,7 @@ esm.sh/gh/Qixeley/unblocked-games-site/*
 esm.sh/gh/Qixeley/unblocked-games-site@*
 esm.sh/gh/RishiRuparelia/*
 esm.sh/gh/Skidware-osint-dc/*
-esm.sh/gh/Sm0keSkreen/selenite-svgs/*
-esm.sh/gh/Sm0keSkreen/selenite-svgs@*
+esm.sh/gh/Sm0keSkreen/*
 esm.sh/gh/SomeRandomFella/*
 esm.sh/gh/Stockable/*
 esm.sh/gh/TalonGames/*
@@ -4384,8 +4353,7 @@ esm.sh/gh/scientific-studying/svg@*
 esm.sh/gh/sealiee11/*
 esm.sh/gh/seattleschools/*
 esm.sh/gh/skidware-osint-dc/*
-esm.sh/gh/sm0keskreen/selenite-svgs/*
-esm.sh/gh/sm0keskreen/selenite-svgs@*
+esm.sh/gh/sm0keskreen/*
 esm.sh/gh/somerandomfella/*
 esm.sh/gh/spacelord42/gn-math/*
 esm.sh/gh/spacelord42/gn-math@*
@@ -4521,8 +4489,7 @@ fastly.jsdelivr.net/combine/gh/Qixeley/unblocked-games-site/*
 fastly.jsdelivr.net/combine/gh/Qixeley/unblocked-games-site@*
 fastly.jsdelivr.net/combine/gh/RishiRuparelia/*
 fastly.jsdelivr.net/combine/gh/Skidware-osint-dc/*
-fastly.jsdelivr.net/combine/gh/Sm0keSkreen/selenite-svgs/*
-fastly.jsdelivr.net/combine/gh/Sm0keSkreen/selenite-svgs@*
+fastly.jsdelivr.net/combine/gh/Sm0keSkreen/*
 fastly.jsdelivr.net/combine/gh/SomeRandomFella/*
 fastly.jsdelivr.net/combine/gh/Stockable/*
 fastly.jsdelivr.net/combine/gh/TalonGames/*
@@ -4667,8 +4634,7 @@ fastly.jsdelivr.net/combine/gh/scientific-studying/svg@*
 fastly.jsdelivr.net/combine/gh/sealiee11/*
 fastly.jsdelivr.net/combine/gh/seattleschools/*
 fastly.jsdelivr.net/combine/gh/skidware-osint-dc/*
-fastly.jsdelivr.net/combine/gh/sm0keskreen/selenite-svgs/*
-fastly.jsdelivr.net/combine/gh/sm0keskreen/selenite-svgs@*
+fastly.jsdelivr.net/combine/gh/sm0keskreen/*
 fastly.jsdelivr.net/combine/gh/somerandomfella/*
 fastly.jsdelivr.net/combine/gh/spacelord42/gn-math/*
 fastly.jsdelivr.net/combine/gh/spacelord42/gn-math@*
@@ -4751,8 +4717,7 @@ fastly.jsdelivr.net/gh/Qixeley/unblocked-games-site/*
 fastly.jsdelivr.net/gh/Qixeley/unblocked-games-site@*
 fastly.jsdelivr.net/gh/RishiRuparelia/*
 fastly.jsdelivr.net/gh/Skidware-osint-dc/*
-fastly.jsdelivr.net/gh/Sm0keSkreen/selenite-svgs/*
-fastly.jsdelivr.net/gh/Sm0keSkreen/selenite-svgs@*
+fastly.jsdelivr.net/gh/Sm0keSkreen/*
 fastly.jsdelivr.net/gh/SomeRandomFella/*
 fastly.jsdelivr.net/gh/Stockable/*
 fastly.jsdelivr.net/gh/TalonGames/*
@@ -4897,8 +4862,7 @@ fastly.jsdelivr.net/gh/scientific-studying/svg@*
 fastly.jsdelivr.net/gh/sealiee11/*
 fastly.jsdelivr.net/gh/seattleschools/*
 fastly.jsdelivr.net/gh/skidware-osint-dc/*
-fastly.jsdelivr.net/gh/sm0keskreen/selenite-svgs/*
-fastly.jsdelivr.net/gh/sm0keskreen/selenite-svgs@*
+fastly.jsdelivr.net/gh/sm0keskreen/*
 fastly.jsdelivr.net/gh/somerandomfella/*
 fastly.jsdelivr.net/gh/spacelord42/gn-math/*
 fastly.jsdelivr.net/gh/spacelord42/gn-math@*
@@ -5077,8 +5041,7 @@ gcore.jsdelivr.net/combine/gh/Qixeley/unblocked-games-site/*
 gcore.jsdelivr.net/combine/gh/Qixeley/unblocked-games-site@*
 gcore.jsdelivr.net/combine/gh/RishiRuparelia/*
 gcore.jsdelivr.net/combine/gh/Skidware-osint-dc/*
-gcore.jsdelivr.net/combine/gh/Sm0keSkreen/selenite-svgs/*
-gcore.jsdelivr.net/combine/gh/Sm0keSkreen/selenite-svgs@*
+gcore.jsdelivr.net/combine/gh/Sm0keSkreen/*
 gcore.jsdelivr.net/combine/gh/SomeRandomFella/*
 gcore.jsdelivr.net/combine/gh/Stockable/*
 gcore.jsdelivr.net/combine/gh/TalonGames/*
@@ -5223,8 +5186,7 @@ gcore.jsdelivr.net/combine/gh/scientific-studying/svg@*
 gcore.jsdelivr.net/combine/gh/sealiee11/*
 gcore.jsdelivr.net/combine/gh/seattleschools/*
 gcore.jsdelivr.net/combine/gh/skidware-osint-dc/*
-gcore.jsdelivr.net/combine/gh/sm0keskreen/selenite-svgs/*
-gcore.jsdelivr.net/combine/gh/sm0keskreen/selenite-svgs@*
+gcore.jsdelivr.net/combine/gh/sm0keskreen/*
 gcore.jsdelivr.net/combine/gh/somerandomfella/*
 gcore.jsdelivr.net/combine/gh/spacelord42/gn-math/*
 gcore.jsdelivr.net/combine/gh/spacelord42/gn-math@*
@@ -5307,8 +5269,7 @@ gcore.jsdelivr.net/gh/Qixeley/unblocked-games-site/*
 gcore.jsdelivr.net/gh/Qixeley/unblocked-games-site@*
 gcore.jsdelivr.net/gh/RishiRuparelia/*
 gcore.jsdelivr.net/gh/Skidware-osint-dc/*
-gcore.jsdelivr.net/gh/Sm0keSkreen/selenite-svgs/*
-gcore.jsdelivr.net/gh/Sm0keSkreen/selenite-svgs@*
+gcore.jsdelivr.net/gh/Sm0keSkreen/*
 gcore.jsdelivr.net/gh/SomeRandomFella/*
 gcore.jsdelivr.net/gh/Stockable/*
 gcore.jsdelivr.net/gh/TalonGames/*
@@ -5453,8 +5414,7 @@ gcore.jsdelivr.net/gh/scientific-studying/svg@*
 gcore.jsdelivr.net/gh/sealiee11/*
 gcore.jsdelivr.net/gh/seattleschools/*
 gcore.jsdelivr.net/gh/skidware-osint-dc/*
-gcore.jsdelivr.net/gh/sm0keskreen/selenite-svgs/*
-gcore.jsdelivr.net/gh/sm0keskreen/selenite-svgs@*
+gcore.jsdelivr.net/gh/sm0keskreen/*
 gcore.jsdelivr.net/gh/somerandomfella/*
 gcore.jsdelivr.net/gh/spacelord42/gn-math/*
 gcore.jsdelivr.net/gh/spacelord42/gn-math@*
@@ -5633,8 +5593,7 @@ jsd.cdn.zzko.cn/combine/gh/Qixeley/unblocked-games-site/*
 jsd.cdn.zzko.cn/combine/gh/Qixeley/unblocked-games-site@*
 jsd.cdn.zzko.cn/combine/gh/RishiRuparelia/*
 jsd.cdn.zzko.cn/combine/gh/Skidware-osint-dc/*
-jsd.cdn.zzko.cn/combine/gh/Sm0keSkreen/selenite-svgs/*
-jsd.cdn.zzko.cn/combine/gh/Sm0keSkreen/selenite-svgs@*
+jsd.cdn.zzko.cn/combine/gh/Sm0keSkreen/*
 jsd.cdn.zzko.cn/combine/gh/SomeRandomFella/*
 jsd.cdn.zzko.cn/combine/gh/Stockable/*
 jsd.cdn.zzko.cn/combine/gh/TalonGames/*
@@ -5779,8 +5738,7 @@ jsd.cdn.zzko.cn/combine/gh/scientific-studying/svg@*
 jsd.cdn.zzko.cn/combine/gh/sealiee11/*
 jsd.cdn.zzko.cn/combine/gh/seattleschools/*
 jsd.cdn.zzko.cn/combine/gh/skidware-osint-dc/*
-jsd.cdn.zzko.cn/combine/gh/sm0keskreen/selenite-svgs/*
-jsd.cdn.zzko.cn/combine/gh/sm0keskreen/selenite-svgs@*
+jsd.cdn.zzko.cn/combine/gh/sm0keskreen/*
 jsd.cdn.zzko.cn/combine/gh/somerandomfella/*
 jsd.cdn.zzko.cn/combine/gh/spacelord42/gn-math/*
 jsd.cdn.zzko.cn/combine/gh/spacelord42/gn-math@*
@@ -5863,8 +5821,7 @@ jsd.cdn.zzko.cn/gh/Qixeley/unblocked-games-site/*
 jsd.cdn.zzko.cn/gh/Qixeley/unblocked-games-site@*
 jsd.cdn.zzko.cn/gh/RishiRuparelia/*
 jsd.cdn.zzko.cn/gh/Skidware-osint-dc/*
-jsd.cdn.zzko.cn/gh/Sm0keSkreen/selenite-svgs/*
-jsd.cdn.zzko.cn/gh/Sm0keSkreen/selenite-svgs@*
+jsd.cdn.zzko.cn/gh/Sm0keSkreen/*
 jsd.cdn.zzko.cn/gh/SomeRandomFella/*
 jsd.cdn.zzko.cn/gh/Stockable/*
 jsd.cdn.zzko.cn/gh/TalonGames/*
@@ -6009,8 +5966,7 @@ jsd.cdn.zzko.cn/gh/scientific-studying/svg@*
 jsd.cdn.zzko.cn/gh/sealiee11/*
 jsd.cdn.zzko.cn/gh/seattleschools/*
 jsd.cdn.zzko.cn/gh/skidware-osint-dc/*
-jsd.cdn.zzko.cn/gh/sm0keskreen/selenite-svgs/*
-jsd.cdn.zzko.cn/gh/sm0keskreen/selenite-svgs@*
+jsd.cdn.zzko.cn/gh/sm0keskreen/*
 jsd.cdn.zzko.cn/gh/somerandomfella/*
 jsd.cdn.zzko.cn/gh/spacelord42/gn-math/*
 jsd.cdn.zzko.cn/gh/spacelord42/gn-math@*
@@ -6189,8 +6145,7 @@ jsd.liiiu.cn/combine/gh/Qixeley/unblocked-games-site/*
 jsd.liiiu.cn/combine/gh/Qixeley/unblocked-games-site@*
 jsd.liiiu.cn/combine/gh/RishiRuparelia/*
 jsd.liiiu.cn/combine/gh/Skidware-osint-dc/*
-jsd.liiiu.cn/combine/gh/Sm0keSkreen/selenite-svgs/*
-jsd.liiiu.cn/combine/gh/Sm0keSkreen/selenite-svgs@*
+jsd.liiiu.cn/combine/gh/Sm0keSkreen/*
 jsd.liiiu.cn/combine/gh/SomeRandomFella/*
 jsd.liiiu.cn/combine/gh/Stockable/*
 jsd.liiiu.cn/combine/gh/TalonGames/*
@@ -6335,8 +6290,7 @@ jsd.liiiu.cn/combine/gh/scientific-studying/svg@*
 jsd.liiiu.cn/combine/gh/sealiee11/*
 jsd.liiiu.cn/combine/gh/seattleschools/*
 jsd.liiiu.cn/combine/gh/skidware-osint-dc/*
-jsd.liiiu.cn/combine/gh/sm0keskreen/selenite-svgs/*
-jsd.liiiu.cn/combine/gh/sm0keskreen/selenite-svgs@*
+jsd.liiiu.cn/combine/gh/sm0keskreen/*
 jsd.liiiu.cn/combine/gh/somerandomfella/*
 jsd.liiiu.cn/combine/gh/spacelord42/gn-math/*
 jsd.liiiu.cn/combine/gh/spacelord42/gn-math@*
@@ -6419,8 +6373,7 @@ jsd.liiiu.cn/gh/Qixeley/unblocked-games-site/*
 jsd.liiiu.cn/gh/Qixeley/unblocked-games-site@*
 jsd.liiiu.cn/gh/RishiRuparelia/*
 jsd.liiiu.cn/gh/Skidware-osint-dc/*
-jsd.liiiu.cn/gh/Sm0keSkreen/selenite-svgs/*
-jsd.liiiu.cn/gh/Sm0keSkreen/selenite-svgs@*
+jsd.liiiu.cn/gh/Sm0keSkreen/*
 jsd.liiiu.cn/gh/SomeRandomFella/*
 jsd.liiiu.cn/gh/Stockable/*
 jsd.liiiu.cn/gh/TalonGames/*
@@ -6565,8 +6518,7 @@ jsd.liiiu.cn/gh/scientific-studying/svg@*
 jsd.liiiu.cn/gh/sealiee11/*
 jsd.liiiu.cn/gh/seattleschools/*
 jsd.liiiu.cn/gh/skidware-osint-dc/*
-jsd.liiiu.cn/gh/sm0keskreen/selenite-svgs/*
-jsd.liiiu.cn/gh/sm0keskreen/selenite-svgs@*
+jsd.liiiu.cn/gh/sm0keskreen/*
 jsd.liiiu.cn/gh/somerandomfella/*
 jsd.liiiu.cn/gh/spacelord42/gn-math/*
 jsd.liiiu.cn/gh/spacelord42/gn-math@*
@@ -6745,8 +6697,7 @@ jsd.onmicrosoft.cn/combine/gh/Qixeley/unblocked-games-site/*
 jsd.onmicrosoft.cn/combine/gh/Qixeley/unblocked-games-site@*
 jsd.onmicrosoft.cn/combine/gh/RishiRuparelia/*
 jsd.onmicrosoft.cn/combine/gh/Skidware-osint-dc/*
-jsd.onmicrosoft.cn/combine/gh/Sm0keSkreen/selenite-svgs/*
-jsd.onmicrosoft.cn/combine/gh/Sm0keSkreen/selenite-svgs@*
+jsd.onmicrosoft.cn/combine/gh/Sm0keSkreen/*
 jsd.onmicrosoft.cn/combine/gh/SomeRandomFella/*
 jsd.onmicrosoft.cn/combine/gh/Stockable/*
 jsd.onmicrosoft.cn/combine/gh/TalonGames/*
@@ -6891,8 +6842,7 @@ jsd.onmicrosoft.cn/combine/gh/scientific-studying/svg@*
 jsd.onmicrosoft.cn/combine/gh/sealiee11/*
 jsd.onmicrosoft.cn/combine/gh/seattleschools/*
 jsd.onmicrosoft.cn/combine/gh/skidware-osint-dc/*
-jsd.onmicrosoft.cn/combine/gh/sm0keskreen/selenite-svgs/*
-jsd.onmicrosoft.cn/combine/gh/sm0keskreen/selenite-svgs@*
+jsd.onmicrosoft.cn/combine/gh/sm0keskreen/*
 jsd.onmicrosoft.cn/combine/gh/somerandomfella/*
 jsd.onmicrosoft.cn/combine/gh/spacelord42/gn-math/*
 jsd.onmicrosoft.cn/combine/gh/spacelord42/gn-math@*
@@ -6975,8 +6925,7 @@ jsd.onmicrosoft.cn/gh/Qixeley/unblocked-games-site/*
 jsd.onmicrosoft.cn/gh/Qixeley/unblocked-games-site@*
 jsd.onmicrosoft.cn/gh/RishiRuparelia/*
 jsd.onmicrosoft.cn/gh/Skidware-osint-dc/*
-jsd.onmicrosoft.cn/gh/Sm0keSkreen/selenite-svgs/*
-jsd.onmicrosoft.cn/gh/Sm0keSkreen/selenite-svgs@*
+jsd.onmicrosoft.cn/gh/Sm0keSkreen/*
 jsd.onmicrosoft.cn/gh/SomeRandomFella/*
 jsd.onmicrosoft.cn/gh/Stockable/*
 jsd.onmicrosoft.cn/gh/TalonGames/*
@@ -7121,8 +7070,7 @@ jsd.onmicrosoft.cn/gh/scientific-studying/svg@*
 jsd.onmicrosoft.cn/gh/sealiee11/*
 jsd.onmicrosoft.cn/gh/seattleschools/*
 jsd.onmicrosoft.cn/gh/skidware-osint-dc/*
-jsd.onmicrosoft.cn/gh/sm0keskreen/selenite-svgs/*
-jsd.onmicrosoft.cn/gh/sm0keskreen/selenite-svgs@*
+jsd.onmicrosoft.cn/gh/sm0keskreen/*
 jsd.onmicrosoft.cn/gh/somerandomfella/*
 jsd.onmicrosoft.cn/gh/spacelord42/gn-math/*
 jsd.onmicrosoft.cn/gh/spacelord42/gn-math@*
@@ -7301,8 +7249,7 @@ jsd.yizex.cn/combine/gh/Qixeley/unblocked-games-site/*
 jsd.yizex.cn/combine/gh/Qixeley/unblocked-games-site@*
 jsd.yizex.cn/combine/gh/RishiRuparelia/*
 jsd.yizex.cn/combine/gh/Skidware-osint-dc/*
-jsd.yizex.cn/combine/gh/Sm0keSkreen/selenite-svgs/*
-jsd.yizex.cn/combine/gh/Sm0keSkreen/selenite-svgs@*
+jsd.yizex.cn/combine/gh/Sm0keSkreen/*
 jsd.yizex.cn/combine/gh/SomeRandomFella/*
 jsd.yizex.cn/combine/gh/Stockable/*
 jsd.yizex.cn/combine/gh/TalonGames/*
@@ -7447,8 +7394,7 @@ jsd.yizex.cn/combine/gh/scientific-studying/svg@*
 jsd.yizex.cn/combine/gh/sealiee11/*
 jsd.yizex.cn/combine/gh/seattleschools/*
 jsd.yizex.cn/combine/gh/skidware-osint-dc/*
-jsd.yizex.cn/combine/gh/sm0keskreen/selenite-svgs/*
-jsd.yizex.cn/combine/gh/sm0keskreen/selenite-svgs@*
+jsd.yizex.cn/combine/gh/sm0keskreen/*
 jsd.yizex.cn/combine/gh/somerandomfella/*
 jsd.yizex.cn/combine/gh/spacelord42/gn-math/*
 jsd.yizex.cn/combine/gh/spacelord42/gn-math@*
@@ -7531,8 +7477,7 @@ jsd.yizex.cn/gh/Qixeley/unblocked-games-site/*
 jsd.yizex.cn/gh/Qixeley/unblocked-games-site@*
 jsd.yizex.cn/gh/RishiRuparelia/*
 jsd.yizex.cn/gh/Skidware-osint-dc/*
-jsd.yizex.cn/gh/Sm0keSkreen/selenite-svgs/*
-jsd.yizex.cn/gh/Sm0keSkreen/selenite-svgs@*
+jsd.yizex.cn/gh/Sm0keSkreen/*
 jsd.yizex.cn/gh/SomeRandomFella/*
 jsd.yizex.cn/gh/Stockable/*
 jsd.yizex.cn/gh/TalonGames/*
@@ -7677,8 +7622,7 @@ jsd.yizex.cn/gh/scientific-studying/svg@*
 jsd.yizex.cn/gh/sealiee11/*
 jsd.yizex.cn/gh/seattleschools/*
 jsd.yizex.cn/gh/skidware-osint-dc/*
-jsd.yizex.cn/gh/sm0keskreen/selenite-svgs/*
-jsd.yizex.cn/gh/sm0keskreen/selenite-svgs@*
+jsd.yizex.cn/gh/sm0keskreen/*
 jsd.yizex.cn/gh/somerandomfella/*
 jsd.yizex.cn/gh/spacelord42/gn-math/*
 jsd.yizex.cn/gh/spacelord42/gn-math@*
@@ -7857,8 +7801,7 @@ jsdelivr.b-cdn.net/combine/gh/Qixeley/unblocked-games-site/*
 jsdelivr.b-cdn.net/combine/gh/Qixeley/unblocked-games-site@*
 jsdelivr.b-cdn.net/combine/gh/RishiRuparelia/*
 jsdelivr.b-cdn.net/combine/gh/Skidware-osint-dc/*
-jsdelivr.b-cdn.net/combine/gh/Sm0keSkreen/selenite-svgs/*
-jsdelivr.b-cdn.net/combine/gh/Sm0keSkreen/selenite-svgs@*
+jsdelivr.b-cdn.net/combine/gh/Sm0keSkreen/*
 jsdelivr.b-cdn.net/combine/gh/SomeRandomFella/*
 jsdelivr.b-cdn.net/combine/gh/Stockable/*
 jsdelivr.b-cdn.net/combine/gh/TalonGames/*
@@ -8003,8 +7946,7 @@ jsdelivr.b-cdn.net/combine/gh/scientific-studying/svg@*
 jsdelivr.b-cdn.net/combine/gh/sealiee11/*
 jsdelivr.b-cdn.net/combine/gh/seattleschools/*
 jsdelivr.b-cdn.net/combine/gh/skidware-osint-dc/*
-jsdelivr.b-cdn.net/combine/gh/sm0keskreen/selenite-svgs/*
-jsdelivr.b-cdn.net/combine/gh/sm0keskreen/selenite-svgs@*
+jsdelivr.b-cdn.net/combine/gh/sm0keskreen/*
 jsdelivr.b-cdn.net/combine/gh/somerandomfella/*
 jsdelivr.b-cdn.net/combine/gh/spacelord42/gn-math/*
 jsdelivr.b-cdn.net/combine/gh/spacelord42/gn-math@*
@@ -8087,8 +8029,7 @@ jsdelivr.b-cdn.net/gh/Qixeley/unblocked-games-site/*
 jsdelivr.b-cdn.net/gh/Qixeley/unblocked-games-site@*
 jsdelivr.b-cdn.net/gh/RishiRuparelia/*
 jsdelivr.b-cdn.net/gh/Skidware-osint-dc/*
-jsdelivr.b-cdn.net/gh/Sm0keSkreen/selenite-svgs/*
-jsdelivr.b-cdn.net/gh/Sm0keSkreen/selenite-svgs@*
+jsdelivr.b-cdn.net/gh/Sm0keSkreen/*
 jsdelivr.b-cdn.net/gh/SomeRandomFella/*
 jsdelivr.b-cdn.net/gh/Stockable/*
 jsdelivr.b-cdn.net/gh/TalonGames/*
@@ -8233,8 +8174,7 @@ jsdelivr.b-cdn.net/gh/scientific-studying/svg@*
 jsdelivr.b-cdn.net/gh/sealiee11/*
 jsdelivr.b-cdn.net/gh/seattleschools/*
 jsdelivr.b-cdn.net/gh/skidware-osint-dc/*
-jsdelivr.b-cdn.net/gh/sm0keskreen/selenite-svgs/*
-jsdelivr.b-cdn.net/gh/sm0keskreen/selenite-svgs@*
+jsdelivr.b-cdn.net/gh/sm0keskreen/*
 jsdelivr.b-cdn.net/gh/somerandomfella/*
 jsdelivr.b-cdn.net/gh/spacelord42/gn-math/*
 jsdelivr.b-cdn.net/gh/spacelord42/gn-math@*
@@ -8413,8 +8353,7 @@ jsdelivr.codeqihan.com/combine/gh/Qixeley/unblocked-games-site/*
 jsdelivr.codeqihan.com/combine/gh/Qixeley/unblocked-games-site@*
 jsdelivr.codeqihan.com/combine/gh/RishiRuparelia/*
 jsdelivr.codeqihan.com/combine/gh/Skidware-osint-dc/*
-jsdelivr.codeqihan.com/combine/gh/Sm0keSkreen/selenite-svgs/*
-jsdelivr.codeqihan.com/combine/gh/Sm0keSkreen/selenite-svgs@*
+jsdelivr.codeqihan.com/combine/gh/Sm0keSkreen/*
 jsdelivr.codeqihan.com/combine/gh/SomeRandomFella/*
 jsdelivr.codeqihan.com/combine/gh/Stockable/*
 jsdelivr.codeqihan.com/combine/gh/TalonGames/*
@@ -8559,8 +8498,7 @@ jsdelivr.codeqihan.com/combine/gh/scientific-studying/svg@*
 jsdelivr.codeqihan.com/combine/gh/sealiee11/*
 jsdelivr.codeqihan.com/combine/gh/seattleschools/*
 jsdelivr.codeqihan.com/combine/gh/skidware-osint-dc/*
-jsdelivr.codeqihan.com/combine/gh/sm0keskreen/selenite-svgs/*
-jsdelivr.codeqihan.com/combine/gh/sm0keskreen/selenite-svgs@*
+jsdelivr.codeqihan.com/combine/gh/sm0keskreen/*
 jsdelivr.codeqihan.com/combine/gh/somerandomfella/*
 jsdelivr.codeqihan.com/combine/gh/spacelord42/gn-math/*
 jsdelivr.codeqihan.com/combine/gh/spacelord42/gn-math@*
@@ -8643,8 +8581,7 @@ jsdelivr.codeqihan.com/gh/Qixeley/unblocked-games-site/*
 jsdelivr.codeqihan.com/gh/Qixeley/unblocked-games-site@*
 jsdelivr.codeqihan.com/gh/RishiRuparelia/*
 jsdelivr.codeqihan.com/gh/Skidware-osint-dc/*
-jsdelivr.codeqihan.com/gh/Sm0keSkreen/selenite-svgs/*
-jsdelivr.codeqihan.com/gh/Sm0keSkreen/selenite-svgs@*
+jsdelivr.codeqihan.com/gh/Sm0keSkreen/*
 jsdelivr.codeqihan.com/gh/SomeRandomFella/*
 jsdelivr.codeqihan.com/gh/Stockable/*
 jsdelivr.codeqihan.com/gh/TalonGames/*
@@ -8789,8 +8726,7 @@ jsdelivr.codeqihan.com/gh/scientific-studying/svg@*
 jsdelivr.codeqihan.com/gh/sealiee11/*
 jsdelivr.codeqihan.com/gh/seattleschools/*
 jsdelivr.codeqihan.com/gh/skidware-osint-dc/*
-jsdelivr.codeqihan.com/gh/sm0keskreen/selenite-svgs/*
-jsdelivr.codeqihan.com/gh/sm0keskreen/selenite-svgs@*
+jsdelivr.codeqihan.com/gh/sm0keskreen/*
 jsdelivr.codeqihan.com/gh/somerandomfella/*
 jsdelivr.codeqihan.com/gh/spacelord42/gn-math/*
 jsdelivr.codeqihan.com/gh/spacelord42/gn-math@*
@@ -8969,8 +8905,7 @@ originfastly.jsdelivr.net/combine/gh/Qixeley/unblocked-games-site/*
 originfastly.jsdelivr.net/combine/gh/Qixeley/unblocked-games-site@*
 originfastly.jsdelivr.net/combine/gh/RishiRuparelia/*
 originfastly.jsdelivr.net/combine/gh/Skidware-osint-dc/*
-originfastly.jsdelivr.net/combine/gh/Sm0keSkreen/selenite-svgs/*
-originfastly.jsdelivr.net/combine/gh/Sm0keSkreen/selenite-svgs@*
+originfastly.jsdelivr.net/combine/gh/Sm0keSkreen/*
 originfastly.jsdelivr.net/combine/gh/SomeRandomFella/*
 originfastly.jsdelivr.net/combine/gh/Stockable/*
 originfastly.jsdelivr.net/combine/gh/TalonGames/*
@@ -9115,8 +9050,7 @@ originfastly.jsdelivr.net/combine/gh/scientific-studying/svg@*
 originfastly.jsdelivr.net/combine/gh/sealiee11/*
 originfastly.jsdelivr.net/combine/gh/seattleschools/*
 originfastly.jsdelivr.net/combine/gh/skidware-osint-dc/*
-originfastly.jsdelivr.net/combine/gh/sm0keskreen/selenite-svgs/*
-originfastly.jsdelivr.net/combine/gh/sm0keskreen/selenite-svgs@*
+originfastly.jsdelivr.net/combine/gh/sm0keskreen/*
 originfastly.jsdelivr.net/combine/gh/somerandomfella/*
 originfastly.jsdelivr.net/combine/gh/spacelord42/gn-math/*
 originfastly.jsdelivr.net/combine/gh/spacelord42/gn-math@*
@@ -9199,8 +9133,7 @@ originfastly.jsdelivr.net/gh/Qixeley/unblocked-games-site/*
 originfastly.jsdelivr.net/gh/Qixeley/unblocked-games-site@*
 originfastly.jsdelivr.net/gh/RishiRuparelia/*
 originfastly.jsdelivr.net/gh/Skidware-osint-dc/*
-originfastly.jsdelivr.net/gh/Sm0keSkreen/selenite-svgs/*
-originfastly.jsdelivr.net/gh/Sm0keSkreen/selenite-svgs@*
+originfastly.jsdelivr.net/gh/Sm0keSkreen/*
 originfastly.jsdelivr.net/gh/SomeRandomFella/*
 originfastly.jsdelivr.net/gh/Stockable/*
 originfastly.jsdelivr.net/gh/TalonGames/*
@@ -9345,8 +9278,7 @@ originfastly.jsdelivr.net/gh/scientific-studying/svg@*
 originfastly.jsdelivr.net/gh/sealiee11/*
 originfastly.jsdelivr.net/gh/seattleschools/*
 originfastly.jsdelivr.net/gh/skidware-osint-dc/*
-originfastly.jsdelivr.net/gh/sm0keskreen/selenite-svgs/*
-originfastly.jsdelivr.net/gh/sm0keskreen/selenite-svgs@*
+originfastly.jsdelivr.net/gh/sm0keskreen/*
 originfastly.jsdelivr.net/gh/somerandomfella/*
 originfastly.jsdelivr.net/gh/spacelord42/gn-math/*
 originfastly.jsdelivr.net/gh/spacelord42/gn-math@*
@@ -9525,8 +9457,7 @@ quantil.jsdelivr.net/combine/gh/Qixeley/unblocked-games-site/*
 quantil.jsdelivr.net/combine/gh/Qixeley/unblocked-games-site@*
 quantil.jsdelivr.net/combine/gh/RishiRuparelia/*
 quantil.jsdelivr.net/combine/gh/Skidware-osint-dc/*
-quantil.jsdelivr.net/combine/gh/Sm0keSkreen/selenite-svgs/*
-quantil.jsdelivr.net/combine/gh/Sm0keSkreen/selenite-svgs@*
+quantil.jsdelivr.net/combine/gh/Sm0keSkreen/*
 quantil.jsdelivr.net/combine/gh/SomeRandomFella/*
 quantil.jsdelivr.net/combine/gh/Stockable/*
 quantil.jsdelivr.net/combine/gh/TalonGames/*
@@ -9671,8 +9602,7 @@ quantil.jsdelivr.net/combine/gh/scientific-studying/svg@*
 quantil.jsdelivr.net/combine/gh/sealiee11/*
 quantil.jsdelivr.net/combine/gh/seattleschools/*
 quantil.jsdelivr.net/combine/gh/skidware-osint-dc/*
-quantil.jsdelivr.net/combine/gh/sm0keskreen/selenite-svgs/*
-quantil.jsdelivr.net/combine/gh/sm0keskreen/selenite-svgs@*
+quantil.jsdelivr.net/combine/gh/sm0keskreen/*
 quantil.jsdelivr.net/combine/gh/somerandomfella/*
 quantil.jsdelivr.net/combine/gh/spacelord42/gn-math/*
 quantil.jsdelivr.net/combine/gh/spacelord42/gn-math@*
@@ -9755,8 +9685,7 @@ quantil.jsdelivr.net/gh/Qixeley/unblocked-games-site/*
 quantil.jsdelivr.net/gh/Qixeley/unblocked-games-site@*
 quantil.jsdelivr.net/gh/RishiRuparelia/*
 quantil.jsdelivr.net/gh/Skidware-osint-dc/*
-quantil.jsdelivr.net/gh/Sm0keSkreen/selenite-svgs/*
-quantil.jsdelivr.net/gh/Sm0keSkreen/selenite-svgs@*
+quantil.jsdelivr.net/gh/Sm0keSkreen/*
 quantil.jsdelivr.net/gh/SomeRandomFella/*
 quantil.jsdelivr.net/gh/Stockable/*
 quantil.jsdelivr.net/gh/TalonGames/*
@@ -9901,8 +9830,7 @@ quantil.jsdelivr.net/gh/scientific-studying/svg@*
 quantil.jsdelivr.net/gh/sealiee11/*
 quantil.jsdelivr.net/gh/seattleschools/*
 quantil.jsdelivr.net/gh/skidware-osint-dc/*
-quantil.jsdelivr.net/gh/sm0keskreen/selenite-svgs/*
-quantil.jsdelivr.net/gh/sm0keskreen/selenite-svgs@*
+quantil.jsdelivr.net/gh/sm0keskreen/*
 quantil.jsdelivr.net/gh/somerandomfella/*
 quantil.jsdelivr.net/gh/spacelord42/gn-math/*
 quantil.jsdelivr.net/gh/spacelord42/gn-math@*
@@ -10125,8 +10053,7 @@ raw.esm.sh/gh/Qixeley/unblocked-games-site/*
 raw.esm.sh/gh/Qixeley/unblocked-games-site@*
 raw.esm.sh/gh/RishiRuparelia/*
 raw.esm.sh/gh/Skidware-osint-dc/*
-raw.esm.sh/gh/Sm0keSkreen/selenite-svgs/*
-raw.esm.sh/gh/Sm0keSkreen/selenite-svgs@*
+raw.esm.sh/gh/Sm0keSkreen/*
 raw.esm.sh/gh/SomeRandomFella/*
 raw.esm.sh/gh/Stockable/*
 raw.esm.sh/gh/TalonGames/*
@@ -10271,8 +10198,7 @@ raw.esm.sh/gh/scientific-studying/svg@*
 raw.esm.sh/gh/sealiee11/*
 raw.esm.sh/gh/seattleschools/*
 raw.esm.sh/gh/skidware-osint-dc/*
-raw.esm.sh/gh/sm0keskreen/selenite-svgs/*
-raw.esm.sh/gh/sm0keskreen/selenite-svgs@*
+raw.esm.sh/gh/sm0keskreen/*
 raw.esm.sh/gh/somerandomfella/*
 raw.esm.sh/gh/spacelord42/gn-math/*
 raw.esm.sh/gh/spacelord42/gn-math@*
@@ -10408,8 +10334,7 @@ raw.githack.com/Qixeley/unblocked-games-site/*
 raw.githack.com/Qixeley/unblocked-games-site@*
 raw.githack.com/RishiRuparelia/*
 raw.githack.com/Skidware-osint-dc/*
-raw.githack.com/Sm0keSkreen/selenite-svgs/*
-raw.githack.com/Sm0keSkreen/selenite-svgs@*
+raw.githack.com/Sm0keSkreen/*
 raw.githack.com/SomeRandomFella/*
 raw.githack.com/Stockable/*
 raw.githack.com/TalonGames/*
@@ -10555,8 +10480,7 @@ raw.githack.com/scientific-studying/svg@*
 raw.githack.com/sealiee11/*
 raw.githack.com/seattleschools/*
 raw.githack.com/skidware-osint-dc/*
-raw.githack.com/sm0keskreen/selenite-svgs/*
-raw.githack.com/sm0keskreen/selenite-svgs@*
+raw.githack.com/sm0keskreen/*
 raw.githack.com/somerandomfella/*
 raw.githack.com/spacelord42/gn-math/*
 raw.githack.com/spacelord42/gn-math@*
@@ -10641,8 +10565,7 @@ rawcdn.githack.com/Qixeley/unblocked-games-site/*
 rawcdn.githack.com/Qixeley/unblocked-games-site@*
 rawcdn.githack.com/RishiRuparelia/*
 rawcdn.githack.com/Skidware-osint-dc/*
-rawcdn.githack.com/Sm0keSkreen/selenite-svgs/*
-rawcdn.githack.com/Sm0keSkreen/selenite-svgs@*
+rawcdn.githack.com/Sm0keSkreen/*
 rawcdn.githack.com/SomeRandomFella/*
 rawcdn.githack.com/Stockable/*
 rawcdn.githack.com/TalonGames/*
@@ -10787,8 +10710,7 @@ rawcdn.githack.com/scientific-studying/svg@*
 rawcdn.githack.com/sealiee11/*
 rawcdn.githack.com/seattleschools/*
 rawcdn.githack.com/skidware-osint-dc/*
-rawcdn.githack.com/sm0keskreen/selenite-svgs/*
-rawcdn.githack.com/sm0keskreen/selenite-svgs@*
+rawcdn.githack.com/sm0keskreen/*
 rawcdn.githack.com/somerandomfella/*
 rawcdn.githack.com/spacelord42/gn-math/*
 rawcdn.githack.com/spacelord42/gn-math@*
@@ -10908,8 +10830,7 @@ s4.zstatic.net/combine/gh/Qixeley/unblocked-games-site/*
 s4.zstatic.net/combine/gh/Qixeley/unblocked-games-site@*
 s4.zstatic.net/combine/gh/RishiRuparelia/*
 s4.zstatic.net/combine/gh/Skidware-osint-dc/*
-s4.zstatic.net/combine/gh/Sm0keSkreen/selenite-svgs/*
-s4.zstatic.net/combine/gh/Sm0keSkreen/selenite-svgs@*
+s4.zstatic.net/combine/gh/Sm0keSkreen/*
 s4.zstatic.net/combine/gh/SomeRandomFella/*
 s4.zstatic.net/combine/gh/Stockable/*
 s4.zstatic.net/combine/gh/TalonGames/*
@@ -11054,8 +10975,7 @@ s4.zstatic.net/combine/gh/scientific-studying/svg@*
 s4.zstatic.net/combine/gh/sealiee11/*
 s4.zstatic.net/combine/gh/seattleschools/*
 s4.zstatic.net/combine/gh/skidware-osint-dc/*
-s4.zstatic.net/combine/gh/sm0keskreen/selenite-svgs/*
-s4.zstatic.net/combine/gh/sm0keskreen/selenite-svgs@*
+s4.zstatic.net/combine/gh/sm0keskreen/*
 s4.zstatic.net/combine/gh/somerandomfella/*
 s4.zstatic.net/combine/gh/spacelord42/gn-math/*
 s4.zstatic.net/combine/gh/spacelord42/gn-math@*
@@ -11138,8 +11058,7 @@ s4.zstatic.net/gh/Qixeley/unblocked-games-site/*
 s4.zstatic.net/gh/Qixeley/unblocked-games-site@*
 s4.zstatic.net/gh/RishiRuparelia/*
 s4.zstatic.net/gh/Skidware-osint-dc/*
-s4.zstatic.net/gh/Sm0keSkreen/selenite-svgs/*
-s4.zstatic.net/gh/Sm0keSkreen/selenite-svgs@*
+s4.zstatic.net/gh/Sm0keSkreen/*
 s4.zstatic.net/gh/SomeRandomFella/*
 s4.zstatic.net/gh/Stockable/*
 s4.zstatic.net/gh/TalonGames/*
@@ -11284,8 +11203,7 @@ s4.zstatic.net/gh/scientific-studying/svg@*
 s4.zstatic.net/gh/sealiee11/*
 s4.zstatic.net/gh/seattleschools/*
 s4.zstatic.net/gh/skidware-osint-dc/*
-s4.zstatic.net/gh/sm0keskreen/selenite-svgs/*
-s4.zstatic.net/gh/sm0keskreen/selenite-svgs@*
+s4.zstatic.net/gh/sm0keskreen/*
 s4.zstatic.net/gh/somerandomfella/*
 s4.zstatic.net/gh/spacelord42/gn-math/*
 s4.zstatic.net/gh/spacelord42/gn-math@*
@@ -11527,8 +11445,7 @@ testingcf.jsdelivr.net/combine/gh/Qixeley/unblocked-games-site/*
 testingcf.jsdelivr.net/combine/gh/Qixeley/unblocked-games-site@*
 testingcf.jsdelivr.net/combine/gh/RishiRuparelia/*
 testingcf.jsdelivr.net/combine/gh/Skidware-osint-dc/*
-testingcf.jsdelivr.net/combine/gh/Sm0keSkreen/selenite-svgs/*
-testingcf.jsdelivr.net/combine/gh/Sm0keSkreen/selenite-svgs@*
+testingcf.jsdelivr.net/combine/gh/Sm0keSkreen/*
 testingcf.jsdelivr.net/combine/gh/SomeRandomFella/*
 testingcf.jsdelivr.net/combine/gh/Stockable/*
 testingcf.jsdelivr.net/combine/gh/TalonGames/*
@@ -11673,8 +11590,7 @@ testingcf.jsdelivr.net/combine/gh/scientific-studying/svg@*
 testingcf.jsdelivr.net/combine/gh/sealiee11/*
 testingcf.jsdelivr.net/combine/gh/seattleschools/*
 testingcf.jsdelivr.net/combine/gh/skidware-osint-dc/*
-testingcf.jsdelivr.net/combine/gh/sm0keskreen/selenite-svgs/*
-testingcf.jsdelivr.net/combine/gh/sm0keskreen/selenite-svgs@*
+testingcf.jsdelivr.net/combine/gh/sm0keskreen/*
 testingcf.jsdelivr.net/combine/gh/somerandomfella/*
 testingcf.jsdelivr.net/combine/gh/spacelord42/gn-math/*
 testingcf.jsdelivr.net/combine/gh/spacelord42/gn-math@*
@@ -11757,8 +11673,7 @@ testingcf.jsdelivr.net/gh/Qixeley/unblocked-games-site/*
 testingcf.jsdelivr.net/gh/Qixeley/unblocked-games-site@*
 testingcf.jsdelivr.net/gh/RishiRuparelia/*
 testingcf.jsdelivr.net/gh/Skidware-osint-dc/*
-testingcf.jsdelivr.net/gh/Sm0keSkreen/selenite-svgs/*
-testingcf.jsdelivr.net/gh/Sm0keSkreen/selenite-svgs@*
+testingcf.jsdelivr.net/gh/Sm0keSkreen/*
 testingcf.jsdelivr.net/gh/SomeRandomFella/*
 testingcf.jsdelivr.net/gh/Stockable/*
 testingcf.jsdelivr.net/gh/TalonGames/*
@@ -11903,8 +11818,7 @@ testingcf.jsdelivr.net/gh/scientific-studying/svg@*
 testingcf.jsdelivr.net/gh/sealiee11/*
 testingcf.jsdelivr.net/gh/seattleschools/*
 testingcf.jsdelivr.net/gh/skidware-osint-dc/*
-testingcf.jsdelivr.net/gh/sm0keskreen/selenite-svgs/*
-testingcf.jsdelivr.net/gh/sm0keskreen/selenite-svgs@*
+testingcf.jsdelivr.net/gh/sm0keskreen/*
 testingcf.jsdelivr.net/gh/somerandomfella/*
 testingcf.jsdelivr.net/gh/spacelord42/gn-math/*
 testingcf.jsdelivr.net/gh/spacelord42/gn-math@*
