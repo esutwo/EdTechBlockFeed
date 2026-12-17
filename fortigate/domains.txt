@@ -789,6 +789,7 @@ duck.freezenova.chat
 isle.city
 work.casaskrater.cl
 approving.at.certified.cl
+not.claravia.cl
 came.confiarriendo.cl
 acid.contactme.cl
 bene.contactme.cl
@@ -964,6 +965,7 @@ biologyworkbook.s3.amazonaws.com
 bullbstlol.s3.amazonaws.com
 bulliscute.s3.amazonaws.com
 bullproxmwah.s3.amazonaws.com
+bullsobk.s3.amazonaws.com
 cedarprep.s3.amazonaws.com
 chemistryworkshop.s3.amazonaws.com
 chridec.s3.amazonaws.com
@@ -1018,12 +1020,14 @@ bullbstlol.s3.us-east-1.amazonaws.com
 bulliscute.s3.us-east-1.amazonaws.com
 bullmwah.s3.us-east-1.amazonaws.com
 bullproxmwah.s3.us-east-1.amazonaws.com
+bullsobk.s3.us-east-1.amazonaws.com
 chridec.s3.us-east-1.amazonaws.com
 fklarpers.s3.us-east-1.amazonaws.com
 ilybull.s3.us-east-1.amazonaws.com
 lessonloft.s3.us-east-1.amazonaws.com
 maplelearn.s3.us-east-1.amazonaws.com
 mathkit.s3.us-east-1.amazonaws.com
+notehaven.s3.us-east-1.amazonaws.com
 schoolwork5.s3.us-east-1.amazonaws.com
 st3lla.s3.us-east-1.amazonaws.com
 strawberri-261110-p2cvcz.s3.us-east-1.amazonaws.com
@@ -1243,6 +1247,7 @@ carnadogames.com
 games.carrick7.com
 *.catninja-unblocked.com
 catninja-unblocked.com
+game.cenaca.com
 town.charlestonwvhotel.com
 *.chesswai.com
 chesswai.com
@@ -1764,12 +1769,15 @@ health.hardinmt.com
 hcemobile.com
 cinera.hciledcloud.com
 flvr.hciledcloud.com
+kite.hciledcloud.com
 lunr.hciledcloud.com
 onyx.hciledcloud.com
 qasar.hciledcloud.com
 shub.hciledcloud.com
 solara.hciledcloud.com
 space.hciledcloud.com
+strobeeri.hciledcloud.com
+sumi.hciledcloud.com
 ttt.hciledcloud.com
 utopia.hciledcloud.com
 voya.hciledcloud.com
@@ -1933,7 +1941,9 @@ ro40pwre16oz165e.en.asdf.loseyourip.com
 n0sy729ahd4r1h35.asdf.loseyourip.com
 mvl.07705370532dev.update.asdf.loseyourip.com
 0866042dev.update.asdf.loseyourip.com
+isxtqtd4tnd8993e.097705370532dev.update.asdf.loseyourip.com
 2dev.update.asdf.loseyourip.com
+pyj721y1iu9ji1s0.2dev.update.asdf.loseyourip.com
 mvd.370532dev.update.asdf.loseyourip.com
 mvd.40207705370532dev.update.asdf.loseyourip.com
 whm.40207705370532dev.update.asdf.loseyourip.com
@@ -2006,6 +2016,7 @@ melodyfight.com
 meticulai.com
 *.meyagames.com
 meyagames.com
+flver.mhibroker.com
 pkrao7dxx1.michiganbowling.com
 games.mickykharbanda.com
 *.mimshacks.com
@@ -2803,6 +2814,7 @@ usernamle.com
 vaigames.com
 games.vanshul.com
 flver.vdthe.com
+lightspeed2.vdthe.com
 *.veryboringgames.com
 veryboringgames.com
 *.vexx3m.com
@@ -6438,8 +6450,10 @@ games.comanta.com.my
 mail.adriapartners.net
 *.alphalockgame.net
 alphalockgame.net
+2rimjouwuyw.map.azionedge.net
 9vny8a4tsx0.map.azionedge.net
 ad4fjl1arky.map.azionedge.net
+aokjezxu6bq.map.azionedge.net
 hdyhtmzti98.map.azionedge.net
 ml24igk6jwa.map.azionedge.net
 mtzxadvrqjg.map.azionedge.net
@@ -6482,6 +6496,7 @@ ivory11.b-cdn.net
 kfmsdkm.b-cdn.net
 learnspace9.b-cdn.net
 mathlessons.b-cdn.net
+notebookhub.b-cdn.net
 pank.b-cdn.net
 peak10.b-cdn.net
 pine14.b-cdn.net
@@ -7601,6 +7616,7 @@ bull.myapl.org
 *.myperfecthotel.org
 myperfecthotel.org
 sni.educations.mytunnel.org
+contracts.ncuca.org
 *.neal-fun.org
 neal-fun.org
 *.nealfun.org
@@ -7913,9 +7929,11 @@ strob.malenkiy-karavan.ru
 study.malenkiy-karavan.ru
 triplet.malenkiy-karavan.ru
 voya.malenkiy-karavan.ru
+flver.paladaomsk.ru
 losangeles.rezn.ru
 nyxlearning.rezn.ru
 flver.spboootransauto.ru
+lightspeed3.spboootransauto.ru
 baby.stocktester.ru
 *.titotu.ru
 titotu.ru
@@ -8186,6 +8204,7 @@ shellshockers.us
 unblockedgames76.us
 flver.urrutia.us
 kite.urrutia.us
+onyx.urrutia.us
 qasar.urrutia.us
 *.wildcatstudio.us
 wildcatstudio.us
@@ -8265,6 +8284,7 @@ dreams.night.int.yt
 bestspark.freshmilk.co.za
 flvr.mydreamworld.co.za
 abrakadabra.roader247assist.co.za
+zoom.volticsolar.co.za
 *.boardgames.zone
 boardgames.zone
 *.dos.zone
