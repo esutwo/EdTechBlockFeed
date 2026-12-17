@@ -111,8 +111,7 @@ cdn.esm.sh/gh/SomeRandomFella/*
 cdn.esm.sh/gh/Stockable/*
 cdn.esm.sh/gh/TalonGames/*
 cdn.esm.sh/gh/TwiLabs/*
-cdn.esm.sh/gh/XHunter75/dogehub-static/*
-cdn.esm.sh/gh/XHunter75/dogehub-static@*
+cdn.esm.sh/gh/XHunter75/*
 cdn.esm.sh/gh/Zaapiz/*
 cdn.esm.sh/gh/Zanez-Arcade-Games/*
 cdn.esm.sh/gh/achroma-ubg/*
@@ -268,8 +267,7 @@ cdn.esm.sh/gh/urln/*
 cdn.esm.sh/gh/vibec3der/*
 cdn.esm.sh/gh/walrus245/*
 cdn.esm.sh/gh/whosrogo/*
-cdn.esm.sh/gh/xhunter75/dogehub-static/*
-cdn.esm.sh/gh/xhunter75/dogehub-static@*
+cdn.esm.sh/gh/xhunter75/*
 cdn.esm.sh/gh/zaapiz/*
 cdn.esm.sh/gh/zaka13alt/*
 cdn.esm.sh/gh/zanez-arcade-games/*
@@ -390,8 +388,7 @@ cdn.githubraw.com/SomeRandomFella/*
 cdn.githubraw.com/Stockable/*
 cdn.githubraw.com/TalonGames/*
 cdn.githubraw.com/TwiLabs/*
-cdn.githubraw.com/XHunter75/dogehub-static/*
-cdn.githubraw.com/XHunter75/dogehub-static@*
+cdn.githubraw.com/XHunter75/*
 cdn.githubraw.com/Zaapiz/*
 cdn.githubraw.com/Zanez-Arcade-Games/*
 cdn.githubraw.com/achroma-ubg/*
@@ -547,8 +544,7 @@ cdn.githubraw.com/urln/*
 cdn.githubraw.com/vibec3der/*
 cdn.githubraw.com/walrus245/*
 cdn.githubraw.com/whosrogo/*
-cdn.githubraw.com/xhunter75/dogehub-static/*
-cdn.githubraw.com/xhunter75/dogehub-static@*
+cdn.githubraw.com/xhunter75/*
 cdn.githubraw.com/zaapiz/*
 cdn.githubraw.com/zaka13alt/*
 cdn.githubraw.com/zanez-arcade-games/*
@@ -618,8 +614,7 @@ cdn.jsdelivr.net.cn/combine/gh/SomeRandomFella/*
 cdn.jsdelivr.net.cn/combine/gh/Stockable/*
 cdn.jsdelivr.net.cn/combine/gh/TalonGames/*
 cdn.jsdelivr.net.cn/combine/gh/TwiLabs/*
-cdn.jsdelivr.net.cn/combine/gh/XHunter75/dogehub-static/*
-cdn.jsdelivr.net.cn/combine/gh/XHunter75/dogehub-static@*
+cdn.jsdelivr.net.cn/combine/gh/XHunter75/*
 cdn.jsdelivr.net.cn/combine/gh/Zaapiz/*
 cdn.jsdelivr.net.cn/combine/gh/Zanez-Arcade-Games/*
 cdn.jsdelivr.net.cn/combine/gh/achroma-ubg/*
@@ -775,8 +770,7 @@ cdn.jsdelivr.net.cn/combine/gh/urln/*
 cdn.jsdelivr.net.cn/combine/gh/vibec3der/*
 cdn.jsdelivr.net.cn/combine/gh/walrus245/*
 cdn.jsdelivr.net.cn/combine/gh/whosrogo/*
-cdn.jsdelivr.net.cn/combine/gh/xhunter75/dogehub-static/*
-cdn.jsdelivr.net.cn/combine/gh/xhunter75/dogehub-static@*
+cdn.jsdelivr.net.cn/combine/gh/xhunter75/*
 cdn.jsdelivr.net.cn/combine/gh/zaapiz/*
 cdn.jsdelivr.net.cn/combine/gh/zaka13alt/*
 cdn.jsdelivr.net.cn/combine/gh/zanez-arcade-games/*
@@ -845,8 +839,7 @@ cdn.jsdelivr.net.cn/gh/SomeRandomFella/*
 cdn.jsdelivr.net.cn/gh/Stockable/*
 cdn.jsdelivr.net.cn/gh/TalonGames/*
 cdn.jsdelivr.net.cn/gh/TwiLabs/*
-cdn.jsdelivr.net.cn/gh/XHunter75/dogehub-static/*
-cdn.jsdelivr.net.cn/gh/XHunter75/dogehub-static@*
+cdn.jsdelivr.net.cn/gh/XHunter75/*
 cdn.jsdelivr.net.cn/gh/Zaapiz/*
 cdn.jsdelivr.net.cn/gh/Zanez-Arcade-Games/*
 cdn.jsdelivr.net.cn/gh/achroma-ubg/*
@@ -1002,8 +995,7 @@ cdn.jsdelivr.net.cn/gh/urln/*
 cdn.jsdelivr.net.cn/gh/vibec3der/*
 cdn.jsdelivr.net.cn/gh/walrus245/*
 cdn.jsdelivr.net.cn/gh/whosrogo/*
-cdn.jsdelivr.net.cn/gh/xhunter75/dogehub-static/*
-cdn.jsdelivr.net.cn/gh/xhunter75/dogehub-static@*
+cdn.jsdelivr.net.cn/gh/xhunter75/*
 cdn.jsdelivr.net.cn/gh/zaapiz/*
 cdn.jsdelivr.net.cn/gh/zaka13alt/*
 cdn.jsdelivr.net.cn/gh/zanez-arcade-games/*
@@ -1168,8 +1160,7 @@ cdn.jsdelivr.net/combine/gh/SomeRandomFella/*
 cdn.jsdelivr.net/combine/gh/Stockable/*
 cdn.jsdelivr.net/combine/gh/TalonGames/*
 cdn.jsdelivr.net/combine/gh/TwiLabs/*
-cdn.jsdelivr.net/combine/gh/XHunter75/dogehub-static/*
-cdn.jsdelivr.net/combine/gh/XHunter75/dogehub-static@*
+cdn.jsdelivr.net/combine/gh/XHunter75/*
 cdn.jsdelivr.net/combine/gh/Zaapiz/*
 cdn.jsdelivr.net/combine/gh/Zanez-Arcade-Games/*
 cdn.jsdelivr.net/combine/gh/achroma-ubg/*
@@ -1325,8 +1316,7 @@ cdn.jsdelivr.net/combine/gh/urln/*
 cdn.jsdelivr.net/combine/gh/vibec3der/*
 cdn.jsdelivr.net/combine/gh/walrus245/*
 cdn.jsdelivr.net/combine/gh/whosrogo/*
-cdn.jsdelivr.net/combine/gh/xhunter75/dogehub-static/*
-cdn.jsdelivr.net/combine/gh/xhunter75/dogehub-static@*
+cdn.jsdelivr.net/combine/gh/xhunter75/*
 cdn.jsdelivr.net/combine/gh/zaapiz/*
 cdn.jsdelivr.net/combine/gh/zaka13alt/*
 cdn.jsdelivr.net/combine/gh/zanez-arcade-games/*
@@ -1395,8 +1385,7 @@ cdn.jsdelivr.net/gh/SomeRandomFella/*
 cdn.jsdelivr.net/gh/Stockable/*
 cdn.jsdelivr.net/gh/TalonGames/*
 cdn.jsdelivr.net/gh/TwiLabs/*
-cdn.jsdelivr.net/gh/XHunter75/dogehub-static/*
-cdn.jsdelivr.net/gh/XHunter75/dogehub-static@*
+cdn.jsdelivr.net/gh/XHunter75/*
 cdn.jsdelivr.net/gh/Zaapiz/*
 cdn.jsdelivr.net/gh/Zanez-Arcade-Games/*
 cdn.jsdelivr.net/gh/achroma-ubg/*
@@ -1552,8 +1541,7 @@ cdn.jsdelivr.net/gh/urln/*
 cdn.jsdelivr.net/gh/vibec3der/*
 cdn.jsdelivr.net/gh/walrus245/*
 cdn.jsdelivr.net/gh/whosrogo/*
-cdn.jsdelivr.net/gh/xhunter75/dogehub-static/*
-cdn.jsdelivr.net/gh/xhunter75/dogehub-static@*
+cdn.jsdelivr.net/gh/xhunter75/*
 cdn.jsdelivr.net/gh/zaapiz/*
 cdn.jsdelivr.net/gh/zaka13alt/*
 cdn.jsdelivr.net/gh/zanez-arcade-games/*
@@ -1720,8 +1708,7 @@ cdn.jsdmirror.com/combine/gh/SomeRandomFella/*
 cdn.jsdmirror.com/combine/gh/Stockable/*
 cdn.jsdmirror.com/combine/gh/TalonGames/*
 cdn.jsdmirror.com/combine/gh/TwiLabs/*
-cdn.jsdmirror.com/combine/gh/XHunter75/dogehub-static/*
-cdn.jsdmirror.com/combine/gh/XHunter75/dogehub-static@*
+cdn.jsdmirror.com/combine/gh/XHunter75/*
 cdn.jsdmirror.com/combine/gh/Zaapiz/*
 cdn.jsdmirror.com/combine/gh/Zanez-Arcade-Games/*
 cdn.jsdmirror.com/combine/gh/achroma-ubg/*
@@ -1877,8 +1864,7 @@ cdn.jsdmirror.com/combine/gh/urln/*
 cdn.jsdmirror.com/combine/gh/vibec3der/*
 cdn.jsdmirror.com/combine/gh/walrus245/*
 cdn.jsdmirror.com/combine/gh/whosrogo/*
-cdn.jsdmirror.com/combine/gh/xhunter75/dogehub-static/*
-cdn.jsdmirror.com/combine/gh/xhunter75/dogehub-static@*
+cdn.jsdmirror.com/combine/gh/xhunter75/*
 cdn.jsdmirror.com/combine/gh/zaapiz/*
 cdn.jsdmirror.com/combine/gh/zaka13alt/*
 cdn.jsdmirror.com/combine/gh/zanez-arcade-games/*
@@ -1947,8 +1933,7 @@ cdn.jsdmirror.com/gh/SomeRandomFella/*
 cdn.jsdmirror.com/gh/Stockable/*
 cdn.jsdmirror.com/gh/TalonGames/*
 cdn.jsdmirror.com/gh/TwiLabs/*
-cdn.jsdmirror.com/gh/XHunter75/dogehub-static/*
-cdn.jsdmirror.com/gh/XHunter75/dogehub-static@*
+cdn.jsdmirror.com/gh/XHunter75/*
 cdn.jsdmirror.com/gh/Zaapiz/*
 cdn.jsdmirror.com/gh/Zanez-Arcade-Games/*
 cdn.jsdmirror.com/gh/achroma-ubg/*
@@ -2104,8 +2089,7 @@ cdn.jsdmirror.com/gh/urln/*
 cdn.jsdmirror.com/gh/vibec3der/*
 cdn.jsdmirror.com/gh/walrus245/*
 cdn.jsdmirror.com/gh/whosrogo/*
-cdn.jsdmirror.com/gh/xhunter75/dogehub-static/*
-cdn.jsdmirror.com/gh/xhunter75/dogehub-static@*
+cdn.jsdmirror.com/gh/xhunter75/*
 cdn.jsdmirror.com/gh/zaapiz/*
 cdn.jsdmirror.com/gh/zaka13alt/*
 cdn.jsdmirror.com/gh/zanez-arcade-games/*
@@ -2270,8 +2254,7 @@ cdn.statically.io/gh/SomeRandomFella/*
 cdn.statically.io/gh/Stockable/*
 cdn.statically.io/gh/TalonGames/*
 cdn.statically.io/gh/TwiLabs/*
-cdn.statically.io/gh/XHunter75/dogehub-static/*
-cdn.statically.io/gh/XHunter75/dogehub-static@*
+cdn.statically.io/gh/XHunter75/*
 cdn.statically.io/gh/Zaapiz/*
 cdn.statically.io/gh/Zanez-Arcade-Games/*
 cdn.statically.io/gh/achroma-ubg/*
@@ -2427,8 +2410,7 @@ cdn.statically.io/gh/urln/*
 cdn.statically.io/gh/vibec3der/*
 cdn.statically.io/gh/walrus245/*
 cdn.statically.io/gh/whosrogo/*
-cdn.statically.io/gh/xhunter75/dogehub-static/*
-cdn.statically.io/gh/xhunter75/dogehub-static@*
+cdn.statically.io/gh/xhunter75/*
 cdn.statically.io/gh/zaapiz/*
 cdn.statically.io/gh/zaka13alt/*
 cdn.statically.io/gh/zanez-arcade-games/*
@@ -2497,8 +2479,7 @@ cdn.staticdelivr.com/combine/gh/SomeRandomFella/*
 cdn.staticdelivr.com/combine/gh/Stockable/*
 cdn.staticdelivr.com/combine/gh/TalonGames/*
 cdn.staticdelivr.com/combine/gh/TwiLabs/*
-cdn.staticdelivr.com/combine/gh/XHunter75/dogehub-static/*
-cdn.staticdelivr.com/combine/gh/XHunter75/dogehub-static@*
+cdn.staticdelivr.com/combine/gh/XHunter75/*
 cdn.staticdelivr.com/combine/gh/Zaapiz/*
 cdn.staticdelivr.com/combine/gh/Zanez-Arcade-Games/*
 cdn.staticdelivr.com/combine/gh/achroma-ubg/*
@@ -2654,8 +2635,7 @@ cdn.staticdelivr.com/combine/gh/urln/*
 cdn.staticdelivr.com/combine/gh/vibec3der/*
 cdn.staticdelivr.com/combine/gh/walrus245/*
 cdn.staticdelivr.com/combine/gh/whosrogo/*
-cdn.staticdelivr.com/combine/gh/xhunter75/dogehub-static/*
-cdn.staticdelivr.com/combine/gh/xhunter75/dogehub-static@*
+cdn.staticdelivr.com/combine/gh/xhunter75/*
 cdn.staticdelivr.com/combine/gh/zaapiz/*
 cdn.staticdelivr.com/combine/gh/zaka13alt/*
 cdn.staticdelivr.com/combine/gh/zanez-arcade-games/*
@@ -2724,8 +2704,7 @@ cdn.staticdelivr.com/gh/SomeRandomFella/*
 cdn.staticdelivr.com/gh/Stockable/*
 cdn.staticdelivr.com/gh/TalonGames/*
 cdn.staticdelivr.com/gh/TwiLabs/*
-cdn.staticdelivr.com/gh/XHunter75/dogehub-static/*
-cdn.staticdelivr.com/gh/XHunter75/dogehub-static@*
+cdn.staticdelivr.com/gh/XHunter75/*
 cdn.staticdelivr.com/gh/Zaapiz/*
 cdn.staticdelivr.com/gh/Zanez-Arcade-Games/*
 cdn.staticdelivr.com/gh/achroma-ubg/*
@@ -2881,8 +2860,7 @@ cdn.staticdelivr.com/gh/urln/*
 cdn.staticdelivr.com/gh/vibec3der/*
 cdn.staticdelivr.com/gh/walrus245/*
 cdn.staticdelivr.com/gh/whosrogo/*
-cdn.staticdelivr.com/gh/xhunter75/dogehub-static/*
-cdn.staticdelivr.com/gh/xhunter75/dogehub-static@*
+cdn.staticdelivr.com/gh/xhunter75/*
 cdn.staticdelivr.com/gh/zaapiz/*
 cdn.staticdelivr.com/gh/zaka13alt/*
 cdn.staticdelivr.com/gh/zanez-arcade-games/*
@@ -3047,8 +3025,7 @@ code.webcache.cn/combine/gh/SomeRandomFella/*
 code.webcache.cn/combine/gh/Stockable/*
 code.webcache.cn/combine/gh/TalonGames/*
 code.webcache.cn/combine/gh/TwiLabs/*
-code.webcache.cn/combine/gh/XHunter75/dogehub-static/*
-code.webcache.cn/combine/gh/XHunter75/dogehub-static@*
+code.webcache.cn/combine/gh/XHunter75/*
 code.webcache.cn/combine/gh/Zaapiz/*
 code.webcache.cn/combine/gh/Zanez-Arcade-Games/*
 code.webcache.cn/combine/gh/achroma-ubg/*
@@ -3204,8 +3181,7 @@ code.webcache.cn/combine/gh/urln/*
 code.webcache.cn/combine/gh/vibec3der/*
 code.webcache.cn/combine/gh/walrus245/*
 code.webcache.cn/combine/gh/whosrogo/*
-code.webcache.cn/combine/gh/xhunter75/dogehub-static/*
-code.webcache.cn/combine/gh/xhunter75/dogehub-static@*
+code.webcache.cn/combine/gh/xhunter75/*
 code.webcache.cn/combine/gh/zaapiz/*
 code.webcache.cn/combine/gh/zaka13alt/*
 code.webcache.cn/combine/gh/zanez-arcade-games/*
@@ -3274,8 +3250,7 @@ code.webcache.cn/gh/SomeRandomFella/*
 code.webcache.cn/gh/Stockable/*
 code.webcache.cn/gh/TalonGames/*
 code.webcache.cn/gh/TwiLabs/*
-code.webcache.cn/gh/XHunter75/dogehub-static/*
-code.webcache.cn/gh/XHunter75/dogehub-static@*
+code.webcache.cn/gh/XHunter75/*
 code.webcache.cn/gh/Zaapiz/*
 code.webcache.cn/gh/Zanez-Arcade-Games/*
 code.webcache.cn/gh/achroma-ubg/*
@@ -3431,8 +3406,7 @@ code.webcache.cn/gh/urln/*
 code.webcache.cn/gh/vibec3der/*
 code.webcache.cn/gh/walrus245/*
 code.webcache.cn/gh/whosrogo/*
-code.webcache.cn/gh/xhunter75/dogehub-static/*
-code.webcache.cn/gh/xhunter75/dogehub-static@*
+code.webcache.cn/gh/xhunter75/*
 code.webcache.cn/gh/zaapiz/*
 code.webcache.cn/gh/zaka13alt/*
 code.webcache.cn/gh/zanez-arcade-games/*
@@ -3647,8 +3621,7 @@ esm.sh/gh/SomeRandomFella/*
 esm.sh/gh/Stockable/*
 esm.sh/gh/TalonGames/*
 esm.sh/gh/TwiLabs/*
-esm.sh/gh/XHunter75/dogehub-static/*
-esm.sh/gh/XHunter75/dogehub-static@*
+esm.sh/gh/XHunter75/*
 esm.sh/gh/Zaapiz/*
 esm.sh/gh/Zanez-Arcade-Games/*
 esm.sh/gh/achroma-ubg/*
@@ -3804,8 +3777,7 @@ esm.sh/gh/urln/*
 esm.sh/gh/vibec3der/*
 esm.sh/gh/walrus245/*
 esm.sh/gh/whosrogo/*
-esm.sh/gh/xhunter75/dogehub-static/*
-esm.sh/gh/xhunter75/dogehub-static@*
+esm.sh/gh/xhunter75/*
 esm.sh/gh/zaapiz/*
 esm.sh/gh/zaka13alt/*
 esm.sh/gh/zanez-arcade-games/*
@@ -3927,8 +3899,7 @@ fastly.jsdelivr.net/combine/gh/SomeRandomFella/*
 fastly.jsdelivr.net/combine/gh/Stockable/*
 fastly.jsdelivr.net/combine/gh/TalonGames/*
 fastly.jsdelivr.net/combine/gh/TwiLabs/*
-fastly.jsdelivr.net/combine/gh/XHunter75/dogehub-static/*
-fastly.jsdelivr.net/combine/gh/XHunter75/dogehub-static@*
+fastly.jsdelivr.net/combine/gh/XHunter75/*
 fastly.jsdelivr.net/combine/gh/Zaapiz/*
 fastly.jsdelivr.net/combine/gh/Zanez-Arcade-Games/*
 fastly.jsdelivr.net/combine/gh/achroma-ubg/*
@@ -4084,8 +4055,7 @@ fastly.jsdelivr.net/combine/gh/urln/*
 fastly.jsdelivr.net/combine/gh/vibec3der/*
 fastly.jsdelivr.net/combine/gh/walrus245/*
 fastly.jsdelivr.net/combine/gh/whosrogo/*
-fastly.jsdelivr.net/combine/gh/xhunter75/dogehub-static/*
-fastly.jsdelivr.net/combine/gh/xhunter75/dogehub-static@*
+fastly.jsdelivr.net/combine/gh/xhunter75/*
 fastly.jsdelivr.net/combine/gh/zaapiz/*
 fastly.jsdelivr.net/combine/gh/zaka13alt/*
 fastly.jsdelivr.net/combine/gh/zanez-arcade-games/*
@@ -4154,8 +4124,7 @@ fastly.jsdelivr.net/gh/SomeRandomFella/*
 fastly.jsdelivr.net/gh/Stockable/*
 fastly.jsdelivr.net/gh/TalonGames/*
 fastly.jsdelivr.net/gh/TwiLabs/*
-fastly.jsdelivr.net/gh/XHunter75/dogehub-static/*
-fastly.jsdelivr.net/gh/XHunter75/dogehub-static@*
+fastly.jsdelivr.net/gh/XHunter75/*
 fastly.jsdelivr.net/gh/Zaapiz/*
 fastly.jsdelivr.net/gh/Zanez-Arcade-Games/*
 fastly.jsdelivr.net/gh/achroma-ubg/*
@@ -4311,8 +4280,7 @@ fastly.jsdelivr.net/gh/urln/*
 fastly.jsdelivr.net/gh/vibec3der/*
 fastly.jsdelivr.net/gh/walrus245/*
 fastly.jsdelivr.net/gh/whosrogo/*
-fastly.jsdelivr.net/gh/xhunter75/dogehub-static/*
-fastly.jsdelivr.net/gh/xhunter75/dogehub-static@*
+fastly.jsdelivr.net/gh/xhunter75/*
 fastly.jsdelivr.net/gh/zaapiz/*
 fastly.jsdelivr.net/gh/zaka13alt/*
 fastly.jsdelivr.net/gh/zanez-arcade-games/*
@@ -4477,8 +4445,7 @@ gcore.jsdelivr.net/combine/gh/SomeRandomFella/*
 gcore.jsdelivr.net/combine/gh/Stockable/*
 gcore.jsdelivr.net/combine/gh/TalonGames/*
 gcore.jsdelivr.net/combine/gh/TwiLabs/*
-gcore.jsdelivr.net/combine/gh/XHunter75/dogehub-static/*
-gcore.jsdelivr.net/combine/gh/XHunter75/dogehub-static@*
+gcore.jsdelivr.net/combine/gh/XHunter75/*
 gcore.jsdelivr.net/combine/gh/Zaapiz/*
 gcore.jsdelivr.net/combine/gh/Zanez-Arcade-Games/*
 gcore.jsdelivr.net/combine/gh/achroma-ubg/*
@@ -4634,8 +4601,7 @@ gcore.jsdelivr.net/combine/gh/urln/*
 gcore.jsdelivr.net/combine/gh/vibec3der/*
 gcore.jsdelivr.net/combine/gh/walrus245/*
 gcore.jsdelivr.net/combine/gh/whosrogo/*
-gcore.jsdelivr.net/combine/gh/xhunter75/dogehub-static/*
-gcore.jsdelivr.net/combine/gh/xhunter75/dogehub-static@*
+gcore.jsdelivr.net/combine/gh/xhunter75/*
 gcore.jsdelivr.net/combine/gh/zaapiz/*
 gcore.jsdelivr.net/combine/gh/zaka13alt/*
 gcore.jsdelivr.net/combine/gh/zanez-arcade-games/*
@@ -4704,8 +4670,7 @@ gcore.jsdelivr.net/gh/SomeRandomFella/*
 gcore.jsdelivr.net/gh/Stockable/*
 gcore.jsdelivr.net/gh/TalonGames/*
 gcore.jsdelivr.net/gh/TwiLabs/*
-gcore.jsdelivr.net/gh/XHunter75/dogehub-static/*
-gcore.jsdelivr.net/gh/XHunter75/dogehub-static@*
+gcore.jsdelivr.net/gh/XHunter75/*
 gcore.jsdelivr.net/gh/Zaapiz/*
 gcore.jsdelivr.net/gh/Zanez-Arcade-Games/*
 gcore.jsdelivr.net/gh/achroma-ubg/*
@@ -4861,8 +4826,7 @@ gcore.jsdelivr.net/gh/urln/*
 gcore.jsdelivr.net/gh/vibec3der/*
 gcore.jsdelivr.net/gh/walrus245/*
 gcore.jsdelivr.net/gh/whosrogo/*
-gcore.jsdelivr.net/gh/xhunter75/dogehub-static/*
-gcore.jsdelivr.net/gh/xhunter75/dogehub-static@*
+gcore.jsdelivr.net/gh/xhunter75/*
 gcore.jsdelivr.net/gh/zaapiz/*
 gcore.jsdelivr.net/gh/zaka13alt/*
 gcore.jsdelivr.net/gh/zanez-arcade-games/*
@@ -5027,8 +4991,7 @@ jsd.cdn.zzko.cn/combine/gh/SomeRandomFella/*
 jsd.cdn.zzko.cn/combine/gh/Stockable/*
 jsd.cdn.zzko.cn/combine/gh/TalonGames/*
 jsd.cdn.zzko.cn/combine/gh/TwiLabs/*
-jsd.cdn.zzko.cn/combine/gh/XHunter75/dogehub-static/*
-jsd.cdn.zzko.cn/combine/gh/XHunter75/dogehub-static@*
+jsd.cdn.zzko.cn/combine/gh/XHunter75/*
 jsd.cdn.zzko.cn/combine/gh/Zaapiz/*
 jsd.cdn.zzko.cn/combine/gh/Zanez-Arcade-Games/*
 jsd.cdn.zzko.cn/combine/gh/achroma-ubg/*
@@ -5184,8 +5147,7 @@ jsd.cdn.zzko.cn/combine/gh/urln/*
 jsd.cdn.zzko.cn/combine/gh/vibec3der/*
 jsd.cdn.zzko.cn/combine/gh/walrus245/*
 jsd.cdn.zzko.cn/combine/gh/whosrogo/*
-jsd.cdn.zzko.cn/combine/gh/xhunter75/dogehub-static/*
-jsd.cdn.zzko.cn/combine/gh/xhunter75/dogehub-static@*
+jsd.cdn.zzko.cn/combine/gh/xhunter75/*
 jsd.cdn.zzko.cn/combine/gh/zaapiz/*
 jsd.cdn.zzko.cn/combine/gh/zaka13alt/*
 jsd.cdn.zzko.cn/combine/gh/zanez-arcade-games/*
@@ -5254,8 +5216,7 @@ jsd.cdn.zzko.cn/gh/SomeRandomFella/*
 jsd.cdn.zzko.cn/gh/Stockable/*
 jsd.cdn.zzko.cn/gh/TalonGames/*
 jsd.cdn.zzko.cn/gh/TwiLabs/*
-jsd.cdn.zzko.cn/gh/XHunter75/dogehub-static/*
-jsd.cdn.zzko.cn/gh/XHunter75/dogehub-static@*
+jsd.cdn.zzko.cn/gh/XHunter75/*
 jsd.cdn.zzko.cn/gh/Zaapiz/*
 jsd.cdn.zzko.cn/gh/Zanez-Arcade-Games/*
 jsd.cdn.zzko.cn/gh/achroma-ubg/*
@@ -5411,8 +5372,7 @@ jsd.cdn.zzko.cn/gh/urln/*
 jsd.cdn.zzko.cn/gh/vibec3der/*
 jsd.cdn.zzko.cn/gh/walrus245/*
 jsd.cdn.zzko.cn/gh/whosrogo/*
-jsd.cdn.zzko.cn/gh/xhunter75/dogehub-static/*
-jsd.cdn.zzko.cn/gh/xhunter75/dogehub-static@*
+jsd.cdn.zzko.cn/gh/xhunter75/*
 jsd.cdn.zzko.cn/gh/zaapiz/*
 jsd.cdn.zzko.cn/gh/zaka13alt/*
 jsd.cdn.zzko.cn/gh/zanez-arcade-games/*
@@ -5577,8 +5537,7 @@ jsd.liiiu.cn/combine/gh/SomeRandomFella/*
 jsd.liiiu.cn/combine/gh/Stockable/*
 jsd.liiiu.cn/combine/gh/TalonGames/*
 jsd.liiiu.cn/combine/gh/TwiLabs/*
-jsd.liiiu.cn/combine/gh/XHunter75/dogehub-static/*
-jsd.liiiu.cn/combine/gh/XHunter75/dogehub-static@*
+jsd.liiiu.cn/combine/gh/XHunter75/*
 jsd.liiiu.cn/combine/gh/Zaapiz/*
 jsd.liiiu.cn/combine/gh/Zanez-Arcade-Games/*
 jsd.liiiu.cn/combine/gh/achroma-ubg/*
@@ -5734,8 +5693,7 @@ jsd.liiiu.cn/combine/gh/urln/*
 jsd.liiiu.cn/combine/gh/vibec3der/*
 jsd.liiiu.cn/combine/gh/walrus245/*
 jsd.liiiu.cn/combine/gh/whosrogo/*
-jsd.liiiu.cn/combine/gh/xhunter75/dogehub-static/*
-jsd.liiiu.cn/combine/gh/xhunter75/dogehub-static@*
+jsd.liiiu.cn/combine/gh/xhunter75/*
 jsd.liiiu.cn/combine/gh/zaapiz/*
 jsd.liiiu.cn/combine/gh/zaka13alt/*
 jsd.liiiu.cn/combine/gh/zanez-arcade-games/*
@@ -5804,8 +5762,7 @@ jsd.liiiu.cn/gh/SomeRandomFella/*
 jsd.liiiu.cn/gh/Stockable/*
 jsd.liiiu.cn/gh/TalonGames/*
 jsd.liiiu.cn/gh/TwiLabs/*
-jsd.liiiu.cn/gh/XHunter75/dogehub-static/*
-jsd.liiiu.cn/gh/XHunter75/dogehub-static@*
+jsd.liiiu.cn/gh/XHunter75/*
 jsd.liiiu.cn/gh/Zaapiz/*
 jsd.liiiu.cn/gh/Zanez-Arcade-Games/*
 jsd.liiiu.cn/gh/achroma-ubg/*
@@ -5961,8 +5918,7 @@ jsd.liiiu.cn/gh/urln/*
 jsd.liiiu.cn/gh/vibec3der/*
 jsd.liiiu.cn/gh/walrus245/*
 jsd.liiiu.cn/gh/whosrogo/*
-jsd.liiiu.cn/gh/xhunter75/dogehub-static/*
-jsd.liiiu.cn/gh/xhunter75/dogehub-static@*
+jsd.liiiu.cn/gh/xhunter75/*
 jsd.liiiu.cn/gh/zaapiz/*
 jsd.liiiu.cn/gh/zaka13alt/*
 jsd.liiiu.cn/gh/zanez-arcade-games/*
@@ -6127,8 +6083,7 @@ jsd.onmicrosoft.cn/combine/gh/SomeRandomFella/*
 jsd.onmicrosoft.cn/combine/gh/Stockable/*
 jsd.onmicrosoft.cn/combine/gh/TalonGames/*
 jsd.onmicrosoft.cn/combine/gh/TwiLabs/*
-jsd.onmicrosoft.cn/combine/gh/XHunter75/dogehub-static/*
-jsd.onmicrosoft.cn/combine/gh/XHunter75/dogehub-static@*
+jsd.onmicrosoft.cn/combine/gh/XHunter75/*
 jsd.onmicrosoft.cn/combine/gh/Zaapiz/*
 jsd.onmicrosoft.cn/combine/gh/Zanez-Arcade-Games/*
 jsd.onmicrosoft.cn/combine/gh/achroma-ubg/*
@@ -6284,8 +6239,7 @@ jsd.onmicrosoft.cn/combine/gh/urln/*
 jsd.onmicrosoft.cn/combine/gh/vibec3der/*
 jsd.onmicrosoft.cn/combine/gh/walrus245/*
 jsd.onmicrosoft.cn/combine/gh/whosrogo/*
-jsd.onmicrosoft.cn/combine/gh/xhunter75/dogehub-static/*
-jsd.onmicrosoft.cn/combine/gh/xhunter75/dogehub-static@*
+jsd.onmicrosoft.cn/combine/gh/xhunter75/*
 jsd.onmicrosoft.cn/combine/gh/zaapiz/*
 jsd.onmicrosoft.cn/combine/gh/zaka13alt/*
 jsd.onmicrosoft.cn/combine/gh/zanez-arcade-games/*
@@ -6354,8 +6308,7 @@ jsd.onmicrosoft.cn/gh/SomeRandomFella/*
 jsd.onmicrosoft.cn/gh/Stockable/*
 jsd.onmicrosoft.cn/gh/TalonGames/*
 jsd.onmicrosoft.cn/gh/TwiLabs/*
-jsd.onmicrosoft.cn/gh/XHunter75/dogehub-static/*
-jsd.onmicrosoft.cn/gh/XHunter75/dogehub-static@*
+jsd.onmicrosoft.cn/gh/XHunter75/*
 jsd.onmicrosoft.cn/gh/Zaapiz/*
 jsd.onmicrosoft.cn/gh/Zanez-Arcade-Games/*
 jsd.onmicrosoft.cn/gh/achroma-ubg/*
@@ -6511,8 +6464,7 @@ jsd.onmicrosoft.cn/gh/urln/*
 jsd.onmicrosoft.cn/gh/vibec3der/*
 jsd.onmicrosoft.cn/gh/walrus245/*
 jsd.onmicrosoft.cn/gh/whosrogo/*
-jsd.onmicrosoft.cn/gh/xhunter75/dogehub-static/*
-jsd.onmicrosoft.cn/gh/xhunter75/dogehub-static@*
+jsd.onmicrosoft.cn/gh/xhunter75/*
 jsd.onmicrosoft.cn/gh/zaapiz/*
 jsd.onmicrosoft.cn/gh/zaka13alt/*
 jsd.onmicrosoft.cn/gh/zanez-arcade-games/*
@@ -6677,8 +6629,7 @@ jsd.yizex.cn/combine/gh/SomeRandomFella/*
 jsd.yizex.cn/combine/gh/Stockable/*
 jsd.yizex.cn/combine/gh/TalonGames/*
 jsd.yizex.cn/combine/gh/TwiLabs/*
-jsd.yizex.cn/combine/gh/XHunter75/dogehub-static/*
-jsd.yizex.cn/combine/gh/XHunter75/dogehub-static@*
+jsd.yizex.cn/combine/gh/XHunter75/*
 jsd.yizex.cn/combine/gh/Zaapiz/*
 jsd.yizex.cn/combine/gh/Zanez-Arcade-Games/*
 jsd.yizex.cn/combine/gh/achroma-ubg/*
@@ -6834,8 +6785,7 @@ jsd.yizex.cn/combine/gh/urln/*
 jsd.yizex.cn/combine/gh/vibec3der/*
 jsd.yizex.cn/combine/gh/walrus245/*
 jsd.yizex.cn/combine/gh/whosrogo/*
-jsd.yizex.cn/combine/gh/xhunter75/dogehub-static/*
-jsd.yizex.cn/combine/gh/xhunter75/dogehub-static@*
+jsd.yizex.cn/combine/gh/xhunter75/*
 jsd.yizex.cn/combine/gh/zaapiz/*
 jsd.yizex.cn/combine/gh/zaka13alt/*
 jsd.yizex.cn/combine/gh/zanez-arcade-games/*
@@ -6904,8 +6854,7 @@ jsd.yizex.cn/gh/SomeRandomFella/*
 jsd.yizex.cn/gh/Stockable/*
 jsd.yizex.cn/gh/TalonGames/*
 jsd.yizex.cn/gh/TwiLabs/*
-jsd.yizex.cn/gh/XHunter75/dogehub-static/*
-jsd.yizex.cn/gh/XHunter75/dogehub-static@*
+jsd.yizex.cn/gh/XHunter75/*
 jsd.yizex.cn/gh/Zaapiz/*
 jsd.yizex.cn/gh/Zanez-Arcade-Games/*
 jsd.yizex.cn/gh/achroma-ubg/*
@@ -7061,8 +7010,7 @@ jsd.yizex.cn/gh/urln/*
 jsd.yizex.cn/gh/vibec3der/*
 jsd.yizex.cn/gh/walrus245/*
 jsd.yizex.cn/gh/whosrogo/*
-jsd.yizex.cn/gh/xhunter75/dogehub-static/*
-jsd.yizex.cn/gh/xhunter75/dogehub-static@*
+jsd.yizex.cn/gh/xhunter75/*
 jsd.yizex.cn/gh/zaapiz/*
 jsd.yizex.cn/gh/zaka13alt/*
 jsd.yizex.cn/gh/zanez-arcade-games/*
@@ -7227,8 +7175,7 @@ jsdelivr.b-cdn.net/combine/gh/SomeRandomFella/*
 jsdelivr.b-cdn.net/combine/gh/Stockable/*
 jsdelivr.b-cdn.net/combine/gh/TalonGames/*
 jsdelivr.b-cdn.net/combine/gh/TwiLabs/*
-jsdelivr.b-cdn.net/combine/gh/XHunter75/dogehub-static/*
-jsdelivr.b-cdn.net/combine/gh/XHunter75/dogehub-static@*
+jsdelivr.b-cdn.net/combine/gh/XHunter75/*
 jsdelivr.b-cdn.net/combine/gh/Zaapiz/*
 jsdelivr.b-cdn.net/combine/gh/Zanez-Arcade-Games/*
 jsdelivr.b-cdn.net/combine/gh/achroma-ubg/*
@@ -7384,8 +7331,7 @@ jsdelivr.b-cdn.net/combine/gh/urln/*
 jsdelivr.b-cdn.net/combine/gh/vibec3der/*
 jsdelivr.b-cdn.net/combine/gh/walrus245/*
 jsdelivr.b-cdn.net/combine/gh/whosrogo/*
-jsdelivr.b-cdn.net/combine/gh/xhunter75/dogehub-static/*
-jsdelivr.b-cdn.net/combine/gh/xhunter75/dogehub-static@*
+jsdelivr.b-cdn.net/combine/gh/xhunter75/*
 jsdelivr.b-cdn.net/combine/gh/zaapiz/*
 jsdelivr.b-cdn.net/combine/gh/zaka13alt/*
 jsdelivr.b-cdn.net/combine/gh/zanez-arcade-games/*
@@ -7454,8 +7400,7 @@ jsdelivr.b-cdn.net/gh/SomeRandomFella/*
 jsdelivr.b-cdn.net/gh/Stockable/*
 jsdelivr.b-cdn.net/gh/TalonGames/*
 jsdelivr.b-cdn.net/gh/TwiLabs/*
-jsdelivr.b-cdn.net/gh/XHunter75/dogehub-static/*
-jsdelivr.b-cdn.net/gh/XHunter75/dogehub-static@*
+jsdelivr.b-cdn.net/gh/XHunter75/*
 jsdelivr.b-cdn.net/gh/Zaapiz/*
 jsdelivr.b-cdn.net/gh/Zanez-Arcade-Games/*
 jsdelivr.b-cdn.net/gh/achroma-ubg/*
@@ -7611,8 +7556,7 @@ jsdelivr.b-cdn.net/gh/urln/*
 jsdelivr.b-cdn.net/gh/vibec3der/*
 jsdelivr.b-cdn.net/gh/walrus245/*
 jsdelivr.b-cdn.net/gh/whosrogo/*
-jsdelivr.b-cdn.net/gh/xhunter75/dogehub-static/*
-jsdelivr.b-cdn.net/gh/xhunter75/dogehub-static@*
+jsdelivr.b-cdn.net/gh/xhunter75/*
 jsdelivr.b-cdn.net/gh/zaapiz/*
 jsdelivr.b-cdn.net/gh/zaka13alt/*
 jsdelivr.b-cdn.net/gh/zanez-arcade-games/*
@@ -7777,8 +7721,7 @@ originfastly.jsdelivr.net/combine/gh/SomeRandomFella/*
 originfastly.jsdelivr.net/combine/gh/Stockable/*
 originfastly.jsdelivr.net/combine/gh/TalonGames/*
 originfastly.jsdelivr.net/combine/gh/TwiLabs/*
-originfastly.jsdelivr.net/combine/gh/XHunter75/dogehub-static/*
-originfastly.jsdelivr.net/combine/gh/XHunter75/dogehub-static@*
+originfastly.jsdelivr.net/combine/gh/XHunter75/*
 originfastly.jsdelivr.net/combine/gh/Zaapiz/*
 originfastly.jsdelivr.net/combine/gh/Zanez-Arcade-Games/*
 originfastly.jsdelivr.net/combine/gh/achroma-ubg/*
@@ -7934,8 +7877,7 @@ originfastly.jsdelivr.net/combine/gh/urln/*
 originfastly.jsdelivr.net/combine/gh/vibec3der/*
 originfastly.jsdelivr.net/combine/gh/walrus245/*
 originfastly.jsdelivr.net/combine/gh/whosrogo/*
-originfastly.jsdelivr.net/combine/gh/xhunter75/dogehub-static/*
-originfastly.jsdelivr.net/combine/gh/xhunter75/dogehub-static@*
+originfastly.jsdelivr.net/combine/gh/xhunter75/*
 originfastly.jsdelivr.net/combine/gh/zaapiz/*
 originfastly.jsdelivr.net/combine/gh/zaka13alt/*
 originfastly.jsdelivr.net/combine/gh/zanez-arcade-games/*
@@ -8004,8 +7946,7 @@ originfastly.jsdelivr.net/gh/SomeRandomFella/*
 originfastly.jsdelivr.net/gh/Stockable/*
 originfastly.jsdelivr.net/gh/TalonGames/*
 originfastly.jsdelivr.net/gh/TwiLabs/*
-originfastly.jsdelivr.net/gh/XHunter75/dogehub-static/*
-originfastly.jsdelivr.net/gh/XHunter75/dogehub-static@*
+originfastly.jsdelivr.net/gh/XHunter75/*
 originfastly.jsdelivr.net/gh/Zaapiz/*
 originfastly.jsdelivr.net/gh/Zanez-Arcade-Games/*
 originfastly.jsdelivr.net/gh/achroma-ubg/*
@@ -8161,8 +8102,7 @@ originfastly.jsdelivr.net/gh/urln/*
 originfastly.jsdelivr.net/gh/vibec3der/*
 originfastly.jsdelivr.net/gh/walrus245/*
 originfastly.jsdelivr.net/gh/whosrogo/*
-originfastly.jsdelivr.net/gh/xhunter75/dogehub-static/*
-originfastly.jsdelivr.net/gh/xhunter75/dogehub-static@*
+originfastly.jsdelivr.net/gh/xhunter75/*
 originfastly.jsdelivr.net/gh/zaapiz/*
 originfastly.jsdelivr.net/gh/zaka13alt/*
 originfastly.jsdelivr.net/gh/zanez-arcade-games/*
@@ -8327,8 +8267,7 @@ quantil.jsdelivr.net/combine/gh/SomeRandomFella/*
 quantil.jsdelivr.net/combine/gh/Stockable/*
 quantil.jsdelivr.net/combine/gh/TalonGames/*
 quantil.jsdelivr.net/combine/gh/TwiLabs/*
-quantil.jsdelivr.net/combine/gh/XHunter75/dogehub-static/*
-quantil.jsdelivr.net/combine/gh/XHunter75/dogehub-static@*
+quantil.jsdelivr.net/combine/gh/XHunter75/*
 quantil.jsdelivr.net/combine/gh/Zaapiz/*
 quantil.jsdelivr.net/combine/gh/Zanez-Arcade-Games/*
 quantil.jsdelivr.net/combine/gh/achroma-ubg/*
@@ -8484,8 +8423,7 @@ quantil.jsdelivr.net/combine/gh/urln/*
 quantil.jsdelivr.net/combine/gh/vibec3der/*
 quantil.jsdelivr.net/combine/gh/walrus245/*
 quantil.jsdelivr.net/combine/gh/whosrogo/*
-quantil.jsdelivr.net/combine/gh/xhunter75/dogehub-static/*
-quantil.jsdelivr.net/combine/gh/xhunter75/dogehub-static@*
+quantil.jsdelivr.net/combine/gh/xhunter75/*
 quantil.jsdelivr.net/combine/gh/zaapiz/*
 quantil.jsdelivr.net/combine/gh/zaka13alt/*
 quantil.jsdelivr.net/combine/gh/zanez-arcade-games/*
@@ -8554,8 +8492,7 @@ quantil.jsdelivr.net/gh/SomeRandomFella/*
 quantil.jsdelivr.net/gh/Stockable/*
 quantil.jsdelivr.net/gh/TalonGames/*
 quantil.jsdelivr.net/gh/TwiLabs/*
-quantil.jsdelivr.net/gh/XHunter75/dogehub-static/*
-quantil.jsdelivr.net/gh/XHunter75/dogehub-static@*
+quantil.jsdelivr.net/gh/XHunter75/*
 quantil.jsdelivr.net/gh/Zaapiz/*
 quantil.jsdelivr.net/gh/Zanez-Arcade-Games/*
 quantil.jsdelivr.net/gh/achroma-ubg/*
@@ -8711,8 +8648,7 @@ quantil.jsdelivr.net/gh/urln/*
 quantil.jsdelivr.net/gh/vibec3der/*
 quantil.jsdelivr.net/gh/walrus245/*
 quantil.jsdelivr.net/gh/whosrogo/*
-quantil.jsdelivr.net/gh/xhunter75/dogehub-static/*
-quantil.jsdelivr.net/gh/xhunter75/dogehub-static@*
+quantil.jsdelivr.net/gh/xhunter75/*
 quantil.jsdelivr.net/gh/zaapiz/*
 quantil.jsdelivr.net/gh/zaka13alt/*
 quantil.jsdelivr.net/gh/zanez-arcade-games/*
@@ -8921,8 +8857,7 @@ raw.esm.sh/gh/SomeRandomFella/*
 raw.esm.sh/gh/Stockable/*
 raw.esm.sh/gh/TalonGames/*
 raw.esm.sh/gh/TwiLabs/*
-raw.esm.sh/gh/XHunter75/dogehub-static/*
-raw.esm.sh/gh/XHunter75/dogehub-static@*
+raw.esm.sh/gh/XHunter75/*
 raw.esm.sh/gh/Zaapiz/*
 raw.esm.sh/gh/Zanez-Arcade-Games/*
 raw.esm.sh/gh/achroma-ubg/*
@@ -9078,8 +9013,7 @@ raw.esm.sh/gh/urln/*
 raw.esm.sh/gh/vibec3der/*
 raw.esm.sh/gh/walrus245/*
 raw.esm.sh/gh/whosrogo/*
-raw.esm.sh/gh/xhunter75/dogehub-static/*
-raw.esm.sh/gh/xhunter75/dogehub-static@*
+raw.esm.sh/gh/xhunter75/*
 raw.esm.sh/gh/zaapiz/*
 raw.esm.sh/gh/zaka13alt/*
 raw.esm.sh/gh/zanez-arcade-games/*
@@ -9201,8 +9135,7 @@ raw.githack.com/SomeRandomFella/*
 raw.githack.com/Stockable/*
 raw.githack.com/TalonGames/*
 raw.githack.com/TwiLabs/*
-raw.githack.com/XHunter75/dogehub-static/*
-raw.githack.com/XHunter75/dogehub-static@*
+raw.githack.com/XHunter75/*
 raw.githack.com/Zaapiz/*
 raw.githack.com/Zanez-Arcade-Games/*
 raw.githack.com/achroma-ubg/*
@@ -9361,8 +9294,7 @@ raw.githack.com/urln/*
 raw.githack.com/vibec3der/*
 raw.githack.com/walrus245/*
 raw.githack.com/whosrogo/*
-raw.githack.com/xhunter75/dogehub-static/*
-raw.githack.com/xhunter75/dogehub-static@*
+raw.githack.com/xhunter75/*
 raw.githack.com/zaapiz/*
 raw.githack.com/zaka13alt/*
 raw.githack.com/zanez-arcade-games/*
@@ -9431,8 +9363,7 @@ rawcdn.githack.com/SomeRandomFella/*
 rawcdn.githack.com/Stockable/*
 rawcdn.githack.com/TalonGames/*
 rawcdn.githack.com/TwiLabs/*
-rawcdn.githack.com/XHunter75/dogehub-static/*
-rawcdn.githack.com/XHunter75/dogehub-static@*
+rawcdn.githack.com/XHunter75/*
 rawcdn.githack.com/Zaapiz/*
 rawcdn.githack.com/Zanez-Arcade-Games/*
 rawcdn.githack.com/achroma-ubg/*
@@ -9588,8 +9519,7 @@ rawcdn.githack.com/urln/*
 rawcdn.githack.com/vibec3der/*
 rawcdn.githack.com/walrus245/*
 rawcdn.githack.com/whosrogo/*
-rawcdn.githack.com/xhunter75/dogehub-static/*
-rawcdn.githack.com/xhunter75/dogehub-static@*
+rawcdn.githack.com/xhunter75/*
 rawcdn.githack.com/zaapiz/*
 rawcdn.githack.com/zaka13alt/*
 rawcdn.githack.com/zanez-arcade-games/*
@@ -9695,8 +9625,7 @@ s4.zstatic.net/combine/gh/SomeRandomFella/*
 s4.zstatic.net/combine/gh/Stockable/*
 s4.zstatic.net/combine/gh/TalonGames/*
 s4.zstatic.net/combine/gh/TwiLabs/*
-s4.zstatic.net/combine/gh/XHunter75/dogehub-static/*
-s4.zstatic.net/combine/gh/XHunter75/dogehub-static@*
+s4.zstatic.net/combine/gh/XHunter75/*
 s4.zstatic.net/combine/gh/Zaapiz/*
 s4.zstatic.net/combine/gh/Zanez-Arcade-Games/*
 s4.zstatic.net/combine/gh/achroma-ubg/*
@@ -9852,8 +9781,7 @@ s4.zstatic.net/combine/gh/urln/*
 s4.zstatic.net/combine/gh/vibec3der/*
 s4.zstatic.net/combine/gh/walrus245/*
 s4.zstatic.net/combine/gh/whosrogo/*
-s4.zstatic.net/combine/gh/xhunter75/dogehub-static/*
-s4.zstatic.net/combine/gh/xhunter75/dogehub-static@*
+s4.zstatic.net/combine/gh/xhunter75/*
 s4.zstatic.net/combine/gh/zaapiz/*
 s4.zstatic.net/combine/gh/zaka13alt/*
 s4.zstatic.net/combine/gh/zanez-arcade-games/*
@@ -9922,8 +9850,7 @@ s4.zstatic.net/gh/SomeRandomFella/*
 s4.zstatic.net/gh/Stockable/*
 s4.zstatic.net/gh/TalonGames/*
 s4.zstatic.net/gh/TwiLabs/*
-s4.zstatic.net/gh/XHunter75/dogehub-static/*
-s4.zstatic.net/gh/XHunter75/dogehub-static@*
+s4.zstatic.net/gh/XHunter75/*
 s4.zstatic.net/gh/Zaapiz/*
 s4.zstatic.net/gh/Zanez-Arcade-Games/*
 s4.zstatic.net/gh/achroma-ubg/*
@@ -10079,8 +10006,7 @@ s4.zstatic.net/gh/urln/*
 s4.zstatic.net/gh/vibec3der/*
 s4.zstatic.net/gh/walrus245/*
 s4.zstatic.net/gh/whosrogo/*
-s4.zstatic.net/gh/xhunter75/dogehub-static/*
-s4.zstatic.net/gh/xhunter75/dogehub-static@*
+s4.zstatic.net/gh/xhunter75/*
 s4.zstatic.net/gh/zaapiz/*
 s4.zstatic.net/gh/zaka13alt/*
 s4.zstatic.net/gh/zanez-arcade-games/*
@@ -10308,8 +10234,7 @@ testingcf.jsdelivr.net/combine/gh/SomeRandomFella/*
 testingcf.jsdelivr.net/combine/gh/Stockable/*
 testingcf.jsdelivr.net/combine/gh/TalonGames/*
 testingcf.jsdelivr.net/combine/gh/TwiLabs/*
-testingcf.jsdelivr.net/combine/gh/XHunter75/dogehub-static/*
-testingcf.jsdelivr.net/combine/gh/XHunter75/dogehub-static@*
+testingcf.jsdelivr.net/combine/gh/XHunter75/*
 testingcf.jsdelivr.net/combine/gh/Zaapiz/*
 testingcf.jsdelivr.net/combine/gh/Zanez-Arcade-Games/*
 testingcf.jsdelivr.net/combine/gh/achroma-ubg/*
@@ -10465,8 +10390,7 @@ testingcf.jsdelivr.net/combine/gh/urln/*
 testingcf.jsdelivr.net/combine/gh/vibec3der/*
 testingcf.jsdelivr.net/combine/gh/walrus245/*
 testingcf.jsdelivr.net/combine/gh/whosrogo/*
-testingcf.jsdelivr.net/combine/gh/xhunter75/dogehub-static/*
-testingcf.jsdelivr.net/combine/gh/xhunter75/dogehub-static@*
+testingcf.jsdelivr.net/combine/gh/xhunter75/*
 testingcf.jsdelivr.net/combine/gh/zaapiz/*
 testingcf.jsdelivr.net/combine/gh/zaka13alt/*
 testingcf.jsdelivr.net/combine/gh/zanez-arcade-games/*
@@ -10535,8 +10459,7 @@ testingcf.jsdelivr.net/gh/SomeRandomFella/*
 testingcf.jsdelivr.net/gh/Stockable/*
 testingcf.jsdelivr.net/gh/TalonGames/*
 testingcf.jsdelivr.net/gh/TwiLabs/*
-testingcf.jsdelivr.net/gh/XHunter75/dogehub-static/*
-testingcf.jsdelivr.net/gh/XHunter75/dogehub-static@*
+testingcf.jsdelivr.net/gh/XHunter75/*
 testingcf.jsdelivr.net/gh/Zaapiz/*
 testingcf.jsdelivr.net/gh/Zanez-Arcade-Games/*
 testingcf.jsdelivr.net/gh/achroma-ubg/*
@@ -10692,8 +10615,7 @@ testingcf.jsdelivr.net/gh/urln/*
 testingcf.jsdelivr.net/gh/vibec3der/*
 testingcf.jsdelivr.net/gh/walrus245/*
 testingcf.jsdelivr.net/gh/whosrogo/*
-testingcf.jsdelivr.net/gh/xhunter75/dogehub-static/*
-testingcf.jsdelivr.net/gh/xhunter75/dogehub-static@*
+testingcf.jsdelivr.net/gh/xhunter75/*
 testingcf.jsdelivr.net/gh/zaapiz/*
 testingcf.jsdelivr.net/gh/zaka13alt/*
 testingcf.jsdelivr.net/gh/zanez-arcade-games/*
