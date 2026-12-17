@@ -475,6 +475,7 @@ roblox-games-unblocked-school.vercel.app
 roblox-unblocked-for-school.vercel.app
 roblox-unblocked-games.vercel.app
 rocket-league-unblocked.vercel.app
+rooftop-rush-alpha.vercel.app
 rooftop-snipers.vercel.app
 scarmjet.vercel.app
 scroll-games.vercel.app
@@ -1831,6 +1832,7 @@ itchiogame.com
 ivigames.com
 *.jambandgames.com
 jambandgames.com
+qxew.jbworks.com
 nyxedu.jcoenen.com
 *.jeopardy.com
 jeopardy.com
@@ -1839,6 +1841,8 @@ musicschool.jms-audioware.com
 aria.joeliriano.com
 *.jopi.com
 jopi.com
+*.jordanhongtai.com
+jordanhongtai.com
 *.juegachos.com
 juegachos.com
 *.julgames.com
@@ -2394,8 +2398,12 @@ rooftopsnipers-unblocked.com
 roomforgames.com
 *.rotaboxes.com
 rotaboxes.com
+cin.rublconxray.com
+flver.rublconxray.com
 kite.rublconxray.com
 lunar.rublconxray.com
+rook.rublconxray.com
+solara.rublconxray.com
 space.rublconxray.com
 stroberri.rublconxray.com
 studyhub.rublconxray.com
@@ -2478,6 +2486,7 @@ slopegameonline.com
 slopewave.com
 frogiee.slpssupersearch.com
 math.slpssupersearch.com
+rexploit.slpssupersearch.com
 *.smash-karts.com
 smash-karts.com
 *.smash-karts-unblocked.com
@@ -2486,6 +2495,7 @@ smash-karts-unblocked.com
 snakeappgame.com
 *.snakegameonline.com
 snakegameonline.com
+xy.snapframework.com
 *.sniperassassingames.com
 sniperassassingames.com
 *.snowrider-unblocked.com
@@ -2601,6 +2611,7 @@ acyl.thesqueakandoilchart.com
 thetexttospeech.com
 desync.thevoiceexchange.com
 ext.thevoiceexchange.com
+lowk.thevoiceexchange.com
 santaxmas.thevoiceexchange.com
 *.thewebsitesbridge.com
 thewebsitesbridge.com
@@ -2630,8 +2641,11 @@ jzxgm.tozsugianto.com
 *.treeshateyou-game.com
 treeshateyou-game.com
 calmthread.tribeoftwo.com
+cinera.trustpty.com
+flver.trustpty.com
 kite.trustpty.com
 lunar.trustpty.com
+rook.trustpty.com
 solara.trustpty.com
 space.trustpty.com
 stroberri.trustpty.com
@@ -2861,9 +2875,15 @@ egg.dance
 5vtyq51o2g6vaade.fooooooooo.api64.de
 i9qwzrudg1l97v34.rl615loxluq1d1d7.orbqmhavpa5ye8sl.fooooooooo.api64.de
 cinera.catnode.de
+kite.catnode.de
+lur.catnode.de
+rook.catnode.de
+space.catnode.de
 strob.catnode.de
 studyhub.catnode.de
+thd.catnode.de
 tung.catnode.de
+utopia.catnode.de
 voya.catnode.de
 notexistswww.update.kugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 tswhm.update.kugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
@@ -2905,6 +2925,7 @@ whm.rxjevwww.e.yuzu-4.vpn64.de
 test.e.yuzu-4.vpn64.de
 dev.www.ehckke.yuzu-4.vpn64.de
 en.yuzu-4.vpn64.de
+al.eu.yuzu-4.vpn64.de
 portal.eu.yuzu-4.vpn64.de
 dev.gwwea.yuzu-4.vpn64.de
 whm.dev.mw.yuzu-4.vpn64.de
@@ -3778,6 +3799,7 @@ y8.org.es
 *.brawl-stars.eu
 brawl-stars.eu
 truffled.kaszonmuzeum.eu
+xy.ricas.eu
 flver.syn-ack.eu
 kite.syn-ack.eu
 qasar.syn-ack.eu
@@ -7039,6 +7061,7 @@ gh3.thediaryofchris.net
 thedictionarygame.net
 *.tombofthemask.net
 tombofthemask.net
+brief.tophatfox.net
 google.taildad5f7.ts.net
 *.ubg100.net
 ubg100.net
@@ -7251,6 +7274,7 @@ ihgnotexists097update.cyberspeedtech.accesscam.org
 5dnotexists7053dev.update.cyberspeedtech.accesscam.org
 65dnotexists7053dev.update.cyberspeedtech.accesscam.org
 3staging.7053dev.update.cyberspeedtech.accesscam.org
+dev.7053dev.update.cyberspeedtech.accesscam.org
 staging.7053dev.update.cyberspeedtech.accesscam.org
 whm.7053dev.update.cyberspeedtech.accesscam.org
 765dnotexists7053dev.update.cyberspeedtech.accesscam.org
@@ -7278,6 +7302,7 @@ dev.update.dev.scantemeh23ye32yeh.accesscam.org
 update.www.dev.scantemeh23ye32yeh.accesscam.org
 7053whm.en.scantemeh23ye32yeh.accesscam.org
 mvd.7053whm.en.scantemeh23ye32yeh.accesscam.org
+update.erofjydz.scantemeh23ye32yeh.accesscam.org
 update.www.henlrjbf.scantemeh23ye32yeh.accesscam.org
 update.irguqcsm.scantemeh23ye32yeh.accesscam.org
 notexistsanotexistswhm.update.rynglqtv.scantemeh23ye32yeh.accesscam.org
@@ -7624,6 +7649,7 @@ retrogamesfree.org
 roblox-unblocked.org
 *.robloxunblocked.org
 robloxunblocked.org
+base.rockinghameducationalfoundation.org
 lightworks.rockinghameducationalfoundation.org
 meoww.rockinghameducationalfoundation.org
 woah.rockinghameducationalfoundation.org
@@ -7852,9 +7878,12 @@ totallynotsuspicious.at.all.biblosconsulting.ru
 bulet.biletscaner.ru
 bike.flyredwing.ru
 arcade.hefest.ru
+cinra.malenkiy-karavan.ru
 flver.malenkiy-karavan.ru
 kite.malenkiy-karavan.ru
 lunr.malenkiy-karavan.ru
+rook.malenkiy-karavan.ru
+solara.malenkiy-karavan.ru
 space.malenkiy-karavan.ru
 strob.malenkiy-karavan.ru
 study.malenkiy-karavan.ru
@@ -7938,6 +7967,8 @@ browsergame.si
 bast.kancilja.si
 aura.music-menges.si
 play.puup.si
+*.rageprompt.si
+rageprompt.si
 *.anthonyisgooningat3am.site
 anthonyisgooningat3am.site
 *.basketballbros.site
@@ -8033,6 +8064,8 @@ eaglercraft.studio
 cot.kevinliu.studio
 *.codeplaygames.tech
 codeplaygames.tech
+*.eduainumux.tech
+eduainumux.tech
 *.edudeck.tech
 edudeck.tech
 grames.jogr.tech
@@ -8068,6 +8101,7 @@ learningdash.edu-spark.top
 slope.faav.top
 *.matheducation.top
 matheducation.top
+jsd.nmmsl.top
 *.pizzaedition.top
 pizzaedition.top
 *.playsnow.top

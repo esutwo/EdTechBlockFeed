@@ -13,6 +13,9 @@ jsd.nmmsl.top	suspect	jsdelivr	2026-12-06	1	1	1		https://jsd.nmmsl.top/gh/ltorl/
 jsd.proxy.aks.moe	suspect	jsdelivr	2026-12-06	1	1	1		https://jsd.proxy.aks.moe/gh/ltorl/knoiren-svg/open.svg -> dead
 ample-guppy-85.clerk.accounts.dev	watch	jsdelivr	2026-12-17	1	1	0		https://ample-guppy-85.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js
 cdn.githubraw.com	watch	githack	2026-11-20	1	1	0		https://cdn.githubraw.com/studyyard/67/8804b901f6fcbad0e10294fbf05d019269f2258a/index.svg
+cdn.jsdelivr.us	watch	jsdelivr	2026-12-17	1	1	0		https://cdn.jsdelivr.us/gh/seattleschools/media@8d7d257484bc57ea45f887fbae78b903a850320a/batch/firemon303/20261214035257/1581881151759458357/02abc874facd1f72.html
+cdn.jsdmirror.cn	watch	jsdelivr	2026-12-17	1	1	0		https://cdn.jsdmirror.cn/gh/seattleschools/media@8d7d257484bc57ea45f887fbae78b903a850320a/batch/firemon303/20261214035257/1581881151759458357/02abc874facd1f72.html
+cdn.onmicrosoft.cn	watch	jsdelivr	2026-12-17	1	1	0		https://cdn.onmicrosoft.cn/gh/seattleschools/media@8d7d257484bc57ea45f887fbae78b903a850320a/batch/firemon303/20261214035257/1581881151759458357/02abc874facd1f72.html
 cdn.rawgit.com	watch	githack	2026-11-20	2	1	0		https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg
 cdn3.me-qr.com	watch	githack	2026-11-20	1	1	0		https://cdn3.me-qr.com/constructor/user/1810329/1790116711.svg
 circleci.com	watch	jsdelivr	2026-11-20	2	1	0		https://circleci.com/gh/emscripten-core/emscripten/tree/main
@@ -24,6 +27,7 @@ clerk.www.patchesgame.org	watch	jsdelivr	2026-12-16	1	1	0		https://clerk.www.pat
 clerk.www.playsumbreak.com	watch	jsdelivr	2026-12-08	1	1	0		https://clerk.www.playsumbreak.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js
 clerk.www.playwendgame.com	watch	jsdelivr	2026-12-16	1	1	0		https://clerk.www.playwendgame.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js
 clerk.www.zipgameunlimited.com	watch	jsdelivr	2026-12-17	1	1	0		https://clerk.www.zipgameunlimited.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js
+jsdelivr.codeqihan.com	watch	jsdelivr	2026-12-17	1	1	0		https://jsdelivr.codeqihan.com/gh/seattleschools/media@8d7d257484bc57ea45f887fbae78b903a850320a/batch/firemon303/20261214035257/1581881151759458357/02abc874facd1f72.html
 purge.jsdelivr.net	watch	jsdelivr	2026-11-19	1	1	0		https://purge.jsdelivr.net/gh/USER/REPO@main/nebula.sw.js
 raw.githubusercontent.com	watch	githack	2026-11-19	4	1	0		https://raw.githubusercontent.com/BinBashBanana/deploy-buttons/master/buttons/remade/azure.svg
 rawcdn.jsdelivr.net	watch	jsdelivr	2026-12-15	1	1	0		https://rawcdn.jsdelivr.net/gh/dorianhagar506-coder/CloudMoon-q0flbh@main/cloud-1-w6es.svg

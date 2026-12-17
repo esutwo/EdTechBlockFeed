@@ -85,8 +85,7 @@ cdn.esm.sh/gh/Lyte3075/*
 cdn.esm.sh/gh/MRVAPORWAVE25/*
 cdn.esm.sh/gh/Mr-Calvin-Math-Class/*
 cdn.esm.sh/gh/MrARK27/*
-cdn.esm.sh/gh/Mtreasur0133-bit/autorepo1/*
-cdn.esm.sh/gh/Mtreasur0133-bit/autorepo1@*
+cdn.esm.sh/gh/Mtreasur0133-bit/*
 cdn.esm.sh/gh/N3rdy3333/*
 cdn.esm.sh/gh/Nebuli-OS/*
 cdn.esm.sh/gh/NightProxy/DD-Static/*
@@ -215,8 +214,7 @@ cdn.esm.sh/gh/mr-calvin-math-class/*
 cdn.esm.sh/gh/mrark27/*
 cdn.esm.sh/gh/mrproxyman/*
 cdn.esm.sh/gh/mrvaporwave25/*
-cdn.esm.sh/gh/mtreasur0133-bit/autorepo1/*
-cdn.esm.sh/gh/mtreasur0133-bit/autorepo1@*
+cdn.esm.sh/gh/mtreasur0133-bit/*
 cdn.esm.sh/gh/n3rdy3333/*
 cdn.esm.sh/gh/nautilus-os/*
 cdn.esm.sh/gh/nebuli-os/*
@@ -251,6 +249,8 @@ cdn.esm.sh/gh/rykcbaoolnew/*
 cdn.esm.sh/gh/scientific-studying/svg/*
 cdn.esm.sh/gh/scientific-studying/svg@*
 cdn.esm.sh/gh/sealiee11/*
+cdn.esm.sh/gh/seattleschools/media/*
+cdn.esm.sh/gh/seattleschools/media@*
 cdn.esm.sh/gh/skidware-osint-dc/*
 cdn.esm.sh/gh/somerandomfella/*
 cdn.esm.sh/gh/spacelord42/gn-math/*
@@ -364,8 +364,7 @@ cdn.githubraw.com/Lyte3075/*
 cdn.githubraw.com/MRVAPORWAVE25/*
 cdn.githubraw.com/Mr-Calvin-Math-Class/*
 cdn.githubraw.com/MrARK27/*
-cdn.githubraw.com/Mtreasur0133-bit/autorepo1/*
-cdn.githubraw.com/Mtreasur0133-bit/autorepo1@*
+cdn.githubraw.com/Mtreasur0133-bit/*
 cdn.githubraw.com/N3rdy3333/*
 cdn.githubraw.com/Nebuli-OS/*
 cdn.githubraw.com/NightProxy/DD-Static/*
@@ -494,8 +493,7 @@ cdn.githubraw.com/mr-calvin-math-class/*
 cdn.githubraw.com/mrark27/*
 cdn.githubraw.com/mrproxyman/*
 cdn.githubraw.com/mrvaporwave25/*
-cdn.githubraw.com/mtreasur0133-bit/autorepo1/*
-cdn.githubraw.com/mtreasur0133-bit/autorepo1@*
+cdn.githubraw.com/mtreasur0133-bit/*
 cdn.githubraw.com/n3rdy3333/*
 cdn.githubraw.com/nautilus-os/*
 cdn.githubraw.com/nebuli-os/*
@@ -530,6 +528,8 @@ cdn.githubraw.com/rykcbaoolnew/*
 cdn.githubraw.com/scientific-studying/svg/*
 cdn.githubraw.com/scientific-studying/svg@*
 cdn.githubraw.com/sealiee11/*
+cdn.githubraw.com/seattleschools/media/*
+cdn.githubraw.com/seattleschools/media@*
 cdn.githubraw.com/skidware-osint-dc/*
 cdn.githubraw.com/somerandomfella/*
 cdn.githubraw.com/spacelord42/gn-math/*
@@ -592,8 +592,7 @@ cdn.jsdelivr.net.cn/combine/gh/Lyte3075/*
 cdn.jsdelivr.net.cn/combine/gh/MRVAPORWAVE25/*
 cdn.jsdelivr.net.cn/combine/gh/Mr-Calvin-Math-Class/*
 cdn.jsdelivr.net.cn/combine/gh/MrARK27/*
-cdn.jsdelivr.net.cn/combine/gh/Mtreasur0133-bit/autorepo1/*
-cdn.jsdelivr.net.cn/combine/gh/Mtreasur0133-bit/autorepo1@*
+cdn.jsdelivr.net.cn/combine/gh/Mtreasur0133-bit/*
 cdn.jsdelivr.net.cn/combine/gh/N3rdy3333/*
 cdn.jsdelivr.net.cn/combine/gh/Nebuli-OS/*
 cdn.jsdelivr.net.cn/combine/gh/NightProxy/DD-Static/*
@@ -722,8 +721,7 @@ cdn.jsdelivr.net.cn/combine/gh/mr-calvin-math-class/*
 cdn.jsdelivr.net.cn/combine/gh/mrark27/*
 cdn.jsdelivr.net.cn/combine/gh/mrproxyman/*
 cdn.jsdelivr.net.cn/combine/gh/mrvaporwave25/*
-cdn.jsdelivr.net.cn/combine/gh/mtreasur0133-bit/autorepo1/*
-cdn.jsdelivr.net.cn/combine/gh/mtreasur0133-bit/autorepo1@*
+cdn.jsdelivr.net.cn/combine/gh/mtreasur0133-bit/*
 cdn.jsdelivr.net.cn/combine/gh/n3rdy3333/*
 cdn.jsdelivr.net.cn/combine/gh/nautilus-os/*
 cdn.jsdelivr.net.cn/combine/gh/nebuli-os/*
@@ -758,6 +756,8 @@ cdn.jsdelivr.net.cn/combine/gh/rykcbaoolnew/*
 cdn.jsdelivr.net.cn/combine/gh/scientific-studying/svg/*
 cdn.jsdelivr.net.cn/combine/gh/scientific-studying/svg@*
 cdn.jsdelivr.net.cn/combine/gh/sealiee11/*
+cdn.jsdelivr.net.cn/combine/gh/seattleschools/media/*
+cdn.jsdelivr.net.cn/combine/gh/seattleschools/media@*
 cdn.jsdelivr.net.cn/combine/gh/skidware-osint-dc/*
 cdn.jsdelivr.net.cn/combine/gh/somerandomfella/*
 cdn.jsdelivr.net.cn/combine/gh/spacelord42/gn-math/*
@@ -819,8 +819,7 @@ cdn.jsdelivr.net.cn/gh/Lyte3075/*
 cdn.jsdelivr.net.cn/gh/MRVAPORWAVE25/*
 cdn.jsdelivr.net.cn/gh/Mr-Calvin-Math-Class/*
 cdn.jsdelivr.net.cn/gh/MrARK27/*
-cdn.jsdelivr.net.cn/gh/Mtreasur0133-bit/autorepo1/*
-cdn.jsdelivr.net.cn/gh/Mtreasur0133-bit/autorepo1@*
+cdn.jsdelivr.net.cn/gh/Mtreasur0133-bit/*
 cdn.jsdelivr.net.cn/gh/N3rdy3333/*
 cdn.jsdelivr.net.cn/gh/Nebuli-OS/*
 cdn.jsdelivr.net.cn/gh/NightProxy/DD-Static/*
@@ -949,8 +948,7 @@ cdn.jsdelivr.net.cn/gh/mr-calvin-math-class/*
 cdn.jsdelivr.net.cn/gh/mrark27/*
 cdn.jsdelivr.net.cn/gh/mrproxyman/*
 cdn.jsdelivr.net.cn/gh/mrvaporwave25/*
-cdn.jsdelivr.net.cn/gh/mtreasur0133-bit/autorepo1/*
-cdn.jsdelivr.net.cn/gh/mtreasur0133-bit/autorepo1@*
+cdn.jsdelivr.net.cn/gh/mtreasur0133-bit/*
 cdn.jsdelivr.net.cn/gh/n3rdy3333/*
 cdn.jsdelivr.net.cn/gh/nautilus-os/*
 cdn.jsdelivr.net.cn/gh/nebuli-os/*
@@ -985,6 +983,8 @@ cdn.jsdelivr.net.cn/gh/rykcbaoolnew/*
 cdn.jsdelivr.net.cn/gh/scientific-studying/svg/*
 cdn.jsdelivr.net.cn/gh/scientific-studying/svg@*
 cdn.jsdelivr.net.cn/gh/sealiee11/*
+cdn.jsdelivr.net.cn/gh/seattleschools/media/*
+cdn.jsdelivr.net.cn/gh/seattleschools/media@*
 cdn.jsdelivr.net.cn/gh/skidware-osint-dc/*
 cdn.jsdelivr.net.cn/gh/somerandomfella/*
 cdn.jsdelivr.net.cn/gh/spacelord42/gn-math/*
@@ -1142,8 +1142,7 @@ cdn.jsdelivr.net/combine/gh/Lyte3075/*
 cdn.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
 cdn.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
 cdn.jsdelivr.net/combine/gh/MrARK27/*
-cdn.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1/*
-cdn.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1@*
+cdn.jsdelivr.net/combine/gh/Mtreasur0133-bit/*
 cdn.jsdelivr.net/combine/gh/N3rdy3333/*
 cdn.jsdelivr.net/combine/gh/Nebuli-OS/*
 cdn.jsdelivr.net/combine/gh/NightProxy/DD-Static/*
@@ -1272,8 +1271,7 @@ cdn.jsdelivr.net/combine/gh/mr-calvin-math-class/*
 cdn.jsdelivr.net/combine/gh/mrark27/*
 cdn.jsdelivr.net/combine/gh/mrproxyman/*
 cdn.jsdelivr.net/combine/gh/mrvaporwave25/*
-cdn.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1/*
-cdn.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1@*
+cdn.jsdelivr.net/combine/gh/mtreasur0133-bit/*
 cdn.jsdelivr.net/combine/gh/n3rdy3333/*
 cdn.jsdelivr.net/combine/gh/nautilus-os/*
 cdn.jsdelivr.net/combine/gh/nebuli-os/*
@@ -1308,6 +1306,8 @@ cdn.jsdelivr.net/combine/gh/rykcbaoolnew/*
 cdn.jsdelivr.net/combine/gh/scientific-studying/svg/*
 cdn.jsdelivr.net/combine/gh/scientific-studying/svg@*
 cdn.jsdelivr.net/combine/gh/sealiee11/*
+cdn.jsdelivr.net/combine/gh/seattleschools/media/*
+cdn.jsdelivr.net/combine/gh/seattleschools/media@*
 cdn.jsdelivr.net/combine/gh/skidware-osint-dc/*
 cdn.jsdelivr.net/combine/gh/somerandomfella/*
 cdn.jsdelivr.net/combine/gh/spacelord42/gn-math/*
@@ -1369,8 +1369,7 @@ cdn.jsdelivr.net/gh/Lyte3075/*
 cdn.jsdelivr.net/gh/MRVAPORWAVE25/*
 cdn.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
 cdn.jsdelivr.net/gh/MrARK27/*
-cdn.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1/*
-cdn.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1@*
+cdn.jsdelivr.net/gh/Mtreasur0133-bit/*
 cdn.jsdelivr.net/gh/N3rdy3333/*
 cdn.jsdelivr.net/gh/Nebuli-OS/*
 cdn.jsdelivr.net/gh/NightProxy/DD-Static/*
@@ -1499,8 +1498,7 @@ cdn.jsdelivr.net/gh/mr-calvin-math-class/*
 cdn.jsdelivr.net/gh/mrark27/*
 cdn.jsdelivr.net/gh/mrproxyman/*
 cdn.jsdelivr.net/gh/mrvaporwave25/*
-cdn.jsdelivr.net/gh/mtreasur0133-bit/autorepo1/*
-cdn.jsdelivr.net/gh/mtreasur0133-bit/autorepo1@*
+cdn.jsdelivr.net/gh/mtreasur0133-bit/*
 cdn.jsdelivr.net/gh/n3rdy3333/*
 cdn.jsdelivr.net/gh/nautilus-os/*
 cdn.jsdelivr.net/gh/nebuli-os/*
@@ -1535,6 +1533,8 @@ cdn.jsdelivr.net/gh/rykcbaoolnew/*
 cdn.jsdelivr.net/gh/scientific-studying/svg/*
 cdn.jsdelivr.net/gh/scientific-studying/svg@*
 cdn.jsdelivr.net/gh/sealiee11/*
+cdn.jsdelivr.net/gh/seattleschools/media/*
+cdn.jsdelivr.net/gh/seattleschools/media@*
 cdn.jsdelivr.net/gh/skidware-osint-dc/*
 cdn.jsdelivr.net/gh/somerandomfella/*
 cdn.jsdelivr.net/gh/spacelord42/gn-math/*
@@ -1694,8 +1694,7 @@ cdn.jsdmirror.com/combine/gh/Lyte3075/*
 cdn.jsdmirror.com/combine/gh/MRVAPORWAVE25/*
 cdn.jsdmirror.com/combine/gh/Mr-Calvin-Math-Class/*
 cdn.jsdmirror.com/combine/gh/MrARK27/*
-cdn.jsdmirror.com/combine/gh/Mtreasur0133-bit/autorepo1/*
-cdn.jsdmirror.com/combine/gh/Mtreasur0133-bit/autorepo1@*
+cdn.jsdmirror.com/combine/gh/Mtreasur0133-bit/*
 cdn.jsdmirror.com/combine/gh/N3rdy3333/*
 cdn.jsdmirror.com/combine/gh/Nebuli-OS/*
 cdn.jsdmirror.com/combine/gh/NightProxy/DD-Static/*
@@ -1824,8 +1823,7 @@ cdn.jsdmirror.com/combine/gh/mr-calvin-math-class/*
 cdn.jsdmirror.com/combine/gh/mrark27/*
 cdn.jsdmirror.com/combine/gh/mrproxyman/*
 cdn.jsdmirror.com/combine/gh/mrvaporwave25/*
-cdn.jsdmirror.com/combine/gh/mtreasur0133-bit/autorepo1/*
-cdn.jsdmirror.com/combine/gh/mtreasur0133-bit/autorepo1@*
+cdn.jsdmirror.com/combine/gh/mtreasur0133-bit/*
 cdn.jsdmirror.com/combine/gh/n3rdy3333/*
 cdn.jsdmirror.com/combine/gh/nautilus-os/*
 cdn.jsdmirror.com/combine/gh/nebuli-os/*
@@ -1860,6 +1858,8 @@ cdn.jsdmirror.com/combine/gh/rykcbaoolnew/*
 cdn.jsdmirror.com/combine/gh/scientific-studying/svg/*
 cdn.jsdmirror.com/combine/gh/scientific-studying/svg@*
 cdn.jsdmirror.com/combine/gh/sealiee11/*
+cdn.jsdmirror.com/combine/gh/seattleschools/media/*
+cdn.jsdmirror.com/combine/gh/seattleschools/media@*
 cdn.jsdmirror.com/combine/gh/skidware-osint-dc/*
 cdn.jsdmirror.com/combine/gh/somerandomfella/*
 cdn.jsdmirror.com/combine/gh/spacelord42/gn-math/*
@@ -1921,8 +1921,7 @@ cdn.jsdmirror.com/gh/Lyte3075/*
 cdn.jsdmirror.com/gh/MRVAPORWAVE25/*
 cdn.jsdmirror.com/gh/Mr-Calvin-Math-Class/*
 cdn.jsdmirror.com/gh/MrARK27/*
-cdn.jsdmirror.com/gh/Mtreasur0133-bit/autorepo1/*
-cdn.jsdmirror.com/gh/Mtreasur0133-bit/autorepo1@*
+cdn.jsdmirror.com/gh/Mtreasur0133-bit/*
 cdn.jsdmirror.com/gh/N3rdy3333/*
 cdn.jsdmirror.com/gh/Nebuli-OS/*
 cdn.jsdmirror.com/gh/NightProxy/DD-Static/*
@@ -2051,8 +2050,7 @@ cdn.jsdmirror.com/gh/mr-calvin-math-class/*
 cdn.jsdmirror.com/gh/mrark27/*
 cdn.jsdmirror.com/gh/mrproxyman/*
 cdn.jsdmirror.com/gh/mrvaporwave25/*
-cdn.jsdmirror.com/gh/mtreasur0133-bit/autorepo1/*
-cdn.jsdmirror.com/gh/mtreasur0133-bit/autorepo1@*
+cdn.jsdmirror.com/gh/mtreasur0133-bit/*
 cdn.jsdmirror.com/gh/n3rdy3333/*
 cdn.jsdmirror.com/gh/nautilus-os/*
 cdn.jsdmirror.com/gh/nebuli-os/*
@@ -2087,6 +2085,8 @@ cdn.jsdmirror.com/gh/rykcbaoolnew/*
 cdn.jsdmirror.com/gh/scientific-studying/svg/*
 cdn.jsdmirror.com/gh/scientific-studying/svg@*
 cdn.jsdmirror.com/gh/sealiee11/*
+cdn.jsdmirror.com/gh/seattleschools/media/*
+cdn.jsdmirror.com/gh/seattleschools/media@*
 cdn.jsdmirror.com/gh/skidware-osint-dc/*
 cdn.jsdmirror.com/gh/somerandomfella/*
 cdn.jsdmirror.com/gh/spacelord42/gn-math/*
@@ -2244,8 +2244,7 @@ cdn.statically.io/gh/Lyte3075/*
 cdn.statically.io/gh/MRVAPORWAVE25/*
 cdn.statically.io/gh/Mr-Calvin-Math-Class/*
 cdn.statically.io/gh/MrARK27/*
-cdn.statically.io/gh/Mtreasur0133-bit/autorepo1/*
-cdn.statically.io/gh/Mtreasur0133-bit/autorepo1@*
+cdn.statically.io/gh/Mtreasur0133-bit/*
 cdn.statically.io/gh/N3rdy3333/*
 cdn.statically.io/gh/Nebuli-OS/*
 cdn.statically.io/gh/NightProxy/DD-Static/*
@@ -2374,8 +2373,7 @@ cdn.statically.io/gh/mr-calvin-math-class/*
 cdn.statically.io/gh/mrark27/*
 cdn.statically.io/gh/mrproxyman/*
 cdn.statically.io/gh/mrvaporwave25/*
-cdn.statically.io/gh/mtreasur0133-bit/autorepo1/*
-cdn.statically.io/gh/mtreasur0133-bit/autorepo1@*
+cdn.statically.io/gh/mtreasur0133-bit/*
 cdn.statically.io/gh/n3rdy3333/*
 cdn.statically.io/gh/nautilus-os/*
 cdn.statically.io/gh/nebuli-os/*
@@ -2410,6 +2408,8 @@ cdn.statically.io/gh/rykcbaoolnew/*
 cdn.statically.io/gh/scientific-studying/svg/*
 cdn.statically.io/gh/scientific-studying/svg@*
 cdn.statically.io/gh/sealiee11/*
+cdn.statically.io/gh/seattleschools/media/*
+cdn.statically.io/gh/seattleschools/media@*
 cdn.statically.io/gh/skidware-osint-dc/*
 cdn.statically.io/gh/somerandomfella/*
 cdn.statically.io/gh/spacelord42/gn-math/*
@@ -2471,8 +2471,7 @@ cdn.staticdelivr.com/combine/gh/Lyte3075/*
 cdn.staticdelivr.com/combine/gh/MRVAPORWAVE25/*
 cdn.staticdelivr.com/combine/gh/Mr-Calvin-Math-Class/*
 cdn.staticdelivr.com/combine/gh/MrARK27/*
-cdn.staticdelivr.com/combine/gh/Mtreasur0133-bit/autorepo1/*
-cdn.staticdelivr.com/combine/gh/Mtreasur0133-bit/autorepo1@*
+cdn.staticdelivr.com/combine/gh/Mtreasur0133-bit/*
 cdn.staticdelivr.com/combine/gh/N3rdy3333/*
 cdn.staticdelivr.com/combine/gh/Nebuli-OS/*
 cdn.staticdelivr.com/combine/gh/NightProxy/DD-Static/*
@@ -2601,8 +2600,7 @@ cdn.staticdelivr.com/combine/gh/mr-calvin-math-class/*
 cdn.staticdelivr.com/combine/gh/mrark27/*
 cdn.staticdelivr.com/combine/gh/mrproxyman/*
 cdn.staticdelivr.com/combine/gh/mrvaporwave25/*
-cdn.staticdelivr.com/combine/gh/mtreasur0133-bit/autorepo1/*
-cdn.staticdelivr.com/combine/gh/mtreasur0133-bit/autorepo1@*
+cdn.staticdelivr.com/combine/gh/mtreasur0133-bit/*
 cdn.staticdelivr.com/combine/gh/n3rdy3333/*
 cdn.staticdelivr.com/combine/gh/nautilus-os/*
 cdn.staticdelivr.com/combine/gh/nebuli-os/*
@@ -2637,6 +2635,8 @@ cdn.staticdelivr.com/combine/gh/rykcbaoolnew/*
 cdn.staticdelivr.com/combine/gh/scientific-studying/svg/*
 cdn.staticdelivr.com/combine/gh/scientific-studying/svg@*
 cdn.staticdelivr.com/combine/gh/sealiee11/*
+cdn.staticdelivr.com/combine/gh/seattleschools/media/*
+cdn.staticdelivr.com/combine/gh/seattleschools/media@*
 cdn.staticdelivr.com/combine/gh/skidware-osint-dc/*
 cdn.staticdelivr.com/combine/gh/somerandomfella/*
 cdn.staticdelivr.com/combine/gh/spacelord42/gn-math/*
@@ -2698,8 +2698,7 @@ cdn.staticdelivr.com/gh/Lyte3075/*
 cdn.staticdelivr.com/gh/MRVAPORWAVE25/*
 cdn.staticdelivr.com/gh/Mr-Calvin-Math-Class/*
 cdn.staticdelivr.com/gh/MrARK27/*
-cdn.staticdelivr.com/gh/Mtreasur0133-bit/autorepo1/*
-cdn.staticdelivr.com/gh/Mtreasur0133-bit/autorepo1@*
+cdn.staticdelivr.com/gh/Mtreasur0133-bit/*
 cdn.staticdelivr.com/gh/N3rdy3333/*
 cdn.staticdelivr.com/gh/Nebuli-OS/*
 cdn.staticdelivr.com/gh/NightProxy/DD-Static/*
@@ -2828,8 +2827,7 @@ cdn.staticdelivr.com/gh/mr-calvin-math-class/*
 cdn.staticdelivr.com/gh/mrark27/*
 cdn.staticdelivr.com/gh/mrproxyman/*
 cdn.staticdelivr.com/gh/mrvaporwave25/*
-cdn.staticdelivr.com/gh/mtreasur0133-bit/autorepo1/*
-cdn.staticdelivr.com/gh/mtreasur0133-bit/autorepo1@*
+cdn.staticdelivr.com/gh/mtreasur0133-bit/*
 cdn.staticdelivr.com/gh/n3rdy3333/*
 cdn.staticdelivr.com/gh/nautilus-os/*
 cdn.staticdelivr.com/gh/nebuli-os/*
@@ -2864,6 +2862,8 @@ cdn.staticdelivr.com/gh/rykcbaoolnew/*
 cdn.staticdelivr.com/gh/scientific-studying/svg/*
 cdn.staticdelivr.com/gh/scientific-studying/svg@*
 cdn.staticdelivr.com/gh/sealiee11/*
+cdn.staticdelivr.com/gh/seattleschools/media/*
+cdn.staticdelivr.com/gh/seattleschools/media@*
 cdn.staticdelivr.com/gh/skidware-osint-dc/*
 cdn.staticdelivr.com/gh/somerandomfella/*
 cdn.staticdelivr.com/gh/spacelord42/gn-math/*
@@ -3021,8 +3021,7 @@ code.webcache.cn/combine/gh/Lyte3075/*
 code.webcache.cn/combine/gh/MRVAPORWAVE25/*
 code.webcache.cn/combine/gh/Mr-Calvin-Math-Class/*
 code.webcache.cn/combine/gh/MrARK27/*
-code.webcache.cn/combine/gh/Mtreasur0133-bit/autorepo1/*
-code.webcache.cn/combine/gh/Mtreasur0133-bit/autorepo1@*
+code.webcache.cn/combine/gh/Mtreasur0133-bit/*
 code.webcache.cn/combine/gh/N3rdy3333/*
 code.webcache.cn/combine/gh/Nebuli-OS/*
 code.webcache.cn/combine/gh/NightProxy/DD-Static/*
@@ -3151,8 +3150,7 @@ code.webcache.cn/combine/gh/mr-calvin-math-class/*
 code.webcache.cn/combine/gh/mrark27/*
 code.webcache.cn/combine/gh/mrproxyman/*
 code.webcache.cn/combine/gh/mrvaporwave25/*
-code.webcache.cn/combine/gh/mtreasur0133-bit/autorepo1/*
-code.webcache.cn/combine/gh/mtreasur0133-bit/autorepo1@*
+code.webcache.cn/combine/gh/mtreasur0133-bit/*
 code.webcache.cn/combine/gh/n3rdy3333/*
 code.webcache.cn/combine/gh/nautilus-os/*
 code.webcache.cn/combine/gh/nebuli-os/*
@@ -3187,6 +3185,8 @@ code.webcache.cn/combine/gh/rykcbaoolnew/*
 code.webcache.cn/combine/gh/scientific-studying/svg/*
 code.webcache.cn/combine/gh/scientific-studying/svg@*
 code.webcache.cn/combine/gh/sealiee11/*
+code.webcache.cn/combine/gh/seattleschools/media/*
+code.webcache.cn/combine/gh/seattleschools/media@*
 code.webcache.cn/combine/gh/skidware-osint-dc/*
 code.webcache.cn/combine/gh/somerandomfella/*
 code.webcache.cn/combine/gh/spacelord42/gn-math/*
@@ -3248,8 +3248,7 @@ code.webcache.cn/gh/Lyte3075/*
 code.webcache.cn/gh/MRVAPORWAVE25/*
 code.webcache.cn/gh/Mr-Calvin-Math-Class/*
 code.webcache.cn/gh/MrARK27/*
-code.webcache.cn/gh/Mtreasur0133-bit/autorepo1/*
-code.webcache.cn/gh/Mtreasur0133-bit/autorepo1@*
+code.webcache.cn/gh/Mtreasur0133-bit/*
 code.webcache.cn/gh/N3rdy3333/*
 code.webcache.cn/gh/Nebuli-OS/*
 code.webcache.cn/gh/NightProxy/DD-Static/*
@@ -3378,8 +3377,7 @@ code.webcache.cn/gh/mr-calvin-math-class/*
 code.webcache.cn/gh/mrark27/*
 code.webcache.cn/gh/mrproxyman/*
 code.webcache.cn/gh/mrvaporwave25/*
-code.webcache.cn/gh/mtreasur0133-bit/autorepo1/*
-code.webcache.cn/gh/mtreasur0133-bit/autorepo1@*
+code.webcache.cn/gh/mtreasur0133-bit/*
 code.webcache.cn/gh/n3rdy3333/*
 code.webcache.cn/gh/nautilus-os/*
 code.webcache.cn/gh/nebuli-os/*
@@ -3414,6 +3412,8 @@ code.webcache.cn/gh/rykcbaoolnew/*
 code.webcache.cn/gh/scientific-studying/svg/*
 code.webcache.cn/gh/scientific-studying/svg@*
 code.webcache.cn/gh/sealiee11/*
+code.webcache.cn/gh/seattleschools/media/*
+code.webcache.cn/gh/seattleschools/media@*
 code.webcache.cn/gh/skidware-osint-dc/*
 code.webcache.cn/gh/somerandomfella/*
 code.webcache.cn/gh/spacelord42/gn-math/*
@@ -3621,8 +3621,7 @@ esm.sh/gh/Lyte3075/*
 esm.sh/gh/MRVAPORWAVE25/*
 esm.sh/gh/Mr-Calvin-Math-Class/*
 esm.sh/gh/MrARK27/*
-esm.sh/gh/Mtreasur0133-bit/autorepo1/*
-esm.sh/gh/Mtreasur0133-bit/autorepo1@*
+esm.sh/gh/Mtreasur0133-bit/*
 esm.sh/gh/N3rdy3333/*
 esm.sh/gh/Nebuli-OS/*
 esm.sh/gh/NightProxy/DD-Static/*
@@ -3751,8 +3750,7 @@ esm.sh/gh/mr-calvin-math-class/*
 esm.sh/gh/mrark27/*
 esm.sh/gh/mrproxyman/*
 esm.sh/gh/mrvaporwave25/*
-esm.sh/gh/mtreasur0133-bit/autorepo1/*
-esm.sh/gh/mtreasur0133-bit/autorepo1@*
+esm.sh/gh/mtreasur0133-bit/*
 esm.sh/gh/n3rdy3333/*
 esm.sh/gh/nautilus-os/*
 esm.sh/gh/nebuli-os/*
@@ -3787,6 +3785,8 @@ esm.sh/gh/rykcbaoolnew/*
 esm.sh/gh/scientific-studying/svg/*
 esm.sh/gh/scientific-studying/svg@*
 esm.sh/gh/sealiee11/*
+esm.sh/gh/seattleschools/media/*
+esm.sh/gh/seattleschools/media@*
 esm.sh/gh/skidware-osint-dc/*
 esm.sh/gh/somerandomfella/*
 esm.sh/gh/spacelord42/gn-math/*
@@ -3901,8 +3901,7 @@ fastly.jsdelivr.net/combine/gh/Lyte3075/*
 fastly.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
 fastly.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
 fastly.jsdelivr.net/combine/gh/MrARK27/*
-fastly.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1/*
-fastly.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1@*
+fastly.jsdelivr.net/combine/gh/Mtreasur0133-bit/*
 fastly.jsdelivr.net/combine/gh/N3rdy3333/*
 fastly.jsdelivr.net/combine/gh/Nebuli-OS/*
 fastly.jsdelivr.net/combine/gh/NightProxy/DD-Static/*
@@ -4031,8 +4030,7 @@ fastly.jsdelivr.net/combine/gh/mr-calvin-math-class/*
 fastly.jsdelivr.net/combine/gh/mrark27/*
 fastly.jsdelivr.net/combine/gh/mrproxyman/*
 fastly.jsdelivr.net/combine/gh/mrvaporwave25/*
-fastly.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1/*
-fastly.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1@*
+fastly.jsdelivr.net/combine/gh/mtreasur0133-bit/*
 fastly.jsdelivr.net/combine/gh/n3rdy3333/*
 fastly.jsdelivr.net/combine/gh/nautilus-os/*
 fastly.jsdelivr.net/combine/gh/nebuli-os/*
@@ -4067,6 +4065,8 @@ fastly.jsdelivr.net/combine/gh/rykcbaoolnew/*
 fastly.jsdelivr.net/combine/gh/scientific-studying/svg/*
 fastly.jsdelivr.net/combine/gh/scientific-studying/svg@*
 fastly.jsdelivr.net/combine/gh/sealiee11/*
+fastly.jsdelivr.net/combine/gh/seattleschools/media/*
+fastly.jsdelivr.net/combine/gh/seattleschools/media@*
 fastly.jsdelivr.net/combine/gh/skidware-osint-dc/*
 fastly.jsdelivr.net/combine/gh/somerandomfella/*
 fastly.jsdelivr.net/combine/gh/spacelord42/gn-math/*
@@ -4128,8 +4128,7 @@ fastly.jsdelivr.net/gh/Lyte3075/*
 fastly.jsdelivr.net/gh/MRVAPORWAVE25/*
 fastly.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
 fastly.jsdelivr.net/gh/MrARK27/*
-fastly.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1/*
-fastly.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1@*
+fastly.jsdelivr.net/gh/Mtreasur0133-bit/*
 fastly.jsdelivr.net/gh/N3rdy3333/*
 fastly.jsdelivr.net/gh/Nebuli-OS/*
 fastly.jsdelivr.net/gh/NightProxy/DD-Static/*
@@ -4258,8 +4257,7 @@ fastly.jsdelivr.net/gh/mr-calvin-math-class/*
 fastly.jsdelivr.net/gh/mrark27/*
 fastly.jsdelivr.net/gh/mrproxyman/*
 fastly.jsdelivr.net/gh/mrvaporwave25/*
-fastly.jsdelivr.net/gh/mtreasur0133-bit/autorepo1/*
-fastly.jsdelivr.net/gh/mtreasur0133-bit/autorepo1@*
+fastly.jsdelivr.net/gh/mtreasur0133-bit/*
 fastly.jsdelivr.net/gh/n3rdy3333/*
 fastly.jsdelivr.net/gh/nautilus-os/*
 fastly.jsdelivr.net/gh/nebuli-os/*
@@ -4294,6 +4292,8 @@ fastly.jsdelivr.net/gh/rykcbaoolnew/*
 fastly.jsdelivr.net/gh/scientific-studying/svg/*
 fastly.jsdelivr.net/gh/scientific-studying/svg@*
 fastly.jsdelivr.net/gh/sealiee11/*
+fastly.jsdelivr.net/gh/seattleschools/media/*
+fastly.jsdelivr.net/gh/seattleschools/media@*
 fastly.jsdelivr.net/gh/skidware-osint-dc/*
 fastly.jsdelivr.net/gh/somerandomfella/*
 fastly.jsdelivr.net/gh/spacelord42/gn-math/*
@@ -4451,8 +4451,7 @@ gcore.jsdelivr.net/combine/gh/Lyte3075/*
 gcore.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
 gcore.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
 gcore.jsdelivr.net/combine/gh/MrARK27/*
-gcore.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1/*
-gcore.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1@*
+gcore.jsdelivr.net/combine/gh/Mtreasur0133-bit/*
 gcore.jsdelivr.net/combine/gh/N3rdy3333/*
 gcore.jsdelivr.net/combine/gh/Nebuli-OS/*
 gcore.jsdelivr.net/combine/gh/NightProxy/DD-Static/*
@@ -4581,8 +4580,7 @@ gcore.jsdelivr.net/combine/gh/mr-calvin-math-class/*
 gcore.jsdelivr.net/combine/gh/mrark27/*
 gcore.jsdelivr.net/combine/gh/mrproxyman/*
 gcore.jsdelivr.net/combine/gh/mrvaporwave25/*
-gcore.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1/*
-gcore.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1@*
+gcore.jsdelivr.net/combine/gh/mtreasur0133-bit/*
 gcore.jsdelivr.net/combine/gh/n3rdy3333/*
 gcore.jsdelivr.net/combine/gh/nautilus-os/*
 gcore.jsdelivr.net/combine/gh/nebuli-os/*
@@ -4617,6 +4615,8 @@ gcore.jsdelivr.net/combine/gh/rykcbaoolnew/*
 gcore.jsdelivr.net/combine/gh/scientific-studying/svg/*
 gcore.jsdelivr.net/combine/gh/scientific-studying/svg@*
 gcore.jsdelivr.net/combine/gh/sealiee11/*
+gcore.jsdelivr.net/combine/gh/seattleschools/media/*
+gcore.jsdelivr.net/combine/gh/seattleschools/media@*
 gcore.jsdelivr.net/combine/gh/skidware-osint-dc/*
 gcore.jsdelivr.net/combine/gh/somerandomfella/*
 gcore.jsdelivr.net/combine/gh/spacelord42/gn-math/*
@@ -4678,8 +4678,7 @@ gcore.jsdelivr.net/gh/Lyte3075/*
 gcore.jsdelivr.net/gh/MRVAPORWAVE25/*
 gcore.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
 gcore.jsdelivr.net/gh/MrARK27/*
-gcore.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1/*
-gcore.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1@*
+gcore.jsdelivr.net/gh/Mtreasur0133-bit/*
 gcore.jsdelivr.net/gh/N3rdy3333/*
 gcore.jsdelivr.net/gh/Nebuli-OS/*
 gcore.jsdelivr.net/gh/NightProxy/DD-Static/*
@@ -4808,8 +4807,7 @@ gcore.jsdelivr.net/gh/mr-calvin-math-class/*
 gcore.jsdelivr.net/gh/mrark27/*
 gcore.jsdelivr.net/gh/mrproxyman/*
 gcore.jsdelivr.net/gh/mrvaporwave25/*
-gcore.jsdelivr.net/gh/mtreasur0133-bit/autorepo1/*
-gcore.jsdelivr.net/gh/mtreasur0133-bit/autorepo1@*
+gcore.jsdelivr.net/gh/mtreasur0133-bit/*
 gcore.jsdelivr.net/gh/n3rdy3333/*
 gcore.jsdelivr.net/gh/nautilus-os/*
 gcore.jsdelivr.net/gh/nebuli-os/*
@@ -4844,6 +4842,8 @@ gcore.jsdelivr.net/gh/rykcbaoolnew/*
 gcore.jsdelivr.net/gh/scientific-studying/svg/*
 gcore.jsdelivr.net/gh/scientific-studying/svg@*
 gcore.jsdelivr.net/gh/sealiee11/*
+gcore.jsdelivr.net/gh/seattleschools/media/*
+gcore.jsdelivr.net/gh/seattleschools/media@*
 gcore.jsdelivr.net/gh/skidware-osint-dc/*
 gcore.jsdelivr.net/gh/somerandomfella/*
 gcore.jsdelivr.net/gh/spacelord42/gn-math/*
@@ -5001,8 +5001,7 @@ jsd.cdn.zzko.cn/combine/gh/Lyte3075/*
 jsd.cdn.zzko.cn/combine/gh/MRVAPORWAVE25/*
 jsd.cdn.zzko.cn/combine/gh/Mr-Calvin-Math-Class/*
 jsd.cdn.zzko.cn/combine/gh/MrARK27/*
-jsd.cdn.zzko.cn/combine/gh/Mtreasur0133-bit/autorepo1/*
-jsd.cdn.zzko.cn/combine/gh/Mtreasur0133-bit/autorepo1@*
+jsd.cdn.zzko.cn/combine/gh/Mtreasur0133-bit/*
 jsd.cdn.zzko.cn/combine/gh/N3rdy3333/*
 jsd.cdn.zzko.cn/combine/gh/Nebuli-OS/*
 jsd.cdn.zzko.cn/combine/gh/NightProxy/DD-Static/*
@@ -5131,8 +5130,7 @@ jsd.cdn.zzko.cn/combine/gh/mr-calvin-math-class/*
 jsd.cdn.zzko.cn/combine/gh/mrark27/*
 jsd.cdn.zzko.cn/combine/gh/mrproxyman/*
 jsd.cdn.zzko.cn/combine/gh/mrvaporwave25/*
-jsd.cdn.zzko.cn/combine/gh/mtreasur0133-bit/autorepo1/*
-jsd.cdn.zzko.cn/combine/gh/mtreasur0133-bit/autorepo1@*
+jsd.cdn.zzko.cn/combine/gh/mtreasur0133-bit/*
 jsd.cdn.zzko.cn/combine/gh/n3rdy3333/*
 jsd.cdn.zzko.cn/combine/gh/nautilus-os/*
 jsd.cdn.zzko.cn/combine/gh/nebuli-os/*
@@ -5167,6 +5165,8 @@ jsd.cdn.zzko.cn/combine/gh/rykcbaoolnew/*
 jsd.cdn.zzko.cn/combine/gh/scientific-studying/svg/*
 jsd.cdn.zzko.cn/combine/gh/scientific-studying/svg@*
 jsd.cdn.zzko.cn/combine/gh/sealiee11/*
+jsd.cdn.zzko.cn/combine/gh/seattleschools/media/*
+jsd.cdn.zzko.cn/combine/gh/seattleschools/media@*
 jsd.cdn.zzko.cn/combine/gh/skidware-osint-dc/*
 jsd.cdn.zzko.cn/combine/gh/somerandomfella/*
 jsd.cdn.zzko.cn/combine/gh/spacelord42/gn-math/*
@@ -5228,8 +5228,7 @@ jsd.cdn.zzko.cn/gh/Lyte3075/*
 jsd.cdn.zzko.cn/gh/MRVAPORWAVE25/*
 jsd.cdn.zzko.cn/gh/Mr-Calvin-Math-Class/*
 jsd.cdn.zzko.cn/gh/MrARK27/*
-jsd.cdn.zzko.cn/gh/Mtreasur0133-bit/autorepo1/*
-jsd.cdn.zzko.cn/gh/Mtreasur0133-bit/autorepo1@*
+jsd.cdn.zzko.cn/gh/Mtreasur0133-bit/*
 jsd.cdn.zzko.cn/gh/N3rdy3333/*
 jsd.cdn.zzko.cn/gh/Nebuli-OS/*
 jsd.cdn.zzko.cn/gh/NightProxy/DD-Static/*
@@ -5358,8 +5357,7 @@ jsd.cdn.zzko.cn/gh/mr-calvin-math-class/*
 jsd.cdn.zzko.cn/gh/mrark27/*
 jsd.cdn.zzko.cn/gh/mrproxyman/*
 jsd.cdn.zzko.cn/gh/mrvaporwave25/*
-jsd.cdn.zzko.cn/gh/mtreasur0133-bit/autorepo1/*
-jsd.cdn.zzko.cn/gh/mtreasur0133-bit/autorepo1@*
+jsd.cdn.zzko.cn/gh/mtreasur0133-bit/*
 jsd.cdn.zzko.cn/gh/n3rdy3333/*
 jsd.cdn.zzko.cn/gh/nautilus-os/*
 jsd.cdn.zzko.cn/gh/nebuli-os/*
@@ -5394,6 +5392,8 @@ jsd.cdn.zzko.cn/gh/rykcbaoolnew/*
 jsd.cdn.zzko.cn/gh/scientific-studying/svg/*
 jsd.cdn.zzko.cn/gh/scientific-studying/svg@*
 jsd.cdn.zzko.cn/gh/sealiee11/*
+jsd.cdn.zzko.cn/gh/seattleschools/media/*
+jsd.cdn.zzko.cn/gh/seattleschools/media@*
 jsd.cdn.zzko.cn/gh/skidware-osint-dc/*
 jsd.cdn.zzko.cn/gh/somerandomfella/*
 jsd.cdn.zzko.cn/gh/spacelord42/gn-math/*
@@ -5551,8 +5551,7 @@ jsd.liiiu.cn/combine/gh/Lyte3075/*
 jsd.liiiu.cn/combine/gh/MRVAPORWAVE25/*
 jsd.liiiu.cn/combine/gh/Mr-Calvin-Math-Class/*
 jsd.liiiu.cn/combine/gh/MrARK27/*
-jsd.liiiu.cn/combine/gh/Mtreasur0133-bit/autorepo1/*
-jsd.liiiu.cn/combine/gh/Mtreasur0133-bit/autorepo1@*
+jsd.liiiu.cn/combine/gh/Mtreasur0133-bit/*
 jsd.liiiu.cn/combine/gh/N3rdy3333/*
 jsd.liiiu.cn/combine/gh/Nebuli-OS/*
 jsd.liiiu.cn/combine/gh/NightProxy/DD-Static/*
@@ -5681,8 +5680,7 @@ jsd.liiiu.cn/combine/gh/mr-calvin-math-class/*
 jsd.liiiu.cn/combine/gh/mrark27/*
 jsd.liiiu.cn/combine/gh/mrproxyman/*
 jsd.liiiu.cn/combine/gh/mrvaporwave25/*
-jsd.liiiu.cn/combine/gh/mtreasur0133-bit/autorepo1/*
-jsd.liiiu.cn/combine/gh/mtreasur0133-bit/autorepo1@*
+jsd.liiiu.cn/combine/gh/mtreasur0133-bit/*
 jsd.liiiu.cn/combine/gh/n3rdy3333/*
 jsd.liiiu.cn/combine/gh/nautilus-os/*
 jsd.liiiu.cn/combine/gh/nebuli-os/*
@@ -5717,6 +5715,8 @@ jsd.liiiu.cn/combine/gh/rykcbaoolnew/*
 jsd.liiiu.cn/combine/gh/scientific-studying/svg/*
 jsd.liiiu.cn/combine/gh/scientific-studying/svg@*
 jsd.liiiu.cn/combine/gh/sealiee11/*
+jsd.liiiu.cn/combine/gh/seattleschools/media/*
+jsd.liiiu.cn/combine/gh/seattleschools/media@*
 jsd.liiiu.cn/combine/gh/skidware-osint-dc/*
 jsd.liiiu.cn/combine/gh/somerandomfella/*
 jsd.liiiu.cn/combine/gh/spacelord42/gn-math/*
@@ -5778,8 +5778,7 @@ jsd.liiiu.cn/gh/Lyte3075/*
 jsd.liiiu.cn/gh/MRVAPORWAVE25/*
 jsd.liiiu.cn/gh/Mr-Calvin-Math-Class/*
 jsd.liiiu.cn/gh/MrARK27/*
-jsd.liiiu.cn/gh/Mtreasur0133-bit/autorepo1/*
-jsd.liiiu.cn/gh/Mtreasur0133-bit/autorepo1@*
+jsd.liiiu.cn/gh/Mtreasur0133-bit/*
 jsd.liiiu.cn/gh/N3rdy3333/*
 jsd.liiiu.cn/gh/Nebuli-OS/*
 jsd.liiiu.cn/gh/NightProxy/DD-Static/*
@@ -5908,8 +5907,7 @@ jsd.liiiu.cn/gh/mr-calvin-math-class/*
 jsd.liiiu.cn/gh/mrark27/*
 jsd.liiiu.cn/gh/mrproxyman/*
 jsd.liiiu.cn/gh/mrvaporwave25/*
-jsd.liiiu.cn/gh/mtreasur0133-bit/autorepo1/*
-jsd.liiiu.cn/gh/mtreasur0133-bit/autorepo1@*
+jsd.liiiu.cn/gh/mtreasur0133-bit/*
 jsd.liiiu.cn/gh/n3rdy3333/*
 jsd.liiiu.cn/gh/nautilus-os/*
 jsd.liiiu.cn/gh/nebuli-os/*
@@ -5944,6 +5942,8 @@ jsd.liiiu.cn/gh/rykcbaoolnew/*
 jsd.liiiu.cn/gh/scientific-studying/svg/*
 jsd.liiiu.cn/gh/scientific-studying/svg@*
 jsd.liiiu.cn/gh/sealiee11/*
+jsd.liiiu.cn/gh/seattleschools/media/*
+jsd.liiiu.cn/gh/seattleschools/media@*
 jsd.liiiu.cn/gh/skidware-osint-dc/*
 jsd.liiiu.cn/gh/somerandomfella/*
 jsd.liiiu.cn/gh/spacelord42/gn-math/*
@@ -6101,8 +6101,7 @@ jsd.onmicrosoft.cn/combine/gh/Lyte3075/*
 jsd.onmicrosoft.cn/combine/gh/MRVAPORWAVE25/*
 jsd.onmicrosoft.cn/combine/gh/Mr-Calvin-Math-Class/*
 jsd.onmicrosoft.cn/combine/gh/MrARK27/*
-jsd.onmicrosoft.cn/combine/gh/Mtreasur0133-bit/autorepo1/*
-jsd.onmicrosoft.cn/combine/gh/Mtreasur0133-bit/autorepo1@*
+jsd.onmicrosoft.cn/combine/gh/Mtreasur0133-bit/*
 jsd.onmicrosoft.cn/combine/gh/N3rdy3333/*
 jsd.onmicrosoft.cn/combine/gh/Nebuli-OS/*
 jsd.onmicrosoft.cn/combine/gh/NightProxy/DD-Static/*
@@ -6231,8 +6230,7 @@ jsd.onmicrosoft.cn/combine/gh/mr-calvin-math-class/*
 jsd.onmicrosoft.cn/combine/gh/mrark27/*
 jsd.onmicrosoft.cn/combine/gh/mrproxyman/*
 jsd.onmicrosoft.cn/combine/gh/mrvaporwave25/*
-jsd.onmicrosoft.cn/combine/gh/mtreasur0133-bit/autorepo1/*
-jsd.onmicrosoft.cn/combine/gh/mtreasur0133-bit/autorepo1@*
+jsd.onmicrosoft.cn/combine/gh/mtreasur0133-bit/*
 jsd.onmicrosoft.cn/combine/gh/n3rdy3333/*
 jsd.onmicrosoft.cn/combine/gh/nautilus-os/*
 jsd.onmicrosoft.cn/combine/gh/nebuli-os/*
@@ -6267,6 +6265,8 @@ jsd.onmicrosoft.cn/combine/gh/rykcbaoolnew/*
 jsd.onmicrosoft.cn/combine/gh/scientific-studying/svg/*
 jsd.onmicrosoft.cn/combine/gh/scientific-studying/svg@*
 jsd.onmicrosoft.cn/combine/gh/sealiee11/*
+jsd.onmicrosoft.cn/combine/gh/seattleschools/media/*
+jsd.onmicrosoft.cn/combine/gh/seattleschools/media@*
 jsd.onmicrosoft.cn/combine/gh/skidware-osint-dc/*
 jsd.onmicrosoft.cn/combine/gh/somerandomfella/*
 jsd.onmicrosoft.cn/combine/gh/spacelord42/gn-math/*
@@ -6328,8 +6328,7 @@ jsd.onmicrosoft.cn/gh/Lyte3075/*
 jsd.onmicrosoft.cn/gh/MRVAPORWAVE25/*
 jsd.onmicrosoft.cn/gh/Mr-Calvin-Math-Class/*
 jsd.onmicrosoft.cn/gh/MrARK27/*
-jsd.onmicrosoft.cn/gh/Mtreasur0133-bit/autorepo1/*
-jsd.onmicrosoft.cn/gh/Mtreasur0133-bit/autorepo1@*
+jsd.onmicrosoft.cn/gh/Mtreasur0133-bit/*
 jsd.onmicrosoft.cn/gh/N3rdy3333/*
 jsd.onmicrosoft.cn/gh/Nebuli-OS/*
 jsd.onmicrosoft.cn/gh/NightProxy/DD-Static/*
@@ -6458,8 +6457,7 @@ jsd.onmicrosoft.cn/gh/mr-calvin-math-class/*
 jsd.onmicrosoft.cn/gh/mrark27/*
 jsd.onmicrosoft.cn/gh/mrproxyman/*
 jsd.onmicrosoft.cn/gh/mrvaporwave25/*
-jsd.onmicrosoft.cn/gh/mtreasur0133-bit/autorepo1/*
-jsd.onmicrosoft.cn/gh/mtreasur0133-bit/autorepo1@*
+jsd.onmicrosoft.cn/gh/mtreasur0133-bit/*
 jsd.onmicrosoft.cn/gh/n3rdy3333/*
 jsd.onmicrosoft.cn/gh/nautilus-os/*
 jsd.onmicrosoft.cn/gh/nebuli-os/*
@@ -6494,6 +6492,8 @@ jsd.onmicrosoft.cn/gh/rykcbaoolnew/*
 jsd.onmicrosoft.cn/gh/scientific-studying/svg/*
 jsd.onmicrosoft.cn/gh/scientific-studying/svg@*
 jsd.onmicrosoft.cn/gh/sealiee11/*
+jsd.onmicrosoft.cn/gh/seattleschools/media/*
+jsd.onmicrosoft.cn/gh/seattleschools/media@*
 jsd.onmicrosoft.cn/gh/skidware-osint-dc/*
 jsd.onmicrosoft.cn/gh/somerandomfella/*
 jsd.onmicrosoft.cn/gh/spacelord42/gn-math/*
@@ -6651,8 +6651,7 @@ jsd.yizex.cn/combine/gh/Lyte3075/*
 jsd.yizex.cn/combine/gh/MRVAPORWAVE25/*
 jsd.yizex.cn/combine/gh/Mr-Calvin-Math-Class/*
 jsd.yizex.cn/combine/gh/MrARK27/*
-jsd.yizex.cn/combine/gh/Mtreasur0133-bit/autorepo1/*
-jsd.yizex.cn/combine/gh/Mtreasur0133-bit/autorepo1@*
+jsd.yizex.cn/combine/gh/Mtreasur0133-bit/*
 jsd.yizex.cn/combine/gh/N3rdy3333/*
 jsd.yizex.cn/combine/gh/Nebuli-OS/*
 jsd.yizex.cn/combine/gh/NightProxy/DD-Static/*
@@ -6781,8 +6780,7 @@ jsd.yizex.cn/combine/gh/mr-calvin-math-class/*
 jsd.yizex.cn/combine/gh/mrark27/*
 jsd.yizex.cn/combine/gh/mrproxyman/*
 jsd.yizex.cn/combine/gh/mrvaporwave25/*
-jsd.yizex.cn/combine/gh/mtreasur0133-bit/autorepo1/*
-jsd.yizex.cn/combine/gh/mtreasur0133-bit/autorepo1@*
+jsd.yizex.cn/combine/gh/mtreasur0133-bit/*
 jsd.yizex.cn/combine/gh/n3rdy3333/*
 jsd.yizex.cn/combine/gh/nautilus-os/*
 jsd.yizex.cn/combine/gh/nebuli-os/*
@@ -6817,6 +6815,8 @@ jsd.yizex.cn/combine/gh/rykcbaoolnew/*
 jsd.yizex.cn/combine/gh/scientific-studying/svg/*
 jsd.yizex.cn/combine/gh/scientific-studying/svg@*
 jsd.yizex.cn/combine/gh/sealiee11/*
+jsd.yizex.cn/combine/gh/seattleschools/media/*
+jsd.yizex.cn/combine/gh/seattleschools/media@*
 jsd.yizex.cn/combine/gh/skidware-osint-dc/*
 jsd.yizex.cn/combine/gh/somerandomfella/*
 jsd.yizex.cn/combine/gh/spacelord42/gn-math/*
@@ -6878,8 +6878,7 @@ jsd.yizex.cn/gh/Lyte3075/*
 jsd.yizex.cn/gh/MRVAPORWAVE25/*
 jsd.yizex.cn/gh/Mr-Calvin-Math-Class/*
 jsd.yizex.cn/gh/MrARK27/*
-jsd.yizex.cn/gh/Mtreasur0133-bit/autorepo1/*
-jsd.yizex.cn/gh/Mtreasur0133-bit/autorepo1@*
+jsd.yizex.cn/gh/Mtreasur0133-bit/*
 jsd.yizex.cn/gh/N3rdy3333/*
 jsd.yizex.cn/gh/Nebuli-OS/*
 jsd.yizex.cn/gh/NightProxy/DD-Static/*
@@ -7008,8 +7007,7 @@ jsd.yizex.cn/gh/mr-calvin-math-class/*
 jsd.yizex.cn/gh/mrark27/*
 jsd.yizex.cn/gh/mrproxyman/*
 jsd.yizex.cn/gh/mrvaporwave25/*
-jsd.yizex.cn/gh/mtreasur0133-bit/autorepo1/*
-jsd.yizex.cn/gh/mtreasur0133-bit/autorepo1@*
+jsd.yizex.cn/gh/mtreasur0133-bit/*
 jsd.yizex.cn/gh/n3rdy3333/*
 jsd.yizex.cn/gh/nautilus-os/*
 jsd.yizex.cn/gh/nebuli-os/*
@@ -7044,6 +7042,8 @@ jsd.yizex.cn/gh/rykcbaoolnew/*
 jsd.yizex.cn/gh/scientific-studying/svg/*
 jsd.yizex.cn/gh/scientific-studying/svg@*
 jsd.yizex.cn/gh/sealiee11/*
+jsd.yizex.cn/gh/seattleschools/media/*
+jsd.yizex.cn/gh/seattleschools/media@*
 jsd.yizex.cn/gh/skidware-osint-dc/*
 jsd.yizex.cn/gh/somerandomfella/*
 jsd.yizex.cn/gh/spacelord42/gn-math/*
@@ -7201,8 +7201,7 @@ jsdelivr.b-cdn.net/combine/gh/Lyte3075/*
 jsdelivr.b-cdn.net/combine/gh/MRVAPORWAVE25/*
 jsdelivr.b-cdn.net/combine/gh/Mr-Calvin-Math-Class/*
 jsdelivr.b-cdn.net/combine/gh/MrARK27/*
-jsdelivr.b-cdn.net/combine/gh/Mtreasur0133-bit/autorepo1/*
-jsdelivr.b-cdn.net/combine/gh/Mtreasur0133-bit/autorepo1@*
+jsdelivr.b-cdn.net/combine/gh/Mtreasur0133-bit/*
 jsdelivr.b-cdn.net/combine/gh/N3rdy3333/*
 jsdelivr.b-cdn.net/combine/gh/Nebuli-OS/*
 jsdelivr.b-cdn.net/combine/gh/NightProxy/DD-Static/*
@@ -7331,8 +7330,7 @@ jsdelivr.b-cdn.net/combine/gh/mr-calvin-math-class/*
 jsdelivr.b-cdn.net/combine/gh/mrark27/*
 jsdelivr.b-cdn.net/combine/gh/mrproxyman/*
 jsdelivr.b-cdn.net/combine/gh/mrvaporwave25/*
-jsdelivr.b-cdn.net/combine/gh/mtreasur0133-bit/autorepo1/*
-jsdelivr.b-cdn.net/combine/gh/mtreasur0133-bit/autorepo1@*
+jsdelivr.b-cdn.net/combine/gh/mtreasur0133-bit/*
 jsdelivr.b-cdn.net/combine/gh/n3rdy3333/*
 jsdelivr.b-cdn.net/combine/gh/nautilus-os/*
 jsdelivr.b-cdn.net/combine/gh/nebuli-os/*
@@ -7367,6 +7365,8 @@ jsdelivr.b-cdn.net/combine/gh/rykcbaoolnew/*
 jsdelivr.b-cdn.net/combine/gh/scientific-studying/svg/*
 jsdelivr.b-cdn.net/combine/gh/scientific-studying/svg@*
 jsdelivr.b-cdn.net/combine/gh/sealiee11/*
+jsdelivr.b-cdn.net/combine/gh/seattleschools/media/*
+jsdelivr.b-cdn.net/combine/gh/seattleschools/media@*
 jsdelivr.b-cdn.net/combine/gh/skidware-osint-dc/*
 jsdelivr.b-cdn.net/combine/gh/somerandomfella/*
 jsdelivr.b-cdn.net/combine/gh/spacelord42/gn-math/*
@@ -7428,8 +7428,7 @@ jsdelivr.b-cdn.net/gh/Lyte3075/*
 jsdelivr.b-cdn.net/gh/MRVAPORWAVE25/*
 jsdelivr.b-cdn.net/gh/Mr-Calvin-Math-Class/*
 jsdelivr.b-cdn.net/gh/MrARK27/*
-jsdelivr.b-cdn.net/gh/Mtreasur0133-bit/autorepo1/*
-jsdelivr.b-cdn.net/gh/Mtreasur0133-bit/autorepo1@*
+jsdelivr.b-cdn.net/gh/Mtreasur0133-bit/*
 jsdelivr.b-cdn.net/gh/N3rdy3333/*
 jsdelivr.b-cdn.net/gh/Nebuli-OS/*
 jsdelivr.b-cdn.net/gh/NightProxy/DD-Static/*
@@ -7558,8 +7557,7 @@ jsdelivr.b-cdn.net/gh/mr-calvin-math-class/*
 jsdelivr.b-cdn.net/gh/mrark27/*
 jsdelivr.b-cdn.net/gh/mrproxyman/*
 jsdelivr.b-cdn.net/gh/mrvaporwave25/*
-jsdelivr.b-cdn.net/gh/mtreasur0133-bit/autorepo1/*
-jsdelivr.b-cdn.net/gh/mtreasur0133-bit/autorepo1@*
+jsdelivr.b-cdn.net/gh/mtreasur0133-bit/*
 jsdelivr.b-cdn.net/gh/n3rdy3333/*
 jsdelivr.b-cdn.net/gh/nautilus-os/*
 jsdelivr.b-cdn.net/gh/nebuli-os/*
@@ -7594,6 +7592,8 @@ jsdelivr.b-cdn.net/gh/rykcbaoolnew/*
 jsdelivr.b-cdn.net/gh/scientific-studying/svg/*
 jsdelivr.b-cdn.net/gh/scientific-studying/svg@*
 jsdelivr.b-cdn.net/gh/sealiee11/*
+jsdelivr.b-cdn.net/gh/seattleschools/media/*
+jsdelivr.b-cdn.net/gh/seattleschools/media@*
 jsdelivr.b-cdn.net/gh/skidware-osint-dc/*
 jsdelivr.b-cdn.net/gh/somerandomfella/*
 jsdelivr.b-cdn.net/gh/spacelord42/gn-math/*
@@ -7751,8 +7751,7 @@ originfastly.jsdelivr.net/combine/gh/Lyte3075/*
 originfastly.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
 originfastly.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
 originfastly.jsdelivr.net/combine/gh/MrARK27/*
-originfastly.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1/*
-originfastly.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1@*
+originfastly.jsdelivr.net/combine/gh/Mtreasur0133-bit/*
 originfastly.jsdelivr.net/combine/gh/N3rdy3333/*
 originfastly.jsdelivr.net/combine/gh/Nebuli-OS/*
 originfastly.jsdelivr.net/combine/gh/NightProxy/DD-Static/*
@@ -7881,8 +7880,7 @@ originfastly.jsdelivr.net/combine/gh/mr-calvin-math-class/*
 originfastly.jsdelivr.net/combine/gh/mrark27/*
 originfastly.jsdelivr.net/combine/gh/mrproxyman/*
 originfastly.jsdelivr.net/combine/gh/mrvaporwave25/*
-originfastly.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1/*
-originfastly.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1@*
+originfastly.jsdelivr.net/combine/gh/mtreasur0133-bit/*
 originfastly.jsdelivr.net/combine/gh/n3rdy3333/*
 originfastly.jsdelivr.net/combine/gh/nautilus-os/*
 originfastly.jsdelivr.net/combine/gh/nebuli-os/*
@@ -7917,6 +7915,8 @@ originfastly.jsdelivr.net/combine/gh/rykcbaoolnew/*
 originfastly.jsdelivr.net/combine/gh/scientific-studying/svg/*
 originfastly.jsdelivr.net/combine/gh/scientific-studying/svg@*
 originfastly.jsdelivr.net/combine/gh/sealiee11/*
+originfastly.jsdelivr.net/combine/gh/seattleschools/media/*
+originfastly.jsdelivr.net/combine/gh/seattleschools/media@*
 originfastly.jsdelivr.net/combine/gh/skidware-osint-dc/*
 originfastly.jsdelivr.net/combine/gh/somerandomfella/*
 originfastly.jsdelivr.net/combine/gh/spacelord42/gn-math/*
@@ -7978,8 +7978,7 @@ originfastly.jsdelivr.net/gh/Lyte3075/*
 originfastly.jsdelivr.net/gh/MRVAPORWAVE25/*
 originfastly.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
 originfastly.jsdelivr.net/gh/MrARK27/*
-originfastly.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1/*
-originfastly.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1@*
+originfastly.jsdelivr.net/gh/Mtreasur0133-bit/*
 originfastly.jsdelivr.net/gh/N3rdy3333/*
 originfastly.jsdelivr.net/gh/Nebuli-OS/*
 originfastly.jsdelivr.net/gh/NightProxy/DD-Static/*
@@ -8108,8 +8107,7 @@ originfastly.jsdelivr.net/gh/mr-calvin-math-class/*
 originfastly.jsdelivr.net/gh/mrark27/*
 originfastly.jsdelivr.net/gh/mrproxyman/*
 originfastly.jsdelivr.net/gh/mrvaporwave25/*
-originfastly.jsdelivr.net/gh/mtreasur0133-bit/autorepo1/*
-originfastly.jsdelivr.net/gh/mtreasur0133-bit/autorepo1@*
+originfastly.jsdelivr.net/gh/mtreasur0133-bit/*
 originfastly.jsdelivr.net/gh/n3rdy3333/*
 originfastly.jsdelivr.net/gh/nautilus-os/*
 originfastly.jsdelivr.net/gh/nebuli-os/*
@@ -8144,6 +8142,8 @@ originfastly.jsdelivr.net/gh/rykcbaoolnew/*
 originfastly.jsdelivr.net/gh/scientific-studying/svg/*
 originfastly.jsdelivr.net/gh/scientific-studying/svg@*
 originfastly.jsdelivr.net/gh/sealiee11/*
+originfastly.jsdelivr.net/gh/seattleschools/media/*
+originfastly.jsdelivr.net/gh/seattleschools/media@*
 originfastly.jsdelivr.net/gh/skidware-osint-dc/*
 originfastly.jsdelivr.net/gh/somerandomfella/*
 originfastly.jsdelivr.net/gh/spacelord42/gn-math/*
@@ -8301,8 +8301,7 @@ quantil.jsdelivr.net/combine/gh/Lyte3075/*
 quantil.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
 quantil.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
 quantil.jsdelivr.net/combine/gh/MrARK27/*
-quantil.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1/*
-quantil.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1@*
+quantil.jsdelivr.net/combine/gh/Mtreasur0133-bit/*
 quantil.jsdelivr.net/combine/gh/N3rdy3333/*
 quantil.jsdelivr.net/combine/gh/Nebuli-OS/*
 quantil.jsdelivr.net/combine/gh/NightProxy/DD-Static/*
@@ -8431,8 +8430,7 @@ quantil.jsdelivr.net/combine/gh/mr-calvin-math-class/*
 quantil.jsdelivr.net/combine/gh/mrark27/*
 quantil.jsdelivr.net/combine/gh/mrproxyman/*
 quantil.jsdelivr.net/combine/gh/mrvaporwave25/*
-quantil.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1/*
-quantil.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1@*
+quantil.jsdelivr.net/combine/gh/mtreasur0133-bit/*
 quantil.jsdelivr.net/combine/gh/n3rdy3333/*
 quantil.jsdelivr.net/combine/gh/nautilus-os/*
 quantil.jsdelivr.net/combine/gh/nebuli-os/*
@@ -8467,6 +8465,8 @@ quantil.jsdelivr.net/combine/gh/rykcbaoolnew/*
 quantil.jsdelivr.net/combine/gh/scientific-studying/svg/*
 quantil.jsdelivr.net/combine/gh/scientific-studying/svg@*
 quantil.jsdelivr.net/combine/gh/sealiee11/*
+quantil.jsdelivr.net/combine/gh/seattleschools/media/*
+quantil.jsdelivr.net/combine/gh/seattleschools/media@*
 quantil.jsdelivr.net/combine/gh/skidware-osint-dc/*
 quantil.jsdelivr.net/combine/gh/somerandomfella/*
 quantil.jsdelivr.net/combine/gh/spacelord42/gn-math/*
@@ -8528,8 +8528,7 @@ quantil.jsdelivr.net/gh/Lyte3075/*
 quantil.jsdelivr.net/gh/MRVAPORWAVE25/*
 quantil.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
 quantil.jsdelivr.net/gh/MrARK27/*
-quantil.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1/*
-quantil.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1@*
+quantil.jsdelivr.net/gh/Mtreasur0133-bit/*
 quantil.jsdelivr.net/gh/N3rdy3333/*
 quantil.jsdelivr.net/gh/Nebuli-OS/*
 quantil.jsdelivr.net/gh/NightProxy/DD-Static/*
@@ -8658,8 +8657,7 @@ quantil.jsdelivr.net/gh/mr-calvin-math-class/*
 quantil.jsdelivr.net/gh/mrark27/*
 quantil.jsdelivr.net/gh/mrproxyman/*
 quantil.jsdelivr.net/gh/mrvaporwave25/*
-quantil.jsdelivr.net/gh/mtreasur0133-bit/autorepo1/*
-quantil.jsdelivr.net/gh/mtreasur0133-bit/autorepo1@*
+quantil.jsdelivr.net/gh/mtreasur0133-bit/*
 quantil.jsdelivr.net/gh/n3rdy3333/*
 quantil.jsdelivr.net/gh/nautilus-os/*
 quantil.jsdelivr.net/gh/nebuli-os/*
@@ -8694,6 +8692,8 @@ quantil.jsdelivr.net/gh/rykcbaoolnew/*
 quantil.jsdelivr.net/gh/scientific-studying/svg/*
 quantil.jsdelivr.net/gh/scientific-studying/svg@*
 quantil.jsdelivr.net/gh/sealiee11/*
+quantil.jsdelivr.net/gh/seattleschools/media/*
+quantil.jsdelivr.net/gh/seattleschools/media@*
 quantil.jsdelivr.net/gh/skidware-osint-dc/*
 quantil.jsdelivr.net/gh/somerandomfella/*
 quantil.jsdelivr.net/gh/spacelord42/gn-math/*
@@ -8895,8 +8895,7 @@ raw.esm.sh/gh/Lyte3075/*
 raw.esm.sh/gh/MRVAPORWAVE25/*
 raw.esm.sh/gh/Mr-Calvin-Math-Class/*
 raw.esm.sh/gh/MrARK27/*
-raw.esm.sh/gh/Mtreasur0133-bit/autorepo1/*
-raw.esm.sh/gh/Mtreasur0133-bit/autorepo1@*
+raw.esm.sh/gh/Mtreasur0133-bit/*
 raw.esm.sh/gh/N3rdy3333/*
 raw.esm.sh/gh/Nebuli-OS/*
 raw.esm.sh/gh/NightProxy/DD-Static/*
@@ -9025,8 +9024,7 @@ raw.esm.sh/gh/mr-calvin-math-class/*
 raw.esm.sh/gh/mrark27/*
 raw.esm.sh/gh/mrproxyman/*
 raw.esm.sh/gh/mrvaporwave25/*
-raw.esm.sh/gh/mtreasur0133-bit/autorepo1/*
-raw.esm.sh/gh/mtreasur0133-bit/autorepo1@*
+raw.esm.sh/gh/mtreasur0133-bit/*
 raw.esm.sh/gh/n3rdy3333/*
 raw.esm.sh/gh/nautilus-os/*
 raw.esm.sh/gh/nebuli-os/*
@@ -9061,6 +9059,8 @@ raw.esm.sh/gh/rykcbaoolnew/*
 raw.esm.sh/gh/scientific-studying/svg/*
 raw.esm.sh/gh/scientific-studying/svg@*
 raw.esm.sh/gh/sealiee11/*
+raw.esm.sh/gh/seattleschools/media/*
+raw.esm.sh/gh/seattleschools/media@*
 raw.esm.sh/gh/skidware-osint-dc/*
 raw.esm.sh/gh/somerandomfella/*
 raw.esm.sh/gh/spacelord42/gn-math/*
@@ -9175,8 +9175,7 @@ raw.githack.com/Lyte3075/*
 raw.githack.com/MRVAPORWAVE25/*
 raw.githack.com/Mr-Calvin-Math-Class/*
 raw.githack.com/MrARK27/*
-raw.githack.com/Mtreasur0133-bit/autorepo1/*
-raw.githack.com/Mtreasur0133-bit/autorepo1@*
+raw.githack.com/Mtreasur0133-bit/*
 raw.githack.com/N3rdy3333/*
 raw.githack.com/Nebuli-OS/*
 raw.githack.com/NightProxy/DD-Static/*
@@ -9306,8 +9305,7 @@ raw.githack.com/mr-calvin-math-class/*
 raw.githack.com/mrark27/*
 raw.githack.com/mrproxyman/*
 raw.githack.com/mrvaporwave25/*
-raw.githack.com/mtreasur0133-bit/autorepo1/*
-raw.githack.com/mtreasur0133-bit/autorepo1@*
+raw.githack.com/mtreasur0133-bit/*
 raw.githack.com/n3rdy3333/*
 raw.githack.com/nautilus-os/*
 raw.githack.com/nebuli-os/*
@@ -9342,6 +9340,8 @@ raw.githack.com/rykcbaoolnew/*
 raw.githack.com/scientific-studying/svg/*
 raw.githack.com/scientific-studying/svg@*
 raw.githack.com/sealiee11/*
+raw.githack.com/seattleschools/media/*
+raw.githack.com/seattleschools/media@*
 raw.githack.com/skidware-osint-dc/*
 raw.githack.com/somerandomfella/*
 raw.githack.com/spacelord42/gn-math/*
@@ -9405,8 +9405,7 @@ rawcdn.githack.com/Lyte3075/*
 rawcdn.githack.com/MRVAPORWAVE25/*
 rawcdn.githack.com/Mr-Calvin-Math-Class/*
 rawcdn.githack.com/MrARK27/*
-rawcdn.githack.com/Mtreasur0133-bit/autorepo1/*
-rawcdn.githack.com/Mtreasur0133-bit/autorepo1@*
+rawcdn.githack.com/Mtreasur0133-bit/*
 rawcdn.githack.com/N3rdy3333/*
 rawcdn.githack.com/Nebuli-OS/*
 rawcdn.githack.com/NightProxy/DD-Static/*
@@ -9535,8 +9534,7 @@ rawcdn.githack.com/mr-calvin-math-class/*
 rawcdn.githack.com/mrark27/*
 rawcdn.githack.com/mrproxyman/*
 rawcdn.githack.com/mrvaporwave25/*
-rawcdn.githack.com/mtreasur0133-bit/autorepo1/*
-rawcdn.githack.com/mtreasur0133-bit/autorepo1@*
+rawcdn.githack.com/mtreasur0133-bit/*
 rawcdn.githack.com/n3rdy3333/*
 rawcdn.githack.com/nautilus-os/*
 rawcdn.githack.com/nebuli-os/*
@@ -9571,6 +9569,8 @@ rawcdn.githack.com/rykcbaoolnew/*
 rawcdn.githack.com/scientific-studying/svg/*
 rawcdn.githack.com/scientific-studying/svg@*
 rawcdn.githack.com/sealiee11/*
+rawcdn.githack.com/seattleschools/media/*
+rawcdn.githack.com/seattleschools/media@*
 rawcdn.githack.com/skidware-osint-dc/*
 rawcdn.githack.com/somerandomfella/*
 rawcdn.githack.com/spacelord42/gn-math/*
@@ -9669,8 +9669,7 @@ s4.zstatic.net/combine/gh/Lyte3075/*
 s4.zstatic.net/combine/gh/MRVAPORWAVE25/*
 s4.zstatic.net/combine/gh/Mr-Calvin-Math-Class/*
 s4.zstatic.net/combine/gh/MrARK27/*
-s4.zstatic.net/combine/gh/Mtreasur0133-bit/autorepo1/*
-s4.zstatic.net/combine/gh/Mtreasur0133-bit/autorepo1@*
+s4.zstatic.net/combine/gh/Mtreasur0133-bit/*
 s4.zstatic.net/combine/gh/N3rdy3333/*
 s4.zstatic.net/combine/gh/Nebuli-OS/*
 s4.zstatic.net/combine/gh/NightProxy/DD-Static/*
@@ -9799,8 +9798,7 @@ s4.zstatic.net/combine/gh/mr-calvin-math-class/*
 s4.zstatic.net/combine/gh/mrark27/*
 s4.zstatic.net/combine/gh/mrproxyman/*
 s4.zstatic.net/combine/gh/mrvaporwave25/*
-s4.zstatic.net/combine/gh/mtreasur0133-bit/autorepo1/*
-s4.zstatic.net/combine/gh/mtreasur0133-bit/autorepo1@*
+s4.zstatic.net/combine/gh/mtreasur0133-bit/*
 s4.zstatic.net/combine/gh/n3rdy3333/*
 s4.zstatic.net/combine/gh/nautilus-os/*
 s4.zstatic.net/combine/gh/nebuli-os/*
@@ -9835,6 +9833,8 @@ s4.zstatic.net/combine/gh/rykcbaoolnew/*
 s4.zstatic.net/combine/gh/scientific-studying/svg/*
 s4.zstatic.net/combine/gh/scientific-studying/svg@*
 s4.zstatic.net/combine/gh/sealiee11/*
+s4.zstatic.net/combine/gh/seattleschools/media/*
+s4.zstatic.net/combine/gh/seattleschools/media@*
 s4.zstatic.net/combine/gh/skidware-osint-dc/*
 s4.zstatic.net/combine/gh/somerandomfella/*
 s4.zstatic.net/combine/gh/spacelord42/gn-math/*
@@ -9896,8 +9896,7 @@ s4.zstatic.net/gh/Lyte3075/*
 s4.zstatic.net/gh/MRVAPORWAVE25/*
 s4.zstatic.net/gh/Mr-Calvin-Math-Class/*
 s4.zstatic.net/gh/MrARK27/*
-s4.zstatic.net/gh/Mtreasur0133-bit/autorepo1/*
-s4.zstatic.net/gh/Mtreasur0133-bit/autorepo1@*
+s4.zstatic.net/gh/Mtreasur0133-bit/*
 s4.zstatic.net/gh/N3rdy3333/*
 s4.zstatic.net/gh/Nebuli-OS/*
 s4.zstatic.net/gh/NightProxy/DD-Static/*
@@ -10026,8 +10025,7 @@ s4.zstatic.net/gh/mr-calvin-math-class/*
 s4.zstatic.net/gh/mrark27/*
 s4.zstatic.net/gh/mrproxyman/*
 s4.zstatic.net/gh/mrvaporwave25/*
-s4.zstatic.net/gh/mtreasur0133-bit/autorepo1/*
-s4.zstatic.net/gh/mtreasur0133-bit/autorepo1@*
+s4.zstatic.net/gh/mtreasur0133-bit/*
 s4.zstatic.net/gh/n3rdy3333/*
 s4.zstatic.net/gh/nautilus-os/*
 s4.zstatic.net/gh/nebuli-os/*
@@ -10062,6 +10060,8 @@ s4.zstatic.net/gh/rykcbaoolnew/*
 s4.zstatic.net/gh/scientific-studying/svg/*
 s4.zstatic.net/gh/scientific-studying/svg@*
 s4.zstatic.net/gh/sealiee11/*
+s4.zstatic.net/gh/seattleschools/media/*
+s4.zstatic.net/gh/seattleschools/media@*
 s4.zstatic.net/gh/skidware-osint-dc/*
 s4.zstatic.net/gh/somerandomfella/*
 s4.zstatic.net/gh/spacelord42/gn-math/*
@@ -10282,8 +10282,7 @@ testingcf.jsdelivr.net/combine/gh/Lyte3075/*
 testingcf.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
 testingcf.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
 testingcf.jsdelivr.net/combine/gh/MrARK27/*
-testingcf.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1/*
-testingcf.jsdelivr.net/combine/gh/Mtreasur0133-bit/autorepo1@*
+testingcf.jsdelivr.net/combine/gh/Mtreasur0133-bit/*
 testingcf.jsdelivr.net/combine/gh/N3rdy3333/*
 testingcf.jsdelivr.net/combine/gh/Nebuli-OS/*
 testingcf.jsdelivr.net/combine/gh/NightProxy/DD-Static/*
@@ -10412,8 +10411,7 @@ testingcf.jsdelivr.net/combine/gh/mr-calvin-math-class/*
 testingcf.jsdelivr.net/combine/gh/mrark27/*
 testingcf.jsdelivr.net/combine/gh/mrproxyman/*
 testingcf.jsdelivr.net/combine/gh/mrvaporwave25/*
-testingcf.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1/*
-testingcf.jsdelivr.net/combine/gh/mtreasur0133-bit/autorepo1@*
+testingcf.jsdelivr.net/combine/gh/mtreasur0133-bit/*
 testingcf.jsdelivr.net/combine/gh/n3rdy3333/*
 testingcf.jsdelivr.net/combine/gh/nautilus-os/*
 testingcf.jsdelivr.net/combine/gh/nebuli-os/*
@@ -10448,6 +10446,8 @@ testingcf.jsdelivr.net/combine/gh/rykcbaoolnew/*
 testingcf.jsdelivr.net/combine/gh/scientific-studying/svg/*
 testingcf.jsdelivr.net/combine/gh/scientific-studying/svg@*
 testingcf.jsdelivr.net/combine/gh/sealiee11/*
+testingcf.jsdelivr.net/combine/gh/seattleschools/media/*
+testingcf.jsdelivr.net/combine/gh/seattleschools/media@*
 testingcf.jsdelivr.net/combine/gh/skidware-osint-dc/*
 testingcf.jsdelivr.net/combine/gh/somerandomfella/*
 testingcf.jsdelivr.net/combine/gh/spacelord42/gn-math/*
@@ -10509,8 +10509,7 @@ testingcf.jsdelivr.net/gh/Lyte3075/*
 testingcf.jsdelivr.net/gh/MRVAPORWAVE25/*
 testingcf.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
 testingcf.jsdelivr.net/gh/MrARK27/*
-testingcf.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1/*
-testingcf.jsdelivr.net/gh/Mtreasur0133-bit/autorepo1@*
+testingcf.jsdelivr.net/gh/Mtreasur0133-bit/*
 testingcf.jsdelivr.net/gh/N3rdy3333/*
 testingcf.jsdelivr.net/gh/Nebuli-OS/*
 testingcf.jsdelivr.net/gh/NightProxy/DD-Static/*
@@ -10639,8 +10638,7 @@ testingcf.jsdelivr.net/gh/mr-calvin-math-class/*
 testingcf.jsdelivr.net/gh/mrark27/*
 testingcf.jsdelivr.net/gh/mrproxyman/*
 testingcf.jsdelivr.net/gh/mrvaporwave25/*
-testingcf.jsdelivr.net/gh/mtreasur0133-bit/autorepo1/*
-testingcf.jsdelivr.net/gh/mtreasur0133-bit/autorepo1@*
+testingcf.jsdelivr.net/gh/mtreasur0133-bit/*
 testingcf.jsdelivr.net/gh/n3rdy3333/*
 testingcf.jsdelivr.net/gh/nautilus-os/*
 testingcf.jsdelivr.net/gh/nebuli-os/*
@@ -10675,6 +10673,8 @@ testingcf.jsdelivr.net/gh/rykcbaoolnew/*
 testingcf.jsdelivr.net/gh/scientific-studying/svg/*
 testingcf.jsdelivr.net/gh/scientific-studying/svg@*
 testingcf.jsdelivr.net/gh/sealiee11/*
+testingcf.jsdelivr.net/gh/seattleschools/media/*
+testingcf.jsdelivr.net/gh/seattleschools/media@*
 testingcf.jsdelivr.net/gh/skidware-osint-dc/*
 testingcf.jsdelivr.net/gh/somerandomfella/*
 testingcf.jsdelivr.net/gh/spacelord42/gn-math/*
