@@ -23,6 +23,7 @@ clerk.retrogamesnexus.com	watch	jsdelivr	2026-12-16	1	1	0		https://clerk.retroga
 clerk.www.patchesgame.org	watch	jsdelivr	2026-12-16	1	1	0		https://clerk.www.patchesgame.org/npm/@clerk/clerk-js@6/dist/clerk.browser.js
 clerk.www.playsumbreak.com	watch	jsdelivr	2026-12-08	1	1	0		https://clerk.www.playsumbreak.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js
 clerk.www.playwendgame.com	watch	jsdelivr	2026-12-16	1	1	0		https://clerk.www.playwendgame.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js
+clerk.www.zipgameunlimited.com	watch	jsdelivr	2026-12-17	1	1	0		https://clerk.www.zipgameunlimited.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js
 purge.jsdelivr.net	watch	jsdelivr	2026-11-19	1	1	0		https://purge.jsdelivr.net/gh/USER/REPO@main/nebula.sw.js
 raw.githubusercontent.com	watch	githack	2026-11-19	4	1	0		https://raw.githubusercontent.com/BinBashBanana/deploy-buttons/master/buttons/remade/azure.svg
 rawcdn.jsdelivr.net	watch	jsdelivr	2026-12-15	1	1	0		https://rawcdn.jsdelivr.net/gh/dorianhagar506-coder/CloudMoon-q0flbh@main/cloud-1-w6es.svg

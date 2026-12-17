@@ -44,6 +44,8 @@ rosebud.ai
 developers.rune.ai
 *.teleplay.ai
 teleplay.ai
+*.tyrbo.ai
+tyrbo.ai
 *.2minutedrillgame.app
 2minutedrillgame.app
 *.apateon.app
@@ -827,6 +829,7 @@ seqle.vercel.app
 set-game-bay.vercel.app
 shell-shockers-2d.vercel.app
 shrcade.vercel.app
+shuttle-virid-ten.vercel.app
 simplelife-blond.vercel.app
 sketchpad-arcade.vercel.app
 skibidi-1v1lol.vercel.app
@@ -5823,6 +5826,8 @@ lasvegasherogame.com
 *.lategames.com
 lategames.com
 arcade.laughingbuddhagames.com
+*.launchkoi.com
+launchkoi.com
 *.lavoilerougesharm.com
 lavoilerougesharm.com
 *.learninggames247.com
@@ -9653,10 +9658,12 @@ dev.www.mw.yuzu-4.vpn64.de
 en.www.mw.yuzu-4.vpn64.de
 nmw.yuzu-4.vpn64.de
 www.nmw.yuzu-4.vpn64.de
+whm.en.nmyjjas.yuzu-4.vpn64.de
 wp.nmyjjas.yuzu-4.vpn64.de
 mail.portal.yuzu-4.vpn64.de
 rxjeve.yuzu-4.vpn64.de
 whm.dev.rxjeve.yuzu-4.vpn64.de
+en.rxjeve.yuzu-4.vpn64.de
 uwqmdau.yuzu-4.vpn64.de
 whm.uwqmdau.yuzu-4.vpn64.de
 cbuohhfopapp.we.yuzu-4.vpn64.de
@@ -11712,6 +11719,7 @@ benevolent.games
 bestdaily.games
 *.bigboard.games
 bigboard.games
+publishers.bitbite.games
 *.blockblastunblocked.games
 blockblastunblocked.games
 *.bloodmoney.games
@@ -20415,6 +20423,8 @@ wormax.online
 yandexgames.online
 *.youmakethishouseahome.online
 youmakethishouseahome.online
+kibana.zentrohub.online
+login.zentrohub.online
 *.zombsroyale.online
 zombsroyale.online
 fablelist.000ooo.ooo
@@ -20456,6 +20466,7 @@ update.dev.ci.bebanndakorou-scandj.accesscam.org
 update.dihuyekl.bebanndakorou-scandj.accesscam.org
 update.e.bebanndakorou-scandj.accesscam.org
 8update.portal.jenkins.bebanndakorou-scandj.accesscam.org
+mvd.5backend.knpftgigya.bebanndakorou-scandj.accesscam.org
 dev.login.bebanndakorou-scandj.accesscam.org
 update.dev.login.bebanndakorou-scandj.accesscam.org
 admin.www.login.bebanndakorou-scandj.accesscam.org
@@ -20670,6 +20681,7 @@ notexistswww.9dev.nxngv.hgkf01001-fukuharakokihakami-sh1.camdvr.org
 notexistsnotexistswhm.nxngv.hgkf01001-fukuharakokihakami-sh1.camdvr.org
 76543214jsenten.uhwhat123.camdvr.org
 mvl.en.uhwhat123.camdvr.org
+65432notexistsnotexistswww.whm.mvl.uhwhat123.camdvr.org
 notexists214jsenten.uhwhat123.camdvr.org
 yami-kawaii.camdvr.org
 *.candycrush.org
@@ -22868,6 +22880,8 @@ mathgames.world
 minigames.world
 *.onlinegames.world
 onlinegames.world
+*.portalready.world
+portalready.world
 *.scrambled.world
 scrambled.world
 *.shellshockers.world
