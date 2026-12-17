@@ -354,6 +354,7 @@ games.duodev.in	confirmed	different-servers-than-parent	github-readme:drewbitt/b
 games.melihkarakelle.com	pending	different-servers-than-parent	github-readme:JackChen-me/awesome-gpt-6.3-astra-games
 games.mynewwish.com	confirmed	different-servers-than-parent	github:MyNewWish/games
 games.okhten.com	confirmed	different-servers-than-parent	github-readme:NikaGeospatial/awesome-office-gg
+games.sensicode99.com	pending	cname->sensicode99.github.io,different-servers-than-parent	github:SensiCode99/sensicode99-games
 games.wyf0931.cn	confirmed	cname->oma-games.pages.dev,different-servers-than-parent	github-readme:wyf0931/games
 games.xhdndmm.net	pending	cname->xhdndmm.github.io,different-servers-than-parent	list:josuha-games
 games.yandex.com	pending	different-servers-than-parent	github-readme:cy3329520/awesome-html5-game-portals
@@ -540,6 +541,7 @@ play.lakera.ai	confirmed	different-servers-than-parent	github-readme:nilverybori
 play.mint.gg	confirmed	different-servers-than-parent	github:mintdotgg/mint-playground
 play.pokemonblazeonline.com	confirmed	different-servers-than-parent	list:josuha-games
 play.unity.com	pending	different-servers-than-parent	github-readme:german-krasnikov/biome-html
+play.veverse.com	pending	different-servers-than-parent	github:VeVerse-Metaverse/veverse-play
 play.woodle.today	confirmed	cname->d244qxv724hj4j.cloudfront.net,different-servers-than-parent	github-readme:ryviuszero/awesome-daily-games
 poemspractice.atlconsultings.com	confirmed	different-servers-than-parent	youtube:h_OgHGklLRo
 poki.us.org	pending	different-servers-than-parent	list:nuneze54-games

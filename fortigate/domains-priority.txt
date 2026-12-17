@@ -4827,6 +4827,7 @@ game-unloc.github.io
 game3dcar.github.io
 gamebackup.github.io
 gamedojo-benchmark.github.io
+gamehooduk.github.io
 gamehubjogos.github.io
 gamemakerims.github.io
 games-66-ez.github.io
@@ -8181,6 +8182,8 @@ pastpapergenie.co.uk
 stickmanhooks.co.uk
 *.unblockedgamespremium.co.uk
 unblockedgamespremium.co.uk
+*.gamehood.uk
+gamehood.uk
 *.huedle.uk
 huedle.uk
 *.mathclass.uk
