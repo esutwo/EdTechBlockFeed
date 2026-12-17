@@ -251,6 +251,7 @@ lunaclientx.netlify.app
 main--geometry-dash-the-website.netlify.app
 maitri-games-website.netlify.app
 markovgamesqatar.netlify.app
+mathhomework.netlify.app
 mbweb321.netlify.app
 monkeymart.netlify.app
 murdermysterygame.netlify.app
@@ -21179,6 +21180,7 @@ arcs.largent.org
 giving.learn-turbo.org
 *.line-rider.org
 line-rider.org
+help.linkeducationproject.org
 *.lockloft.org
 lockloft.org
 *.lol-beans.org
