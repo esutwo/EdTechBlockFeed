@@ -183,3 +183,13 @@ playabstractgames.com              # 2026-12-14 review: kept blocked (seeds/conf
 splash.best                        # 2026-12-14 review: kept blocked (seeds/confirmed.txt)
 # 2026-12-15 review
 mdtowerz.itch.io                   # 2026-12-15 review: itch.io game page; *.itch.io already blocked
+# 2026-12-17 review
+developers.poki.com                # 2026-12-17 review: Poki developer docs; *.poki.com already blocked
+static.gamedistribution.com        # 2026-12-17 review: GameDistribution legal/asset host (developer terms page), not a game site students visit
+cdn:gh/Fracital/powerMouse/examples/minimal-host.html   # 2026-12-17 review: example host page of a proxy library repo; owner Fracital already blocked at owner level
+petezahhelper.global.ssl.fastly.net # 2026-12-17 review: backend down (503 from Fastly); still listed in fortigate/domains.txt, not adding a Fastly CDN hostname to confirmed
+cdn.itcode.wiki                    # 2026-12-17 review: blocked (seeds/confirmed.txt)
+mixel.games                        # 2026-12-17 review: kept blocked (seeds/confirmed.txt)
+pastpapergenie.co.uk               # 2026-12-17 review: kept blocked (seeds/confirmed.txt)
+strawberri-261207-0dev11.s3.us-west-1.amazonaws.com # 2026-12-17 review: kept blocked (seeds/confirmed.txt)
+s3.us-west-1.amazonaws.com/strawberri-261207-0dev11 # 2026-12-17 review: kept blocked (seeds/confirmed-urls.txt)

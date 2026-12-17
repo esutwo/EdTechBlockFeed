@@ -103,3 +103,6 @@ r2.dev                             # 2026-12-02: Cloudflare R2 public buckets; p
 dpdns.org                          # 2026-12-04 review: free dynamic-DNS subdomains (DigitalPlat); <name>.dpdns.org
 kozow.com                          # 2026-12-11 review: Dynu dynamic-DNS domain; one subdomain per user (IXL-disguised proxy found on m8ne.kozow.com)
 chatgpt.site                       # 2026-12-14 review: ChatGPT-built app hosting; <app>.<user>.chatgpt.site, one app per subdomain
+eu.org                             # 2026-12-17 review: free EU.org domain registry; anyone registers <name>.eu.org (Eaglercraft site found there)
+webnode.page                       # 2026-12-17 review: Webnode website builder; one <name>.webnode.page per user ("Unblocked Games" site found there)
+mooo.com                           # 2026-12-17 review: FreeDNS (afraid.org) shared dynamic-DNS domain; one subdomain per user (disguised games site found there)
