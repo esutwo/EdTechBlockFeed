@@ -182,3 +182,15 @@ xnndgxyrwqu5mywn7dmflhsrsm0dlyms.lambda-url.us-east-2.on.aws   # 2026-12-16 repo
 nkvh5kmu5rxw223dljmz2jxwdu0phzir.lambda-url.us-east-2.on.aws   # 2026-12-16 reported: "Nexora" bypass site (games catalogue + service-worker proxy) on an AWS Lambda function URL; four identical copies
 nqwlrybqaoigjfvqcndtmk2oh40wozpx.lambda-url.us-east-2.on.aws   # 2026-12-16 reported: "Nexora" bypass site (games catalogue + service-worker proxy) on an AWS Lambda function URL; four identical copies
 bxqolepj4ygqc4rb2l6pbfsgo40howoy.lambda-url.us-east-2.on.aws   # 2026-12-16: "Link Finder" page that finds a working bypass link per filter product; AWS Lambda function URL
+# 2026-12-17 review
+cdn.itcode.wiki                                           # 2026-12-17 review: fake "TGLSC - Education" learning page whose service worker loads Scramjet (bypass-list site)
+h114a0e.htcengineers.com                                  # 2026-12-17 review: "Perfection" proxy (wisp transport, cloak, panic key, games) on a hijacked subdomain of an unrelated business
+hb1ce54.htcengineers.com                                  # 2026-12-17 review: same "Perfection" proxy page on another hijacked subdomain of the same business domain
+h118fb3.chloechu.com                                      # 2026-12-17 review: same "Perfection" proxy page on a hijacked subdomain of an unrelated domain
+hb29e4f.branzcatarroja.com                                # 2026-12-17 review: same "Perfection" proxy page on a hijacked subdomain of an unrelated business
+mess.eu.org                                               # 2026-12-17 review: "MessCraft" Eaglercraft (browser Minecraft) launcher
+realhack101sunblockedunq.webnode.page                     # 2026-12-17 review: "Realhacks Unblocked Games" Webnode site (Retro Bowl, Slope, Cookie Clicker)
+screaminginstoresprank.mooo.com                           # 2026-12-17 review: Quizlet-disguised "duck" games site (Ruffle, Retro Bowl, Slope, tab cloak)
+mixel.games                                               # 2026-12-17 review: browser game portal ("Play browser games"); fingerprint lapsed on a tools page, kept blocked
+pastpapergenie.co.uk                                      # 2026-12-17 review: "Browser Games, Proxy, Anime & Study Hub" disguised as a past-paper site; kept blocked
+strawberri-261207-0dev11.s3.us-west-1.amazonaws.com       # 2026-12-17 review: "Strawberri" S3 bucket behind a "Study Portal" decoy (tab cloak, panic key, Eaglercraft); kept blocked
