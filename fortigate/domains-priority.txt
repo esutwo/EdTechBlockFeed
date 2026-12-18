@@ -965,6 +965,7 @@ aigameshare.com
 *.aisloparcade.com
 aisloparcade.com
 no.alalalal.com
+readingclass.allsafevideo.com
 match-fire.alto-games.com
 vending-machine.alto-games.com
 algebranotebook.s3.amazonaws.com
@@ -1002,8 +1003,12 @@ thinkbabyy.s3.amazonaws.com
 unblocked-games.s3.amazonaws.com
 utopiaweb.s3.amazonaws.com
 amber-creek-ptlam7.s3-us-west-1.amazonaws.com
+amber-vista-7odydp.s3-us-west-1.amazonaws.com
 fern-261203-fequiy.s3-us-west-1.amazonaws.com
 ivory-yard-g0ehzl.s3-us-west-1.amazonaws.com
+river-meadow-z65apw.s3-us-west-1.amazonaws.com
+solar-yard-v518q8.s3-us-west-1.amazonaws.com
+south-focus-mcgtys.s3-us-west-1.amazonaws.com
 strawberri-261207-0dev11.s3-us-west-1.amazonaws.com
 urban-yard-h7v7dt.s3-us-west-1.amazonaws.com
 warm-quartz-v9ta45.s3-us-west-1.amazonaws.com
@@ -1487,6 +1492,10 @@ epiconlinegames.com
 equalinformation.com
 *.erikarena.com
 erikarena.com
+cancerresearch.eromaxe.com
+researchhealth.eromaxe.com
+researchplanets.eromaxe.com
+researchscience.eromaxe.com
 *.escape-road-game.com
 escape-road-game.com
 *.escaperoad2unblocked.com
@@ -2151,6 +2160,7 @@ games.okhten.com
 okonaonline.com
 bond.okzk.com
 games.omgithub.com
+pleasejoin.onehourmarriage.com
 alan-turing-wa1z.onrender.com
 arcade-1628.onrender.com
 block-blast.onrender.com
@@ -3866,6 +3876,8 @@ y8.org.es
 *.brawl-stars.eu
 brawl-stars.eu
 truffled.kaszonmuzeum.eu
+smartbio.ricas.eu
+studymaterials.ricas.eu
 xy.ricas.eu
 flver.syn-ack.eu
 kite.syn-ack.eu
@@ -3877,6 +3889,7 @@ webgame.fans
 ski.becker.foo
 *.1v1lol.fr
 1v1lol.fr
+housingsociety.20hr53.fr
 *.dialactal.fr
 dialactal.fr
 *.mapguesser.fr
@@ -6491,6 +6504,7 @@ snakeapplega.me
 away.surukle.me
 *.unblocked-games.me
 unblocked-games.me
+rookis.vipnft.me
 *.maths.media
 maths.media
 classroom.the-game-vault.men
@@ -6615,13 +6629,16 @@ d1ayloh2acu2ga.cloudfront.net
 d1b37nav7ubkpu.cloudfront.net
 d1bb3w1h8fhcci.cloudfront.net
 d1czbqnmg1zv5y.cloudfront.net
+d1d7wbgd81eeet.cloudfront.net
 d1e2zo084cz3w4.cloudfront.net
 d1h4k1vme5sw1h.cloudfront.net
 d1kex5co58tux1.cloudfront.net
 d1ljihqku73jk2.cloudfront.net
+d1q4jayz7w1jl4.cloudfront.net
 d1qh2ou2210k6v.cloudfront.net
 d1rfp96tsy4brs.cloudfront.net
 d1sjxq8pnwjv9j.cloudfront.net
+d1t39rr18chwdu.cloudfront.net
 d1td65vbqwnkqq.cloudfront.net
 d1tmbzjih4bfq6.cloudfront.net
 d1tpxtk5zfdapv.cloudfront.net
@@ -6634,10 +6651,12 @@ d239rcypmdrr3x.cloudfront.net
 d24elk6869ngmz.cloudfront.net
 d25zfsncm5pcv5.cloudfront.net
 d26cbsj8um1ici.cloudfront.net
+d26g2itkjq338c.cloudfront.net
 d27kls5vqpzzgb.cloudfront.net
 d29nzunukwpbhb.cloudfront.net
 d2akpib8xistlj.cloudfront.net
 d2b4cttsht5mgv.cloudfront.net
+d2dizavr900mj0.cloudfront.net
 d2dqerhwqxradi.cloudfront.net
 d2e69ruz364kme.cloudfront.net
 d2f6m7iljdd0z6.cloudfront.net
@@ -6670,6 +6689,7 @@ d36l8uvdr9o0bm.cloudfront.net
 d36yrfrbgi2kuu.cloudfront.net
 d37ji9khy9zypl.cloudfront.net
 d3803b01c4c5b5.cloudfront.net
+d39oh9su86okeq.cloudfront.net
 d3ff66h1gfilcx.cloudfront.net
 d3ibccrnysoogk.cloudfront.net
 d3j2fw3nov9m2w.cloudfront.net
@@ -6688,7 +6708,9 @@ d6lbcec5d412s.cloudfront.net
 dareypamv3a16.cloudfront.net
 dbzfherunw3ob.cloudfront.net
 dci9lbq2mmf2k.cloudfront.net
+dcmdjeofb5jcl.cloudfront.net
 dcxxzja60hx3x.cloudfront.net
+dd10t3yw24hp9.cloudfront.net
 dd1hfh01dlqgu.cloudfront.net
 defbxup1hx29y.cloudfront.net
 degmq9zvvb44q.cloudfront.net
@@ -7102,6 +7124,7 @@ lax1dude.net
 leveldevil.net
 lum.livive.net
 solara.magmaproject.net
+greenlightrooms.melandbri.net
 *.minecraft-online.net
 minecraft-online.net
 *.motox3monline.net
@@ -7636,6 +7659,7 @@ gswitch.org
 hcstemm.org
 *.hexasortgame.org
 hexasortgame.org
+scholarcalculusacademy.hirschauer.org
 *.hitgames.org
 hitgames.org
 *.hockeygames.org
