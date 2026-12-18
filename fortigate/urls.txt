@@ -9036,6 +9036,7 @@ jsdelivr.codeqihan.com/npm/whyureadingthis/*
 jsdelivr.codeqihan.com/npm/whyureadingthis@*
 jsdelivr.codeqihan.com/npm/youareabadapple/*
 jsdelivr.codeqihan.com/npm/youareabadapple@*
+origin.secure.website/wscfus/10834868*
 originfastly.jsdelivr.net/combine/gh/2hz4kjwbr5-ux/*
 originfastly.jsdelivr.net/combine/gh/619amandagaiser-del/*
 originfastly.jsdelivr.net/combine/gh/AetherGamesOfficial/*

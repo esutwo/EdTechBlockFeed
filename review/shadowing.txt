@@ -253,7 +253,6 @@ dev.www.kokokokokokokokokokokkoookok.drgd.accesscam.org	confirmed	different-serv
 dev.www.mw.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.www.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.xwsqagwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
-developer.crazygames.com	pending	cname->d1pfzmpcx6o9bu.cloudfront.net,different-servers-than-parent	github-readme:thomastschinkel/crazygames-mcp
 developer.playgama.com	confirmed	different-servers-than-parent	github-readme:Playgama/bridge-unity
 developer.taptap.cn	pending	different-servers-than-parent	github-readme:cy3329520/awesome-html5-game-portals
 dgzfgfyfz.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -443,7 +442,6 @@ math.sealiesarcade.cfd	confirmed	different-servers-than-parent	youtube:Fu5-REbcv
 mathsri.krepche.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 mga-shadow-03.myaddr.dev	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 mhi.banglam.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-mizu.tastytaters.org	confirmed	different-servers-than-parent	youtube:5JmatdERrHw
 mlkfedcbanotexists321notexistsosjs.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 mood.cthulhu.li	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 mrkultragood.parcomunica.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -634,10 +632,7 @@ studyv2.bumon.ar	confirmed	different-servers-than-parent	aggregator:https://raw.
 subg.strandedclone.space	confirmed	cname->nicknookneo.github.io,different-servers-than-parent	redirect:nicknookneo.github.io
 sumi.hciledcloud.com	confirmed	different-servers-than-parent	youtube:5fAwBDifDwk
 sumi.syn-ack.eu	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
-super.churchofsaintjohn.cfd	confirmed	different-servers-than-parent	youtube:5JmatdERrHw
-support.riotgames.com	pending	different-servers-than-parent	youtube:MlpSm2bu9W0
 talkloud.thevoiceexchange.com	pending	different-servers-than-parent	youtube:6uy4YXrmGEY
-test.aproposmarine.com	confirmed	different-servers-than-parent	youtube:5JmatdERrHw
 test.dev.en.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 test.e.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 test.en.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -671,7 +666,6 @@ tungtung.gandhinagar.com	confirmed	different-servers-than-parent	aggregator:http
 tungtung.ronginbari.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 tungtung.rublconxray.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 tungtung.trustpty.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
-tutor.paulaana.ro	confirmed	different-servers-than-parent	youtube:5JmatdERrHw
 tzbhumlbqj.montanapetroleum.org	confirmed	different-servers-than-parent	youtube:Eco6Cyw83ZA
 ubg.sixiex.qzz.io	confirmed	different-servers-than-parent	urlscan:page.title:"unblocked games"
 ufhtj.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm

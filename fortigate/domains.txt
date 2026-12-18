@@ -1004,6 +1004,7 @@ strawberri-261207-0dev11.s3-us-west-1.amazonaws.com
 urban-yard-h7v7dt.s3-us-west-1.amazonaws.com
 warm-quartz-v9ta45.s3-us-west-1.amazonaws.com
 bullbstlol.s3.dualstack.us-east-1.amazonaws.com
+bullchri.s3.dualstack.us-east-1.amazonaws.com
 chridec.s3.dualstack.us-east-1.amazonaws.com
 fklarpers.s3.dualstack.us-east-1.amazonaws.com
 forsurereading.s3.dualstack.us-east-1.amazonaws.com
@@ -1021,6 +1022,7 @@ st3lla.s3-fips.dualstack.us-east-1.amazonaws.com
 sumimath.s3-fips.dualstack.us-east-1.amazonaws.com
 thinkbabyy.s3-fips.dualstack.us-east-1.amazonaws.com
 bullbstlol.s3.us-east-1.amazonaws.com
+bullchri.s3.us-east-1.amazonaws.com
 bulliscute.s3.us-east-1.amazonaws.com
 bullmwah.s3.us-east-1.amazonaws.com
 bullproxmwah.s3.us-east-1.amazonaws.com
@@ -1063,6 +1065,7 @@ amber-vista-7odydp.s3.us-west-1.amazonaws.com
 fern-261203-fequiy.s3.us-west-1.amazonaws.com
 ivory-yard-g0ehzl.s3.us-west-1.amazonaws.com
 river-meadow-z65apw.s3.us-west-1.amazonaws.com
+solar-yard-v518q8.s3.us-west-1.amazonaws.com
 south-focus-mcgtys.s3.us-west-1.amazonaws.com
 strawberri-261207-0dev11.s3.us-west-1.amazonaws.com
 urban-yard-h7v7dt.s3.us-west-1.amazonaws.com
@@ -6543,6 +6546,8 @@ ghfdrsd.b-cdn.net
 ivory11.b-cdn.net
 kfmsdkm.b-cdn.net
 learnspace9.b-cdn.net
+lts-4p7zhg.b-cdn.net
+lts-yj1buq.b-cdn.net
 mathlessons.b-cdn.net
 notebookhub.b-cdn.net
 pank.b-cdn.net
@@ -6620,6 +6625,7 @@ d1wfr79vb5q9bh.cloudfront.net
 d202l62z6jcm25.cloudfront.net
 d239rcypmdrr3x.cloudfront.net
 d24elk6869ngmz.cloudfront.net
+d25zfsncm5pcv5.cloudfront.net
 d26cbsj8um1ici.cloudfront.net
 d27kls5vqpzzgb.cloudfront.net
 d29nzunukwpbhb.cloudfront.net
