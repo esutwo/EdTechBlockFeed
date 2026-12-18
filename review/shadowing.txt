@@ -380,9 +380,6 @@ ihwvutsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site	confi
 infinityfreeisactuallypeakbutnotfast.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 instructure.storage.googleapis.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 internet.isageek.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-interstellar.rublconxray.com	pending	different-servers-than-parent	youtube:jZHzs_HEEow
-interstellar.trustpty.com	pending	different-servers-than-parent	youtube:jZHzs_HEEow
-interval.statisticscontest.com	pending	cname->d207lozxhva0h1.cloudfront.net	list:josuha-games
 isxtqtd4tnd8993e.097705370532dev.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 ixlwork.storage.googleapis.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 j4lm55jgca.e1racecar.com	confirmed	different-servers-than-parent	youtube:4hxVmGem9IQ
@@ -458,7 +455,6 @@ mvl.en.uhwhat123.camdvr.org	confirmed	different-servers-than-parent	urlscan:file
 mvl.mw.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 n0sy729ahd4r1h35.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 n8ld2g1oyg.hotelconsuladoinn.com	confirmed	different-servers-than-parent	youtube:Eco6Cyw83ZA
-narwhalnarwhalswimmingintheocean.mydiscussion.net	pending	different-servers-than-parent	list:josuha-games
 nathanmath.ultradec.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 nbepwwhm.dev.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 newsletter.stephens.page	confirmed	different-servers-than-parent	github-readme:JacobStephens2/games
@@ -770,21 +766,21 @@ zoom.volticsolar.co.za	confirmed	different-servers-than-parent	youtube:xWeM1QhsX
 
 # Parent domains with 3+ discovered subdomains in the last 14 days:
 # parent	subdomains	examples
-bitbucket.io	83	1v1-lol-unblocked.bitbucket.io 1v1lol-unblocked.bitbucket.io 6x-classroom.bitbucket.io 76-games.bitbucket.io anygames-ad.bitbucket.io
+bitbucket.io	79	1v1-lol-unblocked.bitbucket.io 1v1lol-unblocked.bitbucket.io 6x-classroom.bitbucket.io 76-games.bitbucket.io anygames-ad.bitbucket.io
 accesscam.org	44	0notexistsdev.update.cyberspeedtech.accesscam.org 210dev.cyberspeedtech.accesscam.org 43update.cyberspeedtech.accesscam.org 54www.notexistswww.update.cyberspeedtech.accesscam.org 654www.notexistswww.update.cyberspeedtech.accesscam.org
 vpn64.de	40	a.yuzu-4.vpn64.de al.eu.yuzu-4.vpn64.de au.yuzu-4.vpn64.de beta.e.yuzu-4.vpn64.de blog.da.yuzu-4.vpn64.de
 hciledcloud.com	16	cinera.hciledcloud.com doge.hciledcloud.com flvr.hciledcloud.com kite.hciledcloud.com lunr.hciledcloud.com
-rublconxray.com	15	aurora.rublconxray.com cin.rublconxray.com flver.rublconxray.com interstellar.rublconxray.com kite.rublconxray.com
-trustpty.com	15	aurora.trustpty.com cinera.trustpty.com flver.trustpty.com interstellar.trustpty.com kite.trustpty.com
 backname.io	14	0dev.update.104-243-38-18.backname.io 0uxsocen.update.104-243-38-18.backname.io 10whm.whm.update.104-243-38-18.backname.io 3w8eu7tf2t29z0iw.update.104-243-38-18.backname.io 4notexistsen.update.104-243-38-18.backname.io
+rublconxray.com	14	aurora.rublconxray.com cin.rublconxray.com flver.rublconxray.com kite.rublconxray.com lunar.rublconxray.com
+trustpty.com	14	aurora.trustpty.com cinera.trustpty.com flver.trustpty.com kite.trustpty.com lunar.trustpty.com
 camdvr.org	13	4www.7api.hgkf01001-fukuharakokihakami-sh1.camdvr.org 54www.7api.hgkf01001-fukuharakokihakami-sh1.camdvr.org 65432notexistsnotexistswww.whm.mvl.uhwhat123.camdvr.org 76543214jsenten.uhwhat123.camdvr.org hgfedcben.hgkf01001-fukuharakokihakami-sh1.camdvr.org
 malenkiy-karavan.ru	13	auro.malenkiy-karavan.ru cinra.malenkiy-karavan.ru flver.malenkiy-karavan.ru kite.malenkiy-karavan.ru lunr.malenkiy-karavan.ru
-com.ar	12	bull.leonbenasayag.com.ar imperiumao.com.ar imperiumgames.com.ar juegosestupidos.com.ar latinchat.com.ar
 catnode.de	11	cinera.catnode.de kite.catnode.de lur.catnode.de rook.catnode.de space.catnode.de
 loseyourip.com	9	0866042dev.update.asdf.loseyourip.com 1ubbzwi4r4ntvxfv.www.don3hi3docaakabm.asdf.loseyourip.com 6d5tx3m6x95nnqpc.b4qell1puxkxbt4k.update.asdf.loseyourip.com blog.don3hi3docaakabm.en.asdf.loseyourip.com isxtqtd4tnd8993e.097705370532dev.update.asdf.loseyourip.com
 nanashi.site	8	cnotexistsytonmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site ihwvutsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site llm.gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site mlkfedcbanotexists321notexistsosjs.shadow.nanashi.site
 gitsites.io	6	2playergames.gitsites.io unblockedgames66.gitsites.io unblockedgames911.gitsites.io unblockedgamesmom.gitsites.io unblockedgamesworld.gitsites.io
 thevoiceexchange.com	6	beautiful.thevoiceexchange.com bull-site.thevoiceexchange.com desync.thevoiceexchange.com ext.thevoiceexchange.com lowk.thevoiceexchange.com
+com.ar	5	bull.leonbenasayag.com.ar o18hypoew2.cjmax.com.ar patotero.com.ar playgamer.com.ar terrachat.com.ar
 googleapis.com	4	aetherbeta.storage.googleapis.com aetherinstitution.storage.googleapis.com gclassroom.storage.googleapis.com opiumbest.storage.googleapis.com
 rockinghameducationalfoundation.org	4	base.rockinghameducationalfoundation.org lightworks.rockinghameducationalfoundation.org meoww.rockinghameducationalfoundation.org woah.rockinghameducationalfoundation.org
 dpdenton.com	4	cvv.dpdenton.com idk-w.dpdenton.com qfjun.dpdenton.com wnpt.dpdenton.com
@@ -793,5 +789,4 @@ tozsugianto.com	3	appeal.tozsugianto.com eta.tozsugianto.com jzxgm.tozsugianto.c
 hardinmt.com	3	cancer.hardinmt.com cancerhealth.hardinmt.com health.hardinmt.com
 stephens.page	3	dashboard.stephens.page games.stephens.page newsletter.stephens.page
 72745.com	3	dvv8mouqp2.72745.com lhwwvliajg.72745.com lpirl68qlb.72745.com
-com.co	3	eaglercraft.com.co mundijuegos.com.co shellshockers.com.co
 slpssupersearch.com	3	frogiee.slpssupersearch.com math.slpssupersearch.com rexploit.slpssupersearch.com

@@ -83,8 +83,7 @@ cdn.esm.sh/gh/Kernel8901/ai-agent-skills-classification/*
 cdn.esm.sh/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.esm.sh/gh/Lyte3075/*
 cdn.esm.sh/gh/MRVAPORWAVE25/*
-cdn.esm.sh/gh/Mistyitz/scaling-octo-succotash/*
-cdn.esm.sh/gh/Mistyitz/scaling-octo-succotash@*
+cdn.esm.sh/gh/Mistyitz/*
 cdn.esm.sh/gh/Mr-Calvin-Math-Class/*
 cdn.esm.sh/gh/MrARK27/*
 cdn.esm.sh/gh/Mtreasur0133-bit/*
@@ -211,8 +210,7 @@ cdn.esm.sh/gh/mathelearnertime/*
 cdn.esm.sh/gh/mathissofun137/*
 cdn.esm.sh/gh/mathstudyportal/*
 cdn.esm.sh/gh/meghal86/*
-cdn.esm.sh/gh/mistyitz/scaling-octo-succotash/*
-cdn.esm.sh/gh/mistyitz/scaling-octo-succotash@*
+cdn.esm.sh/gh/mistyitz/*
 cdn.esm.sh/gh/modbender/skill-library-mcp/*
 cdn.esm.sh/gh/modbender/skill-library-mcp@*
 cdn.esm.sh/gh/mr-calvin-math-class/*
@@ -367,8 +365,7 @@ cdn.githubraw.com/Kernel8901/ai-agent-skills-classification/*
 cdn.githubraw.com/Kernel8901/ai-agent-skills-classification@*
 cdn.githubraw.com/Lyte3075/*
 cdn.githubraw.com/MRVAPORWAVE25/*
-cdn.githubraw.com/Mistyitz/scaling-octo-succotash/*
-cdn.githubraw.com/Mistyitz/scaling-octo-succotash@*
+cdn.githubraw.com/Mistyitz/*
 cdn.githubraw.com/Mr-Calvin-Math-Class/*
 cdn.githubraw.com/MrARK27/*
 cdn.githubraw.com/Mtreasur0133-bit/*
@@ -495,8 +492,7 @@ cdn.githubraw.com/mathelearnertime/*
 cdn.githubraw.com/mathissofun137/*
 cdn.githubraw.com/mathstudyportal/*
 cdn.githubraw.com/meghal86/*
-cdn.githubraw.com/mistyitz/scaling-octo-succotash/*
-cdn.githubraw.com/mistyitz/scaling-octo-succotash@*
+cdn.githubraw.com/mistyitz/*
 cdn.githubraw.com/modbender/skill-library-mcp/*
 cdn.githubraw.com/modbender/skill-library-mcp@*
 cdn.githubraw.com/mr-calvin-math-class/*
@@ -600,8 +596,7 @@ cdn.jsdelivr.net.cn/combine/gh/Kernel8901/ai-agent-skills-classification/*
 cdn.jsdelivr.net.cn/combine/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.jsdelivr.net.cn/combine/gh/Lyte3075/*
 cdn.jsdelivr.net.cn/combine/gh/MRVAPORWAVE25/*
-cdn.jsdelivr.net.cn/combine/gh/Mistyitz/scaling-octo-succotash/*
-cdn.jsdelivr.net.cn/combine/gh/Mistyitz/scaling-octo-succotash@*
+cdn.jsdelivr.net.cn/combine/gh/Mistyitz/*
 cdn.jsdelivr.net.cn/combine/gh/Mr-Calvin-Math-Class/*
 cdn.jsdelivr.net.cn/combine/gh/MrARK27/*
 cdn.jsdelivr.net.cn/combine/gh/Mtreasur0133-bit/*
@@ -728,8 +723,7 @@ cdn.jsdelivr.net.cn/combine/gh/mathelearnertime/*
 cdn.jsdelivr.net.cn/combine/gh/mathissofun137/*
 cdn.jsdelivr.net.cn/combine/gh/mathstudyportal/*
 cdn.jsdelivr.net.cn/combine/gh/meghal86/*
-cdn.jsdelivr.net.cn/combine/gh/mistyitz/scaling-octo-succotash/*
-cdn.jsdelivr.net.cn/combine/gh/mistyitz/scaling-octo-succotash@*
+cdn.jsdelivr.net.cn/combine/gh/mistyitz/*
 cdn.jsdelivr.net.cn/combine/gh/modbender/skill-library-mcp/*
 cdn.jsdelivr.net.cn/combine/gh/modbender/skill-library-mcp@*
 cdn.jsdelivr.net.cn/combine/gh/mr-calvin-math-class/*
@@ -832,8 +826,7 @@ cdn.jsdelivr.net.cn/gh/Kernel8901/ai-agent-skills-classification/*
 cdn.jsdelivr.net.cn/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.jsdelivr.net.cn/gh/Lyte3075/*
 cdn.jsdelivr.net.cn/gh/MRVAPORWAVE25/*
-cdn.jsdelivr.net.cn/gh/Mistyitz/scaling-octo-succotash/*
-cdn.jsdelivr.net.cn/gh/Mistyitz/scaling-octo-succotash@*
+cdn.jsdelivr.net.cn/gh/Mistyitz/*
 cdn.jsdelivr.net.cn/gh/Mr-Calvin-Math-Class/*
 cdn.jsdelivr.net.cn/gh/MrARK27/*
 cdn.jsdelivr.net.cn/gh/Mtreasur0133-bit/*
@@ -960,8 +953,7 @@ cdn.jsdelivr.net.cn/gh/mathelearnertime/*
 cdn.jsdelivr.net.cn/gh/mathissofun137/*
 cdn.jsdelivr.net.cn/gh/mathstudyportal/*
 cdn.jsdelivr.net.cn/gh/meghal86/*
-cdn.jsdelivr.net.cn/gh/mistyitz/scaling-octo-succotash/*
-cdn.jsdelivr.net.cn/gh/mistyitz/scaling-octo-succotash@*
+cdn.jsdelivr.net.cn/gh/mistyitz/*
 cdn.jsdelivr.net.cn/gh/modbender/skill-library-mcp/*
 cdn.jsdelivr.net.cn/gh/modbender/skill-library-mcp@*
 cdn.jsdelivr.net.cn/gh/mr-calvin-math-class/*
@@ -1160,8 +1152,7 @@ cdn.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification/*
 cdn.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.jsdelivr.net/combine/gh/Lyte3075/*
 cdn.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
-cdn.jsdelivr.net/combine/gh/Mistyitz/scaling-octo-succotash/*
-cdn.jsdelivr.net/combine/gh/Mistyitz/scaling-octo-succotash@*
+cdn.jsdelivr.net/combine/gh/Mistyitz/*
 cdn.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
 cdn.jsdelivr.net/combine/gh/MrARK27/*
 cdn.jsdelivr.net/combine/gh/Mtreasur0133-bit/*
@@ -1288,8 +1279,7 @@ cdn.jsdelivr.net/combine/gh/mathelearnertime/*
 cdn.jsdelivr.net/combine/gh/mathissofun137/*
 cdn.jsdelivr.net/combine/gh/mathstudyportal/*
 cdn.jsdelivr.net/combine/gh/meghal86/*
-cdn.jsdelivr.net/combine/gh/mistyitz/scaling-octo-succotash/*
-cdn.jsdelivr.net/combine/gh/mistyitz/scaling-octo-succotash@*
+cdn.jsdelivr.net/combine/gh/mistyitz/*
 cdn.jsdelivr.net/combine/gh/modbender/skill-library-mcp/*
 cdn.jsdelivr.net/combine/gh/modbender/skill-library-mcp@*
 cdn.jsdelivr.net/combine/gh/mr-calvin-math-class/*
@@ -1392,8 +1382,7 @@ cdn.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification/*
 cdn.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.jsdelivr.net/gh/Lyte3075/*
 cdn.jsdelivr.net/gh/MRVAPORWAVE25/*
-cdn.jsdelivr.net/gh/Mistyitz/scaling-octo-succotash/*
-cdn.jsdelivr.net/gh/Mistyitz/scaling-octo-succotash@*
+cdn.jsdelivr.net/gh/Mistyitz/*
 cdn.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
 cdn.jsdelivr.net/gh/MrARK27/*
 cdn.jsdelivr.net/gh/Mtreasur0133-bit/*
@@ -1520,8 +1509,7 @@ cdn.jsdelivr.net/gh/mathelearnertime/*
 cdn.jsdelivr.net/gh/mathissofun137/*
 cdn.jsdelivr.net/gh/mathstudyportal/*
 cdn.jsdelivr.net/gh/meghal86/*
-cdn.jsdelivr.net/gh/mistyitz/scaling-octo-succotash/*
-cdn.jsdelivr.net/gh/mistyitz/scaling-octo-succotash@*
+cdn.jsdelivr.net/gh/mistyitz/*
 cdn.jsdelivr.net/gh/modbender/skill-library-mcp/*
 cdn.jsdelivr.net/gh/modbender/skill-library-mcp@*
 cdn.jsdelivr.net/gh/mr-calvin-math-class/*
@@ -1722,8 +1710,7 @@ cdn.jsdmirror.cn/combine/gh/Kernel8901/ai-agent-skills-classification/*
 cdn.jsdmirror.cn/combine/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.jsdmirror.cn/combine/gh/Lyte3075/*
 cdn.jsdmirror.cn/combine/gh/MRVAPORWAVE25/*
-cdn.jsdmirror.cn/combine/gh/Mistyitz/scaling-octo-succotash/*
-cdn.jsdmirror.cn/combine/gh/Mistyitz/scaling-octo-succotash@*
+cdn.jsdmirror.cn/combine/gh/Mistyitz/*
 cdn.jsdmirror.cn/combine/gh/Mr-Calvin-Math-Class/*
 cdn.jsdmirror.cn/combine/gh/MrARK27/*
 cdn.jsdmirror.cn/combine/gh/Mtreasur0133-bit/*
@@ -1850,8 +1837,7 @@ cdn.jsdmirror.cn/combine/gh/mathelearnertime/*
 cdn.jsdmirror.cn/combine/gh/mathissofun137/*
 cdn.jsdmirror.cn/combine/gh/mathstudyportal/*
 cdn.jsdmirror.cn/combine/gh/meghal86/*
-cdn.jsdmirror.cn/combine/gh/mistyitz/scaling-octo-succotash/*
-cdn.jsdmirror.cn/combine/gh/mistyitz/scaling-octo-succotash@*
+cdn.jsdmirror.cn/combine/gh/mistyitz/*
 cdn.jsdmirror.cn/combine/gh/modbender/skill-library-mcp/*
 cdn.jsdmirror.cn/combine/gh/modbender/skill-library-mcp@*
 cdn.jsdmirror.cn/combine/gh/mr-calvin-math-class/*
@@ -1954,8 +1940,7 @@ cdn.jsdmirror.cn/gh/Kernel8901/ai-agent-skills-classification/*
 cdn.jsdmirror.cn/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.jsdmirror.cn/gh/Lyte3075/*
 cdn.jsdmirror.cn/gh/MRVAPORWAVE25/*
-cdn.jsdmirror.cn/gh/Mistyitz/scaling-octo-succotash/*
-cdn.jsdmirror.cn/gh/Mistyitz/scaling-octo-succotash@*
+cdn.jsdmirror.cn/gh/Mistyitz/*
 cdn.jsdmirror.cn/gh/Mr-Calvin-Math-Class/*
 cdn.jsdmirror.cn/gh/MrARK27/*
 cdn.jsdmirror.cn/gh/Mtreasur0133-bit/*
@@ -2082,8 +2067,7 @@ cdn.jsdmirror.cn/gh/mathelearnertime/*
 cdn.jsdmirror.cn/gh/mathissofun137/*
 cdn.jsdmirror.cn/gh/mathstudyportal/*
 cdn.jsdmirror.cn/gh/meghal86/*
-cdn.jsdmirror.cn/gh/mistyitz/scaling-octo-succotash/*
-cdn.jsdmirror.cn/gh/mistyitz/scaling-octo-succotash@*
+cdn.jsdmirror.cn/gh/mistyitz/*
 cdn.jsdmirror.cn/gh/modbender/skill-library-mcp/*
 cdn.jsdmirror.cn/gh/modbender/skill-library-mcp@*
 cdn.jsdmirror.cn/gh/mr-calvin-math-class/*
@@ -2282,8 +2266,7 @@ cdn.jsdmirror.com/combine/gh/Kernel8901/ai-agent-skills-classification/*
 cdn.jsdmirror.com/combine/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.jsdmirror.com/combine/gh/Lyte3075/*
 cdn.jsdmirror.com/combine/gh/MRVAPORWAVE25/*
-cdn.jsdmirror.com/combine/gh/Mistyitz/scaling-octo-succotash/*
-cdn.jsdmirror.com/combine/gh/Mistyitz/scaling-octo-succotash@*
+cdn.jsdmirror.com/combine/gh/Mistyitz/*
 cdn.jsdmirror.com/combine/gh/Mr-Calvin-Math-Class/*
 cdn.jsdmirror.com/combine/gh/MrARK27/*
 cdn.jsdmirror.com/combine/gh/Mtreasur0133-bit/*
@@ -2410,8 +2393,7 @@ cdn.jsdmirror.com/combine/gh/mathelearnertime/*
 cdn.jsdmirror.com/combine/gh/mathissofun137/*
 cdn.jsdmirror.com/combine/gh/mathstudyportal/*
 cdn.jsdmirror.com/combine/gh/meghal86/*
-cdn.jsdmirror.com/combine/gh/mistyitz/scaling-octo-succotash/*
-cdn.jsdmirror.com/combine/gh/mistyitz/scaling-octo-succotash@*
+cdn.jsdmirror.com/combine/gh/mistyitz/*
 cdn.jsdmirror.com/combine/gh/modbender/skill-library-mcp/*
 cdn.jsdmirror.com/combine/gh/modbender/skill-library-mcp@*
 cdn.jsdmirror.com/combine/gh/mr-calvin-math-class/*
@@ -2514,8 +2496,7 @@ cdn.jsdmirror.com/gh/Kernel8901/ai-agent-skills-classification/*
 cdn.jsdmirror.com/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.jsdmirror.com/gh/Lyte3075/*
 cdn.jsdmirror.com/gh/MRVAPORWAVE25/*
-cdn.jsdmirror.com/gh/Mistyitz/scaling-octo-succotash/*
-cdn.jsdmirror.com/gh/Mistyitz/scaling-octo-succotash@*
+cdn.jsdmirror.com/gh/Mistyitz/*
 cdn.jsdmirror.com/gh/Mr-Calvin-Math-Class/*
 cdn.jsdmirror.com/gh/MrARK27/*
 cdn.jsdmirror.com/gh/Mtreasur0133-bit/*
@@ -2642,8 +2623,7 @@ cdn.jsdmirror.com/gh/mathelearnertime/*
 cdn.jsdmirror.com/gh/mathissofun137/*
 cdn.jsdmirror.com/gh/mathstudyportal/*
 cdn.jsdmirror.com/gh/meghal86/*
-cdn.jsdmirror.com/gh/mistyitz/scaling-octo-succotash/*
-cdn.jsdmirror.com/gh/mistyitz/scaling-octo-succotash@*
+cdn.jsdmirror.com/gh/mistyitz/*
 cdn.jsdmirror.com/gh/modbender/skill-library-mcp/*
 cdn.jsdmirror.com/gh/modbender/skill-library-mcp@*
 cdn.jsdmirror.com/gh/mr-calvin-math-class/*
@@ -2842,8 +2822,7 @@ cdn.statically.io/gh/Kernel8901/ai-agent-skills-classification/*
 cdn.statically.io/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.statically.io/gh/Lyte3075/*
 cdn.statically.io/gh/MRVAPORWAVE25/*
-cdn.statically.io/gh/Mistyitz/scaling-octo-succotash/*
-cdn.statically.io/gh/Mistyitz/scaling-octo-succotash@*
+cdn.statically.io/gh/Mistyitz/*
 cdn.statically.io/gh/Mr-Calvin-Math-Class/*
 cdn.statically.io/gh/MrARK27/*
 cdn.statically.io/gh/Mtreasur0133-bit/*
@@ -2970,8 +2949,7 @@ cdn.statically.io/gh/mathelearnertime/*
 cdn.statically.io/gh/mathissofun137/*
 cdn.statically.io/gh/mathstudyportal/*
 cdn.statically.io/gh/meghal86/*
-cdn.statically.io/gh/mistyitz/scaling-octo-succotash/*
-cdn.statically.io/gh/mistyitz/scaling-octo-succotash@*
+cdn.statically.io/gh/mistyitz/*
 cdn.statically.io/gh/modbender/skill-library-mcp/*
 cdn.statically.io/gh/modbender/skill-library-mcp@*
 cdn.statically.io/gh/mr-calvin-math-class/*
@@ -3074,8 +3052,7 @@ cdn.staticdelivr.com/combine/gh/Kernel8901/ai-agent-skills-classification/*
 cdn.staticdelivr.com/combine/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.staticdelivr.com/combine/gh/Lyte3075/*
 cdn.staticdelivr.com/combine/gh/MRVAPORWAVE25/*
-cdn.staticdelivr.com/combine/gh/Mistyitz/scaling-octo-succotash/*
-cdn.staticdelivr.com/combine/gh/Mistyitz/scaling-octo-succotash@*
+cdn.staticdelivr.com/combine/gh/Mistyitz/*
 cdn.staticdelivr.com/combine/gh/Mr-Calvin-Math-Class/*
 cdn.staticdelivr.com/combine/gh/MrARK27/*
 cdn.staticdelivr.com/combine/gh/Mtreasur0133-bit/*
@@ -3202,8 +3179,7 @@ cdn.staticdelivr.com/combine/gh/mathelearnertime/*
 cdn.staticdelivr.com/combine/gh/mathissofun137/*
 cdn.staticdelivr.com/combine/gh/mathstudyportal/*
 cdn.staticdelivr.com/combine/gh/meghal86/*
-cdn.staticdelivr.com/combine/gh/mistyitz/scaling-octo-succotash/*
-cdn.staticdelivr.com/combine/gh/mistyitz/scaling-octo-succotash@*
+cdn.staticdelivr.com/combine/gh/mistyitz/*
 cdn.staticdelivr.com/combine/gh/modbender/skill-library-mcp/*
 cdn.staticdelivr.com/combine/gh/modbender/skill-library-mcp@*
 cdn.staticdelivr.com/combine/gh/mr-calvin-math-class/*
@@ -3306,8 +3282,7 @@ cdn.staticdelivr.com/gh/Kernel8901/ai-agent-skills-classification/*
 cdn.staticdelivr.com/gh/Kernel8901/ai-agent-skills-classification@*
 cdn.staticdelivr.com/gh/Lyte3075/*
 cdn.staticdelivr.com/gh/MRVAPORWAVE25/*
-cdn.staticdelivr.com/gh/Mistyitz/scaling-octo-succotash/*
-cdn.staticdelivr.com/gh/Mistyitz/scaling-octo-succotash@*
+cdn.staticdelivr.com/gh/Mistyitz/*
 cdn.staticdelivr.com/gh/Mr-Calvin-Math-Class/*
 cdn.staticdelivr.com/gh/MrARK27/*
 cdn.staticdelivr.com/gh/Mtreasur0133-bit/*
@@ -3434,8 +3409,7 @@ cdn.staticdelivr.com/gh/mathelearnertime/*
 cdn.staticdelivr.com/gh/mathissofun137/*
 cdn.staticdelivr.com/gh/mathstudyportal/*
 cdn.staticdelivr.com/gh/meghal86/*
-cdn.staticdelivr.com/gh/mistyitz/scaling-octo-succotash/*
-cdn.staticdelivr.com/gh/mistyitz/scaling-octo-succotash@*
+cdn.staticdelivr.com/gh/mistyitz/*
 cdn.staticdelivr.com/gh/modbender/skill-library-mcp/*
 cdn.staticdelivr.com/gh/modbender/skill-library-mcp@*
 cdn.staticdelivr.com/gh/mr-calvin-math-class/*
@@ -3634,8 +3608,7 @@ code.webcache.cn/combine/gh/Kernel8901/ai-agent-skills-classification/*
 code.webcache.cn/combine/gh/Kernel8901/ai-agent-skills-classification@*
 code.webcache.cn/combine/gh/Lyte3075/*
 code.webcache.cn/combine/gh/MRVAPORWAVE25/*
-code.webcache.cn/combine/gh/Mistyitz/scaling-octo-succotash/*
-code.webcache.cn/combine/gh/Mistyitz/scaling-octo-succotash@*
+code.webcache.cn/combine/gh/Mistyitz/*
 code.webcache.cn/combine/gh/Mr-Calvin-Math-Class/*
 code.webcache.cn/combine/gh/MrARK27/*
 code.webcache.cn/combine/gh/Mtreasur0133-bit/*
@@ -3762,8 +3735,7 @@ code.webcache.cn/combine/gh/mathelearnertime/*
 code.webcache.cn/combine/gh/mathissofun137/*
 code.webcache.cn/combine/gh/mathstudyportal/*
 code.webcache.cn/combine/gh/meghal86/*
-code.webcache.cn/combine/gh/mistyitz/scaling-octo-succotash/*
-code.webcache.cn/combine/gh/mistyitz/scaling-octo-succotash@*
+code.webcache.cn/combine/gh/mistyitz/*
 code.webcache.cn/combine/gh/modbender/skill-library-mcp/*
 code.webcache.cn/combine/gh/modbender/skill-library-mcp@*
 code.webcache.cn/combine/gh/mr-calvin-math-class/*
@@ -3866,8 +3838,7 @@ code.webcache.cn/gh/Kernel8901/ai-agent-skills-classification/*
 code.webcache.cn/gh/Kernel8901/ai-agent-skills-classification@*
 code.webcache.cn/gh/Lyte3075/*
 code.webcache.cn/gh/MRVAPORWAVE25/*
-code.webcache.cn/gh/Mistyitz/scaling-octo-succotash/*
-code.webcache.cn/gh/Mistyitz/scaling-octo-succotash@*
+code.webcache.cn/gh/Mistyitz/*
 code.webcache.cn/gh/Mr-Calvin-Math-Class/*
 code.webcache.cn/gh/MrARK27/*
 code.webcache.cn/gh/Mtreasur0133-bit/*
@@ -3994,8 +3965,7 @@ code.webcache.cn/gh/mathelearnertime/*
 code.webcache.cn/gh/mathissofun137/*
 code.webcache.cn/gh/mathstudyportal/*
 code.webcache.cn/gh/meghal86/*
-code.webcache.cn/gh/mistyitz/scaling-octo-succotash/*
-code.webcache.cn/gh/mistyitz/scaling-octo-succotash@*
+code.webcache.cn/gh/mistyitz/*
 code.webcache.cn/gh/modbender/skill-library-mcp/*
 code.webcache.cn/gh/modbender/skill-library-mcp@*
 code.webcache.cn/gh/mr-calvin-math-class/*
@@ -4244,8 +4214,7 @@ esm.sh/gh/Kernel8901/ai-agent-skills-classification/*
 esm.sh/gh/Kernel8901/ai-agent-skills-classification@*
 esm.sh/gh/Lyte3075/*
 esm.sh/gh/MRVAPORWAVE25/*
-esm.sh/gh/Mistyitz/scaling-octo-succotash/*
-esm.sh/gh/Mistyitz/scaling-octo-succotash@*
+esm.sh/gh/Mistyitz/*
 esm.sh/gh/Mr-Calvin-Math-Class/*
 esm.sh/gh/MrARK27/*
 esm.sh/gh/Mtreasur0133-bit/*
@@ -4372,8 +4341,7 @@ esm.sh/gh/mathelearnertime/*
 esm.sh/gh/mathissofun137/*
 esm.sh/gh/mathstudyportal/*
 esm.sh/gh/meghal86/*
-esm.sh/gh/mistyitz/scaling-octo-succotash/*
-esm.sh/gh/mistyitz/scaling-octo-succotash@*
+esm.sh/gh/mistyitz/*
 esm.sh/gh/modbender/skill-library-mcp/*
 esm.sh/gh/modbender/skill-library-mcp@*
 esm.sh/gh/mr-calvin-math-class/*
@@ -4529,8 +4497,7 @@ fastly.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification/*
 fastly.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification@*
 fastly.jsdelivr.net/combine/gh/Lyte3075/*
 fastly.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
-fastly.jsdelivr.net/combine/gh/Mistyitz/scaling-octo-succotash/*
-fastly.jsdelivr.net/combine/gh/Mistyitz/scaling-octo-succotash@*
+fastly.jsdelivr.net/combine/gh/Mistyitz/*
 fastly.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
 fastly.jsdelivr.net/combine/gh/MrARK27/*
 fastly.jsdelivr.net/combine/gh/Mtreasur0133-bit/*
@@ -4657,8 +4624,7 @@ fastly.jsdelivr.net/combine/gh/mathelearnertime/*
 fastly.jsdelivr.net/combine/gh/mathissofun137/*
 fastly.jsdelivr.net/combine/gh/mathstudyportal/*
 fastly.jsdelivr.net/combine/gh/meghal86/*
-fastly.jsdelivr.net/combine/gh/mistyitz/scaling-octo-succotash/*
-fastly.jsdelivr.net/combine/gh/mistyitz/scaling-octo-succotash@*
+fastly.jsdelivr.net/combine/gh/mistyitz/*
 fastly.jsdelivr.net/combine/gh/modbender/skill-library-mcp/*
 fastly.jsdelivr.net/combine/gh/modbender/skill-library-mcp@*
 fastly.jsdelivr.net/combine/gh/mr-calvin-math-class/*
@@ -4761,8 +4727,7 @@ fastly.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification/*
 fastly.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification@*
 fastly.jsdelivr.net/gh/Lyte3075/*
 fastly.jsdelivr.net/gh/MRVAPORWAVE25/*
-fastly.jsdelivr.net/gh/Mistyitz/scaling-octo-succotash/*
-fastly.jsdelivr.net/gh/Mistyitz/scaling-octo-succotash@*
+fastly.jsdelivr.net/gh/Mistyitz/*
 fastly.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
 fastly.jsdelivr.net/gh/MrARK27/*
 fastly.jsdelivr.net/gh/Mtreasur0133-bit/*
@@ -4889,8 +4854,7 @@ fastly.jsdelivr.net/gh/mathelearnertime/*
 fastly.jsdelivr.net/gh/mathissofun137/*
 fastly.jsdelivr.net/gh/mathstudyportal/*
 fastly.jsdelivr.net/gh/meghal86/*
-fastly.jsdelivr.net/gh/mistyitz/scaling-octo-succotash/*
-fastly.jsdelivr.net/gh/mistyitz/scaling-octo-succotash@*
+fastly.jsdelivr.net/gh/mistyitz/*
 fastly.jsdelivr.net/gh/modbender/skill-library-mcp/*
 fastly.jsdelivr.net/gh/modbender/skill-library-mcp@*
 fastly.jsdelivr.net/gh/mr-calvin-math-class/*
@@ -5089,8 +5053,7 @@ gcore.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification/*
 gcore.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification@*
 gcore.jsdelivr.net/combine/gh/Lyte3075/*
 gcore.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
-gcore.jsdelivr.net/combine/gh/Mistyitz/scaling-octo-succotash/*
-gcore.jsdelivr.net/combine/gh/Mistyitz/scaling-octo-succotash@*
+gcore.jsdelivr.net/combine/gh/Mistyitz/*
 gcore.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
 gcore.jsdelivr.net/combine/gh/MrARK27/*
 gcore.jsdelivr.net/combine/gh/Mtreasur0133-bit/*
@@ -5217,8 +5180,7 @@ gcore.jsdelivr.net/combine/gh/mathelearnertime/*
 gcore.jsdelivr.net/combine/gh/mathissofun137/*
 gcore.jsdelivr.net/combine/gh/mathstudyportal/*
 gcore.jsdelivr.net/combine/gh/meghal86/*
-gcore.jsdelivr.net/combine/gh/mistyitz/scaling-octo-succotash/*
-gcore.jsdelivr.net/combine/gh/mistyitz/scaling-octo-succotash@*
+gcore.jsdelivr.net/combine/gh/mistyitz/*
 gcore.jsdelivr.net/combine/gh/modbender/skill-library-mcp/*
 gcore.jsdelivr.net/combine/gh/modbender/skill-library-mcp@*
 gcore.jsdelivr.net/combine/gh/mr-calvin-math-class/*
@@ -5321,8 +5283,7 @@ gcore.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification/*
 gcore.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification@*
 gcore.jsdelivr.net/gh/Lyte3075/*
 gcore.jsdelivr.net/gh/MRVAPORWAVE25/*
-gcore.jsdelivr.net/gh/Mistyitz/scaling-octo-succotash/*
-gcore.jsdelivr.net/gh/Mistyitz/scaling-octo-succotash@*
+gcore.jsdelivr.net/gh/Mistyitz/*
 gcore.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
 gcore.jsdelivr.net/gh/MrARK27/*
 gcore.jsdelivr.net/gh/Mtreasur0133-bit/*
@@ -5449,8 +5410,7 @@ gcore.jsdelivr.net/gh/mathelearnertime/*
 gcore.jsdelivr.net/gh/mathissofun137/*
 gcore.jsdelivr.net/gh/mathstudyportal/*
 gcore.jsdelivr.net/gh/meghal86/*
-gcore.jsdelivr.net/gh/mistyitz/scaling-octo-succotash/*
-gcore.jsdelivr.net/gh/mistyitz/scaling-octo-succotash@*
+gcore.jsdelivr.net/gh/mistyitz/*
 gcore.jsdelivr.net/gh/modbender/skill-library-mcp/*
 gcore.jsdelivr.net/gh/modbender/skill-library-mcp@*
 gcore.jsdelivr.net/gh/mr-calvin-math-class/*
@@ -5649,8 +5609,7 @@ jsd.cdn.zzko.cn/combine/gh/Kernel8901/ai-agent-skills-classification/*
 jsd.cdn.zzko.cn/combine/gh/Kernel8901/ai-agent-skills-classification@*
 jsd.cdn.zzko.cn/combine/gh/Lyte3075/*
 jsd.cdn.zzko.cn/combine/gh/MRVAPORWAVE25/*
-jsd.cdn.zzko.cn/combine/gh/Mistyitz/scaling-octo-succotash/*
-jsd.cdn.zzko.cn/combine/gh/Mistyitz/scaling-octo-succotash@*
+jsd.cdn.zzko.cn/combine/gh/Mistyitz/*
 jsd.cdn.zzko.cn/combine/gh/Mr-Calvin-Math-Class/*
 jsd.cdn.zzko.cn/combine/gh/MrARK27/*
 jsd.cdn.zzko.cn/combine/gh/Mtreasur0133-bit/*
@@ -5777,8 +5736,7 @@ jsd.cdn.zzko.cn/combine/gh/mathelearnertime/*
 jsd.cdn.zzko.cn/combine/gh/mathissofun137/*
 jsd.cdn.zzko.cn/combine/gh/mathstudyportal/*
 jsd.cdn.zzko.cn/combine/gh/meghal86/*
-jsd.cdn.zzko.cn/combine/gh/mistyitz/scaling-octo-succotash/*
-jsd.cdn.zzko.cn/combine/gh/mistyitz/scaling-octo-succotash@*
+jsd.cdn.zzko.cn/combine/gh/mistyitz/*
 jsd.cdn.zzko.cn/combine/gh/modbender/skill-library-mcp/*
 jsd.cdn.zzko.cn/combine/gh/modbender/skill-library-mcp@*
 jsd.cdn.zzko.cn/combine/gh/mr-calvin-math-class/*
@@ -5881,8 +5839,7 @@ jsd.cdn.zzko.cn/gh/Kernel8901/ai-agent-skills-classification/*
 jsd.cdn.zzko.cn/gh/Kernel8901/ai-agent-skills-classification@*
 jsd.cdn.zzko.cn/gh/Lyte3075/*
 jsd.cdn.zzko.cn/gh/MRVAPORWAVE25/*
-jsd.cdn.zzko.cn/gh/Mistyitz/scaling-octo-succotash/*
-jsd.cdn.zzko.cn/gh/Mistyitz/scaling-octo-succotash@*
+jsd.cdn.zzko.cn/gh/Mistyitz/*
 jsd.cdn.zzko.cn/gh/Mr-Calvin-Math-Class/*
 jsd.cdn.zzko.cn/gh/MrARK27/*
 jsd.cdn.zzko.cn/gh/Mtreasur0133-bit/*
@@ -6009,8 +5966,7 @@ jsd.cdn.zzko.cn/gh/mathelearnertime/*
 jsd.cdn.zzko.cn/gh/mathissofun137/*
 jsd.cdn.zzko.cn/gh/mathstudyportal/*
 jsd.cdn.zzko.cn/gh/meghal86/*
-jsd.cdn.zzko.cn/gh/mistyitz/scaling-octo-succotash/*
-jsd.cdn.zzko.cn/gh/mistyitz/scaling-octo-succotash@*
+jsd.cdn.zzko.cn/gh/mistyitz/*
 jsd.cdn.zzko.cn/gh/modbender/skill-library-mcp/*
 jsd.cdn.zzko.cn/gh/modbender/skill-library-mcp@*
 jsd.cdn.zzko.cn/gh/mr-calvin-math-class/*
@@ -6209,8 +6165,7 @@ jsd.liiiu.cn/combine/gh/Kernel8901/ai-agent-skills-classification/*
 jsd.liiiu.cn/combine/gh/Kernel8901/ai-agent-skills-classification@*
 jsd.liiiu.cn/combine/gh/Lyte3075/*
 jsd.liiiu.cn/combine/gh/MRVAPORWAVE25/*
-jsd.liiiu.cn/combine/gh/Mistyitz/scaling-octo-succotash/*
-jsd.liiiu.cn/combine/gh/Mistyitz/scaling-octo-succotash@*
+jsd.liiiu.cn/combine/gh/Mistyitz/*
 jsd.liiiu.cn/combine/gh/Mr-Calvin-Math-Class/*
 jsd.liiiu.cn/combine/gh/MrARK27/*
 jsd.liiiu.cn/combine/gh/Mtreasur0133-bit/*
@@ -6337,8 +6292,7 @@ jsd.liiiu.cn/combine/gh/mathelearnertime/*
 jsd.liiiu.cn/combine/gh/mathissofun137/*
 jsd.liiiu.cn/combine/gh/mathstudyportal/*
 jsd.liiiu.cn/combine/gh/meghal86/*
-jsd.liiiu.cn/combine/gh/mistyitz/scaling-octo-succotash/*
-jsd.liiiu.cn/combine/gh/mistyitz/scaling-octo-succotash@*
+jsd.liiiu.cn/combine/gh/mistyitz/*
 jsd.liiiu.cn/combine/gh/modbender/skill-library-mcp/*
 jsd.liiiu.cn/combine/gh/modbender/skill-library-mcp@*
 jsd.liiiu.cn/combine/gh/mr-calvin-math-class/*
@@ -6441,8 +6395,7 @@ jsd.liiiu.cn/gh/Kernel8901/ai-agent-skills-classification/*
 jsd.liiiu.cn/gh/Kernel8901/ai-agent-skills-classification@*
 jsd.liiiu.cn/gh/Lyte3075/*
 jsd.liiiu.cn/gh/MRVAPORWAVE25/*
-jsd.liiiu.cn/gh/Mistyitz/scaling-octo-succotash/*
-jsd.liiiu.cn/gh/Mistyitz/scaling-octo-succotash@*
+jsd.liiiu.cn/gh/Mistyitz/*
 jsd.liiiu.cn/gh/Mr-Calvin-Math-Class/*
 jsd.liiiu.cn/gh/MrARK27/*
 jsd.liiiu.cn/gh/Mtreasur0133-bit/*
@@ -6569,8 +6522,7 @@ jsd.liiiu.cn/gh/mathelearnertime/*
 jsd.liiiu.cn/gh/mathissofun137/*
 jsd.liiiu.cn/gh/mathstudyportal/*
 jsd.liiiu.cn/gh/meghal86/*
-jsd.liiiu.cn/gh/mistyitz/scaling-octo-succotash/*
-jsd.liiiu.cn/gh/mistyitz/scaling-octo-succotash@*
+jsd.liiiu.cn/gh/mistyitz/*
 jsd.liiiu.cn/gh/modbender/skill-library-mcp/*
 jsd.liiiu.cn/gh/modbender/skill-library-mcp@*
 jsd.liiiu.cn/gh/mr-calvin-math-class/*
@@ -6769,8 +6721,7 @@ jsd.onmicrosoft.cn/combine/gh/Kernel8901/ai-agent-skills-classification/*
 jsd.onmicrosoft.cn/combine/gh/Kernel8901/ai-agent-skills-classification@*
 jsd.onmicrosoft.cn/combine/gh/Lyte3075/*
 jsd.onmicrosoft.cn/combine/gh/MRVAPORWAVE25/*
-jsd.onmicrosoft.cn/combine/gh/Mistyitz/scaling-octo-succotash/*
-jsd.onmicrosoft.cn/combine/gh/Mistyitz/scaling-octo-succotash@*
+jsd.onmicrosoft.cn/combine/gh/Mistyitz/*
 jsd.onmicrosoft.cn/combine/gh/Mr-Calvin-Math-Class/*
 jsd.onmicrosoft.cn/combine/gh/MrARK27/*
 jsd.onmicrosoft.cn/combine/gh/Mtreasur0133-bit/*
@@ -6897,8 +6848,7 @@ jsd.onmicrosoft.cn/combine/gh/mathelearnertime/*
 jsd.onmicrosoft.cn/combine/gh/mathissofun137/*
 jsd.onmicrosoft.cn/combine/gh/mathstudyportal/*
 jsd.onmicrosoft.cn/combine/gh/meghal86/*
-jsd.onmicrosoft.cn/combine/gh/mistyitz/scaling-octo-succotash/*
-jsd.onmicrosoft.cn/combine/gh/mistyitz/scaling-octo-succotash@*
+jsd.onmicrosoft.cn/combine/gh/mistyitz/*
 jsd.onmicrosoft.cn/combine/gh/modbender/skill-library-mcp/*
 jsd.onmicrosoft.cn/combine/gh/modbender/skill-library-mcp@*
 jsd.onmicrosoft.cn/combine/gh/mr-calvin-math-class/*
@@ -7001,8 +6951,7 @@ jsd.onmicrosoft.cn/gh/Kernel8901/ai-agent-skills-classification/*
 jsd.onmicrosoft.cn/gh/Kernel8901/ai-agent-skills-classification@*
 jsd.onmicrosoft.cn/gh/Lyte3075/*
 jsd.onmicrosoft.cn/gh/MRVAPORWAVE25/*
-jsd.onmicrosoft.cn/gh/Mistyitz/scaling-octo-succotash/*
-jsd.onmicrosoft.cn/gh/Mistyitz/scaling-octo-succotash@*
+jsd.onmicrosoft.cn/gh/Mistyitz/*
 jsd.onmicrosoft.cn/gh/Mr-Calvin-Math-Class/*
 jsd.onmicrosoft.cn/gh/MrARK27/*
 jsd.onmicrosoft.cn/gh/Mtreasur0133-bit/*
@@ -7129,8 +7078,7 @@ jsd.onmicrosoft.cn/gh/mathelearnertime/*
 jsd.onmicrosoft.cn/gh/mathissofun137/*
 jsd.onmicrosoft.cn/gh/mathstudyportal/*
 jsd.onmicrosoft.cn/gh/meghal86/*
-jsd.onmicrosoft.cn/gh/mistyitz/scaling-octo-succotash/*
-jsd.onmicrosoft.cn/gh/mistyitz/scaling-octo-succotash@*
+jsd.onmicrosoft.cn/gh/mistyitz/*
 jsd.onmicrosoft.cn/gh/modbender/skill-library-mcp/*
 jsd.onmicrosoft.cn/gh/modbender/skill-library-mcp@*
 jsd.onmicrosoft.cn/gh/mr-calvin-math-class/*
@@ -7329,8 +7277,7 @@ jsd.yizex.cn/combine/gh/Kernel8901/ai-agent-skills-classification/*
 jsd.yizex.cn/combine/gh/Kernel8901/ai-agent-skills-classification@*
 jsd.yizex.cn/combine/gh/Lyte3075/*
 jsd.yizex.cn/combine/gh/MRVAPORWAVE25/*
-jsd.yizex.cn/combine/gh/Mistyitz/scaling-octo-succotash/*
-jsd.yizex.cn/combine/gh/Mistyitz/scaling-octo-succotash@*
+jsd.yizex.cn/combine/gh/Mistyitz/*
 jsd.yizex.cn/combine/gh/Mr-Calvin-Math-Class/*
 jsd.yizex.cn/combine/gh/MrARK27/*
 jsd.yizex.cn/combine/gh/Mtreasur0133-bit/*
@@ -7457,8 +7404,7 @@ jsd.yizex.cn/combine/gh/mathelearnertime/*
 jsd.yizex.cn/combine/gh/mathissofun137/*
 jsd.yizex.cn/combine/gh/mathstudyportal/*
 jsd.yizex.cn/combine/gh/meghal86/*
-jsd.yizex.cn/combine/gh/mistyitz/scaling-octo-succotash/*
-jsd.yizex.cn/combine/gh/mistyitz/scaling-octo-succotash@*
+jsd.yizex.cn/combine/gh/mistyitz/*
 jsd.yizex.cn/combine/gh/modbender/skill-library-mcp/*
 jsd.yizex.cn/combine/gh/modbender/skill-library-mcp@*
 jsd.yizex.cn/combine/gh/mr-calvin-math-class/*
@@ -7561,8 +7507,7 @@ jsd.yizex.cn/gh/Kernel8901/ai-agent-skills-classification/*
 jsd.yizex.cn/gh/Kernel8901/ai-agent-skills-classification@*
 jsd.yizex.cn/gh/Lyte3075/*
 jsd.yizex.cn/gh/MRVAPORWAVE25/*
-jsd.yizex.cn/gh/Mistyitz/scaling-octo-succotash/*
-jsd.yizex.cn/gh/Mistyitz/scaling-octo-succotash@*
+jsd.yizex.cn/gh/Mistyitz/*
 jsd.yizex.cn/gh/Mr-Calvin-Math-Class/*
 jsd.yizex.cn/gh/MrARK27/*
 jsd.yizex.cn/gh/Mtreasur0133-bit/*
@@ -7689,8 +7634,7 @@ jsd.yizex.cn/gh/mathelearnertime/*
 jsd.yizex.cn/gh/mathissofun137/*
 jsd.yizex.cn/gh/mathstudyportal/*
 jsd.yizex.cn/gh/meghal86/*
-jsd.yizex.cn/gh/mistyitz/scaling-octo-succotash/*
-jsd.yizex.cn/gh/mistyitz/scaling-octo-succotash@*
+jsd.yizex.cn/gh/mistyitz/*
 jsd.yizex.cn/gh/modbender/skill-library-mcp/*
 jsd.yizex.cn/gh/modbender/skill-library-mcp@*
 jsd.yizex.cn/gh/mr-calvin-math-class/*
@@ -7889,8 +7833,7 @@ jsdelivr.b-cdn.net/combine/gh/Kernel8901/ai-agent-skills-classification/*
 jsdelivr.b-cdn.net/combine/gh/Kernel8901/ai-agent-skills-classification@*
 jsdelivr.b-cdn.net/combine/gh/Lyte3075/*
 jsdelivr.b-cdn.net/combine/gh/MRVAPORWAVE25/*
-jsdelivr.b-cdn.net/combine/gh/Mistyitz/scaling-octo-succotash/*
-jsdelivr.b-cdn.net/combine/gh/Mistyitz/scaling-octo-succotash@*
+jsdelivr.b-cdn.net/combine/gh/Mistyitz/*
 jsdelivr.b-cdn.net/combine/gh/Mr-Calvin-Math-Class/*
 jsdelivr.b-cdn.net/combine/gh/MrARK27/*
 jsdelivr.b-cdn.net/combine/gh/Mtreasur0133-bit/*
@@ -8017,8 +7960,7 @@ jsdelivr.b-cdn.net/combine/gh/mathelearnertime/*
 jsdelivr.b-cdn.net/combine/gh/mathissofun137/*
 jsdelivr.b-cdn.net/combine/gh/mathstudyportal/*
 jsdelivr.b-cdn.net/combine/gh/meghal86/*
-jsdelivr.b-cdn.net/combine/gh/mistyitz/scaling-octo-succotash/*
-jsdelivr.b-cdn.net/combine/gh/mistyitz/scaling-octo-succotash@*
+jsdelivr.b-cdn.net/combine/gh/mistyitz/*
 jsdelivr.b-cdn.net/combine/gh/modbender/skill-library-mcp/*
 jsdelivr.b-cdn.net/combine/gh/modbender/skill-library-mcp@*
 jsdelivr.b-cdn.net/combine/gh/mr-calvin-math-class/*
@@ -8121,8 +8063,7 @@ jsdelivr.b-cdn.net/gh/Kernel8901/ai-agent-skills-classification/*
 jsdelivr.b-cdn.net/gh/Kernel8901/ai-agent-skills-classification@*
 jsdelivr.b-cdn.net/gh/Lyte3075/*
 jsdelivr.b-cdn.net/gh/MRVAPORWAVE25/*
-jsdelivr.b-cdn.net/gh/Mistyitz/scaling-octo-succotash/*
-jsdelivr.b-cdn.net/gh/Mistyitz/scaling-octo-succotash@*
+jsdelivr.b-cdn.net/gh/Mistyitz/*
 jsdelivr.b-cdn.net/gh/Mr-Calvin-Math-Class/*
 jsdelivr.b-cdn.net/gh/MrARK27/*
 jsdelivr.b-cdn.net/gh/Mtreasur0133-bit/*
@@ -8249,8 +8190,7 @@ jsdelivr.b-cdn.net/gh/mathelearnertime/*
 jsdelivr.b-cdn.net/gh/mathissofun137/*
 jsdelivr.b-cdn.net/gh/mathstudyportal/*
 jsdelivr.b-cdn.net/gh/meghal86/*
-jsdelivr.b-cdn.net/gh/mistyitz/scaling-octo-succotash/*
-jsdelivr.b-cdn.net/gh/mistyitz/scaling-octo-succotash@*
+jsdelivr.b-cdn.net/gh/mistyitz/*
 jsdelivr.b-cdn.net/gh/modbender/skill-library-mcp/*
 jsdelivr.b-cdn.net/gh/modbender/skill-library-mcp@*
 jsdelivr.b-cdn.net/gh/mr-calvin-math-class/*
@@ -8449,8 +8389,7 @@ jsdelivr.codeqihan.com/combine/gh/Kernel8901/ai-agent-skills-classification/*
 jsdelivr.codeqihan.com/combine/gh/Kernel8901/ai-agent-skills-classification@*
 jsdelivr.codeqihan.com/combine/gh/Lyte3075/*
 jsdelivr.codeqihan.com/combine/gh/MRVAPORWAVE25/*
-jsdelivr.codeqihan.com/combine/gh/Mistyitz/scaling-octo-succotash/*
-jsdelivr.codeqihan.com/combine/gh/Mistyitz/scaling-octo-succotash@*
+jsdelivr.codeqihan.com/combine/gh/Mistyitz/*
 jsdelivr.codeqihan.com/combine/gh/Mr-Calvin-Math-Class/*
 jsdelivr.codeqihan.com/combine/gh/MrARK27/*
 jsdelivr.codeqihan.com/combine/gh/Mtreasur0133-bit/*
@@ -8577,8 +8516,7 @@ jsdelivr.codeqihan.com/combine/gh/mathelearnertime/*
 jsdelivr.codeqihan.com/combine/gh/mathissofun137/*
 jsdelivr.codeqihan.com/combine/gh/mathstudyportal/*
 jsdelivr.codeqihan.com/combine/gh/meghal86/*
-jsdelivr.codeqihan.com/combine/gh/mistyitz/scaling-octo-succotash/*
-jsdelivr.codeqihan.com/combine/gh/mistyitz/scaling-octo-succotash@*
+jsdelivr.codeqihan.com/combine/gh/mistyitz/*
 jsdelivr.codeqihan.com/combine/gh/modbender/skill-library-mcp/*
 jsdelivr.codeqihan.com/combine/gh/modbender/skill-library-mcp@*
 jsdelivr.codeqihan.com/combine/gh/mr-calvin-math-class/*
@@ -8681,8 +8619,7 @@ jsdelivr.codeqihan.com/gh/Kernel8901/ai-agent-skills-classification/*
 jsdelivr.codeqihan.com/gh/Kernel8901/ai-agent-skills-classification@*
 jsdelivr.codeqihan.com/gh/Lyte3075/*
 jsdelivr.codeqihan.com/gh/MRVAPORWAVE25/*
-jsdelivr.codeqihan.com/gh/Mistyitz/scaling-octo-succotash/*
-jsdelivr.codeqihan.com/gh/Mistyitz/scaling-octo-succotash@*
+jsdelivr.codeqihan.com/gh/Mistyitz/*
 jsdelivr.codeqihan.com/gh/Mr-Calvin-Math-Class/*
 jsdelivr.codeqihan.com/gh/MrARK27/*
 jsdelivr.codeqihan.com/gh/Mtreasur0133-bit/*
@@ -8809,8 +8746,7 @@ jsdelivr.codeqihan.com/gh/mathelearnertime/*
 jsdelivr.codeqihan.com/gh/mathissofun137/*
 jsdelivr.codeqihan.com/gh/mathstudyportal/*
 jsdelivr.codeqihan.com/gh/meghal86/*
-jsdelivr.codeqihan.com/gh/mistyitz/scaling-octo-succotash/*
-jsdelivr.codeqihan.com/gh/mistyitz/scaling-octo-succotash@*
+jsdelivr.codeqihan.com/gh/mistyitz/*
 jsdelivr.codeqihan.com/gh/modbender/skill-library-mcp/*
 jsdelivr.codeqihan.com/gh/modbender/skill-library-mcp@*
 jsdelivr.codeqihan.com/gh/mr-calvin-math-class/*
@@ -9009,8 +8945,7 @@ originfastly.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification/*
 originfastly.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification@*
 originfastly.jsdelivr.net/combine/gh/Lyte3075/*
 originfastly.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
-originfastly.jsdelivr.net/combine/gh/Mistyitz/scaling-octo-succotash/*
-originfastly.jsdelivr.net/combine/gh/Mistyitz/scaling-octo-succotash@*
+originfastly.jsdelivr.net/combine/gh/Mistyitz/*
 originfastly.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
 originfastly.jsdelivr.net/combine/gh/MrARK27/*
 originfastly.jsdelivr.net/combine/gh/Mtreasur0133-bit/*
@@ -9137,8 +9072,7 @@ originfastly.jsdelivr.net/combine/gh/mathelearnertime/*
 originfastly.jsdelivr.net/combine/gh/mathissofun137/*
 originfastly.jsdelivr.net/combine/gh/mathstudyportal/*
 originfastly.jsdelivr.net/combine/gh/meghal86/*
-originfastly.jsdelivr.net/combine/gh/mistyitz/scaling-octo-succotash/*
-originfastly.jsdelivr.net/combine/gh/mistyitz/scaling-octo-succotash@*
+originfastly.jsdelivr.net/combine/gh/mistyitz/*
 originfastly.jsdelivr.net/combine/gh/modbender/skill-library-mcp/*
 originfastly.jsdelivr.net/combine/gh/modbender/skill-library-mcp@*
 originfastly.jsdelivr.net/combine/gh/mr-calvin-math-class/*
@@ -9241,8 +9175,7 @@ originfastly.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification/*
 originfastly.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification@*
 originfastly.jsdelivr.net/gh/Lyte3075/*
 originfastly.jsdelivr.net/gh/MRVAPORWAVE25/*
-originfastly.jsdelivr.net/gh/Mistyitz/scaling-octo-succotash/*
-originfastly.jsdelivr.net/gh/Mistyitz/scaling-octo-succotash@*
+originfastly.jsdelivr.net/gh/Mistyitz/*
 originfastly.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
 originfastly.jsdelivr.net/gh/MrARK27/*
 originfastly.jsdelivr.net/gh/Mtreasur0133-bit/*
@@ -9369,8 +9302,7 @@ originfastly.jsdelivr.net/gh/mathelearnertime/*
 originfastly.jsdelivr.net/gh/mathissofun137/*
 originfastly.jsdelivr.net/gh/mathstudyportal/*
 originfastly.jsdelivr.net/gh/meghal86/*
-originfastly.jsdelivr.net/gh/mistyitz/scaling-octo-succotash/*
-originfastly.jsdelivr.net/gh/mistyitz/scaling-octo-succotash@*
+originfastly.jsdelivr.net/gh/mistyitz/*
 originfastly.jsdelivr.net/gh/modbender/skill-library-mcp/*
 originfastly.jsdelivr.net/gh/modbender/skill-library-mcp@*
 originfastly.jsdelivr.net/gh/mr-calvin-math-class/*
@@ -9569,8 +9501,7 @@ quantil.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification/*
 quantil.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification@*
 quantil.jsdelivr.net/combine/gh/Lyte3075/*
 quantil.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
-quantil.jsdelivr.net/combine/gh/Mistyitz/scaling-octo-succotash/*
-quantil.jsdelivr.net/combine/gh/Mistyitz/scaling-octo-succotash@*
+quantil.jsdelivr.net/combine/gh/Mistyitz/*
 quantil.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
 quantil.jsdelivr.net/combine/gh/MrARK27/*
 quantil.jsdelivr.net/combine/gh/Mtreasur0133-bit/*
@@ -9697,8 +9628,7 @@ quantil.jsdelivr.net/combine/gh/mathelearnertime/*
 quantil.jsdelivr.net/combine/gh/mathissofun137/*
 quantil.jsdelivr.net/combine/gh/mathstudyportal/*
 quantil.jsdelivr.net/combine/gh/meghal86/*
-quantil.jsdelivr.net/combine/gh/mistyitz/scaling-octo-succotash/*
-quantil.jsdelivr.net/combine/gh/mistyitz/scaling-octo-succotash@*
+quantil.jsdelivr.net/combine/gh/mistyitz/*
 quantil.jsdelivr.net/combine/gh/modbender/skill-library-mcp/*
 quantil.jsdelivr.net/combine/gh/modbender/skill-library-mcp@*
 quantil.jsdelivr.net/combine/gh/mr-calvin-math-class/*
@@ -9801,8 +9731,7 @@ quantil.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification/*
 quantil.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification@*
 quantil.jsdelivr.net/gh/Lyte3075/*
 quantil.jsdelivr.net/gh/MRVAPORWAVE25/*
-quantil.jsdelivr.net/gh/Mistyitz/scaling-octo-succotash/*
-quantil.jsdelivr.net/gh/Mistyitz/scaling-octo-succotash@*
+quantil.jsdelivr.net/gh/Mistyitz/*
 quantil.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
 quantil.jsdelivr.net/gh/MrARK27/*
 quantil.jsdelivr.net/gh/Mtreasur0133-bit/*
@@ -9929,8 +9858,7 @@ quantil.jsdelivr.net/gh/mathelearnertime/*
 quantil.jsdelivr.net/gh/mathissofun137/*
 quantil.jsdelivr.net/gh/mathstudyportal/*
 quantil.jsdelivr.net/gh/meghal86/*
-quantil.jsdelivr.net/gh/mistyitz/scaling-octo-succotash/*
-quantil.jsdelivr.net/gh/mistyitz/scaling-octo-succotash@*
+quantil.jsdelivr.net/gh/mistyitz/*
 quantil.jsdelivr.net/gh/modbender/skill-library-mcp/*
 quantil.jsdelivr.net/gh/modbender/skill-library-mcp@*
 quantil.jsdelivr.net/gh/mr-calvin-math-class/*
@@ -10173,8 +10101,7 @@ raw.esm.sh/gh/Kernel8901/ai-agent-skills-classification/*
 raw.esm.sh/gh/Kernel8901/ai-agent-skills-classification@*
 raw.esm.sh/gh/Lyte3075/*
 raw.esm.sh/gh/MRVAPORWAVE25/*
-raw.esm.sh/gh/Mistyitz/scaling-octo-succotash/*
-raw.esm.sh/gh/Mistyitz/scaling-octo-succotash@*
+raw.esm.sh/gh/Mistyitz/*
 raw.esm.sh/gh/Mr-Calvin-Math-Class/*
 raw.esm.sh/gh/MrARK27/*
 raw.esm.sh/gh/Mtreasur0133-bit/*
@@ -10301,8 +10228,7 @@ raw.esm.sh/gh/mathelearnertime/*
 raw.esm.sh/gh/mathissofun137/*
 raw.esm.sh/gh/mathstudyportal/*
 raw.esm.sh/gh/meghal86/*
-raw.esm.sh/gh/mistyitz/scaling-octo-succotash/*
-raw.esm.sh/gh/mistyitz/scaling-octo-succotash@*
+raw.esm.sh/gh/mistyitz/*
 raw.esm.sh/gh/modbender/skill-library-mcp/*
 raw.esm.sh/gh/modbender/skill-library-mcp@*
 raw.esm.sh/gh/mr-calvin-math-class/*
@@ -10458,8 +10384,7 @@ raw.githack.com/Kernel8901/ai-agent-skills-classification/*
 raw.githack.com/Kernel8901/ai-agent-skills-classification@*
 raw.githack.com/Lyte3075/*
 raw.githack.com/MRVAPORWAVE25/*
-raw.githack.com/Mistyitz/scaling-octo-succotash/*
-raw.githack.com/Mistyitz/scaling-octo-succotash@*
+raw.githack.com/Mistyitz/*
 raw.githack.com/Mr-Calvin-Math-Class/*
 raw.githack.com/MrARK27/*
 raw.githack.com/Mtreasur0133-bit/*
@@ -10587,8 +10512,7 @@ raw.githack.com/mathelearnertime/*
 raw.githack.com/mathissofun137/*
 raw.githack.com/mathstudyportal/*
 raw.githack.com/meghal86/*
-raw.githack.com/mistyitz/scaling-octo-succotash/*
-raw.githack.com/mistyitz/scaling-octo-succotash@*
+raw.githack.com/mistyitz/*
 raw.githack.com/modbender/skill-library-mcp/*
 raw.githack.com/modbender/skill-library-mcp@*
 raw.githack.com/mr-calvin-math-class/*
@@ -10693,8 +10617,7 @@ rawcdn.githack.com/Kernel8901/ai-agent-skills-classification/*
 rawcdn.githack.com/Kernel8901/ai-agent-skills-classification@*
 rawcdn.githack.com/Lyte3075/*
 rawcdn.githack.com/MRVAPORWAVE25/*
-rawcdn.githack.com/Mistyitz/scaling-octo-succotash/*
-rawcdn.githack.com/Mistyitz/scaling-octo-succotash@*
+rawcdn.githack.com/Mistyitz/*
 rawcdn.githack.com/Mr-Calvin-Math-Class/*
 rawcdn.githack.com/MrARK27/*
 rawcdn.githack.com/Mtreasur0133-bit/*
@@ -10821,8 +10744,7 @@ rawcdn.githack.com/mathelearnertime/*
 rawcdn.githack.com/mathissofun137/*
 rawcdn.githack.com/mathstudyportal/*
 rawcdn.githack.com/meghal86/*
-rawcdn.githack.com/mistyitz/scaling-octo-succotash/*
-rawcdn.githack.com/mistyitz/scaling-octo-succotash@*
+rawcdn.githack.com/mistyitz/*
 rawcdn.githack.com/modbender/skill-library-mcp/*
 rawcdn.githack.com/modbender/skill-library-mcp@*
 rawcdn.githack.com/mr-calvin-math-class/*
@@ -10962,8 +10884,7 @@ s4.zstatic.net/combine/gh/Kernel8901/ai-agent-skills-classification/*
 s4.zstatic.net/combine/gh/Kernel8901/ai-agent-skills-classification@*
 s4.zstatic.net/combine/gh/Lyte3075/*
 s4.zstatic.net/combine/gh/MRVAPORWAVE25/*
-s4.zstatic.net/combine/gh/Mistyitz/scaling-octo-succotash/*
-s4.zstatic.net/combine/gh/Mistyitz/scaling-octo-succotash@*
+s4.zstatic.net/combine/gh/Mistyitz/*
 s4.zstatic.net/combine/gh/Mr-Calvin-Math-Class/*
 s4.zstatic.net/combine/gh/MrARK27/*
 s4.zstatic.net/combine/gh/Mtreasur0133-bit/*
@@ -11090,8 +11011,7 @@ s4.zstatic.net/combine/gh/mathelearnertime/*
 s4.zstatic.net/combine/gh/mathissofun137/*
 s4.zstatic.net/combine/gh/mathstudyportal/*
 s4.zstatic.net/combine/gh/meghal86/*
-s4.zstatic.net/combine/gh/mistyitz/scaling-octo-succotash/*
-s4.zstatic.net/combine/gh/mistyitz/scaling-octo-succotash@*
+s4.zstatic.net/combine/gh/mistyitz/*
 s4.zstatic.net/combine/gh/modbender/skill-library-mcp/*
 s4.zstatic.net/combine/gh/modbender/skill-library-mcp@*
 s4.zstatic.net/combine/gh/mr-calvin-math-class/*
@@ -11194,8 +11114,7 @@ s4.zstatic.net/gh/Kernel8901/ai-agent-skills-classification/*
 s4.zstatic.net/gh/Kernel8901/ai-agent-skills-classification@*
 s4.zstatic.net/gh/Lyte3075/*
 s4.zstatic.net/gh/MRVAPORWAVE25/*
-s4.zstatic.net/gh/Mistyitz/scaling-octo-succotash/*
-s4.zstatic.net/gh/Mistyitz/scaling-octo-succotash@*
+s4.zstatic.net/gh/Mistyitz/*
 s4.zstatic.net/gh/Mr-Calvin-Math-Class/*
 s4.zstatic.net/gh/MrARK27/*
 s4.zstatic.net/gh/Mtreasur0133-bit/*
@@ -11322,8 +11241,7 @@ s4.zstatic.net/gh/mathelearnertime/*
 s4.zstatic.net/gh/mathissofun137/*
 s4.zstatic.net/gh/mathstudyportal/*
 s4.zstatic.net/gh/meghal86/*
-s4.zstatic.net/gh/mistyitz/scaling-octo-succotash/*
-s4.zstatic.net/gh/mistyitz/scaling-octo-succotash@*
+s4.zstatic.net/gh/mistyitz/*
 s4.zstatic.net/gh/modbender/skill-library-mcp/*
 s4.zstatic.net/gh/modbender/skill-library-mcp@*
 s4.zstatic.net/gh/mr-calvin-math-class/*
@@ -11585,8 +11503,7 @@ testingcf.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification/*
 testingcf.jsdelivr.net/combine/gh/Kernel8901/ai-agent-skills-classification@*
 testingcf.jsdelivr.net/combine/gh/Lyte3075/*
 testingcf.jsdelivr.net/combine/gh/MRVAPORWAVE25/*
-testingcf.jsdelivr.net/combine/gh/Mistyitz/scaling-octo-succotash/*
-testingcf.jsdelivr.net/combine/gh/Mistyitz/scaling-octo-succotash@*
+testingcf.jsdelivr.net/combine/gh/Mistyitz/*
 testingcf.jsdelivr.net/combine/gh/Mr-Calvin-Math-Class/*
 testingcf.jsdelivr.net/combine/gh/MrARK27/*
 testingcf.jsdelivr.net/combine/gh/Mtreasur0133-bit/*
@@ -11713,8 +11630,7 @@ testingcf.jsdelivr.net/combine/gh/mathelearnertime/*
 testingcf.jsdelivr.net/combine/gh/mathissofun137/*
 testingcf.jsdelivr.net/combine/gh/mathstudyportal/*
 testingcf.jsdelivr.net/combine/gh/meghal86/*
-testingcf.jsdelivr.net/combine/gh/mistyitz/scaling-octo-succotash/*
-testingcf.jsdelivr.net/combine/gh/mistyitz/scaling-octo-succotash@*
+testingcf.jsdelivr.net/combine/gh/mistyitz/*
 testingcf.jsdelivr.net/combine/gh/modbender/skill-library-mcp/*
 testingcf.jsdelivr.net/combine/gh/modbender/skill-library-mcp@*
 testingcf.jsdelivr.net/combine/gh/mr-calvin-math-class/*
@@ -11817,8 +11733,7 @@ testingcf.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification/*
 testingcf.jsdelivr.net/gh/Kernel8901/ai-agent-skills-classification@*
 testingcf.jsdelivr.net/gh/Lyte3075/*
 testingcf.jsdelivr.net/gh/MRVAPORWAVE25/*
-testingcf.jsdelivr.net/gh/Mistyitz/scaling-octo-succotash/*
-testingcf.jsdelivr.net/gh/Mistyitz/scaling-octo-succotash@*
+testingcf.jsdelivr.net/gh/Mistyitz/*
 testingcf.jsdelivr.net/gh/Mr-Calvin-Math-Class/*
 testingcf.jsdelivr.net/gh/MrARK27/*
 testingcf.jsdelivr.net/gh/Mtreasur0133-bit/*
@@ -11945,8 +11860,7 @@ testingcf.jsdelivr.net/gh/mathelearnertime/*
 testingcf.jsdelivr.net/gh/mathissofun137/*
 testingcf.jsdelivr.net/gh/mathstudyportal/*
 testingcf.jsdelivr.net/gh/meghal86/*
-testingcf.jsdelivr.net/gh/mistyitz/scaling-octo-succotash/*
-testingcf.jsdelivr.net/gh/mistyitz/scaling-octo-succotash@*
+testingcf.jsdelivr.net/gh/mistyitz/*
 testingcf.jsdelivr.net/gh/modbender/skill-library-mcp/*
 testingcf.jsdelivr.net/gh/modbender/skill-library-mcp@*
 testingcf.jsdelivr.net/gh/mr-calvin-math-class/*
