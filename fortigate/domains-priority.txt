@@ -26,6 +26,10 @@ ourart.ai
 playdrop.ai
 *.playgama.ai
 playgama.ai
+*.playmix.ai
+playmix.ai
+*.poki.ai
+poki.ai
 *.rosebud.ai
 rosebud.ai
 *.stillbound.ai
@@ -5298,6 +5302,7 @@ ragdollarchers.github.io
 ragdollarchersunblocked.github.io
 random-basketball.github.io
 random1235r.github.io
+rarelygoeshere.github.io
 rbrignall.github.io
 realdunkin.github.io
 realflyingtruck.github.io
@@ -6298,6 +6303,8 @@ unblockedgames76.io
 generate.universaldata.io
 *.venge.io
 venge.io
+*.verse8.io
+verse8.io
 *.vibegamer.io
 vibegamer.io
 *.virtualtabletop.io
