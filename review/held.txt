@@ -8,6 +8,11 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+cdn:gh/SomeRandomFella/portsandrips/loader (3).svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/SomeRandomFella/portsandrips/loader (3).svg	HTTP 403
+cdn:gh/fidgetsetc/birdmath/ub/epixathome.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/fidgetsetc/birdmath/ub/epixathome.svg	HTTP 403
+cdn:gh/sealiee11/arctic/arctic.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/sealiee11/arctic@main/arctic.svg	https://cdn.jsdelivr.net/gh/sealiee11/arctic@main/arctic.svg HTTP 200 title=''
+cdn:gh/task4z/classroom-15x/images/131b6df37c/catclass-cloak/logo.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/task4z/classroom-15x/images/131b6df37c/catclass-cloak/logo.svg	HTTP 403
+cdn:gh/task4z/classroom-15x/images/c12bcc8b9b/catclass-cloak/logo.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/task4z/classroom-15x/images/c12bcc8b9b/catclass-cloak/logo.svg	HTTP 403
 d25zfsncm5pcv5.cloudfront.net	2026-12-17	stalled bypass-list site with registers a service worker	https://d25zfsncm5pcv5.cloudfront.net/	https://d25zfsncm5pcv5.cloudfront.net/ HTTP 200 title='fern'
 developer.crazygames.com	2026-12-17	crazygames.com is a top-10000 site (Tranco #1033); confirm manually	https://developer.crazygames.com	Publish Unity and HTML5 web games and earn revenue' strong=[] weak=['crazygames', 'games'] proxy=[]
 friv.com	2026-12-15	friv.com is a top-10000 site (Tranco #7757); confirm manually	https://friv.com/	Juegos]' strong=['/games/blumgislime/index.html', 'play free online games', 'ruffle', 'unblocked games'] weak=['2048', 'bas

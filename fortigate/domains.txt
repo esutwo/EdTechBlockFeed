@@ -4489,6 +4489,7 @@ basketrandom.github.io
 bbauska.github.io
 bcpofficial.github.io
 beatapi.github.io
+befields.github.io
 begonio.github.io
 bencho1313.github.io
 bengiebread.github.io
@@ -4564,6 +4565,7 @@ calculatorgames.github.io
 cannedbeef.github.io
 capybaraclicker2.github.io
 capybaraclickergame.github.io
+carlosishere902.github.io
 carloslara12302014-cell.github.io
 catdogg561-creator.github.io
 catgamesa.github.io
@@ -4609,6 +4611,7 @@ clever-portal.github.io
 clickacookie.github.io
 cluster-rush-games.github.io
 cluster-rush-online.github.io
+codergautam.github.io
 coinupbtc.github.io
 coldbrewofficial.github.io
 community-scripts.github.io
@@ -5071,6 +5074,7 @@ minesweeper-unblocked.github.io
 minibattles.github.io
 miractr.github.io
 mishaz4321.github.io
+mithul-sathish.github.io
 mizcausevic-dev.github.io
 mksmpc.github.io
 momozi1996.github.io
@@ -6224,6 +6228,8 @@ subwaysurfers-game.io
 subwaysurfersgame.io
 *.surviv.io
 surviv.io
+*.swordbattle.io
+swordbattle.io
 *.tag-game.io
 tag-game.io
 *.taming.io
