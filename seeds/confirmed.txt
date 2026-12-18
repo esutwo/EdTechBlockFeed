@@ -194,3 +194,18 @@ screaminginstoresprank.mooo.com                           # 2026-12-17 review: Q
 mixel.games                                               # 2026-12-17 review: browser game portal ("Play browser games"); fingerprint lapsed on a tools page, kept blocked
 pastpapergenie.co.uk                                      # 2026-12-17 review: "Browser Games, Proxy, Anime & Study Hub" disguised as a past-paper site; kept blocked
 strawberri-261207-0dev11.s3.us-west-1.amazonaws.com       # 2026-12-17 review: "Strawberri" S3 bucket behind a "Study Portal" decoy (tab cloak, panic key, Eaglercraft); kept blocked
+# 2026-12-18 review
+bullchri.s3.dualstack.us-east-1.amazonaws.com             # 2026-12-18 review: "fern" wisp proxy front end (service worker) in its own S3 bucket; from a bypass list
+bullchri.s3.us-east-1.amazonaws.com                       # 2026-12-18 review: same "fern" proxy page, byte-identical (regional name of the bullchri bucket)
+d25zfsncm5pcv5.cloudfront.net                             # 2026-12-18 review: "fern" bypass app (from a bypass list); same service-worker/wisp shell as d29nzunukwpbhb.cloudfront.net
+solar-yard-v518q8.s3.us-west-1.amazonaws.com              # 2026-12-18 review: same "fern" bypass app, byte-identical to d25zfsncm5pcv5.cloudfront.net
+lts-4p7zhg.b-cdn.net                                      # 2026-12-18 review: fake "TGLSC - Education" learning page that registers a service worker (same decoy as cdn.itcode.wiki)
+lts-yj1buq.b-cdn.net                                      # 2026-12-18 review: same "TGLSC - Education" decoy page, byte-identical to lts-4p7zhg
+mizu.tastytaters.org                                      # 2026-12-18 review: "mizu" web proxy on a subdomain of an unrelated domain (same page as the 15.204.209.192 proxy server); kept blocked
+super.churchofsaintjohn.cfd                               # 2026-12-18 review: same "mizu" web proxy page; kept blocked
+test.aproposmarine.com                                    # 2026-12-18 review: same "mizu" web proxy page on a business domain's subdomain; kept blocked
+tutor.paulaana.ro                                         # 2026-12-18 review: same "mizu" web proxy page; kept blocked
+work.geo-sistemas.com.ar                                  # 2026-12-18 review: same "mizu" web proxy page on a business domain's subdomain; kept blocked
+helpmeid.github.io                                        # 2026-12-18 review: /Discard/ is a games hub (game cards, game modal, gamepad tools); fingerprint lapsed, kept blocked
+bythomas.co.uk                                            # 2026-12-18 review: "ByThomas Games" daily browser games and puzzles site; fingerprint lapsed, kept blocked
+picguessr.io                                              # 2026-12-18 review: "Picguessr" character-guessing browser game; fingerprint lapsed, kept blocked
