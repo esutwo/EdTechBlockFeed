@@ -193,3 +193,25 @@ mixel.games                        # 2026-12-17 review: kept blocked (seeds/conf
 pastpapergenie.co.uk               # 2026-12-17 review: kept blocked (seeds/confirmed.txt)
 strawberri-261207-0dev11.s3.us-west-1.amazonaws.com # 2026-12-17 review: kept blocked (seeds/confirmed.txt)
 s3.us-west-1.amazonaws.com/strawberri-261207-0dev11 # 2026-12-17 review: kept blocked (seeds/confirmed-urls.txt)
+# 2026-12-18 review
+cdn:gh/SomeRandomFella/portsandrips/loader (3).svg   # 2026-12-18 review: live SVG loader ("SFoolsOS") pulling a games repo; owner gh SomeRandomFella already blocked on every mirror
+cdn:gh/fidgetsetc/birdmath/ub/epixathome.svg   # 2026-12-18 review: live SVG loader for a game page; owner gh fidgetsetc already in cdn-owners-block.txt
+cdn:gh/sealiee11/arctic/arctic.svg   # 2026-12-18 review: live IXL-cloaked Ultraviolet/Scramjet proxy SVG; owner gh sealiee11 already blocked on every mirror
+cdn:gh/task4z/classroom-15x/images/131b6df37c/catclass-cloak/logo.svg   # 2026-12-18 review: live catclass.space loader; owner gh task4z already in cdn-owners-block.txt
+cdn:gh/task4z/classroom-15x/images/c12bcc8b9b/catclass-cloak/logo.svg   # 2026-12-18 review: live catclass.space loader; owner gh task4z already in cdn-owners-block.txt
+developer.crazygames.com           # 2026-12-18 review: CrazyGames developer/publisher portal; *.crazygames.com already blocked
+support.riotgames.com              # 2026-12-18 review: Riot Games support article (connection troubleshooting), not a game or proxy site
+bullchri.s3.dualstack.us-east-1.amazonaws.com # 2026-12-18 review: blocked (seeds/confirmed.txt)
+bullchri.s3.us-east-1.amazonaws.com # 2026-12-18 review: blocked (seeds/confirmed.txt)
+d25zfsncm5pcv5.cloudfront.net      # 2026-12-18 review: blocked (seeds/confirmed.txt)
+solar-yard-v518q8.s3.us-west-1.amazonaws.com # 2026-12-18 review: blocked (seeds/confirmed.txt)
+lts-4p7zhg.b-cdn.net               # 2026-12-18 review: blocked (seeds/confirmed.txt)
+lts-yj1buq.b-cdn.net               # 2026-12-18 review: blocked (seeds/confirmed.txt)
+mizu.tastytaters.org               # 2026-12-18 review: blocked (seeds/confirmed.txt)
+super.churchofsaintjohn.cfd        # 2026-12-18 review: blocked (seeds/confirmed.txt)
+test.aproposmarine.com             # 2026-12-18 review: blocked (seeds/confirmed.txt)
+tutor.paulaana.ro                  # 2026-12-18 review: blocked (seeds/confirmed.txt)
+work.geo-sistemas.com.ar           # 2026-12-18 review: blocked (seeds/confirmed.txt)
+helpmeid.github.io                 # 2026-12-18 review: blocked (seeds/confirmed.txt)
+bythomas.co.uk                     # 2026-12-18 review: blocked (seeds/confirmed.txt)
+picguessr.io                       # 2026-12-18 review: blocked (seeds/confirmed.txt)

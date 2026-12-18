@@ -31,3 +31,5 @@ caddyprep.s3.amazonaws.com
 s3.amazonaws.com/educationate
 # 2026-12-17 review: path-style URL of the "Strawberri" S3 bucket ("Study Portal" decoy with tab cloak, panic key, Eaglercraft); kept blocked
 s3.us-west-1.amazonaws.com/strawberri-261207-0dev11
+# 2026-12-18 review: user folder on the site builder's file storage serving a "Galaxy" proxy SVG loader titled "Home - Classroom" (service worker)
+origin.secure.website/wscfus/10834868/

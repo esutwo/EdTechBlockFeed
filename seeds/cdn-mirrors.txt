@@ -57,3 +57,5 @@ clerk.retrogamesnexus.com          ignore     # 2026-12-17 review: Clerk sign-in
 clerk.www.patchesgame.org          ignore     # 2026-12-17 review: Clerk sign-in API proxy (serves Clerk's own script), not a file mirror
 clerk.www.playwendgame.com         ignore     # 2026-12-17 review: Clerk sign-in API proxy (serves Clerk's own script), not a file mirror
 clerk.www.zipgameunlimited.com     ignore     # 2026-12-17 review: Clerk sign-in API proxy (serves Clerk's own script), not a file mirror
+# 2026-12-18 review
+origin.secure.website              ignore     # 2026-12-18 review: WebStarts site-builder file storage (S3 origin), not a GitHub/npm mirror
