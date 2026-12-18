@@ -1312,6 +1312,8 @@ clicker-games.com
 nurse.cliftsol.com
 *.clusterrushgame.com
 clusterrushgame.com
+*.codecombat.com
+codecombat.com
 *.coinupbtc.com
 coinupbtc.com
 duck.coldcallbot.com
@@ -2888,6 +2890,7 @@ y8.com
 y9gamer.com
 *.yapgames.com
 yapgames.com
+developer.yes2games.com
 nyxeducation.zanottofamilywines.com
 nyxlearning.zanottofamilywines.com
 *.zazgames.com
@@ -3998,7 +4001,8 @@ serp.games
 slew.games
 *.spunky.games
 spunky.games
-palette.stoop.games
+*.stoop.games
+stoop.games
 *.sums.games
 sums.games
 *.superglue.games
@@ -6014,6 +6018,7 @@ volley-random.gitlab.io
 welcometo.gitlab.io
 wordlegame-unblocked.gitlab.io
 wtfgame.gitlab.io
+zap-games.gitlab.io
 2playergames.gitsites.io
 unblockedgames66.gitsites.io
 unblockedgames911.gitsites.io
@@ -6439,6 +6444,7 @@ helixjump.me
 klefas.me
 *.nowgg.me
 nowgg.me
+playdeck.omsingh.me
 *.papasfreezeria.me
 papasfreezeria.me
 *.playnova.me
@@ -7660,6 +7666,8 @@ honk.novalis.org
 *.nowifigames.org
 nowifigames.org
 xylora.nwmteducationalcoop.org
+*.octostudio.org
+octostudio.org
 api.ortellsgrandal.org
 *.outred.org
 outred.org

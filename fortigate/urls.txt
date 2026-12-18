@@ -298,6 +298,8 @@ cdn.esm.sh/ihatedesmos/*
 cdn.esm.sh/ihatedesmos@*
 cdn.esm.sh/knoiren-browser/*
 cdn.esm.sh/knoiren-browser@*
+cdn.esm.sh/kropnhoj/*
+cdn.esm.sh/kropnhoj@*
 cdn.esm.sh/opiumbest/*
 cdn.esm.sh/opiumbest@*
 cdn.esm.sh/pleasespeedineedthis/*
@@ -1093,6 +1095,8 @@ cdn.jsdelivr.net.cn/npm/ihatedesmos/*
 cdn.jsdelivr.net.cn/npm/ihatedesmos@*
 cdn.jsdelivr.net.cn/npm/knoiren-browser/*
 cdn.jsdelivr.net.cn/npm/knoiren-browser@*
+cdn.jsdelivr.net.cn/npm/kropnhoj/*
+cdn.jsdelivr.net.cn/npm/kropnhoj@*
 cdn.jsdelivr.net.cn/npm/opiumbest/*
 cdn.jsdelivr.net.cn/npm/opiumbest@*
 cdn.jsdelivr.net.cn/npm/pleasespeedineedthis/*
@@ -1656,6 +1660,8 @@ cdn.jsdelivr.net/npm/ihatedesmos/*
 cdn.jsdelivr.net/npm/ihatedesmos@*
 cdn.jsdelivr.net/npm/knoiren-browser/*
 cdn.jsdelivr.net/npm/knoiren-browser@*
+cdn.jsdelivr.net/npm/kropnhoj/*
+cdn.jsdelivr.net/npm/kropnhoj@*
 cdn.jsdelivr.net/npm/opiumbest*
 cdn.jsdelivr.net/npm/opiumbest/*
 cdn.jsdelivr.net/npm/opiumbest@*
@@ -2219,6 +2225,8 @@ cdn.jsdmirror.cn/npm/ihatedesmos/*
 cdn.jsdmirror.cn/npm/ihatedesmos@*
 cdn.jsdmirror.cn/npm/knoiren-browser/*
 cdn.jsdmirror.cn/npm/knoiren-browser@*
+cdn.jsdmirror.cn/npm/kropnhoj/*
+cdn.jsdmirror.cn/npm/kropnhoj@*
 cdn.jsdmirror.cn/npm/opiumbest/*
 cdn.jsdmirror.cn/npm/opiumbest@*
 cdn.jsdmirror.cn/npm/pleasespeedineedthis/*
@@ -2781,6 +2789,8 @@ cdn.jsdmirror.com/npm/ihatedesmos/*
 cdn.jsdmirror.com/npm/ihatedesmos@*
 cdn.jsdmirror.com/npm/knoiren-browser/*
 cdn.jsdmirror.com/npm/knoiren-browser@*
+cdn.jsdmirror.com/npm/kropnhoj/*
+cdn.jsdmirror.com/npm/kropnhoj@*
 cdn.jsdmirror.com/npm/opiumbest/*
 cdn.jsdmirror.com/npm/opiumbest@*
 cdn.jsdmirror.com/npm/pleasespeedineedthis/*
@@ -3575,6 +3585,8 @@ cdn.staticdelivr.com/npm/ihatedesmos/*
 cdn.staticdelivr.com/npm/ihatedesmos@*
 cdn.staticdelivr.com/npm/knoiren-browser/*
 cdn.staticdelivr.com/npm/knoiren-browser@*
+cdn.staticdelivr.com/npm/kropnhoj/*
+cdn.staticdelivr.com/npm/kropnhoj@*
 cdn.staticdelivr.com/npm/opiumbest/*
 cdn.staticdelivr.com/npm/opiumbest@*
 cdn.staticdelivr.com/npm/pleasespeedineedthis/*
@@ -4137,6 +4149,8 @@ code.webcache.cn/npm/ihatedesmos/*
 code.webcache.cn/npm/ihatedesmos@*
 code.webcache.cn/npm/knoiren-browser/*
 code.webcache.cn/npm/knoiren-browser@*
+code.webcache.cn/npm/kropnhoj/*
+code.webcache.cn/npm/kropnhoj@*
 code.webcache.cn/npm/opiumbest/*
 code.webcache.cn/npm/opiumbest@*
 code.webcache.cn/npm/pleasespeedineedthis/*
@@ -4473,6 +4487,8 @@ esm.sh/ihatedesmos/*
 esm.sh/ihatedesmos@*
 esm.sh/knoiren-browser/*
 esm.sh/knoiren-browser@*
+esm.sh/kropnhoj/*
+esm.sh/kropnhoj@*
 esm.sh/opiumbest/*
 esm.sh/opiumbest@*
 esm.sh/pleasespeedineedthis/*
@@ -5036,6 +5052,8 @@ fastly.jsdelivr.net/npm/ihatedesmos/*
 fastly.jsdelivr.net/npm/ihatedesmos@*
 fastly.jsdelivr.net/npm/knoiren-browser/*
 fastly.jsdelivr.net/npm/knoiren-browser@*
+fastly.jsdelivr.net/npm/kropnhoj/*
+fastly.jsdelivr.net/npm/kropnhoj@*
 fastly.jsdelivr.net/npm/opiumbest/*
 fastly.jsdelivr.net/npm/opiumbest@*
 fastly.jsdelivr.net/npm/pleasespeedineedthis/*
@@ -5598,6 +5616,8 @@ gcore.jsdelivr.net/npm/ihatedesmos/*
 gcore.jsdelivr.net/npm/ihatedesmos@*
 gcore.jsdelivr.net/npm/knoiren-browser/*
 gcore.jsdelivr.net/npm/knoiren-browser@*
+gcore.jsdelivr.net/npm/kropnhoj/*
+gcore.jsdelivr.net/npm/kropnhoj@*
 gcore.jsdelivr.net/npm/opiumbest/*
 gcore.jsdelivr.net/npm/opiumbest@*
 gcore.jsdelivr.net/npm/pleasespeedineedthis/*
@@ -6160,6 +6180,8 @@ jsd.cdn.zzko.cn/npm/ihatedesmos/*
 jsd.cdn.zzko.cn/npm/ihatedesmos@*
 jsd.cdn.zzko.cn/npm/knoiren-browser/*
 jsd.cdn.zzko.cn/npm/knoiren-browser@*
+jsd.cdn.zzko.cn/npm/kropnhoj/*
+jsd.cdn.zzko.cn/npm/kropnhoj@*
 jsd.cdn.zzko.cn/npm/opiumbest/*
 jsd.cdn.zzko.cn/npm/opiumbest@*
 jsd.cdn.zzko.cn/npm/pleasespeedineedthis/*
@@ -6722,6 +6744,8 @@ jsd.liiiu.cn/npm/ihatedesmos/*
 jsd.liiiu.cn/npm/ihatedesmos@*
 jsd.liiiu.cn/npm/knoiren-browser/*
 jsd.liiiu.cn/npm/knoiren-browser@*
+jsd.liiiu.cn/npm/kropnhoj/*
+jsd.liiiu.cn/npm/kropnhoj@*
 jsd.liiiu.cn/npm/opiumbest/*
 jsd.liiiu.cn/npm/opiumbest@*
 jsd.liiiu.cn/npm/pleasespeedineedthis/*
@@ -7284,6 +7308,8 @@ jsd.onmicrosoft.cn/npm/ihatedesmos/*
 jsd.onmicrosoft.cn/npm/ihatedesmos@*
 jsd.onmicrosoft.cn/npm/knoiren-browser/*
 jsd.onmicrosoft.cn/npm/knoiren-browser@*
+jsd.onmicrosoft.cn/npm/kropnhoj/*
+jsd.onmicrosoft.cn/npm/kropnhoj@*
 jsd.onmicrosoft.cn/npm/opiumbest/*
 jsd.onmicrosoft.cn/npm/opiumbest@*
 jsd.onmicrosoft.cn/npm/pleasespeedineedthis/*
@@ -7846,6 +7872,8 @@ jsd.yizex.cn/npm/ihatedesmos/*
 jsd.yizex.cn/npm/ihatedesmos@*
 jsd.yizex.cn/npm/knoiren-browser/*
 jsd.yizex.cn/npm/knoiren-browser@*
+jsd.yizex.cn/npm/kropnhoj/*
+jsd.yizex.cn/npm/kropnhoj@*
 jsd.yizex.cn/npm/opiumbest/*
 jsd.yizex.cn/npm/opiumbest@*
 jsd.yizex.cn/npm/pleasespeedineedthis/*
@@ -8408,6 +8436,8 @@ jsdelivr.b-cdn.net/npm/ihatedesmos/*
 jsdelivr.b-cdn.net/npm/ihatedesmos@*
 jsdelivr.b-cdn.net/npm/knoiren-browser/*
 jsdelivr.b-cdn.net/npm/knoiren-browser@*
+jsdelivr.b-cdn.net/npm/kropnhoj/*
+jsdelivr.b-cdn.net/npm/kropnhoj@*
 jsdelivr.b-cdn.net/npm/opiumbest/*
 jsdelivr.b-cdn.net/npm/opiumbest@*
 jsdelivr.b-cdn.net/npm/pleasespeedineedthis/*
@@ -8970,6 +9000,8 @@ jsdelivr.codeqihan.com/npm/ihatedesmos/*
 jsdelivr.codeqihan.com/npm/ihatedesmos@*
 jsdelivr.codeqihan.com/npm/knoiren-browser/*
 jsdelivr.codeqihan.com/npm/knoiren-browser@*
+jsdelivr.codeqihan.com/npm/kropnhoj/*
+jsdelivr.codeqihan.com/npm/kropnhoj@*
 jsdelivr.codeqihan.com/npm/opiumbest/*
 jsdelivr.codeqihan.com/npm/opiumbest@*
 jsdelivr.codeqihan.com/npm/pleasespeedineedthis/*
@@ -9532,6 +9564,8 @@ originfastly.jsdelivr.net/npm/ihatedesmos/*
 originfastly.jsdelivr.net/npm/ihatedesmos@*
 originfastly.jsdelivr.net/npm/knoiren-browser/*
 originfastly.jsdelivr.net/npm/knoiren-browser@*
+originfastly.jsdelivr.net/npm/kropnhoj/*
+originfastly.jsdelivr.net/npm/kropnhoj@*
 originfastly.jsdelivr.net/npm/opiumbest/*
 originfastly.jsdelivr.net/npm/opiumbest@*
 originfastly.jsdelivr.net/npm/pleasespeedineedthis/*
@@ -10094,6 +10128,8 @@ quantil.jsdelivr.net/npm/ihatedesmos/*
 quantil.jsdelivr.net/npm/ihatedesmos@*
 quantil.jsdelivr.net/npm/knoiren-browser/*
 quantil.jsdelivr.net/npm/knoiren-browser@*
+quantil.jsdelivr.net/npm/kropnhoj/*
+quantil.jsdelivr.net/npm/kropnhoj@*
 quantil.jsdelivr.net/npm/opiumbest/*
 quantil.jsdelivr.net/npm/opiumbest@*
 quantil.jsdelivr.net/npm/pleasespeedineedthis/*
@@ -10424,6 +10460,8 @@ raw.esm.sh/ihatedesmos/*
 raw.esm.sh/ihatedesmos@*
 raw.esm.sh/knoiren-browser/*
 raw.esm.sh/knoiren-browser@*
+raw.esm.sh/kropnhoj/*
+raw.esm.sh/kropnhoj@*
 raw.esm.sh/opiumbest/*
 raw.esm.sh/opiumbest@*
 raw.esm.sh/pleasespeedineedthis/*
@@ -11492,6 +11530,8 @@ s4.zstatic.net/npm/ihatedesmos/*
 s4.zstatic.net/npm/ihatedesmos@*
 s4.zstatic.net/npm/knoiren-browser/*
 s4.zstatic.net/npm/knoiren-browser@*
+s4.zstatic.net/npm/kropnhoj/*
+s4.zstatic.net/npm/kropnhoj@*
 s4.zstatic.net/npm/opiumbest/*
 s4.zstatic.net/npm/opiumbest@*
 s4.zstatic.net/npm/pleasespeedineedthis/*
@@ -12116,6 +12156,8 @@ testingcf.jsdelivr.net/npm/ihatedesmos/*
 testingcf.jsdelivr.net/npm/ihatedesmos@*
 testingcf.jsdelivr.net/npm/knoiren-browser/*
 testingcf.jsdelivr.net/npm/knoiren-browser@*
+testingcf.jsdelivr.net/npm/kropnhoj/*
+testingcf.jsdelivr.net/npm/kropnhoj@*
 testingcf.jsdelivr.net/npm/opiumbest/*
 testingcf.jsdelivr.net/npm/opiumbest@*
 testingcf.jsdelivr.net/npm/pleasespeedineedthis/*
@@ -12214,6 +12256,8 @@ unpkg-www.us-west-1.workers.dev/ihatedesmos/*
 unpkg-www.us-west-1.workers.dev/ihatedesmos@*
 unpkg-www.us-west-1.workers.dev/knoiren-browser/*
 unpkg-www.us-west-1.workers.dev/knoiren-browser@*
+unpkg-www.us-west-1.workers.dev/kropnhoj/*
+unpkg-www.us-west-1.workers.dev/kropnhoj@*
 unpkg-www.us-west-1.workers.dev/opiumbest/*
 unpkg-www.us-west-1.workers.dev/opiumbest@*
 unpkg-www.us-west-1.workers.dev/pleasespeedineedthis/*
@@ -12313,6 +12357,8 @@ unpkg.com/ihatedesmos/*
 unpkg.com/ihatedesmos@*
 unpkg.com/knoiren-browser/*
 unpkg.com/knoiren-browser@*
+unpkg.com/kropnhoj/*
+unpkg.com/kropnhoj@*
 unpkg.com/opiumbest/*
 unpkg.com/opiumbest@*
 unpkg.com/pleasespeedineedthis/*

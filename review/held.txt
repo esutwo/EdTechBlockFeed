@@ -8,6 +8,7 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+bythomas.co.uk	2026-11-20	blocked, but the game fingerprint no longer matches	https://bythomas.co.uk/vowelplay/	HTTP 403
 cdn:gh/SomeRandomFella/portsandrips/loader (3).svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/SomeRandomFella/portsandrips/loader (3).svg	HTTP 403
 cdn:gh/fidgetsetc/birdmath/ub/epixathome.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/fidgetsetc/birdmath/ub/epixathome.svg	HTTP 403
 cdn:gh/sealiee11/arctic/arctic.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/sealiee11/arctic@main/arctic.svg	https://cdn.jsdelivr.net/gh/sealiee11/arctic@main/arctic.svg HTTP 200 title=''
@@ -17,11 +18,18 @@ d25zfsncm5pcv5.cloudfront.net	2026-12-17	stalled bypass-list site with registers
 developer.crazygames.com	2026-12-17	crazygames.com is a top-10000 site (Tranco #1033); confirm manually	https://developer.crazygames.com	Publish Unity and HTML5 web games and earn revenue' strong=[] weak=['crazygames', 'games'] proxy=[]
 friv.com	2026-12-15	friv.com is a top-10000 site (Tranco #7757); confirm manually	https://friv.com/	Juegos]' strong=['/games/blumgislime/index.html', 'play free online games', 'ruffle', 'unblocked games'] weak=['2048', 'bas
 gremlin-child-studios.my.canva.site	2026-12-15	canva.site is a top-10000 site (Tranco #3144); confirm manually	https://gremlin-child-studios.my.canva.site/	https://gremlin-child-studios.my.canva.site/ title='Unblocked Games Made Avalible' strong=['eaglercraft', 'unblocked games'] weak=['games', 'geometry dash', 'minecraft', 'pokemon', 'run 3'] proxy=[]
+helpmeid.github.io	2026-12-10	blocked, but the game fingerprint no longer matches	https://helpmeid.github.io/Discard/	https://helpmeid.github.io/Discard/ HTTP 200 title='Discard'
 instructure.storage.googleapis.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://instructure.storage.googleapis.com/index.svg	https://instructure.storage.googleapis.com/index.svg svg foreignObject=True xhtml=True fullview=True active=['<script', "createelement('scrip", 'location.replace']
 ixlwork.storage.googleapis.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://ixlwork.storage.googleapis.com/	https://ixlwork.storage.googleapis.com/ title='' strong=['3kh0', 'gnmath', 'selenite', 'truffled'] weak=['games', 'minecraft'] proxy=['/baremux/index.js', '/libcurl/index.mjs', '/scram/scramjet']
 lts-4p7zhg.b-cdn.net	2026-12-18	stalled bypass-list site with registers a service worker	https://lts-4p7zhg.b-cdn.net/?utm_source=canva&utm_medium=iframely	https://lts-4p7zhg.b-cdn.net/?utm_source=canva&utm_medium=iframely HTTP 200 title='TGLSC - Education'
 lts-yj1buq.b-cdn.net	2026-12-18	stalled bypass-list site with registers a service worker	https://lts-yj1buq.b-cdn.net/?utm_source=canva&utm_medium=iframely	https://lts-yj1buq.b-cdn.net/?utm_source=canva&utm_medium=iframely HTTP 200 title='TGLSC - Education'
+mizu.tastytaters.org	2026-12-02	blocked, but the game fingerprint no longer matches	https://mizu.tastytaters.org/	HTTP 403
+picguessr.io	2026-11-20	blocked, but the game fingerprint no longer matches	https://picguessr.io/	Picguessr'
 play.unity.com	2026-12-14	unity.com is a top-10000 site (Tranco #2158); confirm manually	https://play.unity.com/en/games/5c950d1a-4c72-4a25-9a55-4049d97e0c12/gta7	Made with Unity Spark' strong=[] weak=['games', 'leaderboard', 'n64'] proxy=[]
 poki.us.org	2026-12-15	us.org is a top-10000 site (Tranco #7444); confirm manually	https://poki.us.org/	https://poki.us.org/ title='Poki - Play Online Games for Free' strong=['games unblocked'] weak=['2048', 'basketball stars', 'cookie clicker', 'games', 'leaderboard'] proxy=[]
 solar-yard-v518q8.s3.us-west-1.amazonaws.com	2026-12-17	stalled bypass-list site with registers a service worker	https://solar-yard-v518q8.s3.us-west-1.amazonaws.com/index.html	https://solar-yard-v518q8.s3.us-west-1.amazonaws.com/index.html HTTP 200 title='fern'
+super.churchofsaintjohn.cfd	2026-12-02	blocked, but the game fingerprint no longer matches	https://super.churchofsaintjohn.cfd/	HTTP 403
+test.aproposmarine.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://test.aproposmarine.com	HTTP 403
+tutor.paulaana.ro	2026-12-02	blocked, but the game fingerprint no longer matches	https://tutor.paulaana.ro	HTTP 403
+work.geo-sistemas.com.ar	2026-12-02	blocked, but the game fingerprint no longer matches	https://work.geo-sistemas.com.ar	HTTP 403
 ip:142.180.236.249	2026-12-05	13 names on one dedicated server, none confirmable (e.g. behind a challenge); names like coolmathgamesforkids.org, gamesunblocked.io, geodashunblocked.com	server: coolmathgamesforkids.org freefungames.dumbosdiary.com games.doomsplay.com gamesunblocked.io geodashunblocked.com papasgaming.com	block -> add the IP to seeds/proxyips-confirmed.txt
