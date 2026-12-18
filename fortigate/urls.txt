@@ -10981,6 +10981,7 @@ s3.amazonaws.com/fernlinks*
 s3.amazonaws.com/kitestudy*
 s3.amazonaws.com/lsrelay-a*
 s3.amazonaws.com/lucidestatic*
+s3.amazonaws.com/mathscholar*
 s3.amazonaws.com/notehaven*
 s3.amazonaws.com/prageru-server*
 s3.amazonaws.com/quillstudy*
@@ -10991,10 +10992,12 @@ s3.amazonaws.com/studyorbit*
 s3.amazonaws.com/sumimath*
 s3.amazonaws.com/superbull*
 s3.dualstack.us-east-1.amazonaws.com/bullproxmwah*
+s3.dualstack.us-east-1.amazonaws.com/bullpxbk*
 s3.dualstack.us-east-1.amazonaws.com/strawbloom*
 s3.dualstack.us-east-1.amazonaws.com/sumimath*
 s3.dualstack.us-east-1.amazonaws.com/superbull*
 s3.us-east-1.amazonaws.com/bullproxmwah*
+s3.us-east-1.amazonaws.com/bullpxbk*
 s3.us-east-1.amazonaws.com/bullpxbklol*
 s3.us-east-1.amazonaws.com/strawbloom*
 s3.us-east-1.amazonaws.com/studyorbit*

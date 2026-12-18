@@ -670,6 +670,8 @@ goguardian5.g2g.asia
 irunblocked.asia
 *.larp.asia
 larp.asia
+sarkarbuddhastudies.sarkargroup.asia
+sarkarkpreachings.sarkargroup.asia
 tung.sarkargroup.asia
 beat.me.at
 bros.dstand.com.au
@@ -737,6 +739,7 @@ alto.seprotec.net.br
 *.phi.bz
 phi.bz
 login.360technologies.ca
+nyxeducation.blueprintdigital.ca
 guestlist.mridulmerges.ca
 hiring.phire.ca
 linewise.samandjen.ca
@@ -785,6 +788,7 @@ unblocked-games.cc
 *.velara.cc
 velara.cc
 super.churchofsaintjohn.cfd
+sowepartnercapiche.clearbeat.cfd
 *.scramupdate.cfd
 scramupdate.cfd
 math.sealiesarcade.cfd
@@ -971,6 +975,7 @@ vending-machine.alto-games.com
 algebranotebook.s3.amazonaws.com
 atlasgeography.s3.amazonaws.com
 biologyworkbook.s3.amazonaws.com
+brightdesk.s3.amazonaws.com
 bullbstlol.s3.amazonaws.com
 bulliscute.s3.amazonaws.com
 bullproxmwah.s3.amazonaws.com
@@ -1012,6 +1017,7 @@ south-focus-mcgtys.s3-us-west-1.amazonaws.com
 strawberri-261207-0dev11.s3-us-west-1.amazonaws.com
 urban-yard-h7v7dt.s3-us-west-1.amazonaws.com
 warm-quartz-v9ta45.s3-us-west-1.amazonaws.com
+brightdesk.s3.dualstack.us-east-1.amazonaws.com
 bullbstlol.s3.dualstack.us-east-1.amazonaws.com
 bullchri.s3.dualstack.us-east-1.amazonaws.com
 chridec.s3.dualstack.us-east-1.amazonaws.com
@@ -1030,6 +1036,7 @@ willumarrymebull.s3.dualstack.us-east-1.amazonaws.com
 st3lla.s3-fips.dualstack.us-east-1.amazonaws.com
 sumimath.s3-fips.dualstack.us-east-1.amazonaws.com
 thinkbabyy.s3-fips.dualstack.us-east-1.amazonaws.com
+brightdesk.s3.us-east-1.amazonaws.com
 bullbstlol.s3.us-east-1.amazonaws.com
 bullchri.s3.us-east-1.amazonaws.com
 bulliscute.s3.us-east-1.amazonaws.com
@@ -1065,6 +1072,7 @@ goldfield-homework-12.s3.us-east-2.amazonaws.com
 ironwood-classwork-3.s3.us-east-2.amazonaws.com
 lunar-k7q3m9x2.s3.us-east-2.amazonaws.com
 meadowlark-studyzone-3.s3.us-east-2.amazonaws.com
+pasadenastudy.s3.us-east-2.amazonaws.com
 pinecrest-classzone-12.s3.us-east-2.amazonaws.com
 silvergate-classzone-5.s3.us-east-2.amazonaws.com
 stonebridge-classwork-9.s3.us-east-2.amazonaws.com
@@ -1340,6 +1348,8 @@ combateggs.com
 communitycollegesinusa.com
 *.cookieclickernew.com
 cookieclickernew.com
+*.cookieduck.com
+cookieduck.com
 *.coolbrnd.com
 coolbrnd.com
 *.coolmathcoolgames.com
@@ -1794,6 +1804,7 @@ cancerhealth.hardinmt.com
 health.hardinmt.com
 *.hcemobile.com
 hcemobile.com
+boba.hciledcloud.com
 cinera.hciledcloud.com
 flvr.hciledcloud.com
 kite.hciledcloud.com
@@ -2161,6 +2172,7 @@ okonaonline.com
 bond.okzk.com
 games.omgithub.com
 pleasejoin.onehourmarriage.com
+practicesat.onehourmarriage.com
 alan-turing-wa1z.onrender.com
 arcade-1628.onrender.com
 block-blast.onrender.com
@@ -2622,6 +2634,7 @@ sumplete.com
 book.sundby.com
 *.suneatergames.com
 suneatergames.com
+snoopy663.sunny-screw.com
 *.super-liquid-soccer.com
 super-liquid-soccer.com
 *.superliquid-soccer.com
@@ -2645,6 +2658,8 @@ techgrapple.com
 bull.techmaxasia.com
 securly.ai.tedbuy.com
 dogey-dogcare.tehachapisportsmanclub.com
+*.tenstargaming.com
+tenstargaming.com
 *.tesana.com
 tesana.com
 *.testafortearcade.com
@@ -2954,6 +2969,7 @@ utopia.catnode.de
 voya.catnode.de
 notexistswww.update.kugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 tswhm.update.kugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
+update.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 arcade.graf-cedric.de
 notexistsen.backend.v2202211108857209545.megasrv.de
 update.www.status.v2202211108857209545.megasrv.de
@@ -3013,6 +3029,7 @@ uwqmdau.yuzu-4.vpn64.de
 whm.uwqmdau.yuzu-4.vpn64.de
 cbuohhfopapp.we.yuzu-4.vpn64.de
 086update.cbuohhfopapp.we.yuzu-4.vpn64.de
+en.cbuohhfopapp.we.yuzu-4.vpn64.de
 notexistswww.dev.we.yuzu-4.vpn64.de
 en.we.yuzu-4.vpn64.de
 notexistsdev.we.yuzu-4.vpn64.de
@@ -3877,12 +3894,16 @@ y8.org.es
 *.brawl-stars.eu
 brawl-stars.eu
 truffled.kaszonmuzeum.eu
+chemistrylab.ricas.eu
 smartbio.ricas.eu
 studymaterials.ricas.eu
 xy.ricas.eu
+babo.syn-ack.eu
 flver.syn-ack.eu
 kite.syn-ack.eu
+onyx.syn-ack.eu
 qasar.syn-ack.eu
+strob.syn-ack.eu
 studyhub.syn-ack.eu
 sumi.syn-ack.eu
 *.webgame.fans
@@ -4102,6 +4123,8 @@ topgames.gg
 *.unblockedgames.gg
 unblockedgames.gg
 alfa.netmarket.gr
+specialedsupport.elkdistrict.help
+block.si.ridgewoodistrict.help
 alern.schoools.homes
 nichestudies.govt.hu
 science-tungtung.govt.hu
@@ -6536,6 +6559,7 @@ si1aawmaz3w.map.azionedge.net
 uohlqsfi2d4.map.azionedge.net
 delightful-pebble-0477dc310.6.azurestaticapps.net
 green-sea-0d3c6490f.6.azurestaticapps.net
+blue-flower-093ff020f.8.azurestaticapps.net
 anchor3.b-cdn.net
 atlas49.b-cdn.net
 bloom13.b-cdn.net
@@ -6565,6 +6589,7 @@ frost47.b-cdn.net
 fththfdrhtddhtgr.b-cdn.net
 fvsedgrdtgerrt.b-cdn.net
 ghfdrsd.b-cdn.net
+homeworkpad.b-cdn.net
 ivory11.b-cdn.net
 kfmsdkm.b-cdn.net
 learnspace9.b-cdn.net
@@ -6622,6 +6647,7 @@ classroom15x.net
 *.classroom20x.net
 classroom20x.net
 d11jzht7mj96rr.cloudfront.net
+d15mrrzk9a0jxh.cloudfront.net
 d17bjo1w105jgx.cloudfront.net
 d17nx4g3fstbb9.cloudfront.net
 d182tful7jn2eq.cloudfront.net
@@ -6731,6 +6757,7 @@ dq9p2q0f232z6.cloudfront.net
 dtv4i5fuw7r64.cloudfront.net
 duccucm47tqtd.cloudfront.net
 dxi6kxkjfsswh.cloudfront.net
+dzbjxct0c9fxq.cloudfront.net
 dzuoaemof16w7.cloudfront.net
 foxes.computersforpeace.net
 *.cookieclicker-unblocked.net
@@ -7180,6 +7207,8 @@ steal-a-brainrot.net
 stickmanhook.net
 *.stickmerge.net
 stickmerge.net
+*.studyportal-pathforhelp.net
+studyportal-pathforhelp.net
 pote-shadow01.swanndvr.net
 15.204.247.166.dyn.tcadmin.net
 gh3.thediaryofchris.net
@@ -7356,6 +7385,7 @@ worldofsolitaire.online
 youmakethishouseahome.online
 kibana.zentrohub.online
 login.zentrohub.online
+vpn.zentrohub.online
 fablelist.000ooo.ooo
 opuslist.000ooo.ooo
 *.1v1lol.org
@@ -7712,6 +7742,7 @@ contracts.ncuca.org
 neal-fun.org
 *.nealfun.org
 nealfun.org
+abcfunnylol.neocities.org
 eaglercraftub.neocities.org
 hypernovagamed.neocities.org
 mizipi.neocities.org
@@ -7778,6 +7809,7 @@ retrobowls.org
 retrobowlunblocked.org
 *.retrogamesfree.org
 retrogamesfree.org
+block.si.ridgewoodstem.org
 *.roblox-unblocked.org
 roblox-unblocked.org
 *.robloxunblocked.org
@@ -7982,6 +8014,7 @@ snowrider.pro
 snowrider3d.pro
 *.squid-game.pro
 squid-game.pro
+refugeehelp.axsetubal.pt
 *.geometry.pw
 geometry.pw
 *.ptd.quest
@@ -8184,6 +8217,8 @@ drifthunters.space
 hihihi934-gn-math.static.hf.space
 *.iogames.space
 iogames.space
+*.lrga.space
+lrga.space
 *.mage.space
 mage.space
 *.mistserver.space
@@ -8205,6 +8240,7 @@ stockbloc.ai.studio
 *.eaglercraft.studio
 eaglercraft.studio
 cot.kevinliu.studio
+plantmath.root.sx
 *.codeplaygames.tech
 codeplaygames.tech
 *.eduainumux.tech
@@ -8287,6 +8323,7 @@ huedle.uk
 mathclass.uk
 baba.icemail.me.uk
 bloc.icemail.me.uk
+prayer.altarworship.org.uk
 *.ubgames.uk
 ubgames.uk
 *.dinosaurgame.us
@@ -8302,10 +8339,12 @@ scrambled.us
 shellshockers.us
 *.unblockedgames76.us
 unblockedgames76.us
+babo.urrutia.us
 flver.urrutia.us
 kite.urrutia.us
 onyx.urrutia.us
 qasar.urrutia.us
+strob.urrutia.us
 *.wildcatstudio.us
 wildcatstudio.us
 linewize.ferreindustrialtocome.com.ve
@@ -8313,6 +8352,7 @@ linewize.ferreindustrialtocome.com.ve
 gamemonetize.video
 *.algebra.vip
 algebra.vip
+origin.secure.website
 *.classroom.wiki
 classroom.wiki
 cdn.itcode.wiki
