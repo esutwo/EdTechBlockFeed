@@ -4456,6 +4456,7 @@ aquaparkio.github.io
 arbyusuf.github.io
 archix-ubg.github.io
 arkierelly.github.io
+arnavaggarwal-dev.github.io
 ashton20271.github.io
 asistenprovikom.github.io
 astraunblockedgames.github.io
@@ -6602,6 +6603,7 @@ d202l62z6jcm25.cloudfront.net
 d239rcypmdrr3x.cloudfront.net
 d24elk6869ngmz.cloudfront.net
 d26cbsj8um1ici.cloudfront.net
+d27kls5vqpzzgb.cloudfront.net
 d29nzunukwpbhb.cloudfront.net
 d2akpib8xistlj.cloudfront.net
 d2b4cttsht5mgv.cloudfront.net
@@ -8302,6 +8304,8 @@ frogiesarcade.xyz
 ftgames.xyz
 *.huisky.xyz
 huisky.xyz
+*.lazilydev.xyz
+lazilydev.xyz
 main1.macbooksuck.xyz
 *.mathactivity.xyz
 mathactivity.xyz

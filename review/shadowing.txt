@@ -616,6 +616,7 @@ subg.strandedclone.space	confirmed	cname->nicknookneo.github.io,different-server
 sumi.hciledcloud.com	confirmed	different-servers-than-parent	youtube:5fAwBDifDwk
 sumi.syn-ack.eu	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 super.churchofsaintjohn.cfd	confirmed	different-servers-than-parent	youtube:5JmatdERrHw
+support.riotgames.com	pending	different-servers-than-parent	youtube:MlpSm2bu9W0
 test.aproposmarine.com	confirmed	different-servers-than-parent	youtube:5JmatdERrHw
 test.dev.en.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 test.e.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"

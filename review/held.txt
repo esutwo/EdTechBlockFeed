@@ -29,6 +29,7 @@ play.unity.com	2026-12-14	unity.com is a top-10000 site (Tranco #2158); confirm 
 poki.us.org	2026-12-15	us.org is a top-10000 site (Tranco #7444); confirm manually	https://poki.us.org/	https://poki.us.org/ title='Poki - Play Online Games for Free' strong=['games unblocked'] weak=['2048', 'basketball stars', 'cookie clicker', 'games', 'leaderboard'] proxy=[]
 solar-yard-v518q8.s3.us-west-1.amazonaws.com	2026-12-17	stalled bypass-list site with registers a service worker	https://solar-yard-v518q8.s3.us-west-1.amazonaws.com/index.html	https://solar-yard-v518q8.s3.us-west-1.amazonaws.com/index.html HTTP 200 title='fern'
 super.churchofsaintjohn.cfd	2026-12-02	blocked, but the game fingerprint no longer matches	https://super.churchofsaintjohn.cfd/	HTTP 403
+support.riotgames.com	2026-12-18	riotgames.com is a top-10000 site (Tranco #1284); confirm manually	https://support.riotgames.com/en-us/riot/performance/troubleshoot-pc-connection	https://support.riotgames.com/en-us/riot/performance/troubleshoot-pc-connection title='High Latency and Disconnections - Windows &amp; Mac - Riot Games Support' strong=[] weak=['2048', 'games'] proxy=
 test.aproposmarine.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://test.aproposmarine.com	HTTP 403
 tutor.paulaana.ro	2026-12-02	blocked, but the game fingerprint no longer matches	https://tutor.paulaana.ro	HTTP 403
 work.geo-sistemas.com.ar	2026-12-02	blocked, but the game fingerprint no longer matches	https://work.geo-sistemas.com.ar	HTTP 403
