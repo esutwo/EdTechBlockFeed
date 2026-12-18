@@ -240,6 +240,8 @@ cdn.esm.sh/gh/prisberg/Prisberg/*
 cdn.esm.sh/gh/prisberg/Prisberg@*
 cdn.esm.sh/gh/prisberg/prisberg/*
 cdn.esm.sh/gh/prisberg/prisberg@*
+cdn.esm.sh/gh/prismarinerip/svg/*
+cdn.esm.sh/gh/prismarinerip/svg@*
 cdn.esm.sh/gh/prismdev3/*
 cdn.esm.sh/gh/qixeley/unblocked-games-site/*
 cdn.esm.sh/gh/qixeley/unblocked-games-site@*
@@ -318,6 +320,8 @@ cdn.esm.sh/the-5th-grade/*
 cdn.esm.sh/the-5th-grade@*
 cdn.esm.sh/thisisnotmath/*
 cdn.esm.sh/thisisnotmath@*
+cdn.esm.sh/tungtungtungsahur/*
+cdn.esm.sh/tungtungtungsahur@*
 cdn.esm.sh/ubg-embed/*
 cdn.esm.sh/ubg-embed@*
 cdn.esm.sh/ultraviolet-static/*
@@ -522,6 +526,8 @@ cdn.githubraw.com/prisberg/Prisberg/*
 cdn.githubraw.com/prisberg/Prisberg@*
 cdn.githubraw.com/prisberg/prisberg/*
 cdn.githubraw.com/prisberg/prisberg@*
+cdn.githubraw.com/prismarinerip/svg/*
+cdn.githubraw.com/prismarinerip/svg@*
 cdn.githubraw.com/prismdev3/*
 cdn.githubraw.com/qixeley/unblocked-games-site/*
 cdn.githubraw.com/qixeley/unblocked-games-site@*
@@ -753,6 +759,8 @@ cdn.jsdelivr.net.cn/combine/gh/prisberg/Prisberg/*
 cdn.jsdelivr.net.cn/combine/gh/prisberg/Prisberg@*
 cdn.jsdelivr.net.cn/combine/gh/prisberg/prisberg/*
 cdn.jsdelivr.net.cn/combine/gh/prisberg/prisberg@*
+cdn.jsdelivr.net.cn/combine/gh/prismarinerip/svg/*
+cdn.jsdelivr.net.cn/combine/gh/prismarinerip/svg@*
 cdn.jsdelivr.net.cn/combine/gh/prismdev3/*
 cdn.jsdelivr.net.cn/combine/gh/qixeley/unblocked-games-site/*
 cdn.jsdelivr.net.cn/combine/gh/qixeley/unblocked-games-site@*
@@ -983,6 +991,8 @@ cdn.jsdelivr.net.cn/gh/prisberg/Prisberg/*
 cdn.jsdelivr.net.cn/gh/prisberg/Prisberg@*
 cdn.jsdelivr.net.cn/gh/prisberg/prisberg/*
 cdn.jsdelivr.net.cn/gh/prisberg/prisberg@*
+cdn.jsdelivr.net.cn/gh/prismarinerip/svg/*
+cdn.jsdelivr.net.cn/gh/prismarinerip/svg@*
 cdn.jsdelivr.net.cn/gh/prismdev3/*
 cdn.jsdelivr.net.cn/gh/qixeley/unblocked-games-site/*
 cdn.jsdelivr.net.cn/gh/qixeley/unblocked-games-site@*
@@ -1105,6 +1115,8 @@ cdn.jsdelivr.net.cn/npm/the-5th-grade/*
 cdn.jsdelivr.net.cn/npm/the-5th-grade@*
 cdn.jsdelivr.net.cn/npm/thisisnotmath/*
 cdn.jsdelivr.net.cn/npm/thisisnotmath@*
+cdn.jsdelivr.net.cn/npm/tungtungtungsahur/*
+cdn.jsdelivr.net.cn/npm/tungtungtungsahur@*
 cdn.jsdelivr.net.cn/npm/ubg-embed/*
 cdn.jsdelivr.net.cn/npm/ubg-embed@*
 cdn.jsdelivr.net.cn/npm/ultraviolet-static/*
@@ -1309,6 +1321,8 @@ cdn.jsdelivr.net/combine/gh/prisberg/Prisberg/*
 cdn.jsdelivr.net/combine/gh/prisberg/Prisberg@*
 cdn.jsdelivr.net/combine/gh/prisberg/prisberg/*
 cdn.jsdelivr.net/combine/gh/prisberg/prisberg@*
+cdn.jsdelivr.net/combine/gh/prismarinerip/svg/*
+cdn.jsdelivr.net/combine/gh/prismarinerip/svg@*
 cdn.jsdelivr.net/combine/gh/prismdev3/*
 cdn.jsdelivr.net/combine/gh/qixeley/unblocked-games-site/*
 cdn.jsdelivr.net/combine/gh/qixeley/unblocked-games-site@*
@@ -1539,6 +1553,8 @@ cdn.jsdelivr.net/gh/prisberg/Prisberg/*
 cdn.jsdelivr.net/gh/prisberg/Prisberg@*
 cdn.jsdelivr.net/gh/prisberg/prisberg/*
 cdn.jsdelivr.net/gh/prisberg/prisberg@*
+cdn.jsdelivr.net/gh/prismarinerip/svg/*
+cdn.jsdelivr.net/gh/prismarinerip/svg@*
 cdn.jsdelivr.net/gh/prismdev3/*
 cdn.jsdelivr.net/gh/qixeley/unblocked-games-site/*
 cdn.jsdelivr.net/gh/qixeley/unblocked-games-site@*
@@ -1663,6 +1679,8 @@ cdn.jsdelivr.net/npm/the-5th-grade/*
 cdn.jsdelivr.net/npm/the-5th-grade@*
 cdn.jsdelivr.net/npm/thisisnotmath/*
 cdn.jsdelivr.net/npm/thisisnotmath@*
+cdn.jsdelivr.net/npm/tungtungtungsahur/*
+cdn.jsdelivr.net/npm/tungtungtungsahur@*
 cdn.jsdelivr.net/npm/ubg-embed/*
 cdn.jsdelivr.net/npm/ubg-embed@*
 cdn.jsdelivr.net/npm/ultraviolet-static/*
@@ -1867,6 +1885,8 @@ cdn.jsdmirror.cn/combine/gh/prisberg/Prisberg/*
 cdn.jsdmirror.cn/combine/gh/prisberg/Prisberg@*
 cdn.jsdmirror.cn/combine/gh/prisberg/prisberg/*
 cdn.jsdmirror.cn/combine/gh/prisberg/prisberg@*
+cdn.jsdmirror.cn/combine/gh/prismarinerip/svg/*
+cdn.jsdmirror.cn/combine/gh/prismarinerip/svg@*
 cdn.jsdmirror.cn/combine/gh/prismdev3/*
 cdn.jsdmirror.cn/combine/gh/qixeley/unblocked-games-site/*
 cdn.jsdmirror.cn/combine/gh/qixeley/unblocked-games-site@*
@@ -2097,6 +2117,8 @@ cdn.jsdmirror.cn/gh/prisberg/Prisberg/*
 cdn.jsdmirror.cn/gh/prisberg/Prisberg@*
 cdn.jsdmirror.cn/gh/prisberg/prisberg/*
 cdn.jsdmirror.cn/gh/prisberg/prisberg@*
+cdn.jsdmirror.cn/gh/prismarinerip/svg/*
+cdn.jsdmirror.cn/gh/prismarinerip/svg@*
 cdn.jsdmirror.cn/gh/prismdev3/*
 cdn.jsdmirror.cn/gh/qixeley/unblocked-games-site/*
 cdn.jsdmirror.cn/gh/qixeley/unblocked-games-site@*
@@ -2219,6 +2241,8 @@ cdn.jsdmirror.cn/npm/the-5th-grade/*
 cdn.jsdmirror.cn/npm/the-5th-grade@*
 cdn.jsdmirror.cn/npm/thisisnotmath/*
 cdn.jsdmirror.cn/npm/thisisnotmath@*
+cdn.jsdmirror.cn/npm/tungtungtungsahur/*
+cdn.jsdmirror.cn/npm/tungtungtungsahur@*
 cdn.jsdmirror.cn/npm/ubg-embed/*
 cdn.jsdmirror.cn/npm/ubg-embed@*
 cdn.jsdmirror.cn/npm/ultraviolet-static/*
@@ -2423,6 +2447,8 @@ cdn.jsdmirror.com/combine/gh/prisberg/Prisberg/*
 cdn.jsdmirror.com/combine/gh/prisberg/Prisberg@*
 cdn.jsdmirror.com/combine/gh/prisberg/prisberg/*
 cdn.jsdmirror.com/combine/gh/prisberg/prisberg@*
+cdn.jsdmirror.com/combine/gh/prismarinerip/svg/*
+cdn.jsdmirror.com/combine/gh/prismarinerip/svg@*
 cdn.jsdmirror.com/combine/gh/prismdev3/*
 cdn.jsdmirror.com/combine/gh/qixeley/unblocked-games-site/*
 cdn.jsdmirror.com/combine/gh/qixeley/unblocked-games-site@*
@@ -2653,6 +2679,8 @@ cdn.jsdmirror.com/gh/prisberg/Prisberg/*
 cdn.jsdmirror.com/gh/prisberg/Prisberg@*
 cdn.jsdmirror.com/gh/prisberg/prisberg/*
 cdn.jsdmirror.com/gh/prisberg/prisberg@*
+cdn.jsdmirror.com/gh/prismarinerip/svg/*
+cdn.jsdmirror.com/gh/prismarinerip/svg@*
 cdn.jsdmirror.com/gh/prismdev3/*
 cdn.jsdmirror.com/gh/qixeley/unblocked-games-site/*
 cdn.jsdmirror.com/gh/qixeley/unblocked-games-site@*
@@ -2775,6 +2803,8 @@ cdn.jsdmirror.com/npm/the-5th-grade/*
 cdn.jsdmirror.com/npm/the-5th-grade@*
 cdn.jsdmirror.com/npm/thisisnotmath/*
 cdn.jsdmirror.com/npm/thisisnotmath@*
+cdn.jsdmirror.com/npm/tungtungtungsahur/*
+cdn.jsdmirror.com/npm/tungtungtungsahur@*
 cdn.jsdmirror.com/npm/ubg-embed/*
 cdn.jsdmirror.com/npm/ubg-embed@*
 cdn.jsdmirror.com/npm/ultraviolet-static/*
@@ -2979,6 +3009,8 @@ cdn.statically.io/gh/prisberg/Prisberg/*
 cdn.statically.io/gh/prisberg/Prisberg@*
 cdn.statically.io/gh/prisberg/prisberg/*
 cdn.statically.io/gh/prisberg/prisberg@*
+cdn.statically.io/gh/prismarinerip/svg/*
+cdn.statically.io/gh/prismarinerip/svg@*
 cdn.statically.io/gh/prismdev3/*
 cdn.statically.io/gh/qixeley/unblocked-games-site/*
 cdn.statically.io/gh/qixeley/unblocked-games-site@*
@@ -3209,6 +3241,8 @@ cdn.staticdelivr.com/combine/gh/prisberg/Prisberg/*
 cdn.staticdelivr.com/combine/gh/prisberg/Prisberg@*
 cdn.staticdelivr.com/combine/gh/prisberg/prisberg/*
 cdn.staticdelivr.com/combine/gh/prisberg/prisberg@*
+cdn.staticdelivr.com/combine/gh/prismarinerip/svg/*
+cdn.staticdelivr.com/combine/gh/prismarinerip/svg@*
 cdn.staticdelivr.com/combine/gh/prismdev3/*
 cdn.staticdelivr.com/combine/gh/qixeley/unblocked-games-site/*
 cdn.staticdelivr.com/combine/gh/qixeley/unblocked-games-site@*
@@ -3439,6 +3473,8 @@ cdn.staticdelivr.com/gh/prisberg/Prisberg/*
 cdn.staticdelivr.com/gh/prisberg/Prisberg@*
 cdn.staticdelivr.com/gh/prisberg/prisberg/*
 cdn.staticdelivr.com/gh/prisberg/prisberg@*
+cdn.staticdelivr.com/gh/prismarinerip/svg/*
+cdn.staticdelivr.com/gh/prismarinerip/svg@*
 cdn.staticdelivr.com/gh/prismdev3/*
 cdn.staticdelivr.com/gh/qixeley/unblocked-games-site/*
 cdn.staticdelivr.com/gh/qixeley/unblocked-games-site@*
@@ -3561,6 +3597,8 @@ cdn.staticdelivr.com/npm/the-5th-grade/*
 cdn.staticdelivr.com/npm/the-5th-grade@*
 cdn.staticdelivr.com/npm/thisisnotmath/*
 cdn.staticdelivr.com/npm/thisisnotmath@*
+cdn.staticdelivr.com/npm/tungtungtungsahur/*
+cdn.staticdelivr.com/npm/tungtungtungsahur@*
 cdn.staticdelivr.com/npm/ubg-embed/*
 cdn.staticdelivr.com/npm/ubg-embed@*
 cdn.staticdelivr.com/npm/ultraviolet-static/*
@@ -3765,6 +3803,8 @@ code.webcache.cn/combine/gh/prisberg/Prisberg/*
 code.webcache.cn/combine/gh/prisberg/Prisberg@*
 code.webcache.cn/combine/gh/prisberg/prisberg/*
 code.webcache.cn/combine/gh/prisberg/prisberg@*
+code.webcache.cn/combine/gh/prismarinerip/svg/*
+code.webcache.cn/combine/gh/prismarinerip/svg@*
 code.webcache.cn/combine/gh/prismdev3/*
 code.webcache.cn/combine/gh/qixeley/unblocked-games-site/*
 code.webcache.cn/combine/gh/qixeley/unblocked-games-site@*
@@ -3995,6 +4035,8 @@ code.webcache.cn/gh/prisberg/Prisberg/*
 code.webcache.cn/gh/prisberg/Prisberg@*
 code.webcache.cn/gh/prisberg/prisberg/*
 code.webcache.cn/gh/prisberg/prisberg@*
+code.webcache.cn/gh/prismarinerip/svg/*
+code.webcache.cn/gh/prismarinerip/svg@*
 code.webcache.cn/gh/prismdev3/*
 code.webcache.cn/gh/qixeley/unblocked-games-site/*
 code.webcache.cn/gh/qixeley/unblocked-games-site@*
@@ -4117,6 +4159,8 @@ code.webcache.cn/npm/the-5th-grade/*
 code.webcache.cn/npm/the-5th-grade@*
 code.webcache.cn/npm/thisisnotmath/*
 code.webcache.cn/npm/thisisnotmath@*
+code.webcache.cn/npm/tungtungtungsahur/*
+code.webcache.cn/npm/tungtungtungsahur@*
 code.webcache.cn/npm/ubg-embed/*
 code.webcache.cn/npm/ubg-embed@*
 code.webcache.cn/npm/ultraviolet-static/*
@@ -4371,6 +4415,8 @@ esm.sh/gh/prisberg/Prisberg/*
 esm.sh/gh/prisberg/Prisberg@*
 esm.sh/gh/prisberg/prisberg/*
 esm.sh/gh/prisberg/prisberg@*
+esm.sh/gh/prismarinerip/svg/*
+esm.sh/gh/prismarinerip/svg@*
 esm.sh/gh/prismdev3/*
 esm.sh/gh/qixeley/unblocked-games-site/*
 esm.sh/gh/qixeley/unblocked-games-site@*
@@ -4449,6 +4495,8 @@ esm.sh/the-5th-grade/*
 esm.sh/the-5th-grade@*
 esm.sh/thisisnotmath/*
 esm.sh/thisisnotmath@*
+esm.sh/tungtungtungsahur/*
+esm.sh/tungtungtungsahur@*
 esm.sh/ubg-embed/*
 esm.sh/ubg-embed@*
 esm.sh/ultraviolet-static/*
@@ -4654,6 +4702,8 @@ fastly.jsdelivr.net/combine/gh/prisberg/Prisberg/*
 fastly.jsdelivr.net/combine/gh/prisberg/Prisberg@*
 fastly.jsdelivr.net/combine/gh/prisberg/prisberg/*
 fastly.jsdelivr.net/combine/gh/prisberg/prisberg@*
+fastly.jsdelivr.net/combine/gh/prismarinerip/svg/*
+fastly.jsdelivr.net/combine/gh/prismarinerip/svg@*
 fastly.jsdelivr.net/combine/gh/prismdev3/*
 fastly.jsdelivr.net/combine/gh/qixeley/unblocked-games-site/*
 fastly.jsdelivr.net/combine/gh/qixeley/unblocked-games-site@*
@@ -4884,6 +4934,8 @@ fastly.jsdelivr.net/gh/prisberg/Prisberg/*
 fastly.jsdelivr.net/gh/prisberg/Prisberg@*
 fastly.jsdelivr.net/gh/prisberg/prisberg/*
 fastly.jsdelivr.net/gh/prisberg/prisberg@*
+fastly.jsdelivr.net/gh/prismarinerip/svg/*
+fastly.jsdelivr.net/gh/prismarinerip/svg@*
 fastly.jsdelivr.net/gh/prismdev3/*
 fastly.jsdelivr.net/gh/qixeley/unblocked-games-site/*
 fastly.jsdelivr.net/gh/qixeley/unblocked-games-site@*
@@ -5006,6 +5058,8 @@ fastly.jsdelivr.net/npm/the-5th-grade/*
 fastly.jsdelivr.net/npm/the-5th-grade@*
 fastly.jsdelivr.net/npm/thisisnotmath/*
 fastly.jsdelivr.net/npm/thisisnotmath@*
+fastly.jsdelivr.net/npm/tungtungtungsahur/*
+fastly.jsdelivr.net/npm/tungtungtungsahur@*
 fastly.jsdelivr.net/npm/ubg-embed/*
 fastly.jsdelivr.net/npm/ubg-embed@*
 fastly.jsdelivr.net/npm/ultraviolet-static/*
@@ -5210,6 +5264,8 @@ gcore.jsdelivr.net/combine/gh/prisberg/Prisberg/*
 gcore.jsdelivr.net/combine/gh/prisberg/Prisberg@*
 gcore.jsdelivr.net/combine/gh/prisberg/prisberg/*
 gcore.jsdelivr.net/combine/gh/prisberg/prisberg@*
+gcore.jsdelivr.net/combine/gh/prismarinerip/svg/*
+gcore.jsdelivr.net/combine/gh/prismarinerip/svg@*
 gcore.jsdelivr.net/combine/gh/prismdev3/*
 gcore.jsdelivr.net/combine/gh/qixeley/unblocked-games-site/*
 gcore.jsdelivr.net/combine/gh/qixeley/unblocked-games-site@*
@@ -5440,6 +5496,8 @@ gcore.jsdelivr.net/gh/prisberg/Prisberg/*
 gcore.jsdelivr.net/gh/prisberg/Prisberg@*
 gcore.jsdelivr.net/gh/prisberg/prisberg/*
 gcore.jsdelivr.net/gh/prisberg/prisberg@*
+gcore.jsdelivr.net/gh/prismarinerip/svg/*
+gcore.jsdelivr.net/gh/prismarinerip/svg@*
 gcore.jsdelivr.net/gh/prismdev3/*
 gcore.jsdelivr.net/gh/qixeley/unblocked-games-site/*
 gcore.jsdelivr.net/gh/qixeley/unblocked-games-site@*
@@ -5562,6 +5620,8 @@ gcore.jsdelivr.net/npm/the-5th-grade/*
 gcore.jsdelivr.net/npm/the-5th-grade@*
 gcore.jsdelivr.net/npm/thisisnotmath/*
 gcore.jsdelivr.net/npm/thisisnotmath@*
+gcore.jsdelivr.net/npm/tungtungtungsahur/*
+gcore.jsdelivr.net/npm/tungtungtungsahur@*
 gcore.jsdelivr.net/npm/ubg-embed/*
 gcore.jsdelivr.net/npm/ubg-embed@*
 gcore.jsdelivr.net/npm/ultraviolet-static/*
@@ -5766,6 +5826,8 @@ jsd.cdn.zzko.cn/combine/gh/prisberg/Prisberg/*
 jsd.cdn.zzko.cn/combine/gh/prisberg/Prisberg@*
 jsd.cdn.zzko.cn/combine/gh/prisberg/prisberg/*
 jsd.cdn.zzko.cn/combine/gh/prisberg/prisberg@*
+jsd.cdn.zzko.cn/combine/gh/prismarinerip/svg/*
+jsd.cdn.zzko.cn/combine/gh/prismarinerip/svg@*
 jsd.cdn.zzko.cn/combine/gh/prismdev3/*
 jsd.cdn.zzko.cn/combine/gh/qixeley/unblocked-games-site/*
 jsd.cdn.zzko.cn/combine/gh/qixeley/unblocked-games-site@*
@@ -5996,6 +6058,8 @@ jsd.cdn.zzko.cn/gh/prisberg/Prisberg/*
 jsd.cdn.zzko.cn/gh/prisberg/Prisberg@*
 jsd.cdn.zzko.cn/gh/prisberg/prisberg/*
 jsd.cdn.zzko.cn/gh/prisberg/prisberg@*
+jsd.cdn.zzko.cn/gh/prismarinerip/svg/*
+jsd.cdn.zzko.cn/gh/prismarinerip/svg@*
 jsd.cdn.zzko.cn/gh/prismdev3/*
 jsd.cdn.zzko.cn/gh/qixeley/unblocked-games-site/*
 jsd.cdn.zzko.cn/gh/qixeley/unblocked-games-site@*
@@ -6118,6 +6182,8 @@ jsd.cdn.zzko.cn/npm/the-5th-grade/*
 jsd.cdn.zzko.cn/npm/the-5th-grade@*
 jsd.cdn.zzko.cn/npm/thisisnotmath/*
 jsd.cdn.zzko.cn/npm/thisisnotmath@*
+jsd.cdn.zzko.cn/npm/tungtungtungsahur/*
+jsd.cdn.zzko.cn/npm/tungtungtungsahur@*
 jsd.cdn.zzko.cn/npm/ubg-embed/*
 jsd.cdn.zzko.cn/npm/ubg-embed@*
 jsd.cdn.zzko.cn/npm/ultraviolet-static/*
@@ -6322,6 +6388,8 @@ jsd.liiiu.cn/combine/gh/prisberg/Prisberg/*
 jsd.liiiu.cn/combine/gh/prisberg/Prisberg@*
 jsd.liiiu.cn/combine/gh/prisberg/prisberg/*
 jsd.liiiu.cn/combine/gh/prisberg/prisberg@*
+jsd.liiiu.cn/combine/gh/prismarinerip/svg/*
+jsd.liiiu.cn/combine/gh/prismarinerip/svg@*
 jsd.liiiu.cn/combine/gh/prismdev3/*
 jsd.liiiu.cn/combine/gh/qixeley/unblocked-games-site/*
 jsd.liiiu.cn/combine/gh/qixeley/unblocked-games-site@*
@@ -6552,6 +6620,8 @@ jsd.liiiu.cn/gh/prisberg/Prisberg/*
 jsd.liiiu.cn/gh/prisberg/Prisberg@*
 jsd.liiiu.cn/gh/prisberg/prisberg/*
 jsd.liiiu.cn/gh/prisberg/prisberg@*
+jsd.liiiu.cn/gh/prismarinerip/svg/*
+jsd.liiiu.cn/gh/prismarinerip/svg@*
 jsd.liiiu.cn/gh/prismdev3/*
 jsd.liiiu.cn/gh/qixeley/unblocked-games-site/*
 jsd.liiiu.cn/gh/qixeley/unblocked-games-site@*
@@ -6674,6 +6744,8 @@ jsd.liiiu.cn/npm/the-5th-grade/*
 jsd.liiiu.cn/npm/the-5th-grade@*
 jsd.liiiu.cn/npm/thisisnotmath/*
 jsd.liiiu.cn/npm/thisisnotmath@*
+jsd.liiiu.cn/npm/tungtungtungsahur/*
+jsd.liiiu.cn/npm/tungtungtungsahur@*
 jsd.liiiu.cn/npm/ubg-embed/*
 jsd.liiiu.cn/npm/ubg-embed@*
 jsd.liiiu.cn/npm/ultraviolet-static/*
@@ -6878,6 +6950,8 @@ jsd.onmicrosoft.cn/combine/gh/prisberg/Prisberg/*
 jsd.onmicrosoft.cn/combine/gh/prisberg/Prisberg@*
 jsd.onmicrosoft.cn/combine/gh/prisberg/prisberg/*
 jsd.onmicrosoft.cn/combine/gh/prisberg/prisberg@*
+jsd.onmicrosoft.cn/combine/gh/prismarinerip/svg/*
+jsd.onmicrosoft.cn/combine/gh/prismarinerip/svg@*
 jsd.onmicrosoft.cn/combine/gh/prismdev3/*
 jsd.onmicrosoft.cn/combine/gh/qixeley/unblocked-games-site/*
 jsd.onmicrosoft.cn/combine/gh/qixeley/unblocked-games-site@*
@@ -7108,6 +7182,8 @@ jsd.onmicrosoft.cn/gh/prisberg/Prisberg/*
 jsd.onmicrosoft.cn/gh/prisberg/Prisberg@*
 jsd.onmicrosoft.cn/gh/prisberg/prisberg/*
 jsd.onmicrosoft.cn/gh/prisberg/prisberg@*
+jsd.onmicrosoft.cn/gh/prismarinerip/svg/*
+jsd.onmicrosoft.cn/gh/prismarinerip/svg@*
 jsd.onmicrosoft.cn/gh/prismdev3/*
 jsd.onmicrosoft.cn/gh/qixeley/unblocked-games-site/*
 jsd.onmicrosoft.cn/gh/qixeley/unblocked-games-site@*
@@ -7230,6 +7306,8 @@ jsd.onmicrosoft.cn/npm/the-5th-grade/*
 jsd.onmicrosoft.cn/npm/the-5th-grade@*
 jsd.onmicrosoft.cn/npm/thisisnotmath/*
 jsd.onmicrosoft.cn/npm/thisisnotmath@*
+jsd.onmicrosoft.cn/npm/tungtungtungsahur/*
+jsd.onmicrosoft.cn/npm/tungtungtungsahur@*
 jsd.onmicrosoft.cn/npm/ubg-embed/*
 jsd.onmicrosoft.cn/npm/ubg-embed@*
 jsd.onmicrosoft.cn/npm/ultraviolet-static/*
@@ -7434,6 +7512,8 @@ jsd.yizex.cn/combine/gh/prisberg/Prisberg/*
 jsd.yizex.cn/combine/gh/prisberg/Prisberg@*
 jsd.yizex.cn/combine/gh/prisberg/prisberg/*
 jsd.yizex.cn/combine/gh/prisberg/prisberg@*
+jsd.yizex.cn/combine/gh/prismarinerip/svg/*
+jsd.yizex.cn/combine/gh/prismarinerip/svg@*
 jsd.yizex.cn/combine/gh/prismdev3/*
 jsd.yizex.cn/combine/gh/qixeley/unblocked-games-site/*
 jsd.yizex.cn/combine/gh/qixeley/unblocked-games-site@*
@@ -7664,6 +7744,8 @@ jsd.yizex.cn/gh/prisberg/Prisberg/*
 jsd.yizex.cn/gh/prisberg/Prisberg@*
 jsd.yizex.cn/gh/prisberg/prisberg/*
 jsd.yizex.cn/gh/prisberg/prisberg@*
+jsd.yizex.cn/gh/prismarinerip/svg/*
+jsd.yizex.cn/gh/prismarinerip/svg@*
 jsd.yizex.cn/gh/prismdev3/*
 jsd.yizex.cn/gh/qixeley/unblocked-games-site/*
 jsd.yizex.cn/gh/qixeley/unblocked-games-site@*
@@ -7786,6 +7868,8 @@ jsd.yizex.cn/npm/the-5th-grade/*
 jsd.yizex.cn/npm/the-5th-grade@*
 jsd.yizex.cn/npm/thisisnotmath/*
 jsd.yizex.cn/npm/thisisnotmath@*
+jsd.yizex.cn/npm/tungtungtungsahur/*
+jsd.yizex.cn/npm/tungtungtungsahur@*
 jsd.yizex.cn/npm/ubg-embed/*
 jsd.yizex.cn/npm/ubg-embed@*
 jsd.yizex.cn/npm/ultraviolet-static/*
@@ -7990,6 +8074,8 @@ jsdelivr.b-cdn.net/combine/gh/prisberg/Prisberg/*
 jsdelivr.b-cdn.net/combine/gh/prisberg/Prisberg@*
 jsdelivr.b-cdn.net/combine/gh/prisberg/prisberg/*
 jsdelivr.b-cdn.net/combine/gh/prisberg/prisberg@*
+jsdelivr.b-cdn.net/combine/gh/prismarinerip/svg/*
+jsdelivr.b-cdn.net/combine/gh/prismarinerip/svg@*
 jsdelivr.b-cdn.net/combine/gh/prismdev3/*
 jsdelivr.b-cdn.net/combine/gh/qixeley/unblocked-games-site/*
 jsdelivr.b-cdn.net/combine/gh/qixeley/unblocked-games-site@*
@@ -8220,6 +8306,8 @@ jsdelivr.b-cdn.net/gh/prisberg/Prisberg/*
 jsdelivr.b-cdn.net/gh/prisberg/Prisberg@*
 jsdelivr.b-cdn.net/gh/prisberg/prisberg/*
 jsdelivr.b-cdn.net/gh/prisberg/prisberg@*
+jsdelivr.b-cdn.net/gh/prismarinerip/svg/*
+jsdelivr.b-cdn.net/gh/prismarinerip/svg@*
 jsdelivr.b-cdn.net/gh/prismdev3/*
 jsdelivr.b-cdn.net/gh/qixeley/unblocked-games-site/*
 jsdelivr.b-cdn.net/gh/qixeley/unblocked-games-site@*
@@ -8342,6 +8430,8 @@ jsdelivr.b-cdn.net/npm/the-5th-grade/*
 jsdelivr.b-cdn.net/npm/the-5th-grade@*
 jsdelivr.b-cdn.net/npm/thisisnotmath/*
 jsdelivr.b-cdn.net/npm/thisisnotmath@*
+jsdelivr.b-cdn.net/npm/tungtungtungsahur/*
+jsdelivr.b-cdn.net/npm/tungtungtungsahur@*
 jsdelivr.b-cdn.net/npm/ubg-embed/*
 jsdelivr.b-cdn.net/npm/ubg-embed@*
 jsdelivr.b-cdn.net/npm/ultraviolet-static/*
@@ -8546,6 +8636,8 @@ jsdelivr.codeqihan.com/combine/gh/prisberg/Prisberg/*
 jsdelivr.codeqihan.com/combine/gh/prisberg/Prisberg@*
 jsdelivr.codeqihan.com/combine/gh/prisberg/prisberg/*
 jsdelivr.codeqihan.com/combine/gh/prisberg/prisberg@*
+jsdelivr.codeqihan.com/combine/gh/prismarinerip/svg/*
+jsdelivr.codeqihan.com/combine/gh/prismarinerip/svg@*
 jsdelivr.codeqihan.com/combine/gh/prismdev3/*
 jsdelivr.codeqihan.com/combine/gh/qixeley/unblocked-games-site/*
 jsdelivr.codeqihan.com/combine/gh/qixeley/unblocked-games-site@*
@@ -8776,6 +8868,8 @@ jsdelivr.codeqihan.com/gh/prisberg/Prisberg/*
 jsdelivr.codeqihan.com/gh/prisberg/Prisberg@*
 jsdelivr.codeqihan.com/gh/prisberg/prisberg/*
 jsdelivr.codeqihan.com/gh/prisberg/prisberg@*
+jsdelivr.codeqihan.com/gh/prismarinerip/svg/*
+jsdelivr.codeqihan.com/gh/prismarinerip/svg@*
 jsdelivr.codeqihan.com/gh/prismdev3/*
 jsdelivr.codeqihan.com/gh/qixeley/unblocked-games-site/*
 jsdelivr.codeqihan.com/gh/qixeley/unblocked-games-site@*
@@ -8898,6 +8992,8 @@ jsdelivr.codeqihan.com/npm/the-5th-grade/*
 jsdelivr.codeqihan.com/npm/the-5th-grade@*
 jsdelivr.codeqihan.com/npm/thisisnotmath/*
 jsdelivr.codeqihan.com/npm/thisisnotmath@*
+jsdelivr.codeqihan.com/npm/tungtungtungsahur/*
+jsdelivr.codeqihan.com/npm/tungtungtungsahur@*
 jsdelivr.codeqihan.com/npm/ubg-embed/*
 jsdelivr.codeqihan.com/npm/ubg-embed@*
 jsdelivr.codeqihan.com/npm/ultraviolet-static/*
@@ -9102,6 +9198,8 @@ originfastly.jsdelivr.net/combine/gh/prisberg/Prisberg/*
 originfastly.jsdelivr.net/combine/gh/prisberg/Prisberg@*
 originfastly.jsdelivr.net/combine/gh/prisberg/prisberg/*
 originfastly.jsdelivr.net/combine/gh/prisberg/prisberg@*
+originfastly.jsdelivr.net/combine/gh/prismarinerip/svg/*
+originfastly.jsdelivr.net/combine/gh/prismarinerip/svg@*
 originfastly.jsdelivr.net/combine/gh/prismdev3/*
 originfastly.jsdelivr.net/combine/gh/qixeley/unblocked-games-site/*
 originfastly.jsdelivr.net/combine/gh/qixeley/unblocked-games-site@*
@@ -9332,6 +9430,8 @@ originfastly.jsdelivr.net/gh/prisberg/Prisberg/*
 originfastly.jsdelivr.net/gh/prisberg/Prisberg@*
 originfastly.jsdelivr.net/gh/prisberg/prisberg/*
 originfastly.jsdelivr.net/gh/prisberg/prisberg@*
+originfastly.jsdelivr.net/gh/prismarinerip/svg/*
+originfastly.jsdelivr.net/gh/prismarinerip/svg@*
 originfastly.jsdelivr.net/gh/prismdev3/*
 originfastly.jsdelivr.net/gh/qixeley/unblocked-games-site/*
 originfastly.jsdelivr.net/gh/qixeley/unblocked-games-site@*
@@ -9454,6 +9554,8 @@ originfastly.jsdelivr.net/npm/the-5th-grade/*
 originfastly.jsdelivr.net/npm/the-5th-grade@*
 originfastly.jsdelivr.net/npm/thisisnotmath/*
 originfastly.jsdelivr.net/npm/thisisnotmath@*
+originfastly.jsdelivr.net/npm/tungtungtungsahur/*
+originfastly.jsdelivr.net/npm/tungtungtungsahur@*
 originfastly.jsdelivr.net/npm/ubg-embed/*
 originfastly.jsdelivr.net/npm/ubg-embed@*
 originfastly.jsdelivr.net/npm/ultraviolet-static/*
@@ -9658,6 +9760,8 @@ quantil.jsdelivr.net/combine/gh/prisberg/Prisberg/*
 quantil.jsdelivr.net/combine/gh/prisberg/Prisberg@*
 quantil.jsdelivr.net/combine/gh/prisberg/prisberg/*
 quantil.jsdelivr.net/combine/gh/prisberg/prisberg@*
+quantil.jsdelivr.net/combine/gh/prismarinerip/svg/*
+quantil.jsdelivr.net/combine/gh/prismarinerip/svg@*
 quantil.jsdelivr.net/combine/gh/prismdev3/*
 quantil.jsdelivr.net/combine/gh/qixeley/unblocked-games-site/*
 quantil.jsdelivr.net/combine/gh/qixeley/unblocked-games-site@*
@@ -9888,6 +9992,8 @@ quantil.jsdelivr.net/gh/prisberg/Prisberg/*
 quantil.jsdelivr.net/gh/prisberg/Prisberg@*
 quantil.jsdelivr.net/gh/prisberg/prisberg/*
 quantil.jsdelivr.net/gh/prisberg/prisberg@*
+quantil.jsdelivr.net/gh/prismarinerip/svg/*
+quantil.jsdelivr.net/gh/prismarinerip/svg@*
 quantil.jsdelivr.net/gh/prismdev3/*
 quantil.jsdelivr.net/gh/qixeley/unblocked-games-site/*
 quantil.jsdelivr.net/gh/qixeley/unblocked-games-site@*
@@ -10010,6 +10116,8 @@ quantil.jsdelivr.net/npm/the-5th-grade/*
 quantil.jsdelivr.net/npm/the-5th-grade@*
 quantil.jsdelivr.net/npm/thisisnotmath/*
 quantil.jsdelivr.net/npm/thisisnotmath@*
+quantil.jsdelivr.net/npm/tungtungtungsahur/*
+quantil.jsdelivr.net/npm/tungtungtungsahur@*
 quantil.jsdelivr.net/npm/ubg-embed/*
 quantil.jsdelivr.net/npm/ubg-embed@*
 quantil.jsdelivr.net/npm/ultraviolet-static/*
@@ -10258,6 +10366,8 @@ raw.esm.sh/gh/prisberg/Prisberg/*
 raw.esm.sh/gh/prisberg/Prisberg@*
 raw.esm.sh/gh/prisberg/prisberg/*
 raw.esm.sh/gh/prisberg/prisberg@*
+raw.esm.sh/gh/prismarinerip/svg/*
+raw.esm.sh/gh/prismarinerip/svg@*
 raw.esm.sh/gh/prismdev3/*
 raw.esm.sh/gh/qixeley/unblocked-games-site/*
 raw.esm.sh/gh/qixeley/unblocked-games-site@*
@@ -10336,6 +10446,8 @@ raw.esm.sh/the-5th-grade/*
 raw.esm.sh/the-5th-grade@*
 raw.esm.sh/thisisnotmath/*
 raw.esm.sh/thisisnotmath@*
+raw.esm.sh/tungtungtungsahur/*
+raw.esm.sh/tungtungtungsahur@*
 raw.esm.sh/ubg-embed/*
 raw.esm.sh/ubg-embed@*
 raw.esm.sh/ultraviolet-static/*
@@ -10542,6 +10654,8 @@ raw.githack.com/prisberg/Prisberg/*
 raw.githack.com/prisberg/Prisberg@*
 raw.githack.com/prisberg/prisberg/*
 raw.githack.com/prisberg/prisberg@*
+raw.githack.com/prismarinerip/svg/*
+raw.githack.com/prismarinerip/svg@*
 raw.githack.com/prismdev3/*
 raw.githack.com/qixeley/unblocked-games-site/*
 raw.githack.com/qixeley/unblocked-games-site@*
@@ -10774,6 +10888,8 @@ rawcdn.githack.com/prisberg/Prisberg/*
 rawcdn.githack.com/prisberg/Prisberg@*
 rawcdn.githack.com/prisberg/prisberg/*
 rawcdn.githack.com/prisberg/prisberg@*
+rawcdn.githack.com/prismarinerip/svg/*
+rawcdn.githack.com/prismarinerip/svg@*
 rawcdn.githack.com/prismdev3/*
 rawcdn.githack.com/qixeley/unblocked-games-site/*
 rawcdn.githack.com/qixeley/unblocked-games-site@*
@@ -11041,6 +11157,8 @@ s4.zstatic.net/combine/gh/prisberg/Prisberg/*
 s4.zstatic.net/combine/gh/prisberg/Prisberg@*
 s4.zstatic.net/combine/gh/prisberg/prisberg/*
 s4.zstatic.net/combine/gh/prisberg/prisberg@*
+s4.zstatic.net/combine/gh/prismarinerip/svg/*
+s4.zstatic.net/combine/gh/prismarinerip/svg@*
 s4.zstatic.net/combine/gh/prismdev3/*
 s4.zstatic.net/combine/gh/qixeley/unblocked-games-site/*
 s4.zstatic.net/combine/gh/qixeley/unblocked-games-site@*
@@ -11271,6 +11389,8 @@ s4.zstatic.net/gh/prisberg/Prisberg/*
 s4.zstatic.net/gh/prisberg/Prisberg@*
 s4.zstatic.net/gh/prisberg/prisberg/*
 s4.zstatic.net/gh/prisberg/prisberg@*
+s4.zstatic.net/gh/prismarinerip/svg/*
+s4.zstatic.net/gh/prismarinerip/svg@*
 s4.zstatic.net/gh/prismdev3/*
 s4.zstatic.net/gh/qixeley/unblocked-games-site/*
 s4.zstatic.net/gh/qixeley/unblocked-games-site@*
@@ -11394,6 +11514,8 @@ s4.zstatic.net/npm/the-5th-grade/*
 s4.zstatic.net/npm/the-5th-grade@*
 s4.zstatic.net/npm/thisisnotmath/*
 s4.zstatic.net/npm/thisisnotmath@*
+s4.zstatic.net/npm/tungtungtungsahur/*
+s4.zstatic.net/npm/tungtungtungsahur@*
 s4.zstatic.net/npm/ubg-embed/*
 s4.zstatic.net/npm/ubg-embed@*
 s4.zstatic.net/npm/ultraviolet-static/*
@@ -11660,6 +11782,8 @@ testingcf.jsdelivr.net/combine/gh/prisberg/Prisberg/*
 testingcf.jsdelivr.net/combine/gh/prisberg/Prisberg@*
 testingcf.jsdelivr.net/combine/gh/prisberg/prisberg/*
 testingcf.jsdelivr.net/combine/gh/prisberg/prisberg@*
+testingcf.jsdelivr.net/combine/gh/prismarinerip/svg/*
+testingcf.jsdelivr.net/combine/gh/prismarinerip/svg@*
 testingcf.jsdelivr.net/combine/gh/prismdev3/*
 testingcf.jsdelivr.net/combine/gh/qixeley/unblocked-games-site/*
 testingcf.jsdelivr.net/combine/gh/qixeley/unblocked-games-site@*
@@ -11890,6 +12014,8 @@ testingcf.jsdelivr.net/gh/prisberg/Prisberg/*
 testingcf.jsdelivr.net/gh/prisberg/Prisberg@*
 testingcf.jsdelivr.net/gh/prisberg/prisberg/*
 testingcf.jsdelivr.net/gh/prisberg/prisberg@*
+testingcf.jsdelivr.net/gh/prismarinerip/svg/*
+testingcf.jsdelivr.net/gh/prismarinerip/svg@*
 testingcf.jsdelivr.net/gh/prismdev3/*
 testingcf.jsdelivr.net/gh/qixeley/unblocked-games-site/*
 testingcf.jsdelivr.net/gh/qixeley/unblocked-games-site@*
@@ -12012,6 +12138,8 @@ testingcf.jsdelivr.net/npm/the-5th-grade/*
 testingcf.jsdelivr.net/npm/the-5th-grade@*
 testingcf.jsdelivr.net/npm/thisisnotmath/*
 testingcf.jsdelivr.net/npm/thisisnotmath@*
+testingcf.jsdelivr.net/npm/tungtungtungsahur/*
+testingcf.jsdelivr.net/npm/tungtungtungsahur@*
 testingcf.jsdelivr.net/npm/ubg-embed/*
 testingcf.jsdelivr.net/npm/ubg-embed@*
 testingcf.jsdelivr.net/npm/ultraviolet-static/*
@@ -12108,6 +12236,8 @@ unpkg-www.us-west-1.workers.dev/the-5th-grade/*
 unpkg-www.us-west-1.workers.dev/the-5th-grade@*
 unpkg-www.us-west-1.workers.dev/thisisnotmath/*
 unpkg-www.us-west-1.workers.dev/thisisnotmath@*
+unpkg-www.us-west-1.workers.dev/tungtungtungsahur/*
+unpkg-www.us-west-1.workers.dev/tungtungtungsahur@*
 unpkg-www.us-west-1.workers.dev/ubg-embed/*
 unpkg-www.us-west-1.workers.dev/ubg-embed@*
 unpkg-www.us-west-1.workers.dev/ultraviolet-static/*
@@ -12205,6 +12335,8 @@ unpkg.com/the-5th-grade/*
 unpkg.com/the-5th-grade@*
 unpkg.com/thisisnotmath/*
 unpkg.com/thisisnotmath@*
+unpkg.com/tungtungtungsahur/*
+unpkg.com/tungtungtungsahur@*
 unpkg.com/ubg-embed/*
 unpkg.com/ubg-embed@*
 unpkg.com/ultraviolet-static/*

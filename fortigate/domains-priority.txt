@@ -335,6 +335,7 @@ epic-craft.vercel.app
 equinox-game.vercel.app
 escape-road-unblocked.vercel.app
 escape-road-unblocked-rust.vercel.app
+eternallyunblocked.vercel.app
 f-chi-neon.vercel.app
 fahrun.vercel.app
 fal-video-to-game.vercel.app
@@ -1039,6 +1040,8 @@ thinkbabyy.s3.us-east-1.amazonaws.com
 st3lla.s3-fips.us-east-1.amazonaws.com
 sumimath.s3-fips.us-east-1.amazonaws.com
 thinkbabyy.s3-fips.us-east-1.amazonaws.com
+ashvale-studycorner-2.s3.us-east-2.amazonaws.com
+birchgrove-classwork-7.s3.us-east-2.amazonaws.com
 bluehaven-studyhub-6.s3.us-east-2.amazonaws.com
 cedarbrook-learnspot-9.s3.us-east-2.amazonaws.com
 cedarhollow-learndesk-6.s3.us-east-2.amazonaws.com
@@ -2885,6 +2888,8 @@ y8.com
 y9gamer.com
 *.yapgames.com
 yapgames.com
+nyxeducation.zanottofamilywines.com
+nyxlearning.zanottofamilywines.com
 *.zazgames.com
 zazgames.com
 *.zernio.com
@@ -2971,6 +2976,7 @@ mail.portal.yuzu-4.vpn64.de
 rxjeve.yuzu-4.vpn64.de
 whm.dev.rxjeve.yuzu-4.vpn64.de
 en.rxjeve.yuzu-4.vpn64.de
+update.rxjeve.yuzu-4.vpn64.de
 uwqmdau.yuzu-4.vpn64.de
 whm.uwqmdau.yuzu-4.vpn64.de
 cbuohhfopapp.we.yuzu-4.vpn64.de
@@ -3000,6 +3006,7 @@ disband.dev
 *.eaglercraft.dev
 eaglercraft.dev
 1764961294129645162495624858-dpgbq38ffqy7.edgeone.dev
+27qjajay-dpygv3jzf60m.edgeone.dev
 awkward-white-3k28yfiv-dpfbtyliw3yu.edgeone.dev
 bitlife-now-dppzc04hpd2k.edgeone.dev
 burning-tomato-697ahxlo-dp57vgbi7wwf.edgeone.dev
@@ -3011,9 +3018,12 @@ coding-calculators-dpthuc2gsp8f.edgeone.dev
 coding-calculators-dpvhmysy5bsf.edgeone.dev
 dead-maroon-m1psr1ml-dpr1n0m3de55.edgeone.dev
 e-dp65sxh24gn1.edgeone.dev
+e-dplfpyv3tuow.edgeone.dev
 extraordinary-red-tq1zoybi-dpxed1o0jsqi.edgeone.dev
 fkbfklhhjjhjfhjgb-dp2vsrot4npc.edgeone.dev
+fvfsvfdvfrbgg-dp1sn6irm9t3.edgeone.dev
 ggggggggggjsfdxioyhzhyhupiybg-dp3esrne343m.edgeone.dev
+jakdoessnaks-dpvrwyi52ili.edgeone.dev
 lecky-movies-dprj2augruvv.edgeone.dev
 lecky-os123-dpa74iyw8mib.edgeone.dev
 mathpractice-hub42-dpgqz5e1ax8f.edgeone.dev
@@ -3023,6 +3033,7 @@ poki-hu-es-dpkon2u8plwj.edgeone.dev
 powerful-violet-yuqisylo-dp3sctuh9hva.edgeone.dev
 prism-dp63xdjn4h2h.edgeone.dev
 prismdevlopment123-dpcnkld2cnxx.edgeone.dev
+prismontop2923-dp73hne7poba.edgeone.dev
 regulatory-red-bfhkyxm1-dpcqj1ltial6.edgeone.dev
 secret-gold-c7vrhruo-dpsa9evvwdx4.edgeone.dev
 phosphur.etcherfx.dev
@@ -3650,6 +3661,7 @@ top-memes.pages.dev
 totallyscience-unblocked.pages.dev
 traffic-jam-unblocked.pages.dev
 trafficrider.pages.dev
+trashedloader2627.pages.dev
 tuff-ub.pages.dev
 tuff-ubg.pages.dev
 tuffub.pages.dev
@@ -3669,6 +3681,7 @@ unblocked-fnaf.pages.dev
 unblocked-game-76.pages.dev
 unblocked-games-2026.pages.dev
 unblocked-games-66.pages.dev
+unblocked-games-66-ez-roblox-obby.pages.dev
 unblocked-games-67.pages.dev
 unblocked-games-classroom.pages.dev
 unblocked-games-for-chromebook.pages.dev
@@ -4126,6 +4139,7 @@ whm.dev.update.104-243-38-18.backname.io
 en.update.104-243-38-18.backname.io
 whm.en.update.104-243-38-18.backname.io
 uxsocen.update.104-243-38-18.backname.io
+whm.update.104-243-38-18.backname.io
 10whm.whm.update.104-243-38-18.backname.io
 www.update.104-243-38-18.backname.io
 en.www.update.104-243-38-18.backname.io
@@ -5352,6 +5366,7 @@ shell-shockers-unblock.github.io
 shellbros.github.io
 shellshockerunblocked.github.io
 shinjaehyun20.github.io
+shivamkr12.github.io
 shortlife-unblocked.github.io
 shsgames.github.io
 sigmagames69.github.io
@@ -6570,6 +6585,7 @@ d1ljihqku73jk2.cloudfront.net
 d1qh2ou2210k6v.cloudfront.net
 d1rfp96tsy4brs.cloudfront.net
 d1sjxq8pnwjv9j.cloudfront.net
+d1td65vbqwnkqq.cloudfront.net
 d1tmbzjih4bfq6.cloudfront.net
 d1tpxtk5zfdapv.cloudfront.net
 d1tqnocz0lgdeg.cloudfront.net
@@ -6590,6 +6606,8 @@ d2fw3yqm2h1jva.cloudfront.net
 d2gid9ydi5u955.cloudfront.net
 d2gve52fz9syn8.cloudfront.net
 d2hfu7ri16xcc9.cloudfront.net
+d2i9nhcra9mtxp.cloudfront.net
+d2l99wghli9lz2.cloudfront.net
 d2lsurvbs0iffa.cloudfront.net
 d2nz5cnyijiuet.cloudfront.net
 d2qoh9xq1neos5.cloudfront.net
@@ -8260,6 +8278,8 @@ shellshockers.world
 unblockedgames.world
 *.spellen.ws
 spellen.ws
+*.11i.xyz
+11i.xyz
 *.1b2t.xyz
 1b2t.xyz
 *.classroomgames.xyz
