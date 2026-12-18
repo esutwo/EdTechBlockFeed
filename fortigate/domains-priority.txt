@@ -3799,6 +3799,7 @@ figurecc.cine-softwares.workers.dev
 vortex.damarkerxd.workers.dev
 uichrome.dawerraza068.workers.dev
 winf-dictionary.dk-ubg.workers.dev
+featherlauncher.eaglercraftlaunchers.workers.dev
 wirestone-park.helpful-learning.workers.dev
 kestrel-open-skies.kestrelstudios.workers.dev
 nexus-games.metricsmedia.workers.dev
