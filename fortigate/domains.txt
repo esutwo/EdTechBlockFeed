@@ -1,4 +1,5 @@
 brew.120v.ac
+bull.studypath.academy
 *.airbotix.ai
 airbotix.ai
 openassets.antgames.ai
@@ -443,6 +444,7 @@ my-game-hub-lemon.vercel.app
 mydogwasinnnn.vercel.app
 neonverse-gaming-hub.vercel.app
 newresent.vercel.app
+nex-velo.vercel.app
 nexus-arcade-lac.vercel.app
 nova-arcade-ten.vercel.app
 online-games-unblocked-nextjs.vercel.app
@@ -734,6 +736,7 @@ login.360technologies.ca
 guestlist.mridulmerges.ca
 hiring.phire.ca
 linewise.samandjen.ca
+rogo.scarboroughgymelites.ca
 ably.surfnet.ca
 *.zygote.cafe
 zygote.cafe
@@ -1713,6 +1716,8 @@ geometryspot.com
 geometryvibes.com
 *.geometryvibes3d.com
 geometryvibes3d.com
+*.getfreezenova.com
+getfreezenova.com
 w.afba2694552b4a73.2ww63sh5zc1fkxwt.website123.giize.com
 play.gilect.com
 *.githubiogames.com
@@ -2024,6 +2029,7 @@ meticulai.com
 meyagames.com
 flver.mhibroker.com
 pkrao7dxx1.michiganbowling.com
+rogo.michiganbowling.com
 games.mickykharbanda.com
 *.mimshacks.com
 mimshacks.com
@@ -2620,12 +2626,15 @@ tankstroubleunblocked.com
 *.techgrapple.com
 techgrapple.com
 bull.techmaxasia.com
+securly.ai.tedbuy.com
+dogey-dogcare.tehachapisportsmanclub.com
 *.tesana.com
 tesana.com
 *.testafortearcade.com
 testafortearcade.com
 *.tetrisnow.com
 tetrisnow.com
+gradebookmaster.thebrittainlawfirm.com
 *.thecalcsolver.com
 thecalcsolver.com
 *.thedressingupgames.com
@@ -2643,6 +2652,8 @@ thesportbros.com
 acyl.thesqueakandoilchart.com
 *.thetexttospeech.com
 thetexttospeech.com
+beautiful.thevoiceexchange.com
+bull-site.thevoiceexchange.com
 desync.thevoiceexchange.com
 ext.thevoiceexchange.com
 lowk.thevoiceexchange.com
@@ -2909,6 +2920,7 @@ agx.cool
 akin.1337.cx
 *.egg.dance
 egg.dance
+notexistswww.9mvd.90u1coos12tmy8ix.yuzu-haifu5.any64.de
 1bbdhxyf23pa9zy6emso23.fooooooooo.api64.de
 5vtyq51o2g6vaade.fooooooooo.api64.de
 i9qwzrudg1l97v34.rl615loxluq1d1d7.orbqmhavpa5ye8sl.fooooooooo.api64.de
@@ -3773,6 +3785,7 @@ winf-dictionary.dk-ubg.workers.dev
 wirestone-park.helpful-learning.workers.dev
 kestrel-open-skies.kestrelstudios.workers.dev
 nexus-games.metricsmedia.workers.dev
+nex-velo.nexero.workers.dev
 eaglercraft.nyasys.workers.dev
 nexaplay.online-nexaplay.workers.dev
 theunblockedinitiative.p2pgames.workers.dev
@@ -4150,6 +4163,7 @@ en.www.update.104-243-38-18.backname.io
 whm.www.update.104-243-38-18.backname.io
 z0yc0nkgtwf913s2.update.104-243-38-18.backname.io
 dauafwww.update.www.104-243-38-18.backname.io
+docs.bananagun.io
 *.baseballbrosunblocked.io
 baseballbrosunblocked.io
 *.basketballrandom.io
@@ -6346,6 +6360,7 @@ flver.nutra-it.co.kr
 bunnies.lat
 *.nextuser.lat
 nextuser.lat
+student-f6d0d38803.sunny.lat
 boon.busse.li
 cook.cthulhu.li
 felt.cthulhu.li
@@ -6372,6 +6387,8 @@ yolk.life
 fnafunblocked.bio.link
 *.agar.live
 agar.live
+bull.c00lkiddtech.live
+nova-hub84.c00lkiddtech.live
 *.cookieclicker.live
 cookieclicker.live
 *.idolsofash.live
@@ -6385,6 +6402,7 @@ play.lostatlas.live
 unblocked-games.live
 *.1v1.lol
 1v1.lol
+student-b082658867.anko.lol
 math.bellschedule.lol
 *.bitlife.lol
 bitlife.lol
@@ -7075,6 +7093,7 @@ solara.magmaproject.net
 minecraft-online.net
 *.motox3monline.net
 motox3monline.net
+securlygeneral.mycrossfire.net
 *.mywordle.net
 mywordle.net
 *.nativegames.net
@@ -7698,6 +7717,7 @@ playdaily.org
 playstrategy.org
 *.pokemontowerdefense.org
 pokemontowerdefense.org
+remember-i.tried.potomacriversafetycommittee.org
 *.quackprep.org
 quackprep.org
 *.ragdollhit.org
@@ -7837,6 +7857,8 @@ unblocked-games-66.org
 unblocked-games-77.org
 *.unblocked76.org
 unblocked76.org
+*.unblocked77.org
+unblocked77.org
 *.unblockedgames66.org
 unblockedgames66.org
 *.unblockedgames67.org
@@ -7931,6 +7953,8 @@ yolk.quest
 play.fatal.racing
 *.geometry.report
 geometry.report
+student-3a2e363e25.meowd.rest
+student-671b51e3e8.meowd.rest
 *.mexi.rest
 mexi.rest
 *.wasm.rip

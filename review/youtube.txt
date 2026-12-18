@@ -52,10 +52,10 @@ unblocked websites for school new	rotating	1	50	0	0	0	-
 # Suggested queries: phrases from the titles of relevant videos that no
 # configured query covers. To use one, add it to queries in sources.toml.
 # phrase	videos
-links unblocked websites	35
+links unblocked websites	36
 school chromebook games	31
 websites links unblocked	31
-school chromebook {year} new	29
+school chromebook {year} new	30
 unblocker websites links unblocked	27
 new mystery unblocker	27
 mystery unblocker websites links	26
@@ -67,6 +67,7 @@ unblocked games for school	15
 links for school	14
 chromebook gaming browsing etc	13
 free unblocked	11
+unblocked game	11
 free unblocked games	10
 unblocked games gaming	10
 calculator secret opens school	9
@@ -76,7 +77,6 @@ unlocks school chromebook games	9
 unblocked gameplay preview	9
 unblocked games website	9
 unblockers websites links	9
-school browsing	9
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
@@ -86,6 +86,7 @@ UC6u6TM1sfl_gKwkJOnTaOnw	13	2026-12-15	Unblocked Games Classroom
 UCj7OncPzm-B2TLUiu4P4Hsw	13	2026-12-18	Yakton Games
 UCY1l4dll-5eJLywZLwJo3ow	11	2026-12-18	Xcloud (Ink Network)
 UCCSvKT14g-wgydKV8L36AEQ	10	2026-12-17	square hippo
+UCm3HqPQ4kLEpOwjUxinnFPA	10	2026-12-18	Dr Niki
 UCnE2iGXPlsgJJnvZscD3TYA	10	2026-12-15	AIGAMESNET
 UCrKXHzMylZnNPcIRF2MoebQ	10	2026-12-17	Luck44🍀gvmt
 UC56NNsXxRLgiAwkzgzl2rJA	9	2026-12-17	RandomNoobWasTaken
@@ -99,27 +100,27 @@ UC8cyf8lem5M2R40vQ9uEp4w	7	2026-12-15	Macrolo
 UCJ6-81NVuKHUAZllOcygTGA	7	2026-12-17	Playmap Gaming
 UCLDQA3YABup_PkBPc9VQDkQ	7	2026-12-18	WireKaz - Best unblocked games 
 UCgP0qBMt1XMHPMY-vlHBYxg	7	2026-12-17	TeddiTechz
-UCm3HqPQ4kLEpOwjUxinnFPA	7	2026-12-18	Dr Niki
+UCquMaheFiQxPeRelpcWOzeA	7	2026-12-18	Honex-49
 UC-gRgwT_CRn-SP5vMKDzDMg	6	2026-12-15	Bull-33
+UCW7-y5r0IrqTOTPGIMQTh6A	6	2026-12-18	Historias Mafiosas
 UCaHxh_suH2QnI7fZ8BVZ5oA	6	2026-12-17	Nexora
 UCdGQD7mMhSc2pBbfMVdpKiA	6	2026-12-18	Duckmath Games
-UCquMaheFiQxPeRelpcWOzeA	6	2026-12-18	Honex-49
+UCzd54wNuNpnFLGK4zsaM6cw	6	2026-12-18	MiniViral
+UC1huXyQF0nXQqdlM8Zxy00g	5	2026-12-18	Cromebook 1
 UC2ixAOC8VAGQPqVj09Dg9pA	5	2026-12-18	Galatrix
 UC51uj1OPvyMjxkfOXqcx7xA	5	2026-12-17	cromebook 1
 UCLQn6HK6qpx9CVByELoR80Q	5	2026-12-17	AWS unblocked 
+UCLRM_PfQi2BGFsqVyDgH7Sg	5	2026-12-18	Bloom Therapy
 UCShAj8m6NNiAZPY4ToqSK-w	5	2026-12-17	Tech insider 
-UCW7-y5r0IrqTOTPGIMQTh6A	5	2026-12-17	Historias Mafiosas
 UCbqjEcUqWhA9srHKwavvVHw	5	2026-12-17	Unblocked Links for YOU
 UCd8cM1c1pWSQ3aoISqjlwCw	5	2026-12-17	Online Games io
 UCi88QWfxsjavhArizBteMUg	5	2026-12-18	Tung Tung
 UCjsLgkS_hPHz0cBAzu7gMEw	5	2026-12-15	Highway Hesi
 UCrn27wbkGa_32-APv4EzZxQ	5	2026-12-17	Canguro Math
-UCzd54wNuNpnFLGK4zsaM6cw	5	2026-12-17	MiniViral
-UC1huXyQF0nXQqdlM8Zxy00g	4	2026-12-17	Cromebook 1
 UC86j9uxiHpWDBCU4foYS7LQ	4	2026-12-17	Arcadino
+UC9k2CLj2BMC9zPr8WUJ9PQQ	4	2026-12-18	Mahel
 UCFiUkIEgXLEzDxrgMYF2-ww	4	2026-12-17	--𝙴𝚡𝚊𝚜™--
 UCISu3TDDGnDX1C9IzqC3p6Q	4	2026-12-15	Cruzeprods!
-UCLRM_PfQi2BGFsqVyDgH7Sg	4	2026-12-17	Bloom Therapy
 UCQ6L1pWYUV-cJVY2rMg8KOQ	4	2026-12-17	ProxyPro
 UCTfPtnKzvF4RqXOLCfvpUeA	4	2026-12-17	HH GRACE
 UCb7rllTPaHB2VGOylr0NvnQ	4	2026-12-17	Christopher 2U
@@ -128,19 +129,18 @@ UCiCWHHXzUZNlw236ee43dHw	4	2026-12-17	Sk Techh
 UClRfhbf3Er6Br4RkEuz0k4g	4	2026-12-15	Teddo 
 UCvt2HBVcz-d6Fa5vW8vD8Zg	4	2026-12-17	ManiMan
 UC3KyvEjjNDj-4StVLDs5DdA	3	2026-12-15	I Wanna Be Famous
-UC9k2CLj2BMC9zPr8WUJ9PQQ	3	2026-12-17	Mahel
+UC6-RMWEX33q2Jqp5WG_TtKg	3	2026-12-18	Dera
 UCIYqzXHoFGo52-W6sdeP6NA	3	2026-12-18	xracky
 UChh8vqxQYBmwrBNV-LOlSXA	3	2026-12-16	Unblocked Game Galaxy
+UCi1OPeClM4rFs4Xv7O1gm9A	3	2026-12-18	The_Somniva
 UC-DnYDWN8ejz2TQIykwskfg	2	2026-12-16	shushlad
 UC3VeRAtdJMjvVzpezE4UbzA	2	2026-12-17	Freaky Play
 UC4rA5UMCP5VmVUYKiL5HH-Q	2	2026-12-17	clarG
-UC6-RMWEX33q2Jqp5WG_TtKg	2	2026-12-17	Dera
 UC82nXwK7s9B_SzC6B2MRIGQ	2	2026-12-16	iBellyGirl
 UCAYlBjpLCMLp8arzY9CgB4g	2	2026-12-18	GammyMemes
 UCFZ4dstHXlZrTMU2R5AAMEQ	2	2026-12-16	robloxdevhelp
 UCHgocz1BSY5_6egd_gBro9A	2	2026-12-17	Chartfall
 UCaQWTpwy0DLbAdMPErJEbfA	2	2026-12-17	ViceWala
-UCi1OPeClM4rFs4Xv7O1gm9A	2	2026-12-18	The_Somniva
 UCmWtD5sHS8qX3vihY-D0gTw	2	2026-12-16	Z3RO
 UCqib_Gr4XrQ9mud4jsIfPdw	2	2026-12-18	Phantom Games
 UCs3za-3xz6kHaBERHfBe7fA	2	2026-12-17	Unblocked games
@@ -149,6 +149,7 @@ UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 # Videos removed after the collector read them (deleted, private or taken down).
 # Their links were already handed to the filters.
 # removed	video_id	first_seen	channel_id	title	hosts
+2026-12-18	-zsN-5rcfMg	2026-12-16	UC51uj1OPvyMjxkfOXqcx7xA	How To Download Minecraft On Chromebook ∩╜£ 2025	elffix.com
 2026-12-16	T7Ia781Su64	2026-12-15	UCrKXHzMylZnNPcIRF2MoebQ	Unblocked games 2026 on Chromebook and school iPad	d18hu7q61dlsva.cloudfront.net maplelearn.s3-external-1.amazonaws.com maplelearn.s3.amazonaws.com maplelearn.s3.dualstack.us-east-1.amazonaws.com s3-external-1.amazonaws.com s3.amazonaws.com s3.dualstack.us-east-1.amazonaws.com s3.us-east-1.amazonaws.com st3lla.s3-fips.dualstack.us-east-1.amazonaws.com st3lla.s3-fips.us-east-1.amazonaws.com st3lla.s3.amazonaws.com st3lla.s3.dualstack.us-east-1.amazonaws.com st3lla.s3.us-east-1.amazonaws.com usemochi.s3-fips.dualstack.us-east-1.amazonaws.com usemochi.s3.amazonaws.com
 2026-12-15	NLG6Vz4Nrr4	2026-12-14	UCAdI3_U4CiRsAbqBrHvM6lQ	40+ New Fresh Unblocked Working Links for School chromebook	elffix.com
 2026-12-15	GycVFFFXHnk	2026-12-14	UC-1KTwta78RVudrL8pQJ_JQ	How To Play Roblox Without Downloading It 2026	elffix.com

@@ -8,6 +8,8 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+bullchri.s3.dualstack.us-east-1.amazonaws.com	2026-12-18	stalled bypass-list site with registers a service worker	https://bullchri.s3.dualstack.us-east-1.amazonaws.com/index.html	https://bullchri.s3.dualstack.us-east-1.amazonaws.com/index.html HTTP 200 title='fern'
+bullchri.s3.us-east-1.amazonaws.com	2026-12-18	stalled bypass-list site with registers a service worker	https://bullchri.s3.us-east-1.amazonaws.com/index.html	https://bullchri.s3.us-east-1.amazonaws.com/index.html HTTP 200 title='fern'
 bythomas.co.uk	2026-11-20	blocked, but the game fingerprint no longer matches	https://bythomas.co.uk/vowelplay/	HTTP 403
 cdn:gh/SomeRandomFella/portsandrips/loader (3).svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/SomeRandomFella/portsandrips/loader (3).svg	HTTP 403
 cdn:gh/fidgetsetc/birdmath/ub/epixathome.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/fidgetsetc/birdmath/ub/epixathome.svg	HTTP 403

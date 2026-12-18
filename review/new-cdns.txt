@@ -7,8 +7,10 @@
 cdn.jsdelivr.net.cn	confirmed	jsdelivr	2026-12-06	1	1	1	https://github.com/esutwo/EdTechBlockFeed/issues/34	https://cdn.jsdelivr.net.cn/gh/ltorl/knoiren-svg/open.svg is byte-identical to https://cdn.jsdelivr.net/gh/ltorl/knoiren-svg/open.svg
 code.webcache.cn	confirmed	jsdelivr	2026-12-06	1	1	1	https://github.com/esutwo/EdTechBlockFeed/issues/35	https://code.webcache.cn/gh/ltorl/knoiren-svg/open.svg is byte-identical to https://cdn.jsdelivr.net/gh/ltorl/knoiren-svg/open.svg
 jsd.yizex.cn	confirmed	jsdelivr	2026-12-06	1	1	1	https://github.com/esutwo/EdTechBlockFeed/issues/36	https://jsd.yizex.cn/gh/ltorl/knoiren-svg/open.svg is byte-identical to https://cdn.jsdelivr.net/gh/ltorl/knoiren-svg/open.svg
+cdn.bili33.top	suspect	jsdelivr	2026-12-18	1	1	1		https://cdn.bili33.top/gh/seattleschools/media@8d7d257484bc57ea45f887fbae78b903a850320a/batch/firemon303/20261214035257/1581881151759458357/02abc874facd1f72.htm -> alive
 cdn.statistically.io	suspect	jsdelivr	2026-11-19	1	1	1		https://cdn.statistically.io/gh/zaka13alt/history@main/v5.svg -> dead
 jsd.cdn.zzko.cn	suspect	jsdelivr	2026-12-06	1	1	1		https://jsd.cdn.zzko.cn/gh/ltorl/knoiren-svg/open.svg -> dead
+jsd.duolaa.top	suspect	jsdelivr	2026-12-18	1	1	1		https://jsd.duolaa.top/gh/seattleschools/media@8d7d257484bc57ea45f887fbae78b903a850320a/batch/firemon303/20261214035257/1581881151759458357/02abc874facd1f72.htm -> dead
 jsd.nmmsl.top	suspect	jsdelivr	2026-12-06	1	1	1		https://jsd.nmmsl.top/gh/ltorl/knoiren-svg/open.svg -> dead
 jsd.proxy.aks.moe	suspect	jsdelivr	2026-12-06	1	1	1		https://jsd.proxy.aks.moe/gh/ltorl/knoiren-svg/open.svg -> dead
 ample-guppy-85.clerk.accounts.dev	watch	jsdelivr	2026-12-17	1	1	0		https://ample-guppy-85.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js
@@ -28,6 +30,7 @@ clerk.www.playsumbreak.com	watch	jsdelivr	2026-12-08	1	1	0		https://clerk.www.pl
 clerk.www.playwendgame.com	watch	jsdelivr	2026-12-16	1	1	0		https://clerk.www.playwendgame.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js
 clerk.www.zipgameunlimited.com	watch	jsdelivr	2026-12-17	1	1	0		https://clerk.www.zipgameunlimited.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js
 jsdelivr.codeqihan.com	watch	jsdelivr	2026-12-17	1	1	0		https://jsdelivr.codeqihan.com/gh/seattleschools/media@8d7d257484bc57ea45f887fbae78b903a850320a/batch/firemon303/20261214035257/1581881151759458357/02abc874facd1f72.html
+origin.secure.website	watch	githack	2026-12-18	1	1	0		https://origin.secure.website/wscfus/10834868/33917256/index.svg
 purge.jsdelivr.net	watch	jsdelivr	2026-11-19	1	1	0		https://purge.jsdelivr.net/gh/USER/REPO@main/nebula.sw.js
 raw.githubusercontent.com	watch	githack	2026-11-19	4	1	0		https://raw.githubusercontent.com/BinBashBanana/deploy-buttons/master/buttons/remade/azure.svg
 rawcdn.jsdelivr.net	watch	jsdelivr	2026-12-15	1	1	0		https://rawcdn.jsdelivr.net/gh/dorianhagar506-coder/CloudMoon-q0flbh@main/cloud-1-w6es.svg
