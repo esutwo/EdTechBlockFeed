@@ -1432,6 +1432,8 @@ driftbossunblocked.com
 drifthuntersplay.com
 *.drifthuntersunblocked.com
 drifthuntersunblocked.com
+*.drivegameshub.com
+drivegameshub.com
 *.drivemad-unblocked.com
 drivemad-unblocked.com
 free.drzags.com
@@ -1746,6 +1748,8 @@ geometryvibes3d.com
 getfreezenova.com
 w.afba2694552b4a73.2ww63sh5zc1fkxwt.website123.giize.com
 play.gilect.com
+*.girlgamehub.com
+girlgamehub.com
 *.githubiogames.com
 githubiogames.com
 formula.glamourfreaks.com
@@ -1903,6 +1907,8 @@ jopi.com
 jordanhongtai.com
 *.juegachos.com
 juegachos.com
+*.juegoswebzone.com
+juegoswebzone.com
 *.julgames.com
 julgames.com
 *.justbuild-lol.com
@@ -2284,6 +2290,8 @@ playboardit.com
 playcladder.com
 *.playclassroom6x.com
 playclassroom6x.com
+*.playdica.com
+playdica.com
 *.playdisorderly.com
 playdisorderly.com
 *.playdrivemad.com
