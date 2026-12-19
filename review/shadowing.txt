@@ -50,6 +50,7 @@
 765notexistsmvl.3dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 7en.update.axekqshr.scantemeh23ye32yeh.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 7update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+8080.testserver.vanilliaruntime.portal-network.com	pending	different-servers-than-parent	github-readme:amatarieh/novaubg
 83dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 8765dnotexists7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 8update.portal.jenkins.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"

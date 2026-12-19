@@ -8416,6 +8416,7 @@ eaglercraft.win
 frogiesarcade.win
 *.gamesbyai.win
 gamesbyai.win
+supernova.marko.win
 *.pizzaedition.win
 pizzaedition.win
 *.tetosarcade.win
