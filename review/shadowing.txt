@@ -240,6 +240,7 @@ deend.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https:/
 deephook.mobx.games	confirmed	cname->d7r6vx111wgoq.cloudfront.net,different-servers-than-parent	github-readme:JefferyLee/awesome-vibe-coded-apps
 desync.thevoiceexchange.com	confirmed	different-servers-than-parent	youtube:CYr_s5UjomA
 dev.7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+dev.en.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.gwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.login.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.nwww.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -735,6 +736,7 @@ vps.15-204-116-29.my.local-ip.co	confirmed	different-servers-than-parent	aggrega
 vrdtesucksatfortnite.clicademia.com	confirmed	different-servers-than-parent	youtube:26zKZ7pqrFs
 vu0f9yd9.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 w.afba2694552b4a73.2ww63sh5zc1fkxwt.website123.giize.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+w0usupdate.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 wages-amount-56232105.figma.site	confirmed	different-servers-than-parent	youtube:sHIUpDqqkpY
 web.pocketparty.app	confirmed	cname->pocket-party-dev.web.app	github-readme:drewbitt/browser-game-night
 webmc.bestwutong.top	confirmed	cname->bestwutong.github.io	list:josuha-games
@@ -790,7 +792,7 @@ zoom.volticsolar.co.za	confirmed	different-servers-than-parent	youtube:xWeM1QhsX
 # parent	subdomains	examples
 bitbucket.io	70	1v1-lol-unblocked.bitbucket.io 1v1lol-unblocked.bitbucket.io 6x-classroom.bitbucket.io 76-games.bitbucket.io anygames-ad.bitbucket.io
 accesscam.org	44	0notexistsdev.update.cyberspeedtech.accesscam.org 210dev.cyberspeedtech.accesscam.org 43update.cyberspeedtech.accesscam.org 54www.notexistswww.update.cyberspeedtech.accesscam.org 654www.notexistswww.update.cyberspeedtech.accesscam.org
-vpn64.de	39	a.yuzu-4.vpn64.de al.eu.yuzu-4.vpn64.de au.yuzu-4.vpn64.de beta.e.yuzu-4.vpn64.de blog.da.yuzu-4.vpn64.de
+vpn64.de	40	a.yuzu-4.vpn64.de al.eu.yuzu-4.vpn64.de au.yuzu-4.vpn64.de beta.e.yuzu-4.vpn64.de blog.da.yuzu-4.vpn64.de
 hciledcloud.com	15	boba.hciledcloud.com cinera.hciledcloud.com flvr.hciledcloud.com kite.hciledcloud.com lunr.hciledcloud.com
 backname.io	13	0dev.update.104-243-38-18.backname.io 0uxsocen.update.104-243-38-18.backname.io 10whm.whm.update.104-243-38-18.backname.io 3w8eu7tf2t29z0iw.update.104-243-38-18.backname.io 4notexistsen.update.104-243-38-18.backname.io
 rublconxray.com	13	cin.rublconxray.com flver.rublconxray.com kite.rublconxray.com lunar.rublconxray.com rook.rublconxray.com
@@ -806,6 +808,7 @@ rockinghameducationalfoundation.org	4	base.rockinghameducationalfoundation.org l
 eromaxe.com	4	cancerresearch.eromaxe.com researchhealth.eromaxe.com researchplanets.eromaxe.com researchscience.eromaxe.com
 ricas.eu	4	chemistrylab.ricas.eu smartbio.ricas.eu studymaterials.ricas.eu xy.ricas.eu
 dpdenton.com	4	cvv.dpdenton.com idk-w.dpdenton.com qfjun.dpdenton.com wnpt.dpdenton.com
+zentrohub.online	4	kibana.zentrohub.online login.zentrohub.online sso.zentrohub.online vpn.zentrohub.online
 api64.de	3	1bbdhxyf23pa9zy6emso23.fooooooooo.api64.de 5vtyq51o2g6vaade.fooooooooo.api64.de i9qwzrudg1l97v34.rl615loxluq1d1d7.orbqmhavpa5ye8sl.fooooooooo.api64.de
 tozsugianto.com	3	appeal.tozsugianto.com eta.tozsugianto.com jzxgm.tozsugianto.com
 syn-ack.eu	3	babo.syn-ack.eu onyx.syn-ack.eu strob.syn-ack.eu
@@ -814,5 +817,4 @@ hardinmt.com	3	cancer.hardinmt.com cancerhealth.hardinmt.com health.hardinmt.com
 72745.com	3	dvv8mouqp2.72745.com lhwwvliajg.72745.com lpirl68qlb.72745.com
 vexr.dev	3	eaglercraft.vexr.dev larp.vexr.dev xylora.vexr.dev
 slpssupersearch.com	3	frogiee.slpssupersearch.com math.slpssupersearch.com rexploit.slpssupersearch.com
-zentrohub.online	3	kibana.zentrohub.online login.zentrohub.online vpn.zentrohub.online
 sarkargroup.asia	3	sarkarbuddhastudies.sarkargroup.asia sarkarkpreachings.sarkargroup.asia tung.sarkargroup.asia

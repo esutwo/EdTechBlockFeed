@@ -5,32 +5,32 @@
 # Query yield since tracking began. A query with runs but no 'new' for weeks
 # belongs in rotating_queries (or can be removed).
 # query	kind	runs	videos_returned	new_videos	relevant	links	last_new
-unblocked games new site	core	9	550	56	56	218	2026-12-18
-unblocked games 2026	core	9	500	49	49	36	2026-12-18
-unblocked proxy	core	9	465	46	46	226	2026-12-18
-unblocked games chromebook	core	9	450	19	19	56	2026-12-18
-unblocked games 2026 new [relevance]	relevance	9	450	14	14	23	2026-12-14
-unblocker websites links 2026 [relevance]	relevance	9	400	12	7	60	2026-12-18
-how to unblock websites on school chromebook	core	9	450	11	11	11	2026-12-17
-games unblocked at school	core	9	450	8	8	41	2026-12-17
-unblocked youtube at school	core	9	400	8	8	9	2026-12-18
-best unblocked games 2026 [relevance]	relevance	9	450	6	6	22	2026-12-15
-unblocked proxy new link	core	9	311	6	6	65	2026-12-18
-unblocked roblox school	core	9	400	6	6	5	2026-12-18
-unblocked websites for school 2026 [relevance]	relevance	9	400	6	6	28	2026-12-15
-unblocked proxy 2026 [relevance]	relevance	9	400	5	5	23	2026-12-15
-unblocked websites for school 2026	core	9	450	5	5	18	2026-12-18
-new unblocked links 2026	core	9	400	4	4	45	2026-12-17
-unblocked sites for school chromebook	core	9	450	4	4	4	2026-12-16
-unblocked websites for school chromebook 2026 [relevance]	relevance	9	400	4	4	4	2026-12-16
-unblocked proxy school chromebook	core	9	404	2	2	3	2026-12-18
-ubg new link	rotating	1	3	1	0	0	2026-12-15
-unblocked discord school	core	9	129	1	1	0	2026-12-18
+unblocked games new site	core	10	600	58	58	218	2026-12-19
+unblocked games 2026	core	10	550	53	53	36	2026-12-19
+unblocked proxy	core	10	515	50	50	227	2026-12-19
+unblocked games chromebook	core	10	500	20	20	56	2026-12-19
+unblocked games 2026 new [relevance]	relevance	10	500	14	14	23	2026-12-14
+unblocked youtube at school	core	10	450	12	12	9	2026-12-19
+unblocker websites links 2026 [relevance]	relevance	10	450	12	7	60	2026-12-18
+how to unblock websites on school chromebook	core	10	500	11	11	11	2026-12-17
+games unblocked at school	core	10	500	8	8	41	2026-12-17
+unblocked proxy new link	core	10	349	7	7	66	2026-12-19
+best unblocked games 2026 [relevance]	relevance	10	500	6	6	22	2026-12-15
+unblocked roblox school	core	10	450	6	6	5	2026-12-18
+unblocked websites for school 2026	core	10	500	6	6	18	2026-12-19
+unblocked websites for school 2026 [relevance]	relevance	10	450	6	6	28	2026-12-15
+unblocked proxy 2026 [relevance]	relevance	10	450	5	5	23	2026-12-15
+new unblocked links 2026	core	10	450	4	4	45	2026-12-17
+ubg new link	rotating	2	7	4	1	1	2026-12-19
+unblocked sites for school chromebook	core	10	500	4	4	4	2026-12-16
+unblocked websites for school chromebook 2026 [relevance]	relevance	10	450	4	4	4	2026-12-16
+unblocked proxy school chromebook	core	10	448	2	2	3	2026-12-18
+unblocked discord school	core	10	142	1	1	0	2026-12-18
 unblocker for school chromebook 2026	rotating	1	50	1	1	5	2026-12-17
-bypass goguardian	core	9	53	0	0	0	-
+bypass goguardian	core	10	54	0	0	0	-
 bypass lightspeed filter	rotating	1	0	0	0	0	-
 bypass linewize	rotating	1	0	0	0	0	-
-bypass securly	rotating	1	0	0	0	0	-
+bypass securly	rotating	2	0	0	0	0	-
 classroom 6x	rotating	1	0	0	0	0	-
 eaglercraft unblocked	rotating	1	2	0	0	0	-
 gn math unblocked	rotating	1	0	0	0	0	-
@@ -38,8 +38,8 @@ holy unblocker link	rotating	2	1	0	0	0	-
 interstellar proxy link	rotating	2	3	0	0	0	-
 nebula proxy link	rotating	2	3	0	0	0	-
 now.gg unblocked	rotating	1	0	0	0	0	-
-rammerhead proxy link	rotating	1	0	0	0	0	-
-school proxy link in description	core	9	63	0	0	0	-
+rammerhead proxy link	rotating	2	0	0	0	0	-
+school proxy link in description	core	10	72	0	0	0	-
 scramjet proxy link	rotating	2	0	0	0	0	-
 shadow proxy unblocked	rotating	2	0	0	0	0	-
 ublocked websites for school	rotating	1	50	0	0	0	-
@@ -64,19 +64,19 @@ opens school chromebook games	21
 school chromebook gaming	20
 school chromebook gaming browsing	19
 links for school	17
+games for school	16
 chromebook gaming browsing etc	15
 unblocked games for school	15
+unblocked game	14
 free unblocked	13
-unblocked game	13
 free unblocked games	12
 mystery unblocked	11
 3 free unblocked games	10
 school chromebook {year} gaming	10
 random unbiocked websites	10
 unblocked games gaming	10
-calculator secret opens school	9
-games for school {year}	9
-links for school chromebook	9
+unblocked games website	10
+unblocked website	10
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
@@ -103,6 +103,7 @@ UC-gRgwT_CRn-SP5vMKDzDMg	7	2026-12-18	Bull-33
 UC8cyf8lem5M2R40vQ9uEp4w	7	2026-12-15	Macrolo
 UCLDQA3YABup_PkBPc9VQDkQ	7	2026-12-18	WireKaz - Best unblocked games 
 UC86j9uxiHpWDBCU4foYS7LQ	6	2026-12-19	Arcadino
+UCQ6L1pWYUV-cJVY2rMg8KOQ	6	2026-12-19	ProxyPro
 UCShAj8m6NNiAZPY4ToqSK-w	6	2026-12-18	Tech insider 
 UCW7-y5r0IrqTOTPGIMQTh6A	6	2026-12-18	Historias Mafiosas
 UCaHxh_suH2QnI7fZ8BVZ5oA	6	2026-12-17	Nexora
@@ -117,7 +118,6 @@ UCFPONDHyefpy0rQx3jWAqQw	5	2026-12-18	LIGHTSPEED ZONE
 UCLQn6HK6qpx9CVByELoR80Q	5	2026-12-17	AWS unblocked 
 UCLRM_PfQi2BGFsqVyDgH7Sg	5	2026-12-18	Bloom Therapy
 UCO3KwL3f_u7u0Xq7V5lRyxg	5	2026-12-18	werid
-UCQ6L1pWYUV-cJVY2rMg8KOQ	5	2026-12-19	ProxyPro
 UCTfPtnKzvF4RqXOLCfvpUeA	5	2026-12-18	HH GRACE
 UCb7rllTPaHB2VGOylr0NvnQ	5	2026-12-18	Christopher 2U
 UCbqjEcUqWhA9srHKwavvVHw	5	2026-12-17	Unblocked Links for YOU
@@ -146,11 +146,14 @@ UC3VeRAtdJMjvVzpezE4UbzA	2	2026-12-17	Freaky Play
 UC4rA5UMCP5VmVUYKiL5HH-Q	2	2026-12-17	clarG
 UC9WNYUaCmTuNQCIdu3RBzHg	2	2026-12-18	qZen
 UCAYlBjpLCMLp8arzY9CgB4g	2	2026-12-18	GammyMemes
+UCHOdzXfr4SCKsbMfLyh1rOQ	2	2026-12-19	Fearlyss Game
 UCHgocz1BSY5_6egd_gBro9A	2	2026-12-17	Chartfall
+UCXRkQ1tSsDJ3AJ2sugH-hxA	2	2026-12-19	Unblocked Games
 UCazFPjoou7j5Uk-NUhBYZ7g	2	2026-12-18	Become intrested
 UCmWtD5sHS8qX3vihY-D0gTw	2	2026-12-16	Z3RO
 UCqib_Gr4XrQ9mud4jsIfPdw	2	2026-12-18	Phantom Games
 UCs3za-3xz6kHaBERHfBe7fA	2	2026-12-17	Unblocked games
+UCt-iXMS-Ejs2LBsTQAlfdpg	2	2026-12-19	hansonitizer
 UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 
 # Videos removed after the collector read them (deleted, private or taken down).
