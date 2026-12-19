@@ -1896,7 +1896,10 @@ ivigames.com
 *.jambandgames.com
 jambandgames.com
 qxew.jbworks.com
+bull33sub.jcoenen.com
+hotdogisnice.jcoenen.com
 nyxedu.jcoenen.com
+subtome.jcoenen.com
 *.jeopardy.com
 jeopardy.com
 play.jiogames.com
@@ -1945,6 +1948,7 @@ lablockedgames.com
 afro.ladatap.com
 *.lagged.com
 lagged.com
+assar.languageandthought.com
 notblocked.languageandthought.com
 *.lanplays.com
 lanplays.com
@@ -2313,6 +2317,7 @@ playhangfive.com
 playhop.com
 *.playhopconnect.com
 playhopconnect.com
+developer.playkovo.com
 *.playmixy.com
 playmixy.com
 *.playmotox3m.com
@@ -3607,6 +3612,7 @@ run-3-online.pages.dev
 run-3-unblocked.pages.dev
 run-3-unblocked-games.pages.dev
 run3-online.pages.dev
+sage-arcade.pages.dev
 school-games-unblocked-now.pages.dev
 school-unblocked-arcade.pages.dev
 scott-cawthon-roblox.pages.dev
@@ -3791,6 +3797,7 @@ vex8.pages.dev
 vibearcade-git-version.pages.dev
 volley-random.pages.dev
 volt-rush-9xc.pages.dev
+water-island.pages.dev
 watermelon-game.pages.dev
 wavedash.pages.dev
 wellgame.pages.dev
@@ -4146,6 +4153,7 @@ hba2335.adiwarna.id
 games.mjyoke1111.biz.id
 athyx.kutakutik.or.id
 example.panel.web.id
+playbox.web.id
 studyready.zone.id
 *.nerdle.ie
 nerdle.ie
@@ -4486,6 +4494,7 @@ a-australian.github.io
 aaqibhafeezkhan.github.io
 ab-613.github.io
 abdullahbinfahad.github.io
+abduzeedo.github.io
 abisdbest.github.io
 accessgames.github.io
 aciderix.github.io
@@ -8167,7 +8176,9 @@ basketballbros.site
 *.bitlifeunblocked.site
 bitlifeunblocked.site
 nightline-coast-drive.basicdough1.chatgpt.site
+last-signal-shibuya.blackabode4.chatgpt.site
 nordschleife-time-attack.davidiach.chatgpt.site
+orbit-bmx-ride.holasoygus.chatgpt.site
 linha-de-mare-arcade.hycept.chatgpt.site
 starlight-route.inwardcanopy1.chatgpt.site
 path-of-emi.jmica.chatgpt.site
@@ -8175,12 +8186,16 @@ echo-bat-afterlight.kbanc.chatgpt.site
 voltitan-arcade.kenyax.chatgpt.site
 wildfold.l-cundric.chatgpt.site
 solstice-lantern-drift.multiballer.chatgpt.site
+puffhop.neyeye133561.chatgpt.site
 changfeng-guizang.op7418.chatgpt.site
 afterlight-piscine-des-ormes.openai.chatgpt.site
 velora-vol-musical.pulssart.chatgpt.site
 vertical-tower-rpn.rpn24.chatgpt.site
 trader-life-studio.scalygem256.chatgpt.site
 sunfall-curse-of-the-nile.sholzie.chatgpt.site
+whiteout.sholzie.chatgpt.site
+ocean-drive-bobby.slyswine.chatgpt.site
+underfoot-sidewalk-colony.sunshinyburr18.chatgpt.site
 jozi-rush-by-thami.thami.chatgpt.site
 sunbreak-skate-bay.toastydish.chatgpt.site
 ashen-bell-iii.tokengremlin.chatgpt.site
@@ -8412,6 +8427,7 @@ spellen.ws
 11i.xyz
 *.1b2t.xyz
 1b2t.xyz
+astra.abcya24.xyz
 *.classroomgames.xyz
 classroomgames.xyz
 *.dubedition.xyz
