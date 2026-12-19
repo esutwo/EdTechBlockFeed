@@ -5032,6 +5032,7 @@ iogamesunblocked.github.io
 iqey.github.io
 ironclad-j.github.io
 irv77.github.io
+ismet2022can-dev.github.io
 italian-brainrot-game.github.io
 italianbrainrot-games.github.io
 its-onyx.github.io
@@ -6516,6 +6517,8 @@ academy.greensurge.me
 helixjump.me
 *.klefas.me
 klefas.me
+*.musabbirrahman.me
+musabbirrahman.me
 *.nowgg.me
 nowgg.me
 playdeck.omsingh.me
@@ -7215,6 +7218,7 @@ steal-a-brainrot.net
 stickmanhook.net
 *.stickmerge.net
 stickmerge.net
+playbull.stockfun.net
 *.studyportal-pathforhelp.net
 studyportal-pathforhelp.net
 pote-shadow01.swanndvr.net
@@ -7458,6 +7462,7 @@ update.60.drgd.accesscam.org
 update.www.60.drgd.accesscam.org
 dev.www.kokokokokokokokokokokkoookok.drgd.accesscam.org
 update.eu.testaaa.drgd.accesscam.org
+update.www016.drgd.accesscam.org
 7en.update.axekqshr.scantemeh23ye32yeh.accesscam.org
 dev.update.axekqshr.scantemeh23ye32yeh.accesscam.org
 update.bdrjfyso.scantemeh23ye32yeh.accesscam.org
