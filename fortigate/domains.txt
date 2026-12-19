@@ -1094,6 +1094,7 @@ bare.ambiserve.com
 ampgames.com
 main.dh7legjxmt1f4.amplifyapp.com
 bock.anich-anich.com
+c.animaapp.com
 *.animalgames247.com
 animalgames247.com
 *.animalpetgames.com
@@ -2887,6 +2888,8 @@ vibearcade.com
 *.vibecruiser.com
 vibecruiser.com
 info.videnom.com
+*.vipgame24.com
+vipgame24.com
 *.vitalitygames.com
 vitalitygames.com
 *.vividcoder.com
@@ -2904,6 +2907,8 @@ wavedash-game.com
 *.webgamesdaily.com
 webgamesdaily.com
 work.webinfinite.com
+*.webiswild.com
+webiswild.com
 *.weblfg.com
 weblfg.com
 bobbydongschreinerus8.weebly.com
@@ -2966,6 +2971,7 @@ agx.cool
 akin.1337.cx
 *.egg.dance
 egg.dance
+admin.tokihakanenari-blog.any64.de
 notexistswww.9mvd.90u1coos12tmy8ix.yuzu-haifu5.any64.de
 1bbdhxyf23pa9zy6emso23.fooooooooo.api64.de
 5vtyq51o2g6vaade.fooooooooo.api64.de
@@ -3055,6 +3061,7 @@ wwwea.yuzu-4.vpn64.de
 old.en.wwwea.yuzu-4.vpn64.de
 whm.wwwea.yuzu-4.vpn64.de
 dev.xwsqagwwea.yuzu-4.vpn64.de
+proxy.vpntestbericht.de
 4yex45qhw9h7wt04k.hikaru.wan64.de
 ydmcwapp.hikaru.wan64.de
 *.agentgames.dev
@@ -3062,6 +3069,8 @@ agentgames.dev
 super3t.aggiovato.dev
 *.amountle.dev
 amountle.dev
+*.andkon.dev
+andkon.dev
 15-204-247-166.anyip.dev
 *.classroom4x.dev
 classroom4x.dev
@@ -4652,6 +4661,7 @@ buraks1990.github.io
 burritobison.github.io
 burritobison-online.github.io
 burritobisonrevenge.github.io
+buttercannfly.github.io
 buttersflyin.github.io
 byteboss8.github.io
 bytenimble.github.io
@@ -8334,6 +8344,7 @@ body.treetech.tw
 no.truefruit.tw
 *.amongus.uk
 amongus.uk
+sportsnight.bunkermap.co.uk
 *.bythomas.co.uk
 bythomas.co.uk
 *.crazygamesunblocked.co.uk

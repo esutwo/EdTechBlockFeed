@@ -66,6 +66,7 @@ acid.contactme.cl	confirmed	different-servers-than-parent	aggregator:https://raw
 activenotebook.pantaleonsoft.com	confirmed	different-servers-than-parent	youtube:h_OgHGklLRo
 acts.surreyquays.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 acyl.thesqueakandoilchart.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+admin.tokihakanenari-blog.any64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 admin.www.login.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 aero.uitgavepatroon.nl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 afar.euasazic.ro	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -196,6 +197,7 @@ bull33stash.jcoenen.com	pending	different-servers-than-parent	youtube:azF3aFmgf7
 bull33sub.jcoenen.com	confirmed	different-servers-than-parent	youtube:azF3aFmgf7Q
 bums.edificare.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 butidontwanttacos.duia.us	confirmed	different-servers-than-parent	list:game-proxy-gist
+c.animaapp.com	confirmed	cname->d22cil8nwr517l.cloudfront.net	youtube:3FfWE4k1hwA
 c00lkiddtech.15-204-116-29.my.local-ip.co	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 cafe.paobistrospringfield.com	confirmed	different-servers-than-parent	youtube:mya3dlVGafU
 calmthread.tribeoftwo.com	confirmed	different-servers-than-parent	youtube:4S2ONHpA2HM
@@ -565,6 +567,7 @@ rook.malenkiy-karavan.ru	confirmed	different-servers-than-parent	youtube:6uy4YXr
 rook.rublconxray.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 rook.trustpty.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 rookis.vipnft.me	confirmed	different-servers-than-parent	youtube:Vl7tXzn5I2s
+router.metapage.io	pending	different-servers-than-parent	github-readme:technology1521/yier-bubu-games
 rxjeve.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 santaxmas.thevoiceexchange.com	confirmed	different-servers-than-parent	youtube:Yx0TTX9J0Js
 sarkarbuddhastudies.sarkargroup.asia	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
@@ -615,6 +618,7 @@ space.malenkiy-karavan.ru	confirmed	different-servers-than-parent	youtube:6uy4YX
 space.rublconxray.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 space.trustpty.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 sparklygames.lgbt.sh	confirmed	cname->mutualstand2187.github.io	github:MutualStand2187/MutualStand2187.github.io
+sportsnight.bunkermap.co.uk	confirmed	different-servers-than-parent	youtube:3FfWE4k1hwA
 staging.7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 staging.capi.hgkf01001-fukuharakokihakami-sh1.camdvr.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 stockbloc.ai.studio	confirmed	different-servers-than-parent	github-readme:punkpeye/awesome-remote-mcp-servers

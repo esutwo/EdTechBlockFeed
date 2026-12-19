@@ -83,16 +83,16 @@ school chromebooks	10
 UCKq_bSh9ZFERcv6YVPWdE_Q	17	2026-12-15	caynine
 UCMN7quPhlO_GuN5YA4nmpvg	15	2026-12-15	Unblock Site
 UCj7OncPzm-B2TLUiu4P4Hsw	15	2026-12-19	Yakton Games
+UCm3HqPQ4kLEpOwjUxinnFPA	14	2026-12-19	Dr Niki
 UC6u6TM1sfl_gKwkJOnTaOnw	13	2026-12-15	Unblocked Games Classroom
 UCY1l4dll-5eJLywZLwJo3ow	12	2026-12-19	Xcloud (Ink Network)
 UCrKXHzMylZnNPcIRF2MoebQ	12	2026-12-18	Luck44🍀gvmt
 UC56NNsXxRLgiAwkzgzl2rJA	10	2026-12-19	RandomNoobWasTaken
 UCCSvKT14g-wgydKV8L36AEQ	10	2026-12-17	square hippo
 UCZtAt6R2VUzNw4NqS_dqE2w	10	2026-12-19	Secret Games
-UCm3HqPQ4kLEpOwjUxinnFPA	10	2026-12-18	Dr Niki
 UCnE2iGXPlsgJJnvZscD3TYA	10	2026-12-15	AIGAMESNET
+UCpo2WYwG2Xge-1nfuVb8Tbw	10	2026-12-19	Larp Legend
 UC90B1DjihRKajJ3AzBpGWeA	9	2026-12-19	Orbital Games
-UCpo2WYwG2Xge-1nfuVb8Tbw	9	2026-12-18	Larp Legend
 UCquMaheFiQxPeRelpcWOzeA	9	2026-12-19	Honex-49
 UCv2E5ffNxHmxtUvj_lssWgQ	9	2026-12-17	offaniche
 UC7p7x4e5EFtblmqQe3smvRA	8	2026-12-15	Unblocked Arcade
@@ -159,6 +159,7 @@ UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 # Videos removed after the collector read them (deleted, private or taken down).
 # Their links were already handed to the filters.
 # removed	video_id	first_seen	channel_id	title	hosts
+2026-12-19	aQWHKLfetWk	2026-12-17	UC51uj1OPvyMjxkfOXqcx7xA	How To UNBLOCK Websites On School Chromebook 2026	elffix.com
 2026-12-19	Ts5fZCxwKfo	2026-12-17	UCjkMdOwewFxbWpIEjc-92Pg	Fun games to play at school #unblocked #schoolgames	
 2026-12-18	mhUL8jmfHmE	2026-12-15	UC51uj1OPvyMjxkfOXqcx7xA	how to unblock school chromebook 2026	elffix.com
 2026-12-18	KOyJIv4Yt6k	2026-12-15	UC51uj1OPvyMjxkfOXqcx7xA	How To Download Minecraft On Chromebook in 2025	elffix.com
