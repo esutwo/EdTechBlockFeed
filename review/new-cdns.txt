@@ -29,6 +29,7 @@ clerk.www.patchesgame.org	watch	jsdelivr	2026-12-16	1	1	0		https://clerk.www.pat
 clerk.www.playsumbreak.com	watch	jsdelivr	2026-12-08	1	1	0		https://clerk.www.playsumbreak.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js
 clerk.www.playwendgame.com	watch	jsdelivr	2026-12-16	1	1	0		https://clerk.www.playwendgame.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js
 clerk.www.zipgameunlimited.com	watch	jsdelivr	2026-12-17	1	1	0		https://clerk.www.zipgameunlimited.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js
+githubraw.com	watch	githack	2026-12-20	1	1	0		https://githubraw.com/username9927282/nth/main/nth.svg
 jsdelivr.codeqihan.com	watch	jsdelivr	2026-12-17	1	1	0		https://jsdelivr.codeqihan.com/gh/seattleschools/media@8d7d257484bc57ea45f887fbae78b903a850320a/batch/firemon303/20261214035257/1581881151759458357/02abc874facd1f72.html
 origin.secure.website	watch	githack	2026-12-18	1	1	0		https://origin.secure.website/wscfus/10834868/33917256/index.svg
 purge.jsdelivr.net	watch	jsdelivr	2026-11-19	1	1	0		https://purge.jsdelivr.net/gh/USER/REPO@main/nebula.sw.js

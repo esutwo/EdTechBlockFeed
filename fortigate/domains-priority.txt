@@ -673,7 +673,10 @@ irunblocked.asia
 larp.asia
 sarkarbuddhastudies.sarkargroup.asia
 sarkarkpreachings.sarkargroup.asia
+sarkatbuddhaworship.sarkargroup.asia
+sarkatreligious.sarkargroup.asia
 tung.sarkargroup.asia
+worship.sarkargroup.asia
 beat.me.at
 bros.dstand.com.au
 bestspark.bielenberg.id.au
@@ -737,6 +740,7 @@ bestspark.gparente.net.br
 bill.greengarden.net.br
 agar.seprotec.net.br
 alto.seprotec.net.br
+techlearners.mine.bz
 *.phi.bz
 phi.bz
 login.360technologies.ca
@@ -1067,16 +1071,22 @@ birchgrove-classwork-7.s3.us-east-2.amazonaws.com
 bluehaven-studyhub-6.s3.us-east-2.amazonaws.com
 cedarbrook-learnspot-9.s3.us-east-2.amazonaws.com
 cedarhollow-learndesk-6.s3.us-east-2.amazonaws.com
+clearview-studyhall-8.s3.us-east-2.amazonaws.com
 copperhill-learndesk-8.s3.us-east-2.amazonaws.com
 foxglen-homework-11.s3.us-east-2.amazonaws.com
 goldfield-homework-12.s3.us-east-2.amazonaws.com
+harborview-homework-5.s3.us-east-2.amazonaws.com
 ironwood-classwork-3.s3.us-east-2.amazonaws.com
+lakewood-classzone-11.s3.us-east-2.amazonaws.com
 lunar-k7q3m9x2.s3.us-east-2.amazonaws.com
 meadowlark-studyzone-3.s3.us-east-2.amazonaws.com
 pasadenastudy.s3.us-east-2.amazonaws.com
 pinecrest-classzone-12.s3.us-east-2.amazonaws.com
+ridgeline-classwork-2.s3.us-east-2.amazonaws.com
 silvergate-classzone-5.s3.us-east-2.amazonaws.com
 stonebridge-classwork-9.s3.us-east-2.amazonaws.com
+stonegate-studyroom-7.s3.us-east-2.amazonaws.com
+willowbend-homework-4.s3.us-east-2.amazonaws.com
 fern-261203-fequiy.s3.dualstack.us-west-1.amazonaws.com
 amber-creek-ptlam7.s3.us-west-1.amazonaws.com
 amber-vista-7odydp.s3.us-west-1.amazonaws.com
@@ -2514,6 +2524,7 @@ wiki.schooloqy.com
 *.schplay.com
 schplay.com
 duck.scienceunblocked.com
+no-delay.scottbaptist.com
 truth.scottbaptist.com
 *.scottgames.com
 scottgames.com
@@ -2705,6 +2716,7 @@ desync.thevoiceexchange.com
 ext.thevoiceexchange.com
 lowk.thevoiceexchange.com
 santaxmas.thevoiceexchange.com
+talkloud.thevoiceexchange.com
 *.thewebsitesbridge.com
 thewebsitesbridge.com
 *.thewikigamedaily.com
@@ -2858,6 +2870,7 @@ eag-docs.uplandustries.com
 urbanegger.com
 studyhub.urdunva.com
 sumi.urdunva.com
+utopia.urdunva.com
 voya.urdunva.com
 1v1lol.us.com
 calcsolver.us.com
@@ -2931,6 +2944,7 @@ ytunblockerv10.weebly.com
 wesleyarcade.com
 *.wfhgames.com
 wfhgames.com
+thesmallmathidea.whatastupididea.com
 *.willinggames.com
 willinggames.com
 *.wirekaz.com
@@ -3335,6 +3349,7 @@ escaperoad-unblocked.pages.dev
 euloge-arcade.pages.dev
 fallline-9zo.pages.dev
 falorant-5qk.pages.dev
+featherlauncher.pages.dev
 firewall-safe-games.pages.dev
 fit-together-games.pages.dev
 five-nights-at-freddys.pages.dev
@@ -3929,8 +3944,10 @@ xy.ricas.eu
 babo.syn-ack.eu
 flver.syn-ack.eu
 kite.syn-ack.eu
+lunar.syn-ack.eu
 onyx.syn-ack.eu
 qasar.syn-ack.eu
+space.syn-ack.eu
 strob.syn-ack.eu
 studyhub.syn-ack.eu
 sumi.syn-ack.eu
@@ -3940,6 +3957,7 @@ ski.becker.foo
 *.1v1lol.fr
 1v1lol.fr
 housingsociety.20hr53.fr
+readingclass.20hr53.fr
 *.dialactal.fr
 dialactal.fr
 *.mapguesser.fr
@@ -4156,6 +4174,9 @@ block.si.ridgewoodistrict.help
 alern.schoools.homes
 nichestudies.govt.hu
 science-tungtung.govt.hu
+taxes.govt.hu
+xn--qcka1pmc0174d7wta.govt.hu
+xn--sg4a9a4a5j3i.govt.hu
 poly2.benlaunches.icu
 watch.benlaunches.icu
 hba2335.adiwarna.id
@@ -4884,6 +4905,7 @@ fairytale-studios.github.io
 faisalnadeem470056-debug.github.io
 fancy-pantsadventure.github.io
 fanelli-tech.github.io
+fangchenantek.github.io
 farland-games-unblocked.github.io
 fdfdsfadf.github.io
 fengyiqicoder.github.io
@@ -6567,6 +6589,7 @@ away.surukle.me
 *.unblocked-games.me
 unblocked-games.me
 rookis.vipnft.me
+studychemistry.vipnft.me
 *.maths.media
 maths.media
 classroom.the-game-vault.men
@@ -6628,6 +6651,8 @@ fththfdrhtddhtgr.b-cdn.net
 fvsedgrdtgerrt.b-cdn.net
 ghfdrsd.b-cdn.net
 homeworkpad.b-cdn.net
+icecreamyouscream.b-cdn.net
+ironoxide.b-cdn.net
 ivory11.b-cdn.net
 kfmsdkm.b-cdn.net
 learnspace9.b-cdn.net
@@ -6638,6 +6663,7 @@ notebookhub.b-cdn.net
 pank.b-cdn.net
 peak10.b-cdn.net
 pine14.b-cdn.net
+pizzatime.b-cdn.net
 quizpractice.b-cdn.net
 revisionpad.b-cdn.net
 sable8.b-cdn.net
@@ -7200,6 +7226,7 @@ securlygeneral.mycrossfire.net
 mywordle.net
 *.nativegames.net
 nativegames.net
+sushi.nigami.net
 *.northstarprime.net
 northstarprime.net
 *.optijuegos.net
@@ -7227,6 +7254,7 @@ retrobowls.net
 retrobowlunblocked.net
 *.run3unblocked.net
 run3unblocked.net
+tutorhelpdesk.seburn.net
 *.slopeunblocked76.net
 slopeunblocked76.net
 *.soccer-random.net
@@ -7245,6 +7273,7 @@ steal-a-brainrot.net
 stickmanhook.net
 *.stickmerge.net
 stickmerge.net
+bull-fun.stockfun.net
 playbull.stockfun.net
 *.studyportal-pathforhelp.net
 studyportal-pathforhelp.net
@@ -7829,6 +7858,7 @@ playdaily.org
 playstrategy.org
 *.pokemontowerdefense.org
 pokemontowerdefense.org
+slungbung73tutoring.potomacriversafetycommittee.org
 remember-i.tried.potomacriversafetycommittee.org
 *.quackprep.org
 quackprep.org
@@ -7996,6 +8026,7 @@ watermelondrop.org
 watermelongames.org
 *.wheeliebike.org
 wheeliebike.org
+utopia.wimpify.org
 *.worldcupgames.org
 worldcupgames.org
 *.zohoho.org
@@ -8058,6 +8089,7 @@ snowrider3d.pro
 *.squid-game.pro
 squid-game.pro
 refugeehelp.axsetubal.pt
+xn--mgbaagc8aor2c6e0a.axsetubal.pt
 *.geometry.pw
 geometry.pw
 *.ptd.quest
@@ -8392,8 +8424,10 @@ unblockedgames76.us
 babo.urrutia.us
 flver.urrutia.us
 kite.urrutia.us
+lunar.urrutia.us
 onyx.urrutia.us
 qasar.urrutia.us
+soace.urrutia.us
 strob.urrutia.us
 *.wildcatstudio.us
 wildcatstudio.us

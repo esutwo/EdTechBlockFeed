@@ -67,12 +67,12 @@ games for school	17
 links for school	17
 chromebook gaming browsing etc	16
 unblocked games for school	16
-free unblocked	14
+free unblocked	15
+free unblocked games	14
 unblocked game	14
-free unblocked games	13
 unblocked gaming	13
+3 free unblocked games	12
 school chromebooks	12
-3 free unblocked games	11
 unblocked games website	11
 mystery unblocked	11
 unblocked website	11
@@ -81,13 +81,13 @@ school chromebook {year} gaming	10
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
 UCKq_bSh9ZFERcv6YVPWdE_Q	17	2026-12-15	caynine
-UCj7OncPzm-B2TLUiu4P4Hsw	16	2026-12-19	Yakton Games
+UCj7OncPzm-B2TLUiu4P4Hsw	17	2026-12-20	Yakton Games
 UCMN7quPhlO_GuN5YA4nmpvg	15	2026-12-15	Unblock Site
 UCm3HqPQ4kLEpOwjUxinnFPA	14	2026-12-19	Dr Niki
 UC6u6TM1sfl_gKwkJOnTaOnw	13	2026-12-15	Unblocked Games Classroom
-UCY1l4dll-5eJLywZLwJo3ow	12	2026-12-19	Xcloud (Ink Network)
+UCY1l4dll-5eJLywZLwJo3ow	13	2026-12-20	Xcloud (Ink Network)
+UCAV2yhlqJIod-WXIsXbpBkw	12	2026-12-20	Halcyon
 UCrKXHzMylZnNPcIRF2MoebQ	12	2026-12-18	Luck44🍀gvmt
-UCAV2yhlqJIod-WXIsXbpBkw	11	2026-12-19	Halcyon
 UC56NNsXxRLgiAwkzgzl2rJA	10	2026-12-19	RandomNoobWasTaken
 UCCSvKT14g-wgydKV8L36AEQ	10	2026-12-17	square hippo
 UCZtAt6R2VUzNw4NqS_dqE2w	10	2026-12-19	Secret Games
@@ -146,6 +146,7 @@ UCHgocz1BSY5_6egd_gBro9A	3	2026-12-19	Chartfall
 UCIYqzXHoFGo52-W6sdeP6NA	3	2026-12-18	xracky
 UCaQWTpwy0DLbAdMPErJEbfA	3	2026-12-18	ViceWala
 UChh8vqxQYBmwrBNV-LOlSXA	3	2026-12-16	Unblocked Game Galaxy
+UCt-iXMS-Ejs2LBsTQAlfdpg	3	2026-12-20	hansonitizer
 UC-DnYDWN8ejz2TQIykwskfg	2	2026-12-16	shushlad
 UC3VeRAtdJMjvVzpezE4UbzA	2	2026-12-17	Freaky Play
 UC4rA5UMCP5VmVUYKiL5HH-Q	2	2026-12-17	clarG
@@ -155,7 +156,6 @@ UCXRkQ1tSsDJ3AJ2sugH-hxA	2	2026-12-19	Unblocked Games
 UCmWtD5sHS8qX3vihY-D0gTw	2	2026-12-16	Z3RO
 UCqib_Gr4XrQ9mud4jsIfPdw	2	2026-12-18	Phantom Games
 UCs3za-3xz6kHaBERHfBe7fA	2	2026-12-17	Unblocked games
-UCt-iXMS-Ejs2LBsTQAlfdpg	2	2026-12-19	hansonitizer
 UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 
 # Videos removed after the collector read them (deleted, private or taken down).
