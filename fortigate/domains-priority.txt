@@ -3152,6 +3152,8 @@ learnbybuilding.dev
 libe.dev
 *.m-dash.dev
 m-dash.dev
+*.manalens.dev
+manalens.dev
 *.monoxide.dev
 monoxide.dev
 mga-shadow-03.myaddr.dev
@@ -4260,6 +4262,7 @@ www.610update.104-243-38-18.backname.io
 650update.104-243-38-18.backname.io
 dauafupdate.104-243-38-18.backname.io
 www.dauafupdate.104-243-38-18.backname.io
+notexists210update.104-243-38-18.backname.io
 0dev.update.104-243-38-18.backname.io
 mvd.0dev.update.104-243-38-18.backname.io
 0uxsocen.update.104-243-38-18.backname.io
@@ -4554,6 +4557,7 @@ abisdbest.github.io
 accessgames.github.io
 aciderix.github.io
 ad3333m.github.io
+adarshprabhu31.github.io
 adfree-sz-games.github.io
 adventure2gameonline.github.io
 ai-fam-coders.github.io
