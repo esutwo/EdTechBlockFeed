@@ -4202,6 +4202,8 @@ eaglercraft.in
 thinking.night.isroot.in
 *.play123.in
 play123.in
+*.prahladsingh.in
+prahladsingh.in
 demos.trev.in
 games.abdullahbinfahad.info
 *.classroom6x.info

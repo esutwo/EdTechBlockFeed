@@ -88,11 +88,11 @@ UC6u6TM1sfl_gKwkJOnTaOnw	13	2026-12-15	Unblocked Games Classroom
 UCAV2yhlqJIod-WXIsXbpBkw	13	2026-12-20	Halcyon
 UCY1l4dll-5eJLywZLwJo3ow	13	2026-12-20	Xcloud (Ink Network)
 UCrKXHzMylZnNPcIRF2MoebQ	12	2026-12-18	Luck44🍀gvmt
+UCpo2WYwG2Xge-1nfuVb8Tbw	11	2026-12-20	Larp Legend
 UC56NNsXxRLgiAwkzgzl2rJA	10	2026-12-19	RandomNoobWasTaken
 UCCSvKT14g-wgydKV8L36AEQ	10	2026-12-17	square hippo
 UCZtAt6R2VUzNw4NqS_dqE2w	10	2026-12-19	Secret Games
 UCnE2iGXPlsgJJnvZscD3TYA	10	2026-12-15	AIGAMESNET
-UCpo2WYwG2Xge-1nfuVb8Tbw	10	2026-12-19	Larp Legend
 UC90B1DjihRKajJ3AzBpGWeA	9	2026-12-19	Orbital Games
 UCgP0qBMt1XMHPMY-vlHBYxg	9	2026-12-19	TeddiTechz
 UCquMaheFiQxPeRelpcWOzeA	9	2026-12-19	Honex-49
@@ -147,6 +147,7 @@ UCIYqzXHoFGo52-W6sdeP6NA	3	2026-12-18	xracky
 UCaQWTpwy0DLbAdMPErJEbfA	3	2026-12-18	ViceWala
 UChh8vqxQYBmwrBNV-LOlSXA	3	2026-12-16	Unblocked Game Galaxy
 UCt-iXMS-Ejs2LBsTQAlfdpg	3	2026-12-20	hansonitizer
+UCyB-aAIGV4M1uLb9oTxALdA	3	2026-12-20	LoganUBG
 UC-DnYDWN8ejz2TQIykwskfg	2	2026-12-16	shushlad
 UC3VeRAtdJMjvVzpezE4UbzA	2	2026-12-17	Freaky Play
 UC4rA5UMCP5VmVUYKiL5HH-Q	2	2026-12-17	clarG
@@ -159,7 +160,6 @@ UCmWtD5sHS8qX3vihY-D0gTw	2	2026-12-16	Z3RO
 UCqib_Gr4XrQ9mud4jsIfPdw	2	2026-12-18	Phantom Games
 UCs3za-3xz6kHaBERHfBe7fA	2	2026-12-17	Unblocked games
 UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
-UCyB-aAIGV4M1uLb9oTxALdA	2	2026-12-20	LoganUBG
 
 # Videos removed after the collector read them (deleted, private or taken down).
 # Their links were already handed to the filters.
