@@ -68,22 +68,22 @@ links for school	17
 chromebook gaming browsing etc	16
 unblocked games for school	16
 free unblocked	15
+unblocked gaming	15
 free unblocked games	14
 unblocked game	14
-unblocked gaming	13
+school chromebooks	13
 3 free unblocked games	12
 unblocked games website	12
-school chromebooks	12
 unblocked website	12
-mystery unblocked	11
-school chromebook {year} gaming	10
+school chromebook {year} gaming	11
+unblocked gaming website	11
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
 UCKq_bSh9ZFERcv6YVPWdE_Q	17	2026-12-15	caynine
 UCj7OncPzm-B2TLUiu4P4Hsw	17	2026-12-20	Yakton Games
+UCm3HqPQ4kLEpOwjUxinnFPA	16	2026-12-20	Dr Niki
 UCMN7quPhlO_GuN5YA4nmpvg	15	2026-12-15	Unblock Site
-UCm3HqPQ4kLEpOwjUxinnFPA	14	2026-12-19	Dr Niki
 UC6u6TM1sfl_gKwkJOnTaOnw	13	2026-12-15	Unblocked Games Classroom
 UCAV2yhlqJIod-WXIsXbpBkw	13	2026-12-20	Halcyon
 UCY1l4dll-5eJLywZLwJo3ow	13	2026-12-20	Xcloud (Ink Network)
@@ -94,36 +94,38 @@ UCCSvKT14g-wgydKV8L36AEQ	10	2026-12-17	square hippo
 UCZtAt6R2VUzNw4NqS_dqE2w	10	2026-12-19	Secret Games
 UCnE2iGXPlsgJJnvZscD3TYA	10	2026-12-15	AIGAMESNET
 UC90B1DjihRKajJ3AzBpGWeA	9	2026-12-19	Orbital Games
+UCW7-y5r0IrqTOTPGIMQTh6A	9	2026-12-20	Historias Mafiosas
 UCgP0qBMt1XMHPMY-vlHBYxg	9	2026-12-19	TeddiTechz
 UCquMaheFiQxPeRelpcWOzeA	9	2026-12-19	Honex-49
 UCv2E5ffNxHmxtUvj_lssWgQ	9	2026-12-17	offaniche
+UCzd54wNuNpnFLGK4zsaM6cw	9	2026-12-20	MiniViral
+UC1huXyQF0nXQqdlM8Zxy00g	8	2026-12-20	Cromebook 1
 UC7p7x4e5EFtblmqQe3smvRA	8	2026-12-15	Unblocked Arcade
+UC86j9uxiHpWDBCU4foYS7LQ	8	2026-12-20	Arcadino
 UCBgvmrFtJj2tM4xUhokiZ4A	8	2026-12-17	Purple Clash X
 UCJ6-81NVuKHUAZllOcygTGA	8	2026-12-18	Playmap Gaming
-UCW7-y5r0IrqTOTPGIMQTh6A	8	2026-12-19	Historias Mafiosas
-UCzd54wNuNpnFLGK4zsaM6cw	8	2026-12-19	MiniViral
+UCLRM_PfQi2BGFsqVyDgH7Sg	8	2026-12-20	Bloom Therapy
 UC-gRgwT_CRn-SP5vMKDzDMg	7	2026-12-18	Bull-33
-UC1huXyQF0nXQqdlM8Zxy00g	7	2026-12-19	Cromebook 1
-UC86j9uxiHpWDBCU4foYS7LQ	7	2026-12-19	Arcadino
 UC8cyf8lem5M2R40vQ9uEp4w	7	2026-12-15	Macrolo
+UC9k2CLj2BMC9zPr8WUJ9PQQ	7	2026-12-20	Mahel
 UCLDQA3YABup_PkBPc9VQDkQ	7	2026-12-18	WireKaz - Best unblocked games 
-UCLRM_PfQi2BGFsqVyDgH7Sg	7	2026-12-19	Bloom Therapy
 UCrn27wbkGa_32-APv4EzZxQ	7	2026-12-19	Canguro Math
-UC9k2CLj2BMC9zPr8WUJ9PQQ	6	2026-12-19	Mahel
+UC3NeuNigMypYmn45Fgdkqlg	6	2026-12-20	Fhgfvj
+UC6-RMWEX33q2Jqp5WG_TtKg	6	2026-12-20	Dera
 UCFPONDHyefpy0rQx3jWAqQw	6	2026-12-19	LIGHTSPEED ZONE
 UCLQn6HK6qpx9CVByELoR80Q	6	2026-12-19	AWS unblocked 
 UCQ6L1pWYUV-cJVY2rMg8KOQ	6	2026-12-19	ProxyPro
+UCSYYL7wIE0zC0P8mEir_CUQ	6	2026-12-20	crypto analysis live  
 UCShAj8m6NNiAZPY4ToqSK-w	6	2026-12-18	Tech insider 
 UCaHxh_suH2QnI7fZ8BVZ5oA	6	2026-12-17	Nexora
 UCcDBokDZCw0twwpwTqSINAw	6	2026-12-18	Totally Science
 UCdGQD7mMhSc2pBbfMVdpKiA	6	2026-12-18	Duckmath Games
 UC2ixAOC8VAGQPqVj09Dg9pA	5	2026-12-18	Galatrix
-UC3NeuNigMypYmn45Fgdkqlg	5	2026-12-19	Fhgfvj
 UC51uj1OPvyMjxkfOXqcx7xA	5	2026-12-17	cromebook 1
-UC6-RMWEX33q2Jqp5WG_TtKg	5	2026-12-19	Dera
+UCKB5H7PogGR1--lOlQk6KjQ	5	2026-12-20	cryptohit
 UCO3KwL3f_u7u0Xq7V5lRyxg	5	2026-12-18	werid
-UCSYYL7wIE0zC0P8mEir_CUQ	5	2026-12-19	crypto analysis live  
 UCTfPtnKzvF4RqXOLCfvpUeA	5	2026-12-18	HH GRACE
+UCazFPjoou7j5Uk-NUhBYZ7g	5	2026-12-20	Become intrested
 UCb7rllTPaHB2VGOylr0NvnQ	5	2026-12-18	Christopher 2U
 UCbqjEcUqWhA9srHKwavvVHw	5	2026-12-17	Unblocked Links for YOU
 UCd8cM1c1pWSQ3aoISqjlwCw	5	2026-12-17	Online Games io
@@ -135,8 +137,6 @@ UCvt2HBVcz-d6Fa5vW8vD8Zg	5	2026-12-18	ManiMan
 UCFiUkIEgXLEzDxrgMYF2-ww	4	2026-12-17	--𝙴𝚡𝚊𝚜™--
 UCHOdzXfr4SCKsbMfLyh1rOQ	4	2026-12-19	Fearlyss Game
 UCISu3TDDGnDX1C9IzqC3p6Q	4	2026-12-15	Cruzeprods!
-UCKB5H7PogGR1--lOlQk6KjQ	4	2026-12-19	cryptohit
-UCazFPjoou7j5Uk-NUhBYZ7g	4	2026-12-19	Become intrested
 UCgvvRo1zM_yTbueTaoBKSVw	4	2026-12-18	UnblockedGamesLegend
 UClRfhbf3Er6Br4RkEuz0k4g	4	2026-12-15	Teddo 
 UC3KyvEjjNDj-4StVLDs5DdA	3	2026-12-15	I Wanna Be Famous
@@ -164,6 +164,8 @@ UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 # Videos removed after the collector read them (deleted, private or taken down).
 # Their links were already handed to the filters.
 # removed	video_id	first_seen	channel_id	title	hosts
+2026-12-20	Uv0N1byr7zc	2026-12-18	UCAYlBjpLCMLp8arzY9CgB4g	subscribe plssss for more #proxies #unblocked	
+2026-12-20	Rg2A0HjMgiU	2026-12-18	UCAYlBjpLCMLp8arzY9CgB4g	follow for more linkssssss #proxies #unblocked	
 2026-12-20	hVR9MLIXge4	2026-12-19	UCh9ddSaIMDLFloNG8nuNuMQ	Unblocked links on school computer #fypシ゚viral	
 2026-12-19	x7XupfmjlTY	2026-12-18	UCzjgwMwseTW694kBX-okZ2g	How To Get Unblocked Sites At School	
 2026-12-19	aQWHKLfetWk	2026-12-17	UC51uj1OPvyMjxkfOXqcx7xA	How To UNBLOCK Websites On School Chromebook 2026	elffix.com
