@@ -107,6 +107,7 @@ ares.imexsac.com	confirmed	different-servers-than-parent	aggregator:https://raw.
 aria.joeliriano.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 arsenic.smartfoloo.space	confirmed	different-servers-than-parent	github:smartfoloo/arsenic
 assar.languageandthought.com	confirmed	different-servers-than-parent	youtube:azF3aFmgf7Q
+astra-games.ycombinator.com	pending	different-servers-than-parent	github-readme:aigameshq/awesome-astra-games
 atom.fuckwikia.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 atop.pixelfucker.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 au.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -270,6 +271,7 @@ docs.crllect.dev	confirmed	cname->proxdocs.pages.dev,different-servers-than-pare
 docs.zokogames.com	confirmed	different-servers-than-parent	redirect:zokogames.com
 dogey-dogcare.tehachapisportsmanclub.com	confirmed	different-servers-than-parent	youtube:nFO2y9n4Boc
 dphckbc9.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+dracarys.scottsun.io	pending	cname->scottstts.github.io	github-readme:aigameshq/awesome-astra-games
 dreams.night.int.yt	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 duck.coldcallbot.com	confirmed	different-servers-than-parent	list:josuha-games
 duck.freezenova.chat	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -326,14 +328,17 @@ ford.setto.cl	confirmed	different-servers-than-parent	aggregator:https://raw.git
 formula.glamourfreaks.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 fortiguardsucks.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 foxes.computersforpeace.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+fps.ericli.io	pending	cname->oq1e5yj.fps-east-1fd2dc6f.fly.dev,different-servers-than-parent	github-readme:aigameshq/awesome-astra-games
 free.drzags.com	confirmed	different-servers-than-parent	youtube:h_OgHGklLRo
 friend.learn-math.space	pending	different-servers-than-parent	youtube:ksJN5ShhbbU
 frog.hpsschools.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 fsdoifasfiao.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 full.boxathome.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 fyxogsit.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+game.ocpaddler.com	pending	different-servers-than-parent	github-readme:aigameshq/awesome-astra-games
 games.abdullahbinfahad.info	confirmed	cname->abdullahbinfahad.github.io	github:abdullahbinfahad/Online-Fun-Games
 games.aiandsons.io	confirmed	different-servers-than-parent	github:LEnc95/games.aiandsons.io
+games.aretebase.com	pending	cname->aretebase-games.pages.dev,different-servers-than-parent	github-readme:aigameshq/awesome-astra-games
 games.beginnersblog.org	confirmed	different-servers-than-parent	github-readme:JackChen-me/awesome-gpt-6.3-astra-games
 games.duodev.in	confirmed	different-servers-than-parent	github-readme:drewbitt/browser-game-night
 games.mynewwish.com	confirmed	different-servers-than-parent	github:MyNewWish/games
@@ -393,6 +398,7 @@ isxtqtd4tnd8993e.097705370532dev.update.asdf.loseyourip.com	confirmed	different-
 ixlwork.storage.googleapis.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 j4lm55jgca.e1racecar.com	confirmed	different-servers-than-parent	youtube:4hxVmGem9IQ
 jagjy.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+jelly.scottsun.io	pending	cname->scottstts.github.io	github-readme:aigameshq/awesome-astra-games
 jzxgm.tozsugianto.com	confirmed	different-servers-than-parent	youtube:0QWi8UAr2gA
 keepcontent.gd1code.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 kisida-u-1.hospitaldelninodif.gob.mx	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -438,6 +444,7 @@ m05atbkv40hy1g6y.update.asdf.loseyourip.com	confirmed	different-servers-than-par
 mail.portal.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 makes.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 mango.inmobiliariamardelplata.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+maple.scottsun.io	pending	cname->scottstts.github.io	github-readme:aigameshq/awesome-astra-games
 masterenglish.zmengames.com	confirmed	different-servers-than-parent	youtube:h_OgHGklLRo
 math-sch.inmobiliariamardelplata.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 math-school.dila.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
