@@ -2450,6 +2450,8 @@ utopia.ragtopvintage.com
 store.raidshadowlegends.com
 *.rapidwebapp.com
 rapidwebapp.com
+*.ratlearn.com
+ratlearn.com
 *.ravalmatic.com
 ravalmatic.com
 *.reberhardt.com
@@ -3111,6 +3113,7 @@ extraordinary-red-tq1zoybi-dpxed1o0jsqi.edgeone.dev
 fkbfklhhjjhjfhjgb-dp2vsrot4npc.edgeone.dev
 fvfsvfdvfrbgg-dp1sn6irm9t3.edgeone.dev
 ggggggggggjsfdxioyhzhyhupiybg-dp3esrne343m.edgeone.dev
+inner-brown-3okztl85-dp3i70kvzrtq.edgeone.dev
 jakdoessnaks-dpvrwyi52ili.edgeone.dev
 lecky-movies-dprj2augruvv.edgeone.dev
 lecky-os123-dpa74iyw8mib.edgeone.dev
@@ -3333,6 +3336,7 @@ eaglercraftx1-8.pages.dev
 eaglercraftz.pages.dev
 eagxlauncher.pages.dev
 eduacademy-en.pages.dev
+education-3fn.pages.dev
 edugames-ja.pages.dev
 edulab-en.pages.dev
 eduplay-es.pages.dev
@@ -4552,6 +4556,7 @@ among-usunblocked.github.io
 amongus-games.github.io
 amongusunblocked.github.io
 anapier26.github.io
+andeplane.github.io
 andremorata.github.io
 andrewc776.github.io
 andrewclark3244.github.io
@@ -5143,6 +5148,7 @@ klo773.github.io
 knivesio.github.io
 komye-east.github.io
 koraydozdemir-commits.github.io
+kree25208-byte.github.io
 krillekz.github.io
 krish2248.github.io
 krishthesmart.github.io
@@ -5205,6 +5211,7 @@ minecraft-eaglercraft.github.io
 minecraft-free-online.github.io
 minecraft-unblocked6x.github.io
 minecraftoneblockonline.github.io
+minegamejs.github.io
 minesweeper-unblocked.github.io
 minibattles.github.io
 miractr.github.io
@@ -5627,6 +5634,7 @@ tanukisunsetgame.github.io
 tap-road.github.io
 task4z.github.io
 tbg95co.github.io
+tdg67.github.io
 techarb2.github.io
 techyshahid.github.io
 teddblue.github.io
@@ -6649,6 +6657,7 @@ frogfrog.b-cdn.net
 frost47.b-cdn.net
 fththfdrhtddhtgr.b-cdn.net
 fvsedgrdtgerrt.b-cdn.net
+galliumos.b-cdn.net
 ghfdrsd.b-cdn.net
 homeworkpad.b-cdn.net
 icecreamyouscream.b-cdn.net
@@ -7352,6 +7361,8 @@ river.wave.bhimupadhyaya.com.np
 bull.bkartgallery.com.np
 bestspark.windowpublication.com.np
 no.maryadafoundation.org.np
+*.blockpuzzletorture.one
+blockpuzzletorture.one
 bloxy.googleclassroom.one
 *.monkeymart.one
 monkeymart.one
@@ -7478,6 +7489,7 @@ update.dev.login.bebanndakorou-scandj.accesscam.org
 admin.www.login.bebanndakorou-scandj.accesscam.org
 api.www.login.bebanndakorou-scandj.accesscam.org
 2update.poc-cicd.bebanndakorou-scandj.accesscam.org
+update.dev.qa-jenkins.bebanndakorou-scandj.accesscam.org
 update.en.we.bebanndakorou-scandj.accesscam.org
 update.ww.bebanndakorou-scandj.accesscam.org
 5update.beta.wwwapp.bebanndakorou-scandj.accesscam.org
