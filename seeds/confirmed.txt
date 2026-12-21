@@ -209,3 +209,20 @@ work.geo-sistemas.com.ar                                  # 2026-12-18 review: s
 helpmeid.github.io                                        # 2026-12-18 review: /Discard/ is a games hub (game cards, game modal, gamepad tools); fingerprint lapsed, kept blocked
 bythomas.co.uk                                            # 2026-12-18 review: "ByThomas Games" daily browser games and puzzles site; fingerprint lapsed, kept blocked
 picguessr.io                                              # 2026-12-18 review: "Picguessr" character-guessing browser game; fingerprint lapsed, kept blocked
+# 2026-12-21 review
+8bitgentleman.github.io                                   # 2026-12-21 review: /powderline/ is "Powderline", a 3D snowboarding browser game; fingerprint lapsed, kept blocked
+afterlight-piscine-des-ormes.openai.chatgpt.site          # 2026-12-21 review: "Afterlight" 3D exploration game app on chatgpt.site (new game / save / VR controls)
+beehints.com                                              # 2026-12-21 review: Spelling Bee-style daily word game ("Play free", unlimited mode) plus hints; fingerprint lapsed, kept blocked
+cryptoman-ship-it.github.io                               # 2026-12-21 review: /kaltfront/ is "Kaltfront", a 3D browser game prototype; fingerprint lapsed, kept blocked
+cxkki.github.io                                           # 2026-12-21 review: /pusula-arena/ is "Pusula Arena", a free 3D pirate fighting game; fingerprint lapsed, kept blocked
+d1tpxtk5zfdapv.cloudfront.net                             # 2026-12-21 review: "Strawberri Study Portal" decoy (same page as the strawberri-261207-0dev11 bucket); kept blocked
+dkcvfn1433o8l.cloudfront.net                              # 2026-12-21 review: same "Strawberri Study Portal" decoy page, byte-identical; kept blocked
+ivory-yard-g0ehzl.s3.us-west-1.amazonaws.com              # 2026-12-21 review: same "Strawberri Study Portal" decoy page in its own S3 bucket, byte-identical; kept blocked
+labs.mesmotronic.com                                      # 2026-12-21 review: /web-doom/ is a playable DOOM port (WebDOOM); dedicated game page on a labs subdomain
+play.puup.si                                              # 2026-12-21 review: "Combat Online" Unity WebGL browser shooter; fingerprint lapsed, kept blocked
+strawbloom.s3.dualstack.us-east-1.amazonaws.com           # 2026-12-21 review: "strawbloom" bucket that served a loader SVG from a bypass video; now private (403), kept blocked
+strawbloom.s3.us-east-1.amazonaws.com                     # 2026-12-21 review: same "strawbloom" bucket (regional name); now private (403), kept blocked
+tomlee2013.github.io                                      # 2026-12-21 review: /last-train-0317/ is "LAST TRAIN 03:17", a zombie survival browser game; fingerprint lapsed, kept blocked
+unblockedgames76-xia.blogspot.com                         # 2026-12-21 review: "Unblocked Games 76 Xia" game blog; fingerprint check rate-limited (429), kept blocked
+utopiaweb.s3.amazonaws.com                                # 2026-12-21 review: "Utopia" proxy bucket from a bypass video; now private (403), kept blocked
+vortex.damarkerxd.workers.dev                             # 2026-12-21 review: "Blockyard" multiplayer block-building browser game; fingerprint lapsed, kept blocked

@@ -33,3 +33,7 @@ s3.amazonaws.com/educationate
 s3.us-west-1.amazonaws.com/strawberri-261207-0dev11
 # 2026-12-18 review: user folder on the site builder's file storage serving a "Galaxy" proxy SVG loader titled "Home - Classroom" (service worker)
 origin.secure.website/wscfus/10834868/
+# 2026-12-21 review: path-style URL of the "strawbloom" bucket (loader from a bypass video; now private); kept blocked
+s3.dualstack.us-east-1.amazonaws.com/strawbloom
+# 2026-12-21 review: path-style URL of the same "strawbloom" bucket; kept blocked
+s3.us-east-1.amazonaws.com/strawbloom
