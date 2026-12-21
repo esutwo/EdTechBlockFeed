@@ -2359,6 +2359,8 @@ playpocketqb.com
 playproracer.com
 *.playretrobowl.com
 playretrobowl.com
+*.playsamefive.com
+playsamefive.com
 *.playschoolgames.com
 playschoolgames.com
 *.playshellshockers.com
@@ -4055,6 +4057,8 @@ vibecode.game
 aiarcade.games
 *.anywordle.games
 anywordle.games
+*.awesomeastra.games
+awesomeastra.games
 *.bestdaily.games
 bestdaily.games
 publishers.bitbite.games
@@ -4771,6 +4775,7 @@ clever-portal.github.io
 clickacookie.github.io
 cluster-rush-games.github.io
 cluster-rush-online.github.io
+cnedwin.github.io
 codergautam.github.io
 coinupbtc.github.io
 coldbrewofficial.github.io
@@ -8268,6 +8273,7 @@ nightline-coast-drive.basicdough1.chatgpt.site
 last-signal-shibuya.blackabode4.chatgpt.site
 monaco-riviera-time-trial.brainy-rice-4552.chatgpt.site
 inkbloom.contenthornbill32.chatgpt.site
+evloong.crdc95k4nj.chatgpt.site
 yuanghai-ocean-voyage.curvedfolio19.chatgpt.site
 nordschleife-time-attack.davidiach.chatgpt.site
 body-atlas-drift.divyaansh.chatgpt.site

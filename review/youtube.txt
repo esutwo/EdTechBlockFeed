@@ -63,16 +63,16 @@ school chromebook games	32
 school chromebook gaming	22
 opens school chromebook games	21
 school chromebook gaming browsing	21
+free unblocked	18
 games for school	17
 links for school	17
-free unblocked	17
+unblocked website	17
 chromebook gaming browsing etc	16
 unblocked games for school	16
-unblocked website	16
-free unblocked games	15
+free unblocked games	16
 unblocked game	15
 unblocked gaming	15
-3 free unblocked games	13
+3 free unblocked games	14
 unblocked games website	13
 school chromebooks	13
 school chromebook {year} gaming	12
@@ -80,20 +80,20 @@ unblocked gaming website	11
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
-UCj7OncPzm-B2TLUiu4P4Hsw	18	2026-12-20	Yakton Games
+UCj7OncPzm-B2TLUiu4P4Hsw	19	2026-12-21	Yakton Games
 UCKq_bSh9ZFERcv6YVPWdE_Q	17	2026-12-15	caynine
 UCm3HqPQ4kLEpOwjUxinnFPA	16	2026-12-20	Dr Niki
 UCMN7quPhlO_GuN5YA4nmpvg	15	2026-12-15	Unblock Site
+UCAV2yhlqJIod-WXIsXbpBkw	14	2026-12-21	Halcyon
+UCY1l4dll-5eJLywZLwJo3ow	14	2026-12-21	Xcloud (Ink Network)
 UC6u6TM1sfl_gKwkJOnTaOnw	13	2026-12-15	Unblocked Games Classroom
-UCAV2yhlqJIod-WXIsXbpBkw	13	2026-12-20	Halcyon
-UCY1l4dll-5eJLywZLwJo3ow	13	2026-12-20	Xcloud (Ink Network)
-UCpo2WYwG2Xge-1nfuVb8Tbw	12	2026-12-20	Larp Legend
+UCpo2WYwG2Xge-1nfuVb8Tbw	13	2026-12-21	Larp Legend
 UCrKXHzMylZnNPcIRF2MoebQ	12	2026-12-18	Luck44🍀gvmt
 UC56NNsXxRLgiAwkzgzl2rJA	11	2026-12-20	RandomNoobWasTaken
+UC90B1DjihRKajJ3AzBpGWeA	10	2026-12-21	Orbital Games
 UCCSvKT14g-wgydKV8L36AEQ	10	2026-12-17	square hippo
 UCZtAt6R2VUzNw4NqS_dqE2w	10	2026-12-19	Secret Games
 UCnE2iGXPlsgJJnvZscD3TYA	10	2026-12-15	AIGAMESNET
-UC90B1DjihRKajJ3AzBpGWeA	9	2026-12-19	Orbital Games
 UCJ6-81NVuKHUAZllOcygTGA	9	2026-12-20	Playmap Gaming
 UCW7-y5r0IrqTOTPGIMQTh6A	9	2026-12-20	Historias Mafiosas
 UCgP0qBMt1XMHPMY-vlHBYxg	9	2026-12-19	TeddiTechz
