@@ -794,6 +794,8 @@ bestspark.sryze.cc
 unblocked-games.cc
 *.velara.cc
 velara.cc
+*.zem.cc
+zem.cc
 super.churchofsaintjohn.cfd
 sowepartnercapiche.clearbeat.cfd
 *.scramupdate.cfd
@@ -1144,6 +1146,8 @@ arcade.ashwinsathian.com
 askthew.com
 *.asmallworldcupunblocked.com
 asmallworldcupunblocked.com
+rook.assistenciapc.com
+truffle.assistenciapc.com
 *.astraclient.com
 astraclient.com
 poemspractice.atlconsultings.com
@@ -1956,6 +1960,7 @@ kongregate.com
 m8ne.kozow.com
 notexists9neexfpcjhdgtsco.dev.m8ne.kozow.com
 notexistsen.www.nuihythe.m8ne.kozow.com
+vhxxzzdciznuihythe.m8ne.kozow.com
 allow.krepche.com
 amazingtt.krepche.com
 bestspark.krepche.com
@@ -3446,6 +3451,7 @@ google-snake-mods-game.pages.dev
 google-snake-unblocked.pages.dev
 googledocsalt.pages.dev
 googlegames.pages.dev
+googlesites-awe.pages.dev
 googlesnakegame.pages.dev
 gotok-beta.pages.dev
 granny.pages.dev
@@ -6591,6 +6597,7 @@ doodoo.love
 1v1lol.me
 *.basketballstars.me
 basketballstars.me
+cinera.bine.me
 afro.carcano.me
 blew.carcano.me
 bomb.carcano.me
@@ -7550,6 +7557,7 @@ whm.097update.cyberspeedtech.accesscam.org
 9update.staging.cloudfart.cyberspeedtech.accesscam.org
 mvd.www.en.cyberspeedtech.accesscam.org
 ihgnotexists097update.cyberspeedtech.accesscam.org
+jihgnotexists097update.cyberspeedtech.accesscam.org
 0notexistsdev.update.cyberspeedtech.accesscam.org
 6www.10notexistswww.update.cyberspeedtech.accesscam.org
 65notexistsmvl.3dev.update.cyberspeedtech.accesscam.org
@@ -7779,6 +7787,7 @@ blog.free-dyndns.org
 math.free-dyndns.org
 *.freeboardgames.org
 freeboardgames.org
+notexistsnotexistsmvl.hakari.freeddns.org
 *.freedombrowser.org
 freedombrowser.org
 *.freegamestoplay.org
@@ -7849,6 +7858,7 @@ rb3hwx4r.lakehillpreschool.org
 arcs.largent.org
 giving.learn-turbo.org
 help.linkeducationproject.org
+cinera.localghost.org
 duck.mathlife.org
 *.mcphq.org
 mcphq.org
@@ -8518,6 +8528,7 @@ linewize.ferreindustrialtocome.com.ve
 gamemonetize.video
 *.algebra.vip
 algebra.vip
+proxy.micloud.website
 origin.secure.website
 *.classroom.wiki
 classroom.wiki
