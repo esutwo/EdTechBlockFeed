@@ -118,6 +118,7 @@ UCSYYL7wIE0zC0P8mEir_CUQ	7	2026-12-21	crypto analysis live
 UCShAj8m6NNiAZPY4ToqSK-w	7	2026-12-21	Tech insider 
 UCiCWHHXzUZNlw236ee43dHw	7	2026-12-21	Sk Techh
 UCrn27wbkGa_32-APv4EzZxQ	7	2026-12-19	Canguro Math
+UC2ixAOC8VAGQPqVj09Dg9pA	6	2026-12-21	Galatrix
 UCKB5H7PogGR1--lOlQk6KjQ	6	2026-12-21	cryptohit
 UCLQn6HK6qpx9CVByELoR80Q	6	2026-12-19	AWS unblocked 
 UCTfPtnKzvF4RqXOLCfvpUeA	6	2026-12-21	HH GRACE
@@ -128,7 +129,6 @@ UCcDBokDZCw0twwpwTqSINAw	6	2026-12-18	Totally Science
 UCdGQD7mMhSc2pBbfMVdpKiA	6	2026-12-18	Duckmath Games
 UCi1OPeClM4rFs4Xv7O1gm9A	6	2026-12-20	The_Somniva
 UCvt2HBVcz-d6Fa5vW8vD8Zg	6	2026-12-21	ManiMan
-UC2ixAOC8VAGQPqVj09Dg9pA	5	2026-12-18	Galatrix
 UC51uj1OPvyMjxkfOXqcx7xA	5	2026-12-17	cromebook 1
 UCO3KwL3f_u7u0Xq7V5lRyxg	5	2026-12-18	werid
 UCO4qv2StB4I0Q_L39cIHfCg	5	2026-12-21	SENDIT
@@ -151,8 +151,10 @@ UC3VeRAtdJMjvVzpezE4UbzA	3	2026-12-20	Freaky Play
 UCFZ4dstHXlZrTMU2R5AAMEQ	3	2026-12-19	robloxdevhelp
 UCHgocz1BSY5_6egd_gBro9A	3	2026-12-19	Chartfall
 UCIYqzXHoFGo52-W6sdeP6NA	3	2026-12-18	xracky
+UCbGyY8RetTq7XUolpjITRMw	3	2026-12-21	JEROX GAMING
 UCd4cdTMkm77RD3Y9byGaqCg	3	2026-12-21	ARIS FF
 UChh8vqxQYBmwrBNV-LOlSXA	3	2026-12-16	Unblocked Game Galaxy
+UCsy4QbEbugQRAgjEW-l51yw	3	2026-12-21	nicklepickles
 UC-DnYDWN8ejz2TQIykwskfg	2	2026-12-16	shushlad
 UC4rA5UMCP5VmVUYKiL5HH-Q	2	2026-12-17	clarG
 UC58yH19KjlC4BYdBAUFdBag	2	2026-12-20	Duckiezfr
@@ -163,10 +165,8 @@ UCMXJnFxq2DDQuUoVLs5DrwQ	2	2026-12-20	GooGooGagaSanta
 UCOJXV02xEUis8GgOrvKc1hw	2	2026-12-21	Zinda
 UCXRkQ1tSsDJ3AJ2sugH-hxA	2	2026-12-19	Unblocked Games
 UCZC4S0b7FJKq7DWRw-xCJwA	2	2026-12-21	Fatima Mails
-UCbGyY8RetTq7XUolpjITRMw	2	2026-12-21	JEROX GAMING
 UCmWtD5sHS8qX3vihY-D0gTw	2	2026-12-16	Z3RO
 UCs3za-3xz6kHaBERHfBe7fA	2	2026-12-17	Unblocked games
-UCsy4QbEbugQRAgjEW-l51yw	2	2026-12-21	nicklepickles
 UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 
 # Videos removed after the collector read them (deleted, private or taken down).

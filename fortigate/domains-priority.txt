@@ -982,7 +982,9 @@ aigameshare.com
 *.aisloparcade.com
 aisloparcade.com
 no.alalalal.com
+purz9dmi.allsafevideo.com
 readingclass.allsafevideo.com
+v94h4qd5tc.allsafevideo.com
 match-fire.alto-games.com
 vending-machine.alto-games.com
 algebranotebook.s3.amazonaws.com
@@ -1152,6 +1154,8 @@ arcade.ashwinsathian.com
 askthew.com
 *.asmallworldcupunblocked.com
 asmallworldcupunblocked.com
+bestaccountingclass.assistenciapc.com
+prepstudy.assistenciapc.com
 rook.assistenciapc.com
 truffle.assistenciapc.com
 *.astraclient.com
@@ -1301,6 +1305,7 @@ cargames247.com
 *.carnadogames.com
 carnadogames.com
 games.carrick7.com
+mathwhiz.cascadesterling.com
 *.catninja-unblocked.com
 catninja-unblocked.com
 game.cenaca.com
@@ -1521,6 +1526,7 @@ eggisthenewblack.com
 eggsarecool.com
 *.eggycarofficial.com
 eggycarofficial.com
+mindfulnursing.electricalone.com
 *.enclavegames.com
 enclavegames.com
 account.englishbridalcouture.com
@@ -1851,6 +1857,7 @@ solara.hciledcloud.com
 space.hciledcloud.com
 strobeeri.hciledcloud.com
 sumi.hciledcloud.com
+tt.hciledcloud.com
 ttt.hciledcloud.com
 utopia.hciledcloud.com
 voya.hciledcloud.com
@@ -1859,6 +1866,7 @@ bile.heliumcola.com
 *.herdgamesonline.com
 herdgamesonline.com
 hardle.herokuapp.com
+proreadinginstitute.hiddencuriosities.com
 *.highschoolmathteachers.com
 highschoolmathteachers.com
 *.highwayhesi.com
@@ -2505,6 +2513,7 @@ retrogames247.com
 *.retrogamesnexus.com
 retrogamesnexus.com
 duck.revenuegames.com
+smartstartedu.rexxyplus.com
 *.rhythm-games.com
 rhythm-games.com
 *.rifleshockey.com
@@ -7350,6 +7359,7 @@ speedstarsunblocked.net
 spelletjes.net
 *.stablehorde.net
 stablehorde.net
+bestlearnly.stcath.net
 *.steal-a-brainrot.net
 steal-a-brainrot.net
 *.stickmanhook.net
@@ -8227,6 +8237,7 @@ space.malenkiy-karavan.ru
 strob.malenkiy-karavan.ru
 study.malenkiy-karavan.ru
 triplet.malenkiy-karavan.ru
+tung.malenkiy-karavan.ru
 voya.malenkiy-karavan.ru
 flver.paladaomsk.ru
 losangeles.rezn.ru
@@ -8533,6 +8544,7 @@ mathclass.uk
 baba.icemail.me.uk
 bloc.icemail.me.uk
 prayer.altarworship.org.uk
+nutritionportal.amurt.org.uk
 *.ubgames.uk
 ubgames.uk
 *.dinosaurgame.us
