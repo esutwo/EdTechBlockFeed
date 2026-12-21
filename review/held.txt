@@ -8,32 +8,11 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
-8bitgentleman.github.io	2026-12-14	blocked, but the game fingerprint no longer matches	https://8bitgentleman.github.io/powderline/	https://8bitgentleman.github.io/powderline/ HTTP 200 title=''
-afterlight-piscine-des-ormes.openai.chatgpt.site	2026-12-14	blocked, but the game fingerprint no longer matches	https://afterlight-piscine-des-ormes.openai.chatgpt.site	https://afterlight-piscine-des-ormes.openai.chatgpt.site HTTP 200 title='Afterlight · Piscine des Ormes'
-beehints.com	2026-11-23	blocked, but the game fingerprint no longer matches	https://www.beehints.com/play	BeeHints'
-cryptoman-ship-it.github.io	2026-12-12	blocked, but the game fingerprint no longer matches	https://cryptoman-ship-it.github.io/kaltfront/	https://cryptoman-ship-it.github.io/kaltfront/ HTTP 200 title=''
-cxkki.github.io	2026-12-13	blocked, but the game fingerprint no longer matches	https://cxkki.github.io/pusula-arena/	https://cxkki.github.io/pusula-arena/ HTTP 200 title=''
-d1tpxtk5zfdapv.cloudfront.net	2026-12-07	blocked, but the game fingerprint no longer matches	https://d1tpxtk5zfdapv.cloudfront.net	https://d1tpxtk5zfdapv.cloudfront.net HTTP 200 title='Strawberri'
 d24k640is3gsmg.cloudfront.net	2026-12-21	stalled bypass-list site with registers a service worker	https://d24k640is3gsmg.cloudfront.net	https://d24k640is3gsmg.cloudfront.net HTTP 200 title='fern'
-dkcvfn1433o8l.cloudfront.net	2026-12-14	blocked, but the game fingerprint no longer matches	https://dkcvfn1433o8l.cloudfront.net/	https://dkcvfn1433o8l.cloudfront.net/ HTTP 200 title='Strawberri'
 friv.com	2026-12-15	friv.com is a top-10000 site (Tranco #7757); confirm manually	https://friv.com/	Juegos]' strong=['/games/blumgislime/index.html', 'play free online games', 'ruffle', 'unblocked games'] weak=['2048', 'bas
 gremlin-child-studios.my.canva.site	2026-12-15	canva.site is a top-10000 site (Tranco #3144); confirm manually	https://gremlin-child-studios.my.canva.site/	https://gremlin-child-studios.my.canva.site/ title='Unblocked Games Made Avalible' strong=['eaglercraft', 'unblocked games'] weak=['games', 'geometry dash', 'minecraft', 'pokemon', 'run 3'] proxy=[]
 instructure.storage.googleapis.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://instructure.storage.googleapis.com/index.svg	https://instructure.storage.googleapis.com/index.svg svg foreignObject=True xhtml=True fullview=True active=['<script', "createelement('scrip", 'location.replace']
-ivory-yard-g0ehzl.s3.us-west-1.amazonaws.com	2026-12-14	blocked, but the game fingerprint no longer matches	https://ivory-yard-g0ehzl.s3.us-west-1.amazonaws.com/index.html	https://ivory-yard-g0ehzl.s3.us-west-1.amazonaws.com/index.html HTTP 200 title='Strawberri'
 ixlwork.storage.googleapis.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://ixlwork.storage.googleapis.com/	https://ixlwork.storage.googleapis.com/ title='' strong=['3kh0', 'gnmath', 'selenite', 'truffled'] weak=['games', 'minecraft'] proxy=['/baremux/index.js', '/libcurl/index.mjs', '/scram/scramjet']
-labs.mesmotronic.com	2026-12-18	possible domain shadowing (cname->mesmotronic.github.io), no fingerprint yet	https://labs.mesmotronic.com/web-doom/	https://labs.mesmotronic.com/web-doom/ HTTP 200 title='WebDOOM by Neil Rackett'
-link.springer.com	2026-12-19	springer.com is a top-10000 site (Tranco #304); confirm manually	https://link.springer.com/article/10.1007/s42401-026-00510-0	https://link.springer.com/article/10.1007/s42401-026-00510-0?error=cookies_not_supported&code=7bcbf1e5-77a8-425a-8933-560d2628c415 title='Transient thermodynamic-dynamic modeling and exergy analysis o
-openassets.antgames.ai	2026-12-14	blocked, but the game fingerprint no longer matches	https://openassets.antgames.ai/	Ant Games'
-play.puup.si	2026-12-14	blocked, but the game fingerprint no longer matches	https://play.puup.si/	https://play.puup.si/ HTTP 200 title='Combat Online'
 play.unity.com	2026-12-14	unity.com is a top-10000 site (Tranco #2158); confirm manually	https://play.unity.com/en/games/5c950d1a-4c72-4a25-9a55-4049d97e0c12/gta7	Made with Unity Spark' strong=[] weak=['games', 'leaderboard', 'n64'] proxy=[]
 poki.us.org	2026-12-15	us.org is a top-10000 site (Tranco #7444); confirm manually	https://poki.us.org/	https://poki.us.org/ title='Poki - Play Online Games for Free' strong=['games unblocked'] weak=['2048', 'basketball stars', 'cookie clicker', 'games', 'leaderboard'] proxy=[]
-rupertgermann.github.io	2026-12-13	blocked, but the game fingerprint no longer matches	https://rupertgermann.github.io/pi-agent-tests/	https://rupertgermann.github.io/pi-agent-tests/ HTTP 200 title=''
-s3.dualstack.us-east-1.amazonaws.com/strawbloom	2026-12-14	blocked, but the game fingerprint no longer matches	https://s3.dualstack.us-east-1.amazonaws.com/strawbloom/index.html	HTTP 403
-s3.us-east-1.amazonaws.com/strawbloom	2026-12-14	blocked, but the game fingerprint no longer matches	https://s3.us-east-1.amazonaws.com/strawbloom/index.html	HTTP 403
-strawbloom.s3.dualstack.us-east-1.amazonaws.com	2026-12-14	blocked, but the game fingerprint no longer matches	https://strawbloom.s3.dualstack.us-east-1.amazonaws.com/index.html	HTTP 403
-strawbloom.s3.us-east-1.amazonaws.com	2026-12-14	blocked, but the game fingerprint no longer matches	https://strawbloom.s3.us-east-1.amazonaws.com/index.html	HTTP 403
-tomlee2013.github.io	2026-12-13	blocked, but the game fingerprint no longer matches	https://tomlee2013.github.io/last-train-0317/	LAST TRAIN 03:17'
-unblockedgames76-xia.blogspot.com	2026-12-06	blocked, but the game fingerprint no longer matches	https://unblockedgames76-xia.blogspot.com/	HTTP 429
-utopiaweb.s3.amazonaws.com	2026-12-12	blocked, but the game fingerprint no longer matches	https://utopiaweb.s3.amazonaws.com/index.html	HTTP 403
-vortex.damarkerxd.workers.dev	2026-12-12	blocked, but the game fingerprint no longer matches	https://vortex.damarkerxd.workers.dev	https://vortex.damarkerxd.workers.dev HTTP 200 title=''
 ip:142.180.236.249	2026-12-05	13 names on one dedicated server, none confirmable (e.g. behind a challenge); names like coolmathgamesforkids.org, gamesunblocked.io, geodashunblocked.com	server: coolmathgamesforkids.org freefungames.dumbosdiary.com games.doomsplay.com gamesunblocked.io geodashunblocked.com papasgaming.com	block -> add the IP to seeds/proxyips-confirmed.txt

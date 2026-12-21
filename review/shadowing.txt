@@ -417,7 +417,6 @@ kite.syn-ack.eu	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 kite.trustpty.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 kite.urrutia.us	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 kp.zx2lom.casacam.net	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
-labs.mesmotronic.com	pending	cname->mesmotronic.github.io,different-servers-than-parent	aggregator:https://raw.githubusercontent.com/Carter54git/Ult
 laptoppcok.art-motel.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 larp.vexr.dev	confirmed	cname->moonbase-mirror-k7q3.pages.dev,different-servers-than-parent	youtube:bXmP8R7W77E
 launcher.verxus.qzz.io	confirmed	different-servers-than-parent	github-readme:AkaziMC/operationbreaker
@@ -433,7 +432,6 @@ lightspeed3.spboootransauto.ru	confirmed	different-servers-than-parent	youtube:i
 lightspeedsystems.com.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 lightspeedsystems.coma.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 linewise.samandjen.ca	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-link.springer.com	pending	different-servers-than-parent	github:ermersonmoura/LOGAN-Hypersonic-Vehicle-Model
 llm.gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 login-live.blogbott.com	confirmed	different-servers-than-parent	list:josuha-games
 login.360technologies.ca	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"

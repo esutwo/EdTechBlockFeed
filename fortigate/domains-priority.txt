@@ -2,7 +2,6 @@ brew.120v.ac
 bull.studypath.academy
 *.airbotix.ai
 airbotix.ai
-openassets.antgames.ai
 *.arcadelab.ai
 arcadelab.ai
 *.auraone.ai
@@ -20,6 +19,8 @@ play.lakera.ai
 makeplay.ai
 *.mathos.ai
 mathos.ai
+*.mindblown.ai
+mindblown.ai
 *.myriade.ai
 myriade.ai
 *.ourart.ai
@@ -1953,6 +1954,8 @@ julgames.com
 justbuild-lol.com
 *.justgames.com
 justgames.com
+*.justplayweb.com
+justplayweb.com
 *.kbhgames.com
 kbhgames.com
 airs.keybusinessconnection.com
@@ -2096,6 +2099,7 @@ maxwellstevenson.com
 meegames.com
 *.melodyfight.com
 melodyfight.com
+labs.mesmotronic.com
 *.meticulai.com
 meticulai.com
 *.meyagames.com
@@ -3905,9 +3909,12 @@ vortex.damarkerxd.workers.dev
 uichrome.dawerraza068.workers.dev
 winf-dictionary.dk-ubg.workers.dev
 featherlauncher.eaglercraftlaunchers.workers.dev
+two-seouls.foliyo.workers.dev
 wirestone-park.helpful-learning.workers.dev
 kestrel-open-skies.kestrelstudios.workers.dev
 nexus-games.metricsmedia.workers.dev
+cozy-farm-mmo.musen-ai-9527.workers.dev
+pixel-isle.musen-ai-9527.workers.dev
 nex-velo.nexero.workers.dev
 eaglercraft.nyasys.workers.dev
 nexaplay.online-nexaplay.workers.dev
@@ -4157,6 +4164,8 @@ sums.games
 superglue.games
 *.sz.games
 sz.games
+*.tideline.games
+tideline.games
 *.time-to-play.games
 time-to-play.games
 *.topbins.games
@@ -5520,7 +5529,6 @@ run3-game-unblocked.github.io
 run3-pro.github.io
 run3free.github.io
 run3unblocked.github.io
-rupertgermann.github.io
 rycellgames.github.io
 s2reetyt-png.github.io
 s85gamer.github.io
@@ -6530,6 +6538,8 @@ yrtldy9x8td9y.ceifjskdj.fwh.is
 flver.nutra-it.co.kr
 *.funtech.kz
 funtech.kz
+*.meshy.land
+meshy.land
 *.bunnies.lat
 bunnies.lat
 *.nextuser.lat
@@ -8320,6 +8330,7 @@ nordschleife-time-attack.davidiach.chatgpt.site
 body-atlas-drift.divyaansh.chatgpt.site
 slipstream-kestrel-run.dvke7.chatgpt.site
 hidden-leaf.feistywillow32.chatgpt.site
+the-last-link.fluxx.chatgpt.site
 orbit-bmx-ride.holasoygus.chatgpt.site
 linha-de-mare-arcade.hycept.chatgpt.site
 duroob-tarim.indigohost1.chatgpt.site
@@ -8330,15 +8341,20 @@ echo-bat-afterlight.kbanc.chatgpt.site
 voltitan-arcade.kenyax.chatgpt.site
 wildfold.l-cundric.chatgpt.site
 apex-drive-pp86.loyalcress64.chatgpt.site
+where-whales-fall-up.matwindle.chatgpt.site
 sea-worthy-marina.moistjewel16.chatgpt.site
 solstice-lantern-drift.multiballer.chatgpt.site
 puffhop.neyeye133561.chatgpt.site
 pelara-genesis.nithen-ac.chatgpt.site
+santa-cluck.oaken-deer-4977.chatgpt.site
+hold-the-lift.oklauuuuu.chatgpt.site
 changfeng-guizang.op7418.chatgpt.site
 afterlight-piscine-des-ormes.openai.chatgpt.site
 velora-vol-musical.pulssart.chatgpt.site
+blackglass-operations.rationalmorel32.chatgpt.site
 pinevale-alpine-railway.richard-mart-0470.chatgpt.site
 vertical-tower-rpn.rpn24.chatgpt.site
+dots-afterglow.samuravid.chatgpt.site
 trader-life-studio.scalygem256.chatgpt.site
 sunfall-curse-of-the-nile.sholzie.chatgpt.site
 whiteout.sholzie.chatgpt.site
@@ -8346,6 +8362,7 @@ memory-basin-tidecourt.shudoof.chatgpt.site
 sundive-pulse.silkensardine6.chatgpt.site
 ocean-drive-bobby.slyswine.chatgpt.site
 eliz-ice-kingdom-northstar.sparklingnashi64.chatgpt.site
+energy-worlds.spiffyflint4.chatgpt.site
 tidefall-wild-cove.sugary-snipe-7827.chatgpt.site
 underfoot-sidewalk-colony.sunshinyburr18.chatgpt.site
 jozi-rush-by-thami.thami.chatgpt.site
