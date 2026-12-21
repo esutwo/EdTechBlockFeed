@@ -59,3 +59,7 @@ clerk.www.playwendgame.com         ignore     # 2026-12-17 review: Clerk sign-in
 clerk.www.zipgameunlimited.com     ignore     # 2026-12-17 review: Clerk sign-in API proxy (serves Clerk's own script), not a file mirror
 # 2026-12-18 review
 origin.secure.website              ignore     # 2026-12-18 review: WebStarts site-builder file storage (S3 origin), not a GitHub/npm mirror
+# 2026-12-21 review of review/new-cdns.txt
+githubraw.com                      githack    # 2026-12-21 review: GitHub file mirror (/owner/repo/ref/file served byte-for-byte as JS)
+cdn.jsdelivr.us                    ignore     # 2026-12-21 review: parked look-alike domain (redirects to a parking page), not a mirror
+jsd.duolaa.top                     ignore     # 2026-12-21 review: hostname no longer resolves; not a working mirror

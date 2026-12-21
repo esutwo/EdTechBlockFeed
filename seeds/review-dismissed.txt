@@ -215,3 +215,25 @@ work.geo-sistemas.com.ar           # 2026-12-18 review: blocked (seeds/confirmed
 helpmeid.github.io                 # 2026-12-18 review: blocked (seeds/confirmed.txt)
 bythomas.co.uk                     # 2026-12-18 review: blocked (seeds/confirmed.txt)
 picguessr.io                       # 2026-12-18 review: blocked (seeds/confirmed.txt)
+# 2026-12-21 review
+link.springer.com                  # 2026-12-21 review: Springer journal article (thermodynamics paper), not a game or proxy site
+openassets.antgames.ai             # 2026-12-21 review: CC0 game-asset download library for developers (models, sprites, audio), not a playable game or proxy
+rupertgermann.github.io            # 2026-12-21 review: /pi-agent-tests/ is an AI-model benchmark report with demo galleries, not a game site
+8bitgentleman.github.io            # 2026-12-21 review: blocked (seeds/confirmed.txt)
+afterlight-piscine-des-ormes.openai.chatgpt.site # 2026-12-21 review: blocked (seeds/confirmed.txt)
+beehints.com                       # 2026-12-21 review: blocked (seeds/confirmed.txt)
+cryptoman-ship-it.github.io        # 2026-12-21 review: blocked (seeds/confirmed.txt)
+cxkki.github.io                    # 2026-12-21 review: blocked (seeds/confirmed.txt)
+d1tpxtk5zfdapv.cloudfront.net      # 2026-12-21 review: blocked (seeds/confirmed.txt)
+dkcvfn1433o8l.cloudfront.net       # 2026-12-21 review: blocked (seeds/confirmed.txt)
+ivory-yard-g0ehzl.s3.us-west-1.amazonaws.com # 2026-12-21 review: blocked (seeds/confirmed.txt)
+labs.mesmotronic.com               # 2026-12-21 review: blocked (seeds/confirmed.txt)
+play.puup.si                       # 2026-12-21 review: blocked (seeds/confirmed.txt)
+strawbloom.s3.dualstack.us-east-1.amazonaws.com # 2026-12-21 review: blocked (seeds/confirmed.txt)
+strawbloom.s3.us-east-1.amazonaws.com # 2026-12-21 review: blocked (seeds/confirmed.txt)
+tomlee2013.github.io               # 2026-12-21 review: blocked (seeds/confirmed.txt)
+unblockedgames76-xia.blogspot.com  # 2026-12-21 review: blocked (seeds/confirmed.txt)
+utopiaweb.s3.amazonaws.com         # 2026-12-21 review: blocked (seeds/confirmed.txt)
+vortex.damarkerxd.workers.dev      # 2026-12-21 review: blocked (seeds/confirmed.txt)
+s3.dualstack.us-east-1.amazonaws.com/strawbloom # 2026-12-21 review: kept blocked (seeds/confirmed-urls.txt)
+s3.us-east-1.amazonaws.com/strawbloom # 2026-12-21 review: kept blocked (seeds/confirmed-urls.txt)
