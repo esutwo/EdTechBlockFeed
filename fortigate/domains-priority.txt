@@ -2151,6 +2151,8 @@ myunblockedgames.com
 nalbakigames.com
 *.nargames.com
 nargames.com
+*.nastolkionline.com
+nastolkionline.com
 *.nealfun-unblocked.com
 nealfun-unblocked.com
 *.nemoplay.com
@@ -4750,6 +4752,7 @@ chinachingchongballs-a11y.github.io
 choppyorcgame.github.io
 chromebook-unblocked-games.github.io
 chromebookunlocked.github.io
+chuddzie.github.io
 cid-moosa.github.io
 cipher-games-unblcoked.github.io
 class-76.github.io
@@ -5657,6 +5660,7 @@ superliquidsoccer-pro.github.io
 supermario-game.github.io
 superswatted.github.io
 supertornadoio.github.io
+svyatcave-crypto.github.io
 swing-monkey.github.io
 swingounblocked.github.io
 sz-games.github.io
@@ -6506,6 +6510,8 @@ vu0f9yd9.ceifjskdj.fwh.is
 yd0yf9ydpyr.ceifjskdj.fwh.is
 yrtldy9x8td9y.ceifjskdj.fwh.is
 flver.nutra-it.co.kr
+*.funtech.kz
+funtech.kz
 *.bunnies.lat
 bunnies.lat
 *.nextuser.lat
@@ -8263,6 +8269,8 @@ wavedash.surge.sh
 bloxy.kerboodle.shop
 *.mercurywork.shop
 mercurywork.shop
+*.vibegame.shop
+vibegame.shop
 *.browsergame.si
 browsergame.si
 bast.kancilja.si
