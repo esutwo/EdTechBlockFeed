@@ -16,6 +16,8 @@ gamedaily.ai
 *.ironbee.ai
 ironbee.ai
 play.lakera.ai
+*.makeplay.ai
+makeplay.ai
 *.mathos.ai
 mathos.ai
 *.myriade.ai
@@ -575,6 +577,7 @@ web-game-portal-siggraph-task-nu.vercel.app
 webeagler.vercel.app
 webretro-bay.vercel.app
 who-know-web.vercel.app
+yuki-exe.vercel.app
 yummyfood-tk.vercel.app
 z-games-zobro.vercel.app
 zohair-racing-portfolio.vercel.app
@@ -1107,6 +1110,8 @@ bare.ambiserve.com
 *.ampgames.com
 ampgames.com
 main.dh7legjxmt1f4.amplifyapp.com
+*.amusehall.com
+amusehall.com
 *.anchorterminal.com
 anchorterminal.com
 bock.anich-anich.com
@@ -1549,6 +1554,8 @@ farmlivestocksupplies.com
 *.fateround.com
 fateround.com
 alma.fernando-botero-sculpture.com
+*.festivkit.com
+festivkit.com
 *.fflashgames.com
 fflashgames.com
 797902fe-b3d7-4ad2-9527-1e67cf1372d1.filesusr.com
@@ -1917,6 +1924,9 @@ sleigh.itihasagames.com
 *.ivigames.com
 ivigames.com
 botcade.jacob-alspaw.com
+ags8s32cdn.jacqandwillwentupthehill.com
+muffinsmart.jacqandwillwentupthehill.com
+vcftjfy9k9.jacqandwillwentupthehill.com
 *.jambandgames.com
 jambandgames.com
 qxew.jbworks.com
@@ -3005,6 +3015,8 @@ zujoki.com
 *.agx.cool
 agx.cool
 akin.1337.cx
+*.undogames.cz
+undogames.cz
 *.egg.dance
 egg.dance
 admin.tokihakanenari-blog.any64.de
@@ -6797,6 +6809,7 @@ d1ubu4nywcy8no.cloudfront.net
 d1vo9e44ozbmkw.cloudfront.net
 d1wfr79vb5q9bh.cloudfront.net
 d202l62z6jcm25.cloudfront.net
+d2099513gknizy.cloudfront.net
 d239rcypmdrr3x.cloudfront.net
 d24elk6869ngmz.cloudfront.net
 d25zfsncm5pcv5.cloudfront.net
@@ -6876,6 +6889,7 @@ dkcvfn1433o8l.cloudfront.net
 dlobaeybcelhg.cloudfront.net
 dnrweqffuwjtx.cloudfront.net
 dntimje5ox7f3.cloudfront.net
+doan7waz393gm.cloudfront.net
 dq9p2q0f232z6.cloudfront.net
 dtv4i5fuw7r64.cloudfront.net
 duccucm47tqtd.cloudfront.net
@@ -8298,6 +8312,7 @@ canakkale-1915-son-telgraf.alibeyyoutube.chatgpt.site
 nightline-coast-drive.basicdough1.chatgpt.site
 last-signal-shibuya.blackabode4.chatgpt.site
 monaco-riviera-time-trial.brainy-rice-4552.chatgpt.site
+bull-run-world-tour.cheicolate.chatgpt.site
 inkbloom.contenthornbill32.chatgpt.site
 evloong.crdc95k4nj.chatgpt.site
 yuanghai-ocean-voyage.curvedfolio19.chatgpt.site
@@ -8307,6 +8322,7 @@ slipstream-kestrel-run.dvke7.chatgpt.site
 hidden-leaf.feistywillow32.chatgpt.site
 orbit-bmx-ride.holasoygus.chatgpt.site
 linha-de-mare-arcade.hycept.chatgpt.site
+duroob-tarim.indigohost1.chatgpt.site
 starlight-route.inwardcanopy1.chatgpt.site
 slipstream-kestrel-run.jetcoot.chatgpt.site
 path-of-emi.jmica.chatgpt.site
@@ -8326,12 +8342,14 @@ vertical-tower-rpn.rpn24.chatgpt.site
 trader-life-studio.scalygem256.chatgpt.site
 sunfall-curse-of-the-nile.sholzie.chatgpt.site
 whiteout.sholzie.chatgpt.site
+memory-basin-tidecourt.shudoof.chatgpt.site
 sundive-pulse.silkensardine6.chatgpt.site
 ocean-drive-bobby.slyswine.chatgpt.site
 eliz-ice-kingdom-northstar.sparklingnashi64.chatgpt.site
 tidefall-wild-cove.sugary-snipe-7827.chatgpt.site
 underfoot-sidewalk-colony.sunshinyburr18.chatgpt.site
 jozi-rush-by-thami.thami.chatgpt.site
+after-rain-foxwood.thebuggeddev.chatgpt.site
 sunbreak-skate-bay.toastydish.chatgpt.site
 ashen-bell-iii.tokengremlin.chatgpt.site
 blackrain-last-district-7gz.tokengremlin.chatgpt.site
