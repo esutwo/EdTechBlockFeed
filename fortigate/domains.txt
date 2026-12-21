@@ -1912,6 +1912,7 @@ itchiogame.com
 sleigh.itihasagames.com
 *.ivigames.com
 ivigames.com
+botcade.jacob-alspaw.com
 *.jambandgames.com
 jambandgames.com
 qxew.jbworks.com
@@ -3860,6 +3861,8 @@ zero-gravity-arcade-88.pages.dev
 playhorizon.dev
 *.r58playz.dev
 r58playz.dev
+*.ragdollfootball.dev
+ragdollfootball.dev
 selenite.skysthelimit.dev
 *.source64.dev
 source64.dev
@@ -4264,6 +4267,7 @@ astralwar.io
 5notexistsupdate.104-243-38-18.backname.io
 www.610update.104-243-38-18.backname.io
 650update.104-243-38-18.backname.io
+90update.104-243-38-18.backname.io
 dauafupdate.104-243-38-18.backname.io
 www.dauafupdate.104-243-38-18.backname.io
 notexists210update.104-243-38-18.backname.io
@@ -4279,6 +4283,7 @@ whm.dev.update.104-243-38-18.backname.io
 en.update.104-243-38-18.backname.io
 uxsocwhm.en.update.104-243-38-18.backname.io
 whm.en.update.104-243-38-18.backname.io
+notexistsdcbnotexists87650whm.update.104-243-38-18.backname.io
 uxsocen.update.104-243-38-18.backname.io
 whm.update.104-243-38-18.backname.io
 10whm.whm.update.104-243-38-18.backname.io
@@ -4768,6 +4773,7 @@ classroom6xonline.github.io
 classroom6xunblocked.github.io
 classroom6xunblocked-games.github.io
 classroom97.github.io
+classroomcenter.github.io
 classroomgame.github.io
 classrooms6xunblocked.github.io
 classroomunblocked.github.io
@@ -7442,6 +7448,8 @@ drivemad.online
 drivemadunblocked.online
 *.geometrydashio.online
 geometrydashio.online
+*.grames.online
+grames.online
 *.johnnystudy.online
 johnnystudy.online
 *.megaapps.online
