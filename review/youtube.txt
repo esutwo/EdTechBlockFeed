@@ -101,13 +101,13 @@ UC1huXyQF0nXQqdlM8Zxy00g	9	2026-12-21	Cromebook 1
 UC7p7x4e5EFtblmqQe3smvRA	9	2026-12-21	Unblocked Arcade
 UC86j9uxiHpWDBCU4foYS7LQ	9	2026-12-22	Arcadino
 UCJ6-81NVuKHUAZllOcygTGA	9	2026-12-20	Playmap Gaming
+UCLDQA3YABup_PkBPc9VQDkQ	9	2026-12-22	WireKaz - Best unblocked games 
 UCLRM_PfQi2BGFsqVyDgH7Sg	9	2026-12-21	Bloom Therapy
 UCgP0qBMt1XMHPMY-vlHBYxg	9	2026-12-19	TeddiTechz
 UCv2E5ffNxHmxtUvj_lssWgQ	9	2026-12-17	offaniche
 UC9k2CLj2BMC9zPr8WUJ9PQQ	8	2026-12-21	Mahel
 UCBgvmrFtJj2tM4xUhokiZ4A	8	2026-12-17	Purple Clash X
 UCFPONDHyefpy0rQx3jWAqQw	8	2026-12-21	LIGHTSPEED ZONE
-UCLDQA3YABup_PkBPc9VQDkQ	8	2026-12-20	WireKaz - Best unblocked games 
 UCNKT5aZqeeF5UzHHwAWHVvg	8	2026-12-20	MightBePurge
 UC-gRgwT_CRn-SP5vMKDzDMg	7	2026-12-18	Bull-33
 UC3NeuNigMypYmn45Fgdkqlg	7	2026-12-21	Fhgfvj
@@ -138,6 +138,7 @@ UCi88QWfxsjavhArizBteMUg	5	2026-12-18	Tung Tung
 UCjsLgkS_hPHz0cBAzu7gMEw	5	2026-12-15	Highway Hesi
 UCqib_Gr4XrQ9mud4jsIfPdw	5	2026-12-22	Phantom Games
 UCt-iXMS-Ejs2LBsTQAlfdpg	5	2026-12-22	hansonitizer
+UC3VeRAtdJMjvVzpezE4UbzA	4	2026-12-22	Freaky Play
 UC82nXwK7s9B_SzC6B2MRIGQ	4	2026-12-21	iBellyGirl
 UCFiUkIEgXLEzDxrgMYF2-ww	4	2026-12-17	--𝙴𝚡𝚊𝚜™--
 UCHOdzXfr4SCKsbMfLyh1rOQ	4	2026-12-19	Fearlyss Game
@@ -147,7 +148,6 @@ UCgvvRo1zM_yTbueTaoBKSVw	4	2026-12-18	UnblockedGamesLegend
 UClRfhbf3Er6Br4RkEuz0k4g	4	2026-12-15	Teddo 
 UCyB-aAIGV4M1uLb9oTxALdA	4	2026-12-21	LoganUBG
 UC3KyvEjjNDj-4StVLDs5DdA	3	2026-12-15	I Wanna Be Famous
-UC3VeRAtdJMjvVzpezE4UbzA	3	2026-12-20	Freaky Play
 UCFZ4dstHXlZrTMU2R5AAMEQ	3	2026-12-19	robloxdevhelp
 UCHgocz1BSY5_6egd_gBro9A	3	2026-12-19	Chartfall
 UCIYqzXHoFGo52-W6sdeP6NA	3	2026-12-18	xracky
@@ -155,6 +155,7 @@ UCbGyY8RetTq7XUolpjITRMw	3	2026-12-21	JEROX GAMING
 UCd4cdTMkm77RD3Y9byGaqCg	3	2026-12-21	ARIS FF
 UChh8vqxQYBmwrBNV-LOlSXA	3	2026-12-16	Unblocked Game Galaxy
 UCsy4QbEbugQRAgjEW-l51yw	3	2026-12-21	nicklepickles
+UCwKR088yw2w4cwtqau7Jx1w	3	2026-12-22	Pho_oenix
 UC-DnYDWN8ejz2TQIykwskfg	2	2026-12-16	shushlad
 UC4rA5UMCP5VmVUYKiL5HH-Q	2	2026-12-17	clarG
 UC58yH19KjlC4BYdBAUFdBag	2	2026-12-20	Duckiezfr
@@ -170,11 +171,13 @@ UCZC4S0b7FJKq7DWRw-xCJwA	2	2026-12-21	Fatima Mails
 UCmWtD5sHS8qX3vihY-D0gTw	2	2026-12-16	Z3RO
 UCs3za-3xz6kHaBERHfBe7fA	2	2026-12-17	Unblocked games
 UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
-UCwKR088yw2w4cwtqau7Jx1w	2	2026-12-22	Pho_oenix
 
 # Videos removed after the collector read them (deleted, private or taken down).
 # Their links were already handed to the filters.
 # removed	video_id	first_seen	channel_id	title	hosts
+2026-12-22	vUVHf771wpQ	2026-12-21	UCDaDvD5nZT9RhnNxvXT25Kw	Opium, Zaka and BestSpark links for School Chromebooks (December 2026)	s3.amazonaws.com s3.us-east-2.amazonaws.com storage.googleapis.com tinyurl.com zakasotuff.s3.us-east-2.amazonaws.com
+2026-12-22	EqvgWMs0SuM	2026-12-19	UCp-wy2H6RWWbE-49_ax9HpQ	Or they’re playing unblocked games on their Chromebook #school #fyp	
+2026-12-22	9n_0CW69nqQ	2026-12-21	UCbNMqyByqWgLj3az-k--hGw	top 3 unblocked game websites to play with your friends in school	
 2026-12-21	IiIwu95pEKU	2026-12-20	UChnSFGDBGXUgxG7vTzbsmNg	How To UNBLOCK Websites On School Chromebook 2026 BEST PROXIES	elffix.com
 2026-12-21	DSjxr9rhj-s	2026-12-20	UCCIZXujHtBqboh7c8Uaj0hg	100+ Random Unblocked Websites For School Chromebook!!! 2026   Gaming, Browsers etc	elffix.com
 2026-12-20	O8j5Iahb8yo	2026-12-19	UCgP0qBMt1XMHPMY-vlHBYxg	Unblocked Games For School In 2026	

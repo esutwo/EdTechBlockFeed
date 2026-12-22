@@ -649,6 +649,7 @@ ames.agus-87.com.ar
 o18hypoew2.cjmax.com.ar
 bump.cristiangallo.com.ar
 bale.epsilontravel.com.ar
+utp.estudioagnetti.com.ar
 strawberryelephant.estudiodborkin.com.ar
 work.geo-sistemas.com.ar
 able.itlogistics.com.ar
@@ -746,6 +747,7 @@ bestspark.gparente.net.br
 bill.greengarden.net.br
 agar.seprotec.net.br
 alto.seprotec.net.br
+slate.ie22br6.vpn.net.br
 techlearners.mine.bz
 *.phi.bz
 phi.bz
@@ -6631,6 +6633,8 @@ speedgames.lol
 suikagame.lol
 *.truffled.lol
 truffled.lol
+*.ucg.lol
+ucg.lol
 *.unicornergame.lol
 unicornergame.lol
 clients.x-network.lol
