@@ -1585,6 +1585,8 @@ fflashgames.com
 snoopydbb-wixsite-com.filesusr.com
 *.findeaglerservers.com
 findeaglerservers.com
+*.finnstergram.com
+finnstergram.com
 among-us-unblocked.firebaseapp.com
 asmallworldcup.firebaseapp.com
 basketball-stars-unblocked.firebaseapp.com
@@ -5415,6 +5417,7 @@ opgamescreactor.github.io
 opgamescreator.github.io
 opiumbest.github.io
 oriera26.github.io
+osomy202.github.io
 othermgwebsite.github.io
 overlinedev.github.io
 ovo-classic.github.io
