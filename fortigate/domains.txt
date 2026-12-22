@@ -2393,6 +2393,8 @@ playretrobowl.com
 playsamefive.com
 *.playschoolgames.com
 playschoolgames.com
+*.playschoolrun.com
+playschoolrun.com
 *.playshellshockers.com
 playshellshockers.com
 *.playshople.com
@@ -2655,6 +2657,7 @@ utp.sourcescs.com
 southpadreislandkiteboarding.com
 *.spacechakra.com
 spacechakra.com
+2dgame.specul.com
 *.speedstarsonline.com
 speedstarsonline.com
 *.spellby.com
@@ -3025,6 +3028,8 @@ zokogames.com
 zombsroyaleunblocked.com
 *.zujoki.com
 zujoki.com
+*.zyforix.com
+zyforix.com
 *.agx.cool
 agx.cool
 akin.1337.cx
@@ -3775,6 +3780,7 @@ sys-administrator.pages.dev
 sys-bio.pages.dev
 sysadministrator.pages.dev
 tank-trouble.pages.dev
+tawjihi27.pages.dev
 telegram-board-games.pages.dev
 temple-run-2.pages.dev
 temple-run2.pages.dev
@@ -3935,6 +3941,7 @@ thegoat.rnkiddo.workers.dev
 cloudgamer.sansiscool58170.workers.dev
 duckinggreat.sansiscool58170.workers.dev
 polytrack.sawyerbobk563.workers.dev
+nexus-api.t0uchgrass-4102.workers.dev
 subway-surfers-london.tops-games.workers.dev
 g.ubgs.workers.dev
 golf-orbit.unblockedgameswtf.workers.dev
@@ -6815,6 +6822,7 @@ d1e2zo084cz3w4.cloudfront.net
 d1h4k1vme5sw1h.cloudfront.net
 d1kex5co58tux1.cloudfront.net
 d1ljihqku73jk2.cloudfront.net
+d1pd0c6ziqfumf.cloudfront.net
 d1q4jayz7w1jl4.cloudfront.net
 d1qh2ou2210k6v.cloudfront.net
 d1rfp96tsy4brs.cloudfront.net
@@ -8361,6 +8369,7 @@ santa-cluck.oaken-deer-4977.chatgpt.site
 hold-the-lift.oklauuuuu.chatgpt.site
 changfeng-guizang.op7418.chatgpt.site
 afterlight-piscine-des-ormes.openai.chatgpt.site
+bull-tap-arena.proud-giant-2359.chatgpt.site
 velora-vol-musical.pulssart.chatgpt.site
 blackglass-operations.rationalmorel32.chatgpt.site
 pinevale-alpine-railway.richard-mart-0470.chatgpt.site

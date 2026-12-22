@@ -8,11 +8,36 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+bleedingrobot.github.io	2026-12-15	blocked, but the game fingerprint no longer matches	https://bleedingrobot.github.io/school-games-hub/	https://bleedingrobot.github.io/school-games-hub/ HTTP 200 title='School Games Hub has moved'
+breakplay.fun	2026-12-15	blocked, but the game fingerprint no longer matches	https://breakplay.fun/	HTTP 503
+cdn:gh/dorianhagar506-coder/CloudMoon-q0flbh/main/cloud-1-w6es.svg	2026-12-15	blocked, but the game fingerprint no longer matches	https://cdn.statically.io/gh/dorianhagar506-coder/CloudMoon-q0flbh/main/cloud-1-w6es.svg	HTTP 429
+d24elk6869ngmz.cloudfront.net	2026-12-08	blocked, but the game fingerprint no longer matches	https://d24elk6869ngmz.cloudfront.net/	https://d24elk6869ngmz.cloudfront.net/ HTTP 200 title='Strawberri'
 d24k640is3gsmg.cloudfront.net	2026-12-21	stalled bypass-list site with registers a service worker	https://d24k640is3gsmg.cloudfront.net	https://d24k640is3gsmg.cloudfront.net HTTP 200 title='fern'
+d2fw3yqm2h1jva.cloudfront.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://d2fw3yqm2h1jva.cloudfront.net	https://d2fw3yqm2h1jva.cloudfront.net HTTP 200 title='Strawberri'
+doctoraux.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://doctoraux.com/	HTTP 403
+erdtgegsdregrs.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://erdtgegsdregrs.b-cdn.net	HTTP 403
+esrglvlewsrgg.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://esrglvlewsrgg.b-cdn.net	HTTP 403
+ewshrgwsr.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://ewshrgwsr.b-cdn.net	HTTP 403
+fgdkheo4rtkl.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://fgdkheo4rtkl.b-cdn.net	HTTP 403
 friv.com	2026-12-15	friv.com is a top-10000 site (Tranco #7757); confirm manually	https://friv.com/	Juegos]' strong=['/games/blumgislime/index.html', 'play free online games', 'ruffle', 'unblocked games'] weak=['2048', 'bas
+fvsedgrdtgerrt.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://fvsedgrdtgerrt.b-cdn.net	HTTP 403
+games-76-danya.blogspot.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://games-76-danya.blogspot.com/	HTTP 429
+ghfdrsd.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://ghfdrsd.b-cdn.net	HTTP 403
 gremlin-child-studios.my.canva.site	2026-12-15	canva.site is a top-10000 site (Tranco #3144); confirm manually	https://gremlin-child-studios.my.canva.site/	https://gremlin-child-studios.my.canva.site/ title='Unblocked Games Made Avalible' strong=['eaglercraft', 'unblocked games'] weak=['games', 'geometry dash', 'minecraft', 'pokemon', 'run 3'] proxy=[]
 instructure.storage.googleapis.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://instructure.storage.googleapis.com/index.svg	https://instructure.storage.googleapis.com/index.svg svg foreignObject=True xhtml=True fullview=True active=['<script', "createelement('scrip", 'location.replace']
 ixlwork.storage.googleapis.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://ixlwork.storage.googleapis.com/	https://ixlwork.storage.googleapis.com/ title='' strong=['3kh0', 'gnmath', 'selenite', 'truffled'] weak=['games', 'minecraft'] proxy=['/baremux/index.js', '/libcurl/index.mjs', '/scram/scramjet']
+mageclash.io	2026-12-15	blocked, but the game fingerprint no longer matches	https://mageclash.io/	https://mageclash.io/ HTTP 200 title=''
+maniacalkid.github.io	2026-11-24	blocked, but the game fingerprint no longer matches	https://maniacalkid.github.io/MANIAC12/	https://maniacalkid.github.io/MANIAC12/ HTTP 200 title='maniac12 · lowkey unblocked game hub'
+maths.media	2026-12-15	blocked, but the game fingerprint no longer matches	https://maths.media/	HTTP 403
+maths.news	2026-12-15	blocked, but the game fingerprint no longer matches	https://maths.news/	HTTP 403
+mathstutor.life	2026-12-15	blocked, but the game fingerprint no longer matches	https://mathstutor.life/	HTTP 403
 play.unity.com	2026-12-14	unity.com is a top-10000 site (Tranco #2158); confirm manually	https://play.unity.com/en/games/5c950d1a-4c72-4a25-9a55-4049d97e0c12/gta7	Made with Unity Spark' strong=[] weak=['games', 'leaderboard', 'n64'] proxy=[]
 poki.us.org	2026-12-15	us.org is a top-10000 site (Tranco #7444); confirm manually	https://poki.us.org/	https://poki.us.org/ title='Poki - Play Online Games for Free' strong=['games unblocked'] weak=['2048', 'basketball stars', 'cookie clicker', 'games', 'leaderboard'] proxy=[]
+s3.us-west-1.amazonaws.com/ivory-yard-g0ehzl	2026-12-15	blocked, but the game fingerprint no longer matches	https://s3.us-west-1.amazonaws.com/ivory-yard-g0ehzl/index.html	https://s3.us-west-1.amazonaws.com/ivory-yard-g0ehzl/index.html HTTP 200 title='Strawberri'
+sefgsesgr.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://sefgsesgr.b-cdn.net	HTTP 403
+sklinksvip.blogspot.com	2026-12-08	blocked, but the game fingerprint no longer matches	https://sklinksvip.blogspot.com/	HTTP 429
+strawberri-261207-0dev11.s3.amazonaws.com	2026-12-08	blocked, but the game fingerprint no longer matches	https://strawberri-261207-0dev11.s3.amazonaws.com/index.html	https://strawberri-261207-0dev11.s3.amazonaws.com/index.html HTTP 200 title='Strawberri'
+thewebsitesbridge.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://thewebsitesbridge.com/apps/a/19900/b.html	HTTP 403
+wekrigwseprikn.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://wekrigwseprikn.b-cdn.net	HTTP 403
+xn--31byd1i.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://xn--31byd1i.net/	HTTP 403
 ip:142.180.236.249	2026-12-05	13 names on one dedicated server, none confirmable (e.g. behind a challenge); names like coolmathgamesforkids.org, gamesunblocked.io, geodashunblocked.com	server: coolmathgamesforkids.org freefungames.dumbosdiary.com games.doomsplay.com gamesunblocked.io geodashunblocked.com papasgaming.com	block -> add the IP to seeds/proxyips-confirmed.txt
