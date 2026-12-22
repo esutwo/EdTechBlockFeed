@@ -15,6 +15,7 @@ cdn:gh/dorianhagar506-coder/CloudMoon-q0flbh/main/cloud-1-w6es.svg	2026-12-15	bl
 d24elk6869ngmz.cloudfront.net	2026-12-08	blocked, but the game fingerprint no longer matches	https://d24elk6869ngmz.cloudfront.net/	https://d24elk6869ngmz.cloudfront.net/ HTTP 200 title='Strawberri'
 d24k640is3gsmg.cloudfront.net	2026-12-21	stalled bypass-list site with registers a service worker	https://d24k640is3gsmg.cloudfront.net	https://d24k640is3gsmg.cloudfront.net HTTP 200 title='fern'
 d2fw3yqm2h1jva.cloudfront.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://d2fw3yqm2h1jva.cloudfront.net	https://d2fw3yqm2h1jva.cloudfront.net HTTP 200 title='Strawberri'
+d3cvhs4q9o1ase.cloudfront.net	2026-12-22	stalled bypass-list site with registers a service worker	https://d3cvhs4q9o1ase.cloudfront.net	https://d3cvhs4q9o1ase.cloudfront.net HTTP 200 title='fern'
 doctoraux.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://doctoraux.com/	HTTP 403
 erdtgegsdregrs.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://erdtgegsdregrs.b-cdn.net	HTTP 403
 esrglvlewsrgg.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://esrglvlewsrgg.b-cdn.net	HTTP 403
@@ -38,6 +39,7 @@ poki.us.org	2026-12-15	us.org is a top-10000 site (Tranco #7444); confirm manual
 s3.us-west-1.amazonaws.com/ivory-yard-g0ehzl	2026-12-15	blocked, but the game fingerprint no longer matches	https://s3.us-west-1.amazonaws.com/ivory-yard-g0ehzl/index.html	https://s3.us-west-1.amazonaws.com/ivory-yard-g0ehzl/index.html HTTP 200 title='Strawberri'
 sefgsesgr.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://sefgsesgr.b-cdn.net	HTTP 403
 sklinksvip.blogspot.com	2026-12-08	blocked, but the game fingerprint no longer matches	https://sklinksvip.blogspot.com/	HTTP 429
+solar-yard-v518q8.s3.dualstack.us-west-1.amazonaws.com	2026-12-22	stalled bypass-list site with registers a service worker	https://solar-yard-v518q8.s3.dualstack.us-west-1.amazonaws.com/index.html	https://solar-yard-v518q8.s3.dualstack.us-west-1.amazonaws.com/index.html HTTP 200 title='fern'
 splitpush.io	2026-12-15	blocked, but the game fingerprint no longer matches	https://splitpush.io/?utm_source=aiarcade	https://splitpush.io/?utm_source=aiarcade HTTP 200 title='Splitpush.io – Free 2v2 browser MOBA'
 strawberri-261207-0dev11.s3.amazonaws.com	2026-12-08	blocked, but the game fingerprint no longer matches	https://strawberri-261207-0dev11.s3.amazonaws.com/index.html	https://strawberri-261207-0dev11.s3.amazonaws.com/index.html HTTP 200 title='Strawberri'
 thewebsitesbridge.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://thewebsitesbridge.com/apps/a/19900/b.html	HTTP 403

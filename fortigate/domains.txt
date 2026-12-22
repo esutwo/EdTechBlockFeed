@@ -91,6 +91,7 @@ miniforge.app
 1v1lolunblocked.netlify.app
 2048-game.netlify.app
 aepicside.netlify.app
+arcade-jetty.netlify.app
 ayoolopon.netlify.app
 basket-random-unblocked.netlify.app
 basketball-io.netlify.app
@@ -1103,7 +1104,9 @@ silvergate-classzone-5.s3.us-east-2.amazonaws.com
 stonebridge-classwork-9.s3.us-east-2.amazonaws.com
 stonegate-studyroom-7.s3.us-east-2.amazonaws.com
 willowbend-homework-4.s3.us-east-2.amazonaws.com
+amber-vista-7odydp.s3.dualstack.us-west-1.amazonaws.com
 fern-261203-fequiy.s3.dualstack.us-west-1.amazonaws.com
+river-meadow-z65apw.s3.dualstack.us-west-1.amazonaws.com
 amber-creek-ptlam7.s3.us-west-1.amazonaws.com
 amber-vista-7odydp.s3.us-west-1.amazonaws.com
 fern-261203-fequiy.s3.us-west-1.amazonaws.com
@@ -1161,9 +1164,15 @@ askthew.com
 *.asmallworldcupunblocked.com
 asmallworldcupunblocked.com
 bestaccountingclass.assistenciapc.com
+cinera.assistenciapc.com
+lunar.assistenciapc.com
 prepstudy.assistenciapc.com
 rook.assistenciapc.com
+solara.assistenciapc.com
+space.assistenciapc.com
+triplethd.assistenciapc.com
 truffle.assistenciapc.com
+utopia.assistenciapc.com
 *.astraclient.com
 astraclient.com
 poemspractice.atlconsultings.com
@@ -1941,8 +1950,10 @@ sleigh.itihasagames.com
 ivigames.com
 botcade.jacob-alspaw.com
 ags8s32cdn.jacqandwillwentupthehill.com
+jl9ggw4b9j.jacqandwillwentupthehill.com
 muffinsmart.jacqandwillwentupthehill.com
 vcftjfy9k9.jacqandwillwentupthehill.com
+xmaaxeyq0m.jacqandwillwentupthehill.com
 *.jambandgames.com
 jambandgames.com
 qxew.jbworks.com
@@ -3067,6 +3078,7 @@ utopia.catnode.de
 voya.catnode.de
 notexistswww.update.kugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 tswhm.update.kugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
+tsupdate.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 update.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 w0usupdate.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 arcade.graf-cedric.de
@@ -5171,6 +5183,7 @@ immcrab.github.io
 indiantruck.github.io
 infinitecraftgame.github.io
 infloraclient.github.io
+infmapi.github.io
 instant-games.github.io
 io-unblocked-games.github.io
 iogamesunblocked.github.io
@@ -5209,6 +5222,7 @@ jogosgratis.github.io
 johe172.github.io
 johnnyffm.github.io
 johntherriiiippper.github.io
+johnwick1113.github.io
 jonesnxt.github.io
 jordnanblee.github.io
 joseph1268.github.io
@@ -5742,6 +5756,7 @@ templerungames.github.io
 templeruntopvaz.github.io
 templerununblocked.github.io
 tgs-tgm.github.io
+thanhtq2701-alt.github.io
 tharun9772.github.io
 thathackerroblox.github.io
 thebestbananagames.github.io
@@ -6654,6 +6669,7 @@ doodoo.love
 *.basketballstars.me
 basketballstars.me
 cinera.bine.me
+solara.bine.me
 afro.carcano.me
 blew.carcano.me
 bomb.carcano.me
@@ -6719,6 +6735,10 @@ games.comanta.com.my
 *.3kh0.net
 3kh0.net
 mail.adriapartners.net
+lunar.airlinemeals.net
+space.airlinemeals.net
+triplethd.airlinemeals.net
+utopia.airlinemeals.net
 *.alphalockgame.net
 alphalockgame.net
 2rimjouwuyw.map.azionedge.net
@@ -6840,6 +6860,7 @@ d1e2zo084cz3w4.cloudfront.net
 d1h4k1vme5sw1h.cloudfront.net
 d1kex5co58tux1.cloudfront.net
 d1ljihqku73jk2.cloudfront.net
+d1lz3jq1cuj0eh.cloudfront.net
 d1pd0c6ziqfumf.cloudfront.net
 d1q4jayz7w1jl4.cloudfront.net
 d1qh2ou2210k6v.cloudfront.net
@@ -6932,6 +6953,7 @@ dj334tuxfntx2.cloudfront.net
 dk6ijbdjs7v13.cloudfront.net
 dkcvfn1433o8l.cloudfront.net
 dlobaeybcelhg.cloudfront.net
+dlxd3op99bvou.cloudfront.net
 dnrweqffuwjtx.cloudfront.net
 dntimje5ox7f3.cloudfront.net
 doan7waz393gm.cloudfront.net
@@ -7921,6 +7943,7 @@ arcs.largent.org
 giving.learn-turbo.org
 help.linkeducationproject.org
 cinera.localghost.org
+solara.localghost.org
 duck.mathlife.org
 *.mcphq.org
 mcphq.org
