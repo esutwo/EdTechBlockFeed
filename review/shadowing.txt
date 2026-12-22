@@ -558,6 +558,7 @@ poteito-shadow.easterndns.com	confirmed	different-servers-than-parent	urlscan:fi
 practicesat.onehourmarriage.com	confirmed	different-servers-than-parent	youtube:ksJN5ShhbbU
 prepstudy.assistenciapc.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 profundis-wildcard-d842c0ed7ae7637ed214a474ec1eed73.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+promote.mexc.com	pending	different-servers-than-parent	youtube:IV6yNo0tT1Y
 proreadinginstitute.hiddencuriosities.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 purz9dmi.allsafevideo.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 pyj721y1iu9ji1s0.2dev.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -764,6 +765,7 @@ update.www016.drgd.accesscam.org	confirmed	different-servers-than-parent	urlscan
 update.wwwe.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.wwwwwportal.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.wwwwww.wwwnkins.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+us.support.blizzard.com	pending	different-servers-than-parent	youtube:IV6yNo0tT1Y
 use.dyndns.berlin	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 utopia.catnode.de	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
 utopia.hciledcloud.com	confirmed	different-servers-than-parent	youtube:sNAYOD26SEE

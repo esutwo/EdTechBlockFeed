@@ -102,6 +102,7 @@ bored-exe.netlify.app
 budgetgames.netlify.app
 car-parking-game.netlify.app
 classroom-6x.netlify.app
+classy-crisp-a25097.netlify.app
 conradicalgames.netlify.app
 cookieclickerunblocked.netlify.app
 crazy-games.netlify.app
@@ -1516,6 +1517,7 @@ eaglercraftx.com
 easegame.com
 poteito-shadow.easterndns.com
 mathisfun.ebine-san.com
+lab.edizegemercan.com
 abba.edrivensports.com
 *.educationbluemoon.com
 educationbluemoon.com
@@ -2565,6 +2567,8 @@ run3games.com
 english.rusticrivergear.com
 youman.rusticrivergear.com
 ksd-resource.sababat.com
+*.sameroundgames.com
+sameroundgames.com
 *.sandboxelsgame.com
 sandboxelsgame.com
 *.scalargame.com
@@ -4829,6 +4833,7 @@ classroom6xunblocked-games.github.io
 classroom97.github.io
 classroomcenter.github.io
 classroomgame.github.io
+classroomresources.github.io
 classrooms6xunblocked.github.io
 classroomunblocked.github.io
 clever-portal.github.io
@@ -5194,6 +5199,7 @@ jeremieagee.github.io
 jereybeni.github.io
 jetpack-joyride.github.io
 jetyehs.github.io
+jiidu.github.io
 jkmcfi.github.io
 jmoneywinzzzz8.github.io
 jocky404.github.io
@@ -6285,6 +6291,8 @@ rv2yr-kyaaa-aaaad-qgaga-cai.icp0.io
 rw65p-2aaaa-aaaad-qesuq-cai.icp0.io
 v3pzv-jaaaa-aaaad-qesoq-cai.icp0.io
 xzhoq-qiaaa-aaaag-ay4wa-cai.icp0.io
+*.ideaproof.io
+ideaproof.io
 *.igry.io
 igry.io
 *.imposketch.io
