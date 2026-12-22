@@ -2705,6 +2705,7 @@ subwaysurfers-unblocked.com
 suikagame.com
 *.suikagamepc.com
 suikagamepc.com
+game.suipce.com
 grove.cloud.suliaotongwang.com
 *.sumplete.com
 sumplete.com
