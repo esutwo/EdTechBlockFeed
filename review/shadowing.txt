@@ -175,6 +175,7 @@ blog.da.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename
 blog.don3hi3docaakabm.en.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 blog.en.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 blog.free-dyndns.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+blog.kongregate.com	pending	different-servers-than-parent	github-readme:cy3329520/awesome-html5-game-portals
 bloxy.goguardian.site	confirmed	cname->ported.pages.dev,different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 blur.casadotricolor.com.br	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 boba.hciledcloud.com	confirmed	different-servers-than-parent	youtube:5fAwBDifDwk

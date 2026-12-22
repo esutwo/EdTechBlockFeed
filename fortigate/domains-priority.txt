@@ -7459,6 +7459,8 @@ river.wave.bhimupadhyaya.com.np
 bull.bkartgallery.com.np
 bestspark.windowpublication.com.np
 no.maryadafoundation.org.np
+*.gameshub.nz
+gameshub.nz
 *.blockpuzzletorture.one
 blockpuzzletorture.one
 bloxy.googleclassroom.one
@@ -8348,6 +8350,7 @@ nightline-coast-drive.basicdough1.chatgpt.site
 last-signal-shibuya.blackabode4.chatgpt.site
 monaco-riviera-time-trial.brainy-rice-4552.chatgpt.site
 bull-run-world-tour.cheicolate.chatgpt.site
+apex-rush-highway.cladoatcake2048.chatgpt.site
 inkbloom.contenthornbill32.chatgpt.site
 evloong.crdc95k4nj.chatgpt.site
 yuanghai-ocean-voyage.curvedfolio19.chatgpt.site
