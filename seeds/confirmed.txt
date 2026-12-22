@@ -226,3 +226,33 @@ tomlee2013.github.io                                      # 2026-12-21 review: /
 unblockedgames76-xia.blogspot.com                         # 2026-12-21 review: "Unblocked Games 76 Xia" game blog; fingerprint check rate-limited (429), kept blocked
 utopiaweb.s3.amazonaws.com                                # 2026-12-21 review: "Utopia" proxy bucket from a bypass video; now private (403), kept blocked
 vortex.damarkerxd.workers.dev                             # 2026-12-21 review: "Blockyard" multiplayer block-building browser game; fingerprint lapsed, kept blocked
+# 2026-12-22 review
+bleedingrobot.github.io                                   # 2026-12-22 review: /school-games-hub/ is a "School Games Hub" moved notice that auto-redirects to gameshub.nz (blocked); kept blocked
+breakplay.fun                                             # 2026-12-22 review: "Free Browser Games for Work Breaks" game portal; backend 503 today; kept blocked
+bubbbly.com                                               # 2026-12-22 review: browser game site (/games/konbini is a 3D canvas game); kept blocked
+d24elk6869ngmz.cloudfront.net                             # 2026-12-22 review: "Strawberri" Study Portal decoy, byte-identical to the blocked strawberri bucket; kept blocked
+d2fw3yqm2h1jva.cloudfront.net                             # 2026-12-22 review: same "Strawberri" decoy page, byte-identical; kept blocked
+strawberri-261207-0dev11.s3.amazonaws.com                 # 2026-12-22 review: same "Strawberri" decoy bucket under its global S3 name; kept blocked
+d24k640is3gsmg.cloudfront.net                             # 2026-12-22 review: "fern" web proxy front end (service worker + wisp transport) from a bypass video
+doctoraux.com                                             # 2026-12-22 review: now.gg cloud-gaming clone ("App Launcher" page); kept blocked
+maths.media                                               # 2026-12-22 review: now.gg cloud-gaming clone behind a "maths" decoy name; kept blocked
+maths.news                                                # 2026-12-22 review: "maths" decoy name redirecting to a now.gg clone on thewebsitesbridge.com; kept blocked
+mathstutor.life                                           # 2026-12-22 review: "maths" decoy name redirecting to the same now.gg clone; kept blocked
+thewebsitesbridge.com                                     # 2026-12-22 review: hosts the now.gg cloud-gaming clone the maths.* decoys redirect to; kept blocked
+xn--31byd1i.net                                           # 2026-12-22 review: IDN decoy redirecting to the maths.media now.gg clone; kept blocked
+erdtgegsdregrs.b-cdn.net                                  # 2026-12-22 review: "galliumOS" service-worker proxy from a YouTube bypass video; Bunny zone now 403; kept blocked
+esrglvlewsrgg.b-cdn.net                                   # 2026-12-22 review: "galliumOS" service-worker proxy from a YouTube bypass video; Bunny zone now 403; kept blocked
+ewshrgwsr.b-cdn.net                                       # 2026-12-22 review: "galliumOS" service-worker proxy from a YouTube bypass video; Bunny zone now 403; kept blocked
+fgdkheo4rtkl.b-cdn.net                                    # 2026-12-22 review: "galliumOS" service-worker proxy from a YouTube bypass video; Bunny zone now 403; kept blocked
+fvsedgrdtgerrt.b-cdn.net                                  # 2026-12-22 review: "galliumOS" service-worker proxy from a YouTube bypass video; Bunny zone now 403; kept blocked
+ghfdrsd.b-cdn.net                                         # 2026-12-22 review: "galliumOS" service-worker proxy from a YouTube bypass video; Bunny zone now 403; kept blocked
+sefgsesgr.b-cdn.net                                       # 2026-12-22 review: "galliumOS" service-worker proxy from a YouTube bypass video; Bunny zone now 403; kept blocked
+wekrigwseprikn.b-cdn.net                                  # 2026-12-22 review: "galliumOS" service-worker proxy from a YouTube bypass video; Bunny zone now 403; kept blocked
+games-76-danya.blogspot.com                               # 2026-12-22 review: "Unblocked Games 76 Danya" game blog; kept blocked
+human.adamwhite.work                                      # 2026-12-22 review: /games/ redirects to the Pocket Picnic Party game hub; kept blocked
+pocketpicnic.party                                        # 2026-12-22 review: "Pocket Picnic Party" browser game hub (redirect target of human.adamwhite.work/games/)
+mageclash.io                                              # 2026-12-22 review: MageClash .io multiplayer browser game; kept blocked
+maniacalkid.github.io                                     # 2026-12-22 review: /MANIAC12/ "lowkey unblocked game hub" (about 2000 games plus a proxy); kept blocked
+sklinksvip.blogspot.com                                   # 2026-12-22 review: "Sk Links" blog posting daily lists of working proxy/bypass links; kept blocked
+splitpush.io                                              # 2026-12-22 review: Splitpush.io free 2v2 browser MOBA game; kept blocked
+tinygodsgame.com                                          # 2026-12-22 review: "Tiny Gods" browser game; kept blocked
