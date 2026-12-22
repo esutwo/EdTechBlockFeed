@@ -809,6 +809,9 @@ math.sealiesarcade.cfd
 conradical.ch
 ammo.demoteam.ch
 science-tungtung.shor.ch
+3.xcel.ch
+4.xcel.ch
+h3.xcel.ch
 duck.freezenova.chat
 *.isle.city
 isle.city
@@ -3008,6 +3011,8 @@ bestspark.worldmicroscope.com
 voya.worldmicroscope.com
 *.xmigames.com
 xmigames.com
+*.xykao.com
+xykao.com
 *.y8.com
 y8.com
 *.y9gamer.com
@@ -8484,6 +8489,7 @@ entrance.epind.tk
 *.geometrydash.to
 geometrydash.to
 arcade.oyster.to
+taco.tux.to
 *.hundo.today
 hundo.today
 *.scrambled.today

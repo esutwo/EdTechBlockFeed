@@ -19,8 +19,10 @@
 210whm.whm.update.104-243-38-18.backname.io	confirmed	different-servers-than-parent	urlscan:filename:"baremux/worker.js"
 2dev.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 2update.poc-cicd.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+3.xcel.ch	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 3staging.7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 3w8eu7tf2t29z0iw.update.104-243-38-18.backname.io	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+4.xcel.ch	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 4020dev.update.104-243-38-18.backname.io	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 43update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 4notexists7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -370,6 +372,7 @@ grove.cloud.suliaotongwang.com	confirmed	different-servers-than-parent	aggregato
 gsigdigs.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 gsyostos9t.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 h2fdf5e.primebuildings.bg	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
+h3.xcel.ch	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 h3206dd.wechchile.cl	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 h9161ce.badrag.net	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 hba2335.adiwarna.id	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
@@ -682,6 +685,7 @@ subtome.jcoenen.com	confirmed	different-servers-than-parent	youtube:azF3aFmgf7Q
 sumi.hciledcloud.com	confirmed	different-servers-than-parent	youtube:5fAwBDifDwk
 sumi.syn-ack.eu	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 sushi.nigami.net	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
+taco.tux.to	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 talkloud.thevoiceexchange.com	confirmed	different-servers-than-parent	youtube:6uy4YXrmGEY
 taxes.govt.hu	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
 techlearners.mine.bz	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
@@ -866,6 +870,7 @@ rockinghameducationalfoundation.org	4	base.rockinghameducationalfoundation.org l
 eromaxe.com	4	cancerresearch.eromaxe.com researchhealth.eromaxe.com researchplanets.eromaxe.com researchscience.eromaxe.com
 zentrohub.online	4	kibana.zentrohub.online login.zentrohub.online sso.zentrohub.online vpn.zentrohub.online
 api64.de	3	1bbdhxyf23pa9zy6emso23.fooooooooo.api64.de 5vtyq51o2g6vaade.fooooooooo.api64.de i9qwzrudg1l97v34.rl615loxluq1d1d7.orbqmhavpa5ye8sl.fooooooooo.api64.de
+xcel.ch	3	3.xcel.ch 4.xcel.ch h3.xcel.ch
 jacqandwillwentupthehill.com	3	ags8s32cdn.jacqandwillwentupthehill.com muffinsmart.jacqandwillwentupthehill.com vcftjfy9k9.jacqandwillwentupthehill.com
 tozsugianto.com	3	appeal.tozsugianto.com eta.tozsugianto.com jzxgm.tozsugianto.com
 jcoenen.com	3	bull33sub.jcoenen.com hotdogisnice.jcoenen.com subtome.jcoenen.com
