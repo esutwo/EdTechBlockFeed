@@ -181,6 +181,8 @@ blog.free-dyndns.org	confirmed	different-servers-than-parent	aggregator:https://
 blog.kongregate.com	pending	different-servers-than-parent	github-readme:cy3329520/awesome-html5-game-portals
 bloxy.goguardian.site	confirmed	cname->ported.pages.dev,different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 blur.casadotricolor.com.br	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+boba.airlinemeals.net	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
+boba.assistenciapc.com	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
 boba.hciledcloud.com	confirmed	different-servers-than-parent	youtube:5fAwBDifDwk
 body.treetech.tw	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 boil.bakkoda.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -550,6 +552,8 @@ ogdoh.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https:
 oksirtkhmm.srivaishnavam.org.au	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 old.en.a.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 old.en.wwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+onyx.airlinemeals.net	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
+onyx.assistenciapc.com	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
 onyx.hciledcloud.com	confirmed	different-servers-than-parent	youtube:5fAwBDifDwk
 onyx.syn-ack.eu	confirmed	different-servers-than-parent	youtube:4myUnGqi2Ho
 onyx.urrutia.us	confirmed	different-servers-than-parent	youtube:4myUnGqi2Ho
@@ -586,6 +590,8 @@ promote.mexc.com	pending	different-servers-than-parent	youtube:IV6yNo0tT1Y
 proreadinginstitute.hiddencuriosities.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 purz9dmi.allsafevideo.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 pyj721y1iu9ji1s0.2dev.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+qasar.airlinemeals.net	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
+qasar.assistenciapc.com	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
 qasar.hciledcloud.com	confirmed	different-servers-than-parent	youtube:PxWs2C12u2M
 qasar.syn-ack.eu	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 qasar.urrutia.us	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
@@ -695,6 +701,8 @@ strob.proasist.cl	confirmed	different-servers-than-parent	youtube:qO0soUa-WF8
 strob.syn-ack.eu	confirmed	different-servers-than-parent	youtube:4myUnGqi2Ho
 strob.urrutia.us	confirmed	different-servers-than-parent	youtube:4myUnGqi2Ho
 strobeeri.hciledcloud.com	confirmed	different-servers-than-parent	youtube:5fAwBDifDwk
+stroberri.airlinemeals.net	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
+stroberri.assistenciapc.com	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
 stroberri.rublconxray.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 stroberri.trustpty.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 student-3a2e363e25.meowd.rest	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
@@ -705,6 +713,8 @@ study-hub.inmobiliariamardelplata.com	confirmed	different-servers-than-parent	ag
 study.bumon.ar	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 study.malenkiy-karavan.ru	confirmed	different-servers-than-parent	youtube:6uy4YXrmGEY
 studychemistry.vipnft.me	confirmed	different-servers-than-parent	youtube:ksJN5ShhbbU
+studyhub.airlinemeals.net	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
+studyhub.assistenciapc.com	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
 studyhub.catnode.de	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
 studyhub.mantavyagajjar.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 studyhub.ronginbari.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -718,6 +728,8 @@ studyready.zone.id	confirmed	different-servers-than-parent	aggregator:https://ra
 studyv2.bumon.ar	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 subg.strandedclone.space	confirmed	cname->nicknookneo.github.io,different-servers-than-parent	redirect:nicknookneo.github.io
 subtome.jcoenen.com	confirmed	different-servers-than-parent	youtube:azF3aFmgf7Q
+sumi.airlinemeals.net	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
+sumi.assistenciapc.com	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
 sumi.hciledcloud.com	confirmed	different-servers-than-parent	youtube:5fAwBDifDwk
 sumi.syn-ack.eu	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 superaccountingdesk.electricalone.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
@@ -762,6 +774,7 @@ tung-school.dila.cl	confirmed	different-servers-than-parent	aggregator:https://r
 tung.catnode.de	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
 tung.malenkiy-karavan.ru	confirmed	different-servers-than-parent	youtube:6uy4YXrmGEY
 tung.sarkargroup.asia	confirmed	different-servers-than-parent	youtube:TixqpXOVRyU
+tungtung.assistenciapc.com	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
 tungtung.gandhinagar.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 tungtung.ronginbari.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 tungtung.rublconxray.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
@@ -896,13 +909,14 @@ zoom.volticsolar.co.za	confirmed	different-servers-than-parent	youtube:xWeM1QhsX
 # parent	subdomains	examples
 bitbucket.io	70	1v1-lol-unblocked.bitbucket.io 1v1lol-unblocked.bitbucket.io 6x-classroom.bitbucket.io 76-games.bitbucket.io anygames-ad.bitbucket.io
 accesscam.org	32	43update.cyberspeedtech.accesscam.org 654www.notexistswww.update.cyberspeedtech.accesscam.org 65notexistsmvl.3dev.update.cyberspeedtech.accesscam.org 765notexistsmvl.3dev.update.cyberspeedtech.accesscam.org 7en.update.axekqshr.scantemeh23ye32yeh.accesscam.org
+assistenciapc.com	27	aurora.assistenciapc.com bestaccountingclass.assistenciapc.com boba.assistenciapc.com cancer.assistenciapc.com cancereducation.assistenciapc.com
 vpn64.de	22	a.yuzu-4.vpn64.de al.eu.yuzu-4.vpn64.de au.yuzu-4.vpn64.de beta.e.yuzu-4.vpn64.de dev.en.yuzu-2.vpn64.de
 backname.io	19	0dev.update.104-243-38-18.backname.io 0uxsocen.update.104-243-38-18.backname.io 10whm.whm.update.104-243-38-18.backname.io 210whm.whm.update.104-243-38-18.backname.io 3w8eu7tf2t29z0iw.update.104-243-38-18.backname.io
-assistenciapc.com	19	aurora.assistenciapc.com bestaccountingclass.assistenciapc.com cancer.assistenciapc.com cancereducation.assistenciapc.com cinera.assistenciapc.com
 hciledcloud.com	14	boba.hciledcloud.com cinera.hciledcloud.com kite.hciledcloud.com lunr.hciledcloud.com onyx.hciledcloud.com
 rublconxray.com	13	cin.rublconxray.com flver.rublconxray.com kite.rublconxray.com lunar.rublconxray.com rook.rublconxray.com
 trustpty.com	13	cinera.trustpty.com flver.trustpty.com kite.trustpty.com lunar.trustpty.com rook.trustpty.com
 malenkiy-karavan.ru	12	cinra.malenkiy-karavan.ru flver.malenkiy-karavan.ru kite.malenkiy-karavan.ru lunr.malenkiy-karavan.ru rook.malenkiy-karavan.ru
+airlinemeals.net	11	boba.airlinemeals.net lunar.airlinemeals.net onyx.airlinemeals.net qasar.airlinemeals.net space.airlinemeals.net
 catnode.de	11	cinera.catnode.de kite.catnode.de lur.catnode.de rook.catnode.de space.catnode.de
 camdvr.org	9	4www.7api.hgkf01001-fukuharakokihakami-sh1.camdvr.org 65432notexistsnotexistswww.whm.mvl.uhwhat123.camdvr.org 76543214jsenten.uhwhat123.camdvr.org hgfedcben.hgkf01001-fukuharakokihakami-sh1.camdvr.org hgfnotexistsdev.0869dev.nxngv.hgkf01001-fukuharakokihakami-sh1.camdvr.org
 thevoiceexchange.com	7	beautiful.thevoiceexchange.com bull-site.thevoiceexchange.com desync.thevoiceexchange.com ext.thevoiceexchange.com lowk.thevoiceexchange.com
@@ -916,7 +930,6 @@ ricas.eu	5	chemistrylab.ricas.eu history.ricas.eu smartbio.ricas.eu studymateria
 nanashi.site	5	cnotexistsytonmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site ihwvutsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site mlkfedcbanotexists321notexistsosjs.shadow.nanashi.site profundis-wildcard-d842c0ed7ae7637ed214a474ec1eed73.shadow.nanashi.site tonmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
 eromaxe.com	4	cancerresearch.eromaxe.com researchhealth.eromaxe.com researchplanets.eromaxe.com researchscience.eromaxe.com
 zentrohub.online	4	kibana.zentrohub.online login.zentrohub.online sso.zentrohub.online vpn.zentrohub.online
-airlinemeals.net	4	lunar.airlinemeals.net space.airlinemeals.net triplethd.airlinemeals.net utopia.airlinemeals.net
 api64.de	3	1bbdhxyf23pa9zy6emso23.fooooooooo.api64.de 5vtyq51o2g6vaade.fooooooooo.api64.de i9qwzrudg1l97v34.rl615loxluq1d1d7.orbqmhavpa5ye8sl.fooooooooo.api64.de
 xcel.ch	3	3.xcel.ch 4.xcel.ch h3.xcel.ch
 bine.me	3	aurora.bine.me cinera.bine.me solara.bine.me
