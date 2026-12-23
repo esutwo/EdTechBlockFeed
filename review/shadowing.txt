@@ -431,6 +431,7 @@ launcher.verxus.qzz.io	confirmed	different-servers-than-parent	github-readme:Aka
 learn.more.nexvoltepcbd.com	confirmed	different-servers-than-parent	youtube:Fu5-REbcvIs
 learningdash.edu-spark.top	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 learninglab02.spencerbosworth.com	confirmed	different-servers-than-parent	github-readme:shatwyatt-boop/Gay
+learnmaths.chickenkiller.com	confirmed	cname->education-3-98f.pages.dev,different-servers-than-parent	github-readme:MonkeyTime3/unblocked-games-list
 lease.sixxysensations.com	confirmed	different-servers-than-parent	youtube:5kPI_yUmBEI
 lesson.glamourfreaks.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 lhwwvliajg.72745.com	confirmed	different-servers-than-parent	youtube:4hxVmGem9IQ
@@ -468,6 +469,7 @@ math.canvas-lms.22web.org	confirmed	different-servers-than-parent	aggregator:htt
 math.free-dyndns.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 math.next-education-learning.sbs	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 math.sealiesarcade.cfd	confirmed	different-servers-than-parent	youtube:Fu5-REbcvIs
+mathnotes.us.to	confirmed	cname->education-2-6ax.pages.dev,different-servers-than-parent	github-readme:MonkeyTime3/unblocked-games-list
 mathsri.krepche.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 mathwhiz.cascadesterling.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 mga-shadow-03.myaddr.dev	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"

@@ -1132,6 +1132,8 @@ main.dh7legjxmt1f4.amplifyapp.com
 amusehall.com
 *.anchorterminal.com
 anchorterminal.com
+*.andkon.com
+andkon.com
 bock.anich-anich.com
 c.animaapp.com
 *.animalgames247.com
@@ -1337,6 +1339,7 @@ game.cenaca.com
 town.charlestonwvhotel.com
 *.chesswai.com
 chesswai.com
+learnmaths.chickenkiller.com
 *.chihuahuagames.com
 chihuahuagames.com
 h118fb3.chloechu.com
@@ -3078,6 +3081,7 @@ akin.1337.cx
 undogames.cz
 *.egg.dance
 egg.dance
+selenite.skys.day
 admin.tokihakanenari-blog.any64.de
 notexistswww.9mvd.90u1coos12tmy8ix.yuzu-haifu5.any64.de
 1bbdhxyf23pa9zy6emso23.fooooooooo.api64.de
@@ -4649,6 +4653,7 @@ geometrydashlitepc.io
 995465698756624895295rizz.github.io
 a-australian.github.io
 aaqibhafeezkhan.github.io
+aaronpang496.github.io
 ab-613.github.io
 abdullahbinfahad.github.io
 abduzeedo.github.io
@@ -5072,6 +5077,7 @@ fortniteunblocked.github.io
 frag-punk.github.io
 franksteen08-code.github.io
 free-unblocked-html5-games.github.io
+freeboxwork.github.io
 freecargames.github.io
 freeunblockedgame.github.io
 freeunblockedgames.github.io
@@ -5270,6 +5276,7 @@ kdevarasetty7.github.io
 kenfin777.github.io
 kenlaufy.github.io
 keremcaliskann.github.io
+keyelifeai.github.io
 kiayodo.github.io
 kids-sudo.github.io
 kingdragunz111.github.io
@@ -5329,6 +5336,7 @@ mathclass-network.github.io
 mattkienholz.github.io
 mboowaalizaid4-boop.github.io
 mcphq.github.io
+megabanana23.github.io
 megpurkis-cpu.github.io
 meharajm.github.io
 mewo010.github.io
@@ -8235,6 +8243,8 @@ handbook-lantern-alley.tripo.page
 handbook-pit-nine.tripo.page
 handbook-snowdrift-dash.tripo.page
 realhack101sunblockedunq.webnode.page
+*.iogames.party
+iogames.party
 calcjsluu.vocations.pics
 *.gamedev.pl
 gamedev.pl
@@ -8560,6 +8570,7 @@ entrance.epind.tk
 geometrydash.to
 arcade.oyster.to
 taco.tux.to
+mathnotes.us.to
 *.hundo.today
 hundo.today
 *.scrambled.today
