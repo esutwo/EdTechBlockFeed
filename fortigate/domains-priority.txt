@@ -98,6 +98,7 @@ basketball-io.netlify.app
 basketballio.netlify.app
 basketballlegends.netlify.app
 basketballstarsunblocked.netlify.app
+beamish-lokum-1df263.netlify.app
 blockblast-online.netlify.app
 bored-exe.netlify.app
 budgetgames.netlify.app
@@ -275,6 +276,7 @@ check-the-game.vercel.app
 classroom-for-education.vercel.app
 classroom-games-ashy.vercel.app
 classroomlite.vercel.app
+classrooom-resources.vercel.app
 cloudfuntime.vercel.app
 coinless-surfers.vercel.app
 color-switch-game.vercel.app
@@ -736,6 +738,7 @@ airy.familiamarinho.com.br
 akin.familiamarinho.com.br
 bars.forenza.com.br
 amps.lovefilm.com.br
+slate.fxqxjjn.meridiano.com.br
 schoolgetgome.meridiano.com.br
 that.meridiano.com.br
 youandmeschool.meridiano.com.br
@@ -1017,6 +1020,7 @@ opiumbest.s3.amazonaws.com
 opiumbull.s3.amazonaws.com
 pinepractice.s3.amazonaws.com
 quillstudy.s3.amazonaws.com
+selene-mirror-1.s3.amazonaws.com
 st3lla.s3.amazonaws.com
 strawberri-261207-0dev11.s3.amazonaws.com
 strawberrii.s3.amazonaws.com
@@ -1107,6 +1111,8 @@ willowbend-homework-4.s3.us-east-2.amazonaws.com
 amber-vista-7odydp.s3.dualstack.us-west-1.amazonaws.com
 fern-261203-fequiy.s3.dualstack.us-west-1.amazonaws.com
 river-meadow-z65apw.s3.dualstack.us-west-1.amazonaws.com
+solar-graph-9vin3c.s3.dualstack.us-west-1.amazonaws.com
+south-focus-mcgtys.s3.dualstack.us-west-1.amazonaws.com
 amber-creek-ptlam7.s3.us-west-1.amazonaws.com
 amber-vista-7odydp.s3.us-west-1.amazonaws.com
 fern-261203-fequiy.s3.us-west-1.amazonaws.com
@@ -1165,13 +1171,16 @@ askthew.com
 asmallworldcupunblocked.com
 bestaccountingclass.assistenciapc.com
 cinera.assistenciapc.com
+financeinstitute.assistenciapc.com
 lunar.assistenciapc.com
+mindgrove.assistenciapc.com
 prepstudy.assistenciapc.com
 rook.assistenciapc.com
 solara.assistenciapc.com
 space.assistenciapc.com
 triplethd.assistenciapc.com
 truffle.assistenciapc.com
+unihumanitiesschool.assistenciapc.com
 utopia.assistenciapc.com
 *.astraclient.com
 astraclient.com
@@ -1320,6 +1329,7 @@ cargames247.com
 *.carnadogames.com
 carnadogames.com
 games.carrick7.com
+eagereconomicsmentor.cascadesterling.com
 mathwhiz.cascadesterling.com
 *.catninja-unblocked.com
 catninja-unblocked.com
@@ -1543,6 +1553,7 @@ eggsarecool.com
 *.eggycarofficial.com
 eggycarofficial.com
 mindfulnursing.electricalone.com
+superaccountingdesk.electricalone.com
 *.enclavegames.com
 enclavegames.com
 account.englishbridalcouture.com
@@ -1761,6 +1772,7 @@ gamezipper.com
 triplet.gandhinagar.com
 tungtung.gandhinagar.com
 words.gandhinagar.com
+slate.9bkiuwd.garantialibre.com
 keepcontent.gd1code.com
 play.geforcenow.com
 *.geo-fs.com
@@ -1885,6 +1897,7 @@ bile.heliumcola.com
 herdgamesonline.com
 hardle.herokuapp.com
 proreadinginstitute.hiddencuriosities.com
+wordsmith.hiddencuriosities.com
 *.highschoolmathteachers.com
 highschoolmathteachers.com
 *.highwayhesi.com
@@ -2009,6 +2022,7 @@ mathsri.krepche.com
 voya.krepche.com
 *.kristenblackburnvolleyballcamps.com
 kristenblackburnvolleyballcamps.com
+prodatawiz.kwgranitecountertops.com
 *.lablockedgames.com
 lablockedgames.com
 afro.ladatap.com
@@ -2750,6 +2764,7 @@ tagunblocked.com
 tailorgame.com
 *.tankstroubleunblocked.com
 tankstroubleunblocked.com
+course.tashihaig.com
 *.techgrapple.com
 techgrapple.com
 bull.techmaxasia.com
@@ -2844,6 +2859,7 @@ tyronesunblockedgames.com
 tyroneunblockedgame.com
 *.tyroneunblockedgames.com
 tyroneunblockedgames.com
+slate.3czyf26.ubernerden.com
 *.ubg235.com
 ubg235.com
 *.ubg44.com
@@ -3470,6 +3486,7 @@ games-mobile.pages.dev
 games-not-filtered-school.pages.dev
 games-play-on-roblox.pages.dev
 games-unblocked.pages.dev
+games2money.pages.dev
 gamesdoodle.pages.dev
 gamestudiohub.pages.dev
 gameunc.pages.dev
@@ -3608,6 +3625,7 @@ online-game-play-roblox.pages.dev
 online-top-freeapplegame-com.pages.dev
 only-up.pages.dev
 onlyup.pages.dev
+os-bypass.pages.dev
 our-games.pages.dev
 ovo2.pages.dev
 ovogame2.pages.dev
@@ -4032,6 +4050,7 @@ y8.org.es
 brawl-stars.eu
 truffled.kaszonmuzeum.eu
 chemistrylab.ricas.eu
+history.ricas.eu
 smartbio.ricas.eu
 studymaterials.ricas.eu
 xy.ricas.eu
@@ -4802,6 +4821,7 @@ cadawnofthedead.github.io
 cakegamesa.github.io
 calcsolver.github.io
 calculatorgames.github.io
+cambridgetcg.github.io
 cannedbeef.github.io
 capybaraclicker2.github.io
 capybaraclickergame.github.io
@@ -5034,6 +5054,7 @@ fivenightsatfreddysonline.github.io
 flappybird-online.github.io
 flash-games.github.io
 flashcade.github.io
+flicks-focused.github.io
 flqmedev.github.io
 fnaf-2-unblocked.github.io
 fnaf-games.github.io
@@ -5762,6 +5783,7 @@ tgs-tgm.github.io
 thanhtq2701-alt.github.io
 tharun9772.github.io
 thathackerroblox.github.io
+thatonequestmodder.github.io
 thebestbananagames.github.io
 theboomhazaura.github.io
 thebrowserarcade.github.io
@@ -6849,6 +6871,7 @@ classroom15x.net
 *.classroom20x.net
 classroom20x.net
 d11jzht7mj96rr.cloudfront.net
+d142mknyuqbi9m.cloudfront.net
 d15mrrzk9a0jxh.cloudfront.net
 d17bjo1w105jgx.cloudfront.net
 d17nx4g3fstbb9.cloudfront.net
@@ -6880,6 +6903,7 @@ d1wfr79vb5q9bh.cloudfront.net
 d202l62z6jcm25.cloudfront.net
 d2099513gknizy.cloudfront.net
 d239rcypmdrr3x.cloudfront.net
+d23sjtkjs5cbrd.cloudfront.net
 d24elk6869ngmz.cloudfront.net
 d25zfsncm5pcv5.cloudfront.net
 d26cbsj8um1ici.cloudfront.net
@@ -6897,6 +6921,7 @@ d2gid9ydi5u955.cloudfront.net
 d2gve52fz9syn8.cloudfront.net
 d2hfu7ri16xcc9.cloudfront.net
 d2i9nhcra9mtxp.cloudfront.net
+d2l1p6xdzd8kz3.cloudfront.net
 d2l99wghli9lz2.cloudfront.net
 d2lsurvbs0iffa.cloudfront.net
 d2nz5cnyijiuet.cloudfront.net
@@ -6911,6 +6936,7 @@ d2xwcv6le5oreh.cloudfront.net
 d2yxzf1jqcjimt.cloudfront.net
 d2zlw84lqlxzic.cloudfront.net
 d30qtox6ouy7dv.cloudfront.net
+d323rdogls0vjj.cloudfront.net
 d326ftpa2j9l5n.cloudfront.net
 d32ios4n4x92rk.cloudfront.net
 d32sqp2bxs0v1w.cloudfront.net
@@ -6950,6 +6976,7 @@ dg09bbdka95md.cloudfront.net
 dgdpxrbgp4v67.cloudfront.net
 dh6ilmeoglmn1.cloudfront.net
 dienadh7rsdr7.cloudfront.net
+dih4x8uscg53.cloudfront.net
 ditupte2jpfq5.cloudfront.net
 dizdsv1hydhav.cloudfront.net
 dj334tuxfntx2.cloudfront.net
@@ -7542,8 +7569,6 @@ classroom6x.online
 crazy-games.online
 *.dragonballbt3.online
 dragonballbt3.online
-*.drivemad.online
-drivemad.online
 *.drivemadunblocked.online
 drivemadunblocked.online
 *.geometrydashio.online
@@ -8201,6 +8226,7 @@ support.www.u.104-243-38-18.plesk.page
 15-204-247-166.plesk.page
 51-222-206-184.plesk.page
 ntauhupdate.en.89-58-60-184.plesk.page
+update.en.89-58-60-184.plesk.page
 update.www.en.89-58-60-184.plesk.page
 ksfgpwhm.test.www.89-58-60-184.plesk.page
 games.stephens.page
@@ -8492,6 +8518,8 @@ drifthunters.space
 hihihi934-gn-math.static.hf.space
 *.iogames.space
 iogames.space
+friend.learn-math.space
+light.learn-math.space
 *.lrga.space
 lrga.space
 *.mage.space

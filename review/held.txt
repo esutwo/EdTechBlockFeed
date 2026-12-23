@@ -12,18 +12,26 @@ bleedingrobot.github.io	2026-12-15	blocked, but the game fingerprint no longer m
 breakplay.fun	2026-12-15	blocked, but the game fingerprint no longer matches	https://breakplay.fun/	HTTP 503
 bubbbly.com	2026-12-13	blocked, but the game fingerprint no longer matches	https://bubbbly.com/games/konbini.html	https://bubbbly.com/games/konbini HTTP 200 title=''
 cdn:gh/dorianhagar506-coder/CloudMoon-q0flbh/main/cloud-1-w6es.svg	2026-12-15	blocked, but the game fingerprint no longer matches	https://cdn.statically.io/gh/dorianhagar506-coder/CloudMoon-q0flbh/main/cloud-1-w6es.svg	HTTP 429
+d1b37nav7ubkpu.cloudfront.net	2026-12-02	blocked, but the game fingerprint no longer matches	https://d1b37nav7ubkpu.cloudfront.net	https://d1b37nav7ubkpu.cloudfront.net HTTP 200 title='Strawberri'
 d24elk6869ngmz.cloudfront.net	2026-12-08	blocked, but the game fingerprint no longer matches	https://d24elk6869ngmz.cloudfront.net/	https://d24elk6869ngmz.cloudfront.net/ HTTP 200 title='Strawberri'
-d24k640is3gsmg.cloudfront.net	2026-12-21	stalled bypass-list site with registers a service worker	https://d24k640is3gsmg.cloudfront.net	https://d24k640is3gsmg.cloudfront.net HTTP 200 title='fern'
 d2fw3yqm2h1jva.cloudfront.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://d2fw3yqm2h1jva.cloudfront.net	https://d2fw3yqm2h1jva.cloudfront.net HTTP 200 title='Strawberri'
+d2vf22km7u4b9e.cloudfront.net	2026-12-02	blocked, but the game fingerprint no longer matches	https://d2vf22km7u4b9e.cloudfront.net	https://d2vf22km7u4b9e.cloudfront.net HTTP 200 title='Strawberri'
+d33hpawf66ez1i.cloudfront.net	2026-12-09	blocked, but the game fingerprint no longer matches	https://d33hpawf66ez1i.cloudfront.net/	https://d33hpawf66ez1i.cloudfront.net/ HTTP 200 title='Strawberri'
 d3cvhs4q9o1ase.cloudfront.net	2026-12-22	stalled bypass-list site with registers a service worker	https://d3cvhs4q9o1ase.cloudfront.net	https://d3cvhs4q9o1ase.cloudfront.net HTTP 200 title='fern'
+dci9lbq2mmf2k.cloudfront.net	2026-12-16	blocked, but the game fingerprint no longer matches	https://dci9lbq2mmf2k.cloudfront.net	https://dci9lbq2mmf2k.cloudfront.net HTTP 200 title='Strawberri'
 doctoraux.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://doctoraux.com/	HTTP 403
+ducklet.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://ducklet.net/	HTTP 429
+endurance-racing.vercel.app	2026-12-15	blocked, but the game fingerprint no longer matches	https://endurance-racing.vercel.app/	Rain-soaked racing game in WebGPU & Three.js by Anderson Man'
 erdtgegsdregrs.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://erdtgegsdregrs.b-cdn.net	HTTP 403
 esrglvlewsrgg.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://esrglvlewsrgg.b-cdn.net	HTTP 403
 ewshrgwsr.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://ewshrgwsr.b-cdn.net	HTTP 403
 fgdkheo4rtkl.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://fgdkheo4rtkl.b-cdn.net	HTTP 403
+freecell-game.pages.dev	2026-12-15	blocked, but the game fingerprint no longer matches	https://freecell-game.pages.dev/	https://freecell-game.pages.dev/ HTTP 200 title='FreeCell Solitaire – Play Online &amp; Learn Supermoves'
 friv.com	2026-12-15	friv.com is a top-10000 site (Tranco #7757); confirm manually	https://friv.com/	Juegos]' strong=['/games/blumgislime/index.html', 'play free online games', 'ruffle', 'unblocked games'] weak=['2048', 'bas
 fvsedgrdtgerrt.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://fvsedgrdtgerrt.b-cdn.net	HTTP 403
 games-76-danya.blogspot.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://games-76-danya.blogspot.com/	HTTP 429
+games76-walker.blogspot.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://games76-walker.blogspot.com/	HTTP 429
+geometrydashio.online	2026-12-15	blocked, but the game fingerprint no longer matches	https://geometrydashio.online/	https://geometrydashio.online/ HTTP 200 title=''
 ghfdrsd.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://ghfdrsd.b-cdn.net	HTTP 403
 gremlin-child-studios.my.canva.site	2026-12-15	canva.site is a top-10000 site (Tranco #3144); confirm manually	https://gremlin-child-studios.my.canva.site/	https://gremlin-child-studios.my.canva.site/ title='Unblocked Games Made Avalible' strong=['eaglercraft', 'unblocked games'] weak=['games', 'geometry dash', 'minecraft', 'pokemon', 'run 3'] proxy=[]
 human.adamwhite.work	2026-12-01	blocked, but the game fingerprint no longer matches	https://human.adamwhite.work/games/	https://pocketpicnic.party/?who=story HTTP 200 title='Pick a game · Pocket Picnic Party'

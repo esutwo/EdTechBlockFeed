@@ -63,15 +63,15 @@ school chromebook games	33
 school chromebook gaming	26
 school chromebook gaming browsing	25
 links for school	23
+free unblocked	23
 opens school chromebook games	22
-free unblocked	22
-free unblocked games	19
+free unblocked games	20
 games for school	19
+3 free unblocked games	18
 chromebook gaming browsing etc	18
 school chromebook {year} gaming	18
 unblocked game	18
 unblocked website	18
-3 free unblocked games	17
 unblocked games for school	17
 unblocked games website	16
 unblocked gaming	16
@@ -80,16 +80,16 @@ unblockers websites	15
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
-UCj7OncPzm-B2TLUiu4P4Hsw	22	2026-12-22	Yakton Games
+UCj7OncPzm-B2TLUiu4P4Hsw	23	2026-12-23	Yakton Games
+UCAV2yhlqJIod-WXIsXbpBkw	18	2026-12-23	Halcyon
 UCm3HqPQ4kLEpOwjUxinnFPA	18	2026-12-22	Dr Niki
-UCAV2yhlqJIod-WXIsXbpBkw	17	2026-12-22	Halcyon
 UCKq_bSh9ZFERcv6YVPWdE_Q	17	2026-12-15	caynine
+UCY1l4dll-5eJLywZLwJo3ow	16	2026-12-23	Xcloud (Ink Network)
 UCMN7quPhlO_GuN5YA4nmpvg	15	2026-12-15	Unblock Site
-UCY1l4dll-5eJLywZLwJo3ow	15	2026-12-22	Xcloud (Ink Network)
+UCpo2WYwG2Xge-1nfuVb8Tbw	14	2026-12-23	Larp Legend
 UCrKXHzMylZnNPcIRF2MoebQ	14	2026-12-22	Luck44🍀gvmt
 UC56NNsXxRLgiAwkzgzl2rJA	13	2026-12-22	RandomNoobWasTaken
 UC6u6TM1sfl_gKwkJOnTaOnw	13	2026-12-15	Unblocked Games Classroom
-UCpo2WYwG2Xge-1nfuVb8Tbw	13	2026-12-21	Larp Legend
 UC90B1DjihRKajJ3AzBpGWeA	11	2026-12-22	Orbital Games
 UCW7-y5r0IrqTOTPGIMQTh6A	11	2026-12-22	Historias Mafiosas
 UCZtAt6R2VUzNw4NqS_dqE2w	11	2026-12-21	Secret Games
@@ -130,6 +130,8 @@ UCLQn6HK6qpx9CVByELoR80Q	6	2026-12-19	AWS unblocked
 UCb7rllTPaHB2VGOylr0NvnQ	6	2026-12-21	Christopher 2U
 UCcDBokDZCw0twwpwTqSINAw	6	2026-12-18	Totally Science
 UCdGQD7mMhSc2pBbfMVdpKiA	6	2026-12-18	Duckmath Games
+UCqib_Gr4XrQ9mud4jsIfPdw	6	2026-12-23	Phantom Games
+UCt-iXMS-Ejs2LBsTQAlfdpg	6	2026-12-23	hansonitizer
 UC51uj1OPvyMjxkfOXqcx7xA	5	2026-12-17	cromebook 1
 UCO3KwL3f_u7u0Xq7V5lRyxg	5	2026-12-18	werid
 UCO4qv2StB4I0Q_L39cIHfCg	5	2026-12-21	SENDIT
@@ -137,8 +139,6 @@ UCbqjEcUqWhA9srHKwavvVHw	5	2026-12-17	Unblocked Links for YOU
 UCd8cM1c1pWSQ3aoISqjlwCw	5	2026-12-17	Online Games io
 UCi88QWfxsjavhArizBteMUg	5	2026-12-18	Tung Tung
 UCjsLgkS_hPHz0cBAzu7gMEw	5	2026-12-15	Highway Hesi
-UCqib_Gr4XrQ9mud4jsIfPdw	5	2026-12-22	Phantom Games
-UCt-iXMS-Ejs2LBsTQAlfdpg	5	2026-12-22	hansonitizer
 UC3VeRAtdJMjvVzpezE4UbzA	4	2026-12-22	Freaky Play
 UC82nXwK7s9B_SzC6B2MRIGQ	4	2026-12-21	iBellyGirl
 UCFiUkIEgXLEzDxrgMYF2-ww	4	2026-12-17	--𝙴𝚡𝚊𝚜™--
@@ -159,6 +159,7 @@ UCLfzPy7bzTG_u-cEiv05tGQ	3	2026-12-22	Furqan
 UCZC4S0b7FJKq7DWRw-xCJwA	3	2026-12-22	Fatima Mails
 UCbGyY8RetTq7XUolpjITRMw	3	2026-12-21	JEROX GAMING
 UCd4cdTMkm77RD3Y9byGaqCg	3	2026-12-21	ARIS FF
+UCmWtD5sHS8qX3vihY-D0gTw	3	2026-12-23	Z3RO
 UCwKR088yw2w4cwtqau7Jx1w	3	2026-12-22	Pho_oenix
 UC-DnYDWN8ejz2TQIykwskfg	2	2026-12-16	shushlad
 UC48FgMbDU2V8PuzRKhuA9tg	2	2026-12-22	GalliumOS
@@ -170,7 +171,6 @@ UCMXJnFxq2DDQuUoVLs5DrwQ	2	2026-12-20	GooGooGagaSanta
 UCOJXV02xEUis8GgOrvKc1hw	2	2026-12-21	Zinda
 UCWpN-Ig1IWWV17iv4piP8fw	2	2026-12-22	SooliS
 UCXRkQ1tSsDJ3AJ2sugH-hxA	2	2026-12-19	Unblocked Games
-UCmWtD5sHS8qX3vihY-D0gTw	2	2026-12-16	Z3RO
 UCs3za-3xz6kHaBERHfBe7fA	2	2026-12-17	Unblocked games
 UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 
