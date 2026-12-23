@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-23 13:08 UTC  
+Run: 2026-12-23 13:30 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -11,41 +11,41 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | List entries parsed and normalized | 16,352 |
 | GitHub repository searches | 34 |
 | GitHub repositories examined | 2,093 |
-| README files scanned for links | 72 |
+| README files scanned for links | 19 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,855 |
 | YouTube searches (video descriptions and comments) | 0 |
 |   extra result pages fetched for full queries | 0 |
-|   channels followed | 94 |
-|   channel upload lists checked | 94 |
-|   new videos found through followed channels | 22 |
-|   videos examined | 22 |
-|   videos relevant (bypass wording in title/description) | 4 |
-|   videos re-read for links added after upload | 89 |
-|   videos removed since they were first read | 1 |
-|   links harvested | 63 |
-|     from titles and descriptions | 62 |
-|     from comments only | 1 |
-|     added after the first read | 30 |
-|   videos with comments disabled or unavailable | 10 |
-|   API quota units used, searches excluded (10,000/day) | 190 |
+|   channels followed | 0 |
+|   channel upload lists checked | 0 |
+|   new videos found through followed channels | 0 |
+|   videos examined | 0 |
+|   videos relevant (bypass wording in title/description) | 0 |
+|   videos re-read for links added after upload | 0 |
+|   videos removed since they were first read | 0 |
+|   links harvested | 0 |
+|     from titles and descriptions | 0 |
+|     from comments only | 0 |
+|     added after the first read | 0 |
+|   videos with comments disabled or unavailable | 0 |
+|   API quota units used, searches excluded (10,000/day) | 0 |
 |   search calls so far today (100/day) | 0 |
 |   searches left for a later run (daily search cap) | 0 |
 |   skipped: YOUTUBE_API_KEY not set | 0 |
 |   daily quota exhausted | 0 |
-| npm registry: publishes scanned from the changes feed | 18,681 |
-|   name hits in the changes feed | 224 |
-|   registry searches (seed words, learned words, maintainers) | 21 |
+| npm registry: publishes scanned from the changes feed | 0 |
+|   name hits in the changes feed | 0 |
+|   registry searches (seed words, learned words, maintainers) | 0 |
 |   maintainer accounts expanded | 0 |
 |   maintainer accounts skipped (company-sized, >100 packages) | 0 |
-|   packages triaged (packument + file listing) | 40 |
-|   rejected at triage: listed but no page-like file inside | 33 |
+|   packages triaged (packument + file listing) | 0 |
+|   rejected at triage: listed but no page-like file inside | 0 |
 |   rejected at triage: pages only under test/example/docs | 0 |
-|   rejected at triage: generic word (game, math...) without a static-site shape | 6 |
+|   rejected at triage: generic word (game, math...) without a static-site shape | 0 |
 |   rejected at triage: no file listing and not static-shaped | 0 |
-|   candidates handed to the fingerprint | 1 |
+|   candidates handed to the fingerprint | 0 |
 |   already removed by npm (security holding package) | 0 |
-|   decoy words learned from confirmed names | 38 |
+|   decoy words learned from confirmed names | 0 |
 |   changes feed unavailable | 0 |
 | Certificate Transparency queries | 16 |
 | Certificate names examined (last few days only) | 0 |
@@ -57,11 +57,11 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | GitHub code searches for loader files | 6 |
 | Loader-candidate files from code search | 588 |
 |   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
-| Links examined by the filters | 44,749 |
-|   dropped: allowlist | 8,695 |
-|   dropped: known non-game service | 572 |
+| Links examined by the filters | 31,729 |
+|   dropped: allowlist | 2,710 |
+|   dropped: known non-game service | 106 |
 |   dropped: bare hosting-platform domain | 2 |
-|   dropped: README link with no game/bypass hint | 8,992 |
+|   dropped: README link with no game/bypass hint | 4,427 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 4 |
@@ -95,49 +95,46 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Eval-first list sites confirmed as bypass-corridor sites | 0 |
 |   live sites that name themselves bypass sites (no page markers) | 0 |
 |   left out as ordinary game sites (FortiGate Games category) | 0 |
-| Hostnames resolved for proxy-server detection | 2 |
+| Hostnames resolved for proxy-server detection | 0 |
 |   servers excluded as shared hosting | 34 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 3 |
 |   proxy server IPs held for review | 1 |
-| Live checks performed this run | 22 |
+| Live checks performed this run | 0 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
-| cdn | alive | 1 |
-| host | alive | 20 |
-| host | game | 1 |
 
 ## Feed output
 
 | Item | Count |
 |---|---:|
-| `domains.txt` entries | 8,773 |
-| `domains-priority.txt` entries | 8,773 |
-| `urls.txt` entries | 13,033 |
+| `domains.txt` entries | 8,776 |
+| `domains-priority.txt` entries | 8,776 |
+| `urls.txt` entries | 13,077 |
 | `proxyips.txt` entries (proxy server IPs) | 58 |
 | CDN owners blocked at owner level | 95 |
 | CDN repos blocked at repo level | 29 |
 | npm packages blocked | 47 |
-| Game engines blocked at owner level (learned + seeded) | 29 |
+| Game engines blocked at owner level (learned + seeded) | 30 |
 | CDN mirror hosts covered | 28 |
-| Waiting for a human decision (`review/held.txt`) | 73 |
+| Waiting for a human decision (`review/held.txt`) | 44 |
 
 ## Tracked discoveries
 
 | Entry type | Status | Count |
 |---|---|---:|
-| cdn | confirmed | 2,299 |
-| cdn | dismissed | 70 |
+| cdn | confirmed | 2,298 |
+| cdn | dismissed | 71 |
 | cdn | pending | 60 |
 | cdn | rejected | 3,077 |
-| host | confirmed | 6,749 |
-| host | dismissed | 175 |
+| host | confirmed | 6,722 |
+| host | dismissed | 203 |
 | host | pending | 232 |
-| host | rejected | 20,017 |
-| url | confirmed | 111 |
-| url | dismissed | 3 |
+| host | rejected | 20,016 |
+| url | confirmed | 110 |
+| url | dismissed | 4 |
 | url | rejected | 102 |
 
 ## Lists

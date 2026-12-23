@@ -6919,6 +6919,7 @@ d2099513gknizy.cloudfront.net
 d239rcypmdrr3x.cloudfront.net
 d23sjtkjs5cbrd.cloudfront.net
 d24elk6869ngmz.cloudfront.net
+d24k640is3gsmg.cloudfront.net
 d25zfsncm5pcv5.cloudfront.net
 d26cbsj8um1ici.cloudfront.net
 d26g2itkjq338c.cloudfront.net
@@ -8255,6 +8256,8 @@ handbook-snowdrift-dash.tripo.page
 realhack101sunblockedunq.webnode.page
 *.iogames.party
 iogames.party
+*.pocketpicnic.party
+pocketpicnic.party
 calcjsluu.vocations.pics
 *.gamedev.pl
 gamedev.pl

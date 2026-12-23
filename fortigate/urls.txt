@@ -170,6 +170,7 @@ cdn.esm.sh/gh/fozogt-jpg/*
 cdn.esm.sh/gh/fracital/*
 cdn.esm.sh/gh/frnlol/*
 cdn.esm.sh/gh/frostdevelop/*
+cdn.esm.sh/gh/frozenfinale/*
 cdn.esm.sh/gh/gn-math/*
 cdn.esm.sh/gh/googleaccountuser/myfirstrepo/*
 cdn.esm.sh/gh/googleaccountuser/myfirstrepo@*
@@ -467,6 +468,7 @@ cdn.githubraw.com/fozogt-jpg/*
 cdn.githubraw.com/fracital/*
 cdn.githubraw.com/frnlol/*
 cdn.githubraw.com/frostdevelop/*
+cdn.githubraw.com/frozenfinale/*
 cdn.githubraw.com/gn-math/*
 cdn.githubraw.com/googleaccountuser/myfirstrepo/*
 cdn.githubraw.com/googleaccountuser/myfirstrepo@*
@@ -709,6 +711,7 @@ cdn.jsdelivr.net.cn/combine/gh/fozogt-jpg/*
 cdn.jsdelivr.net.cn/combine/gh/fracital/*
 cdn.jsdelivr.net.cn/combine/gh/frnlol/*
 cdn.jsdelivr.net.cn/combine/gh/frostdevelop/*
+cdn.jsdelivr.net.cn/combine/gh/frozenfinale/*
 cdn.jsdelivr.net.cn/combine/gh/gn-math/*
 cdn.jsdelivr.net.cn/combine/gh/googleaccountuser/myfirstrepo/*
 cdn.jsdelivr.net.cn/combine/gh/googleaccountuser/myfirstrepo@*
@@ -950,6 +953,7 @@ cdn.jsdelivr.net.cn/gh/fozogt-jpg/*
 cdn.jsdelivr.net.cn/gh/fracital/*
 cdn.jsdelivr.net.cn/gh/frnlol/*
 cdn.jsdelivr.net.cn/gh/frostdevelop/*
+cdn.jsdelivr.net.cn/gh/frozenfinale/*
 cdn.jsdelivr.net.cn/gh/gn-math/*
 cdn.jsdelivr.net.cn/gh/googleaccountuser/myfirstrepo/*
 cdn.jsdelivr.net.cn/gh/googleaccountuser/myfirstrepo@*
@@ -1291,6 +1295,7 @@ cdn.jsdelivr.net/combine/gh/fozogt-jpg/*
 cdn.jsdelivr.net/combine/gh/fracital/*
 cdn.jsdelivr.net/combine/gh/frnlol/*
 cdn.jsdelivr.net/combine/gh/frostdevelop/*
+cdn.jsdelivr.net/combine/gh/frozenfinale/*
 cdn.jsdelivr.net/combine/gh/gn-math/*
 cdn.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo/*
 cdn.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo@*
@@ -1532,6 +1537,7 @@ cdn.jsdelivr.net/gh/fozogt-jpg/*
 cdn.jsdelivr.net/gh/fracital/*
 cdn.jsdelivr.net/gh/frnlol/*
 cdn.jsdelivr.net/gh/frostdevelop/*
+cdn.jsdelivr.net/gh/frozenfinale/*
 cdn.jsdelivr.net/gh/gn-math/*
 cdn.jsdelivr.net/gh/googleaccountuser/myfirstrepo/*
 cdn.jsdelivr.net/gh/googleaccountuser/myfirstrepo@*
@@ -1875,6 +1881,7 @@ cdn.jsdmirror.cn/combine/gh/fozogt-jpg/*
 cdn.jsdmirror.cn/combine/gh/fracital/*
 cdn.jsdmirror.cn/combine/gh/frnlol/*
 cdn.jsdmirror.cn/combine/gh/frostdevelop/*
+cdn.jsdmirror.cn/combine/gh/frozenfinale/*
 cdn.jsdmirror.cn/combine/gh/gn-math/*
 cdn.jsdmirror.cn/combine/gh/googleaccountuser/myfirstrepo/*
 cdn.jsdmirror.cn/combine/gh/googleaccountuser/myfirstrepo@*
@@ -2116,6 +2123,7 @@ cdn.jsdmirror.cn/gh/fozogt-jpg/*
 cdn.jsdmirror.cn/gh/fracital/*
 cdn.jsdmirror.cn/gh/frnlol/*
 cdn.jsdmirror.cn/gh/frostdevelop/*
+cdn.jsdmirror.cn/gh/frozenfinale/*
 cdn.jsdmirror.cn/gh/gn-math/*
 cdn.jsdmirror.cn/gh/googleaccountuser/myfirstrepo/*
 cdn.jsdmirror.cn/gh/googleaccountuser/myfirstrepo@*
@@ -2457,6 +2465,7 @@ cdn.jsdmirror.com/combine/gh/fozogt-jpg/*
 cdn.jsdmirror.com/combine/gh/fracital/*
 cdn.jsdmirror.com/combine/gh/frnlol/*
 cdn.jsdmirror.com/combine/gh/frostdevelop/*
+cdn.jsdmirror.com/combine/gh/frozenfinale/*
 cdn.jsdmirror.com/combine/gh/gn-math/*
 cdn.jsdmirror.com/combine/gh/googleaccountuser/myfirstrepo/*
 cdn.jsdmirror.com/combine/gh/googleaccountuser/myfirstrepo@*
@@ -2698,6 +2707,7 @@ cdn.jsdmirror.com/gh/fozogt-jpg/*
 cdn.jsdmirror.com/gh/fracital/*
 cdn.jsdmirror.com/gh/frnlol/*
 cdn.jsdmirror.com/gh/frostdevelop/*
+cdn.jsdmirror.com/gh/frozenfinale/*
 cdn.jsdmirror.com/gh/gn-math/*
 cdn.jsdmirror.com/gh/googleaccountuser/myfirstrepo/*
 cdn.jsdmirror.com/gh/googleaccountuser/myfirstrepo@*
@@ -3039,6 +3049,7 @@ cdn.statically.io/gh/fozogt-jpg/*
 cdn.statically.io/gh/fracital/*
 cdn.statically.io/gh/frnlol/*
 cdn.statically.io/gh/frostdevelop/*
+cdn.statically.io/gh/frozenfinale/*
 cdn.statically.io/gh/gn-math/*
 cdn.statically.io/gh/googleaccountuser/myfirstrepo/*
 cdn.statically.io/gh/googleaccountuser/myfirstrepo@*
@@ -3280,6 +3291,7 @@ cdn.staticdelivr.com/combine/gh/fozogt-jpg/*
 cdn.staticdelivr.com/combine/gh/fracital/*
 cdn.staticdelivr.com/combine/gh/frnlol/*
 cdn.staticdelivr.com/combine/gh/frostdevelop/*
+cdn.staticdelivr.com/combine/gh/frozenfinale/*
 cdn.staticdelivr.com/combine/gh/gn-math/*
 cdn.staticdelivr.com/combine/gh/googleaccountuser/myfirstrepo/*
 cdn.staticdelivr.com/combine/gh/googleaccountuser/myfirstrepo@*
@@ -3521,6 +3533,7 @@ cdn.staticdelivr.com/gh/fozogt-jpg/*
 cdn.staticdelivr.com/gh/fracital/*
 cdn.staticdelivr.com/gh/frnlol/*
 cdn.staticdelivr.com/gh/frostdevelop/*
+cdn.staticdelivr.com/gh/frozenfinale/*
 cdn.staticdelivr.com/gh/gn-math/*
 cdn.staticdelivr.com/gh/googleaccountuser/myfirstrepo/*
 cdn.staticdelivr.com/gh/googleaccountuser/myfirstrepo@*
@@ -3862,6 +3875,7 @@ code.webcache.cn/combine/gh/fozogt-jpg/*
 code.webcache.cn/combine/gh/fracital/*
 code.webcache.cn/combine/gh/frnlol/*
 code.webcache.cn/combine/gh/frostdevelop/*
+code.webcache.cn/combine/gh/frozenfinale/*
 code.webcache.cn/combine/gh/gn-math/*
 code.webcache.cn/combine/gh/googleaccountuser/myfirstrepo/*
 code.webcache.cn/combine/gh/googleaccountuser/myfirstrepo@*
@@ -4103,6 +4117,7 @@ code.webcache.cn/gh/fozogt-jpg/*
 code.webcache.cn/gh/fracital/*
 code.webcache.cn/gh/frnlol/*
 code.webcache.cn/gh/frostdevelop/*
+code.webcache.cn/gh/frozenfinale/*
 code.webcache.cn/gh/gn-math/*
 code.webcache.cn/gh/googleaccountuser/myfirstrepo/*
 code.webcache.cn/gh/googleaccountuser/myfirstrepo@*
@@ -4494,6 +4509,7 @@ esm.sh/gh/fozogt-jpg/*
 esm.sh/gh/fracital/*
 esm.sh/gh/frnlol/*
 esm.sh/gh/frostdevelop/*
+esm.sh/gh/frozenfinale/*
 esm.sh/gh/gn-math/*
 esm.sh/gh/googleaccountuser/myfirstrepo/*
 esm.sh/gh/googleaccountuser/myfirstrepo@*
@@ -4792,6 +4808,7 @@ fastly.jsdelivr.net/combine/gh/fozogt-jpg/*
 fastly.jsdelivr.net/combine/gh/fracital/*
 fastly.jsdelivr.net/combine/gh/frnlol/*
 fastly.jsdelivr.net/combine/gh/frostdevelop/*
+fastly.jsdelivr.net/combine/gh/frozenfinale/*
 fastly.jsdelivr.net/combine/gh/gn-math/*
 fastly.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo/*
 fastly.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo@*
@@ -5033,6 +5050,7 @@ fastly.jsdelivr.net/gh/fozogt-jpg/*
 fastly.jsdelivr.net/gh/fracital/*
 fastly.jsdelivr.net/gh/frnlol/*
 fastly.jsdelivr.net/gh/frostdevelop/*
+fastly.jsdelivr.net/gh/frozenfinale/*
 fastly.jsdelivr.net/gh/gn-math/*
 fastly.jsdelivr.net/gh/googleaccountuser/myfirstrepo/*
 fastly.jsdelivr.net/gh/googleaccountuser/myfirstrepo@*
@@ -5374,6 +5392,7 @@ gcore.jsdelivr.net/combine/gh/fozogt-jpg/*
 gcore.jsdelivr.net/combine/gh/fracital/*
 gcore.jsdelivr.net/combine/gh/frnlol/*
 gcore.jsdelivr.net/combine/gh/frostdevelop/*
+gcore.jsdelivr.net/combine/gh/frozenfinale/*
 gcore.jsdelivr.net/combine/gh/gn-math/*
 gcore.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo/*
 gcore.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo@*
@@ -5615,6 +5634,7 @@ gcore.jsdelivr.net/gh/fozogt-jpg/*
 gcore.jsdelivr.net/gh/fracital/*
 gcore.jsdelivr.net/gh/frnlol/*
 gcore.jsdelivr.net/gh/frostdevelop/*
+gcore.jsdelivr.net/gh/frozenfinale/*
 gcore.jsdelivr.net/gh/gn-math/*
 gcore.jsdelivr.net/gh/googleaccountuser/myfirstrepo/*
 gcore.jsdelivr.net/gh/googleaccountuser/myfirstrepo@*
@@ -5956,6 +5976,7 @@ githubraw.com/fozogt-jpg/*
 githubraw.com/fracital/*
 githubraw.com/frnlol/*
 githubraw.com/frostdevelop/*
+githubraw.com/frozenfinale/*
 githubraw.com/gn-math/*
 githubraw.com/googleaccountuser/myfirstrepo/*
 githubraw.com/googleaccountuser/myfirstrepo@*
@@ -6197,6 +6218,7 @@ jsd.cdn.zzko.cn/combine/gh/fozogt-jpg/*
 jsd.cdn.zzko.cn/combine/gh/fracital/*
 jsd.cdn.zzko.cn/combine/gh/frnlol/*
 jsd.cdn.zzko.cn/combine/gh/frostdevelop/*
+jsd.cdn.zzko.cn/combine/gh/frozenfinale/*
 jsd.cdn.zzko.cn/combine/gh/gn-math/*
 jsd.cdn.zzko.cn/combine/gh/googleaccountuser/myfirstrepo/*
 jsd.cdn.zzko.cn/combine/gh/googleaccountuser/myfirstrepo@*
@@ -6438,6 +6460,7 @@ jsd.cdn.zzko.cn/gh/fozogt-jpg/*
 jsd.cdn.zzko.cn/gh/fracital/*
 jsd.cdn.zzko.cn/gh/frnlol/*
 jsd.cdn.zzko.cn/gh/frostdevelop/*
+jsd.cdn.zzko.cn/gh/frozenfinale/*
 jsd.cdn.zzko.cn/gh/gn-math/*
 jsd.cdn.zzko.cn/gh/googleaccountuser/myfirstrepo/*
 jsd.cdn.zzko.cn/gh/googleaccountuser/myfirstrepo@*
@@ -6779,6 +6802,7 @@ jsd.liiiu.cn/combine/gh/fozogt-jpg/*
 jsd.liiiu.cn/combine/gh/fracital/*
 jsd.liiiu.cn/combine/gh/frnlol/*
 jsd.liiiu.cn/combine/gh/frostdevelop/*
+jsd.liiiu.cn/combine/gh/frozenfinale/*
 jsd.liiiu.cn/combine/gh/gn-math/*
 jsd.liiiu.cn/combine/gh/googleaccountuser/myfirstrepo/*
 jsd.liiiu.cn/combine/gh/googleaccountuser/myfirstrepo@*
@@ -7020,6 +7044,7 @@ jsd.liiiu.cn/gh/fozogt-jpg/*
 jsd.liiiu.cn/gh/fracital/*
 jsd.liiiu.cn/gh/frnlol/*
 jsd.liiiu.cn/gh/frostdevelop/*
+jsd.liiiu.cn/gh/frozenfinale/*
 jsd.liiiu.cn/gh/gn-math/*
 jsd.liiiu.cn/gh/googleaccountuser/myfirstrepo/*
 jsd.liiiu.cn/gh/googleaccountuser/myfirstrepo@*
@@ -7361,6 +7386,7 @@ jsd.onmicrosoft.cn/combine/gh/fozogt-jpg/*
 jsd.onmicrosoft.cn/combine/gh/fracital/*
 jsd.onmicrosoft.cn/combine/gh/frnlol/*
 jsd.onmicrosoft.cn/combine/gh/frostdevelop/*
+jsd.onmicrosoft.cn/combine/gh/frozenfinale/*
 jsd.onmicrosoft.cn/combine/gh/gn-math/*
 jsd.onmicrosoft.cn/combine/gh/googleaccountuser/myfirstrepo/*
 jsd.onmicrosoft.cn/combine/gh/googleaccountuser/myfirstrepo@*
@@ -7602,6 +7628,7 @@ jsd.onmicrosoft.cn/gh/fozogt-jpg/*
 jsd.onmicrosoft.cn/gh/fracital/*
 jsd.onmicrosoft.cn/gh/frnlol/*
 jsd.onmicrosoft.cn/gh/frostdevelop/*
+jsd.onmicrosoft.cn/gh/frozenfinale/*
 jsd.onmicrosoft.cn/gh/gn-math/*
 jsd.onmicrosoft.cn/gh/googleaccountuser/myfirstrepo/*
 jsd.onmicrosoft.cn/gh/googleaccountuser/myfirstrepo@*
@@ -7943,6 +7970,7 @@ jsd.yizex.cn/combine/gh/fozogt-jpg/*
 jsd.yizex.cn/combine/gh/fracital/*
 jsd.yizex.cn/combine/gh/frnlol/*
 jsd.yizex.cn/combine/gh/frostdevelop/*
+jsd.yizex.cn/combine/gh/frozenfinale/*
 jsd.yizex.cn/combine/gh/gn-math/*
 jsd.yizex.cn/combine/gh/googleaccountuser/myfirstrepo/*
 jsd.yizex.cn/combine/gh/googleaccountuser/myfirstrepo@*
@@ -8184,6 +8212,7 @@ jsd.yizex.cn/gh/fozogt-jpg/*
 jsd.yizex.cn/gh/fracital/*
 jsd.yizex.cn/gh/frnlol/*
 jsd.yizex.cn/gh/frostdevelop/*
+jsd.yizex.cn/gh/frozenfinale/*
 jsd.yizex.cn/gh/gn-math/*
 jsd.yizex.cn/gh/googleaccountuser/myfirstrepo/*
 jsd.yizex.cn/gh/googleaccountuser/myfirstrepo@*
@@ -8525,6 +8554,7 @@ jsdelivr.b-cdn.net/combine/gh/fozogt-jpg/*
 jsdelivr.b-cdn.net/combine/gh/fracital/*
 jsdelivr.b-cdn.net/combine/gh/frnlol/*
 jsdelivr.b-cdn.net/combine/gh/frostdevelop/*
+jsdelivr.b-cdn.net/combine/gh/frozenfinale/*
 jsdelivr.b-cdn.net/combine/gh/gn-math/*
 jsdelivr.b-cdn.net/combine/gh/googleaccountuser/myfirstrepo/*
 jsdelivr.b-cdn.net/combine/gh/googleaccountuser/myfirstrepo@*
@@ -8766,6 +8796,7 @@ jsdelivr.b-cdn.net/gh/fozogt-jpg/*
 jsdelivr.b-cdn.net/gh/fracital/*
 jsdelivr.b-cdn.net/gh/frnlol/*
 jsdelivr.b-cdn.net/gh/frostdevelop/*
+jsdelivr.b-cdn.net/gh/frozenfinale/*
 jsdelivr.b-cdn.net/gh/gn-math/*
 jsdelivr.b-cdn.net/gh/googleaccountuser/myfirstrepo/*
 jsdelivr.b-cdn.net/gh/googleaccountuser/myfirstrepo@*
@@ -9107,6 +9138,7 @@ jsdelivr.codeqihan.com/combine/gh/fozogt-jpg/*
 jsdelivr.codeqihan.com/combine/gh/fracital/*
 jsdelivr.codeqihan.com/combine/gh/frnlol/*
 jsdelivr.codeqihan.com/combine/gh/frostdevelop/*
+jsdelivr.codeqihan.com/combine/gh/frozenfinale/*
 jsdelivr.codeqihan.com/combine/gh/gn-math/*
 jsdelivr.codeqihan.com/combine/gh/googleaccountuser/myfirstrepo/*
 jsdelivr.codeqihan.com/combine/gh/googleaccountuser/myfirstrepo@*
@@ -9348,6 +9380,7 @@ jsdelivr.codeqihan.com/gh/fozogt-jpg/*
 jsdelivr.codeqihan.com/gh/fracital/*
 jsdelivr.codeqihan.com/gh/frnlol/*
 jsdelivr.codeqihan.com/gh/frostdevelop/*
+jsdelivr.codeqihan.com/gh/frozenfinale/*
 jsdelivr.codeqihan.com/gh/gn-math/*
 jsdelivr.codeqihan.com/gh/googleaccountuser/myfirstrepo/*
 jsdelivr.codeqihan.com/gh/googleaccountuser/myfirstrepo@*
@@ -9690,6 +9723,7 @@ originfastly.jsdelivr.net/combine/gh/fozogt-jpg/*
 originfastly.jsdelivr.net/combine/gh/fracital/*
 originfastly.jsdelivr.net/combine/gh/frnlol/*
 originfastly.jsdelivr.net/combine/gh/frostdevelop/*
+originfastly.jsdelivr.net/combine/gh/frozenfinale/*
 originfastly.jsdelivr.net/combine/gh/gn-math/*
 originfastly.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo/*
 originfastly.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo@*
@@ -9931,6 +9965,7 @@ originfastly.jsdelivr.net/gh/fozogt-jpg/*
 originfastly.jsdelivr.net/gh/fracital/*
 originfastly.jsdelivr.net/gh/frnlol/*
 originfastly.jsdelivr.net/gh/frostdevelop/*
+originfastly.jsdelivr.net/gh/frozenfinale/*
 originfastly.jsdelivr.net/gh/gn-math/*
 originfastly.jsdelivr.net/gh/googleaccountuser/myfirstrepo/*
 originfastly.jsdelivr.net/gh/googleaccountuser/myfirstrepo@*
@@ -10272,6 +10307,7 @@ quantil.jsdelivr.net/combine/gh/fozogt-jpg/*
 quantil.jsdelivr.net/combine/gh/fracital/*
 quantil.jsdelivr.net/combine/gh/frnlol/*
 quantil.jsdelivr.net/combine/gh/frostdevelop/*
+quantil.jsdelivr.net/combine/gh/frozenfinale/*
 quantil.jsdelivr.net/combine/gh/gn-math/*
 quantil.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo/*
 quantil.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo@*
@@ -10513,6 +10549,7 @@ quantil.jsdelivr.net/gh/fozogt-jpg/*
 quantil.jsdelivr.net/gh/fracital/*
 quantil.jsdelivr.net/gh/frnlol/*
 quantil.jsdelivr.net/gh/frostdevelop/*
+quantil.jsdelivr.net/gh/frozenfinale/*
 quantil.jsdelivr.net/gh/gn-math/*
 quantil.jsdelivr.net/gh/googleaccountuser/myfirstrepo/*
 quantil.jsdelivr.net/gh/googleaccountuser/myfirstrepo@*
@@ -10898,6 +10935,7 @@ raw.esm.sh/gh/fozogt-jpg/*
 raw.esm.sh/gh/fracital/*
 raw.esm.sh/gh/frnlol/*
 raw.esm.sh/gh/frostdevelop/*
+raw.esm.sh/gh/frozenfinale/*
 raw.esm.sh/gh/gn-math/*
 raw.esm.sh/gh/googleaccountuser/myfirstrepo/*
 raw.esm.sh/gh/googleaccountuser/myfirstrepo@*
@@ -11196,6 +11234,7 @@ raw.githack.com/fozogt-jpg/*
 raw.githack.com/fracital/*
 raw.githack.com/frnlol/*
 raw.githack.com/frostdevelop/*
+raw.githack.com/frozenfinale/*
 raw.githack.com/gn-math/*
 raw.githack.com/googleaccountuser/myfirstrepo/*
 raw.githack.com/googleaccountuser/myfirstrepo@*
@@ -11440,6 +11479,7 @@ rawcdn.githack.com/fozogt-jpg/*
 rawcdn.githack.com/fracital/*
 rawcdn.githack.com/frnlol/*
 rawcdn.githack.com/frostdevelop/*
+rawcdn.githack.com/frozenfinale/*
 rawcdn.githack.com/gn-math/*
 rawcdn.githack.com/googleaccountuser/myfirstrepo/*
 rawcdn.githack.com/googleaccountuser/myfirstrepo@*
@@ -11722,6 +11762,7 @@ s4.zstatic.net/combine/gh/fozogt-jpg/*
 s4.zstatic.net/combine/gh/fracital/*
 s4.zstatic.net/combine/gh/frnlol/*
 s4.zstatic.net/combine/gh/frostdevelop/*
+s4.zstatic.net/combine/gh/frozenfinale/*
 s4.zstatic.net/combine/gh/gn-math/*
 s4.zstatic.net/combine/gh/googleaccountuser/myfirstrepo/*
 s4.zstatic.net/combine/gh/googleaccountuser/myfirstrepo@*
@@ -11963,6 +12004,7 @@ s4.zstatic.net/gh/fozogt-jpg/*
 s4.zstatic.net/gh/fracital/*
 s4.zstatic.net/gh/frnlol/*
 s4.zstatic.net/gh/frostdevelop/*
+s4.zstatic.net/gh/frozenfinale/*
 s4.zstatic.net/gh/gn-math/*
 s4.zstatic.net/gh/googleaccountuser/myfirstrepo/*
 s4.zstatic.net/gh/googleaccountuser/myfirstrepo@*
@@ -12371,6 +12413,7 @@ testingcf.jsdelivr.net/combine/gh/fozogt-jpg/*
 testingcf.jsdelivr.net/combine/gh/fracital/*
 testingcf.jsdelivr.net/combine/gh/frnlol/*
 testingcf.jsdelivr.net/combine/gh/frostdevelop/*
+testingcf.jsdelivr.net/combine/gh/frozenfinale/*
 testingcf.jsdelivr.net/combine/gh/gn-math/*
 testingcf.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo/*
 testingcf.jsdelivr.net/combine/gh/googleaccountuser/myfirstrepo@*
@@ -12612,6 +12655,7 @@ testingcf.jsdelivr.net/gh/fozogt-jpg/*
 testingcf.jsdelivr.net/gh/fracital/*
 testingcf.jsdelivr.net/gh/frnlol/*
 testingcf.jsdelivr.net/gh/frostdevelop/*
+testingcf.jsdelivr.net/gh/frozenfinale/*
 testingcf.jsdelivr.net/gh/gn-math/*
 testingcf.jsdelivr.net/gh/googleaccountuser/myfirstrepo/*
 testingcf.jsdelivr.net/gh/googleaccountuser/myfirstrepo@*
