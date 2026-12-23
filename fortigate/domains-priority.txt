@@ -3072,6 +3072,8 @@ masterenglish.zmengames.com
 zokogames.com
 *.zombsroyaleunblocked.com
 zombsroyaleunblocked.com
+*.zoomygames.com
+zoomygames.com
 *.zujoki.com
 zujoki.com
 *.zyforix.com
