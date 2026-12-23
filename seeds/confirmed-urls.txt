@@ -39,3 +39,21 @@ s3.dualstack.us-east-1.amazonaws.com/strawbloom
 s3.us-east-1.amazonaws.com/strawbloom
 # 2026-12-22 review: path-style URL of the blocked "Strawberri" decoy bucket (ivory-yard-g0ehzl); kept blocked
 s3.us-west-1.amazonaws.com/ivory-yard-g0ehzl
+# 2026-12-23 review: path-style URL of the "notehaven" bucket (loader from a bypass video; now private); kept blocked
+s3.amazonaws.com/notehaven
+# 2026-12-23 review: path-style URL of the "quillstudy" bucket (loader from a bypass video; now private); kept blocked
+s3.amazonaws.com/quillstudy
+# 2026-12-23 review: path-style URL of the "strawbloom" bucket (loader from a bypass video; now private); kept blocked
+s3.amazonaws.com/strawbloom
+# 2026-12-23 review: path-style URL of the "studyorbit" bucket (loader from a bypass video; now private); kept blocked
+s3.amazonaws.com/studyorbit
+# 2026-12-23 review: path-style URL of the "studyorbit" bucket (loader from a bypass video; now private); kept blocked
+s3.us-east-1.amazonaws.com/studyorbit
+# 2026-12-23 review: path-style URL of the "sumimath" bucket (loader from a bypass video; now private); kept blocked
+s3.amazonaws.com/sumimath
+# 2026-12-23 review: path-style URL of the "sumimath" bucket (loader from a bypass video; now private); kept blocked
+s3.us-east-1.amazonaws.com/sumimath
+# 2026-12-23 review: path-style URL of the "sumimath" bucket (loader from a bypass video; now private); kept blocked
+s3.dualstack.us-east-1.amazonaws.com/sumimath
+# 2026-12-23 review: path-style URL of the "Strawberri" decoy bucket; kept blocked
+s3.amazonaws.com/strawberri-261110-p2cvcz

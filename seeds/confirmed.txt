@@ -256,3 +256,29 @@ maniacalkid.github.io                                     # 2026-12-22 review: /
 sklinksvip.blogspot.com                                   # 2026-12-22 review: "Sk Links" blog posting daily lists of working proxy/bypass links; kept blocked
 splitpush.io                                              # 2026-12-22 review: Splitpush.io free 2v2 browser MOBA game; kept blocked
 tinygodsgame.com                                          # 2026-12-22 review: "Tiny Gods" browser game; kept blocked
+# 2026-12-23 review
+d3cvhs4q9o1ase.cloudfront.net                             # 2026-12-23 review: "fern" web proxy front end (service worker + wisp transport), byte-identical to d24k640is3gsmg.cloudfront.net
+solar-yard-v518q8.s3.dualstack.us-west-1.amazonaws.com    # 2026-12-23 review: same "fern" wisp proxy page in its own S3 bucket, byte-identical
+d1b37nav7ubkpu.cloudfront.net                             # 2026-12-23 review: "Strawberri Study Portal" decoy, byte-identical to the blocked strawberri buckets; kept blocked
+d2vf22km7u4b9e.cloudfront.net                             # 2026-12-23 review: "Strawberri Study Portal" decoy, byte-identical to the blocked strawberri buckets; kept blocked
+d33hpawf66ez1i.cloudfront.net                             # 2026-12-23 review: "Strawberri Study Portal" decoy, byte-identical to the blocked strawberri buckets; kept blocked
+dci9lbq2mmf2k.cloudfront.net                              # 2026-12-23 review: "Strawberri Study Portal" decoy, byte-identical to the blocked strawberri buckets; kept blocked
+ivory-yard-g0ehzl.s3-us-west-1.amazonaws.com              # 2026-12-23 review: "Strawberri Study Portal" decoy, byte-identical to the blocked strawberri buckets; kept blocked
+strawberri-261110-p2cvcz.s3.us-east-1.amazonaws.com       # 2026-12-23 review: "Strawberri Study Portal" decoy, byte-identical to the blocked strawberri buckets; kept blocked
+ducklet.net                                               # 2026-12-23 review: "Ducklet - Play 1400+ Free Unblocked HTML5 Games"; kept blocked
+games76-walker.blogspot.com                               # 2026-12-23 review: "Unblocked Games 76 Walker" game blog; kept blocked
+smashkarts2.io                                            # 2026-12-23 review: Smash Karts clone (.io game) behind a Cloudflare challenge; kept blocked
+play.pokemonblazeonline.com                               # 2026-12-23 review: "Pokemon Blaze Online" browser MMO game; kept blocked
+freecell-game.pages.dev                                   # 2026-12-23 review: dedicated FreeCell solitaire game site with related games; kept blocked
+endurance-racing.vercel.app                               # 2026-12-23 review: "Project Endurance" WebGPU racing game; kept blocked
+nordschleife-time-attack.davidiach.chatgpt.site           # 2026-12-23 review: "APEX Nordschleife" time-trial driving game; kept blocked
+titanic.polyworld.workers.dev                             # 2026-12-23 review: "RMS Titanic" 3D walk-around browser game; kept blocked
+notehaven.s3.amazonaws.com                                # 2026-12-23 review: "notehaven" bucket that served a loader from a bypass video; now private (403), kept blocked
+quillstudy.s3.amazonaws.com                               # 2026-12-23 review: "quillstudy" bucket that served a loader from a bypass video; now private (403), kept blocked
+strawbloom.s3.amazonaws.com                               # 2026-12-23 review: "strawbloom" bucket that served a loader from a bypass video; now private (403), kept blocked
+studyorbit.s3.amazonaws.com                               # 2026-12-23 review: "studyorbit" bucket that served a loader from a bypass video; now private (403), kept blocked
+sumimath.s3.amazonaws.com                                 # 2026-12-23 review: "sumimath" bucket that served a loader from a bypass video; now private (403), kept blocked
+sumimath.s3.us-east-1.amazonaws.com                       # 2026-12-23 review: "sumimath" bucket that served a loader from a bypass video; now private (403), kept blocked
+sumimath.s3.dualstack.us-east-1.amazonaws.com             # 2026-12-23 review: "sumimath" bucket that served a loader from a bypass video; now private (403), kept blocked
+sumimath.s3-fips.us-east-1.amazonaws.com                  # 2026-12-23 review: "sumimath" bucket that served a loader from a bypass video; now private (403), kept blocked
+sumimath.s3-fips.dualstack.us-east-1.amazonaws.com        # 2026-12-23 review: "sumimath" bucket that served a loader from a bypass video; now private (403), kept blocked
