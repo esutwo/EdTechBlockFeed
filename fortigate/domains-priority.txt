@@ -1930,6 +1930,8 @@ icecreambad.com
 *.igirlgames.com
 igirlgames.com
 boss.igotwasted.com
+*.ilovewebgames.com
+ilovewebgames.com
 ares.imexsac.com
 *.infinitecraftonline.com
 infinitecraftonline.com
@@ -4677,6 +4679,7 @@ alexalesha.github.io
 alexanderdavies1st.github.io
 alexthegoat67-alt.github.io
 algraculture.github.io
+amanbyte1.github.io
 amazingcoder86.github.io
 among-usunblocked.github.io
 amongus-games.github.io
@@ -6444,6 +6447,7 @@ prisma.io
 puzzle-games.io
 *.quizio.io
 quizio.io
+reactiongame.qzz.io
 ubg.sixiex.qzz.io
 launcher.verxus.qzz.io
 *.raftlife.io
@@ -7751,6 +7755,7 @@ bestdailygames.org
 bikesense.org
 *.billybobgames.org
 billybobgames.org
+googlecrumbs.birdriver.org
 *.bitlife-unblocked.org
 bitlife-unblocked.org
 *.bitlifeunblocked.org
@@ -7998,6 +8003,8 @@ bull.myapl.org
 *.myperfecthotel.org
 myperfecthotel.org
 sni.educations.mytunnel.org
+*.nabendu.org
+nabendu.org
 contracts.ncuca.org
 *.neal-fun.org
 neal-fun.org
@@ -8236,6 +8243,7 @@ support.www.u.104-243-38-18.plesk.page
 ntauhupdate.en.89-58-60-184.plesk.page
 update.en.89-58-60-184.plesk.page
 update.www.en.89-58-60-184.plesk.page
+whm.6042update.staging.89-58-60-184.plesk.page
 ksfgpwhm.test.www.89-58-60-184.plesk.page
 games.stephens.page
 newsletter.stephens.page

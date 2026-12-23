@@ -44,6 +44,7 @@ maniacalkid.github.io	2026-11-24	blocked, but the game fingerprint no longer mat
 maths.media	2026-12-15	blocked, but the game fingerprint no longer matches	https://maths.media/	HTTP 403
 maths.news	2026-12-15	blocked, but the game fingerprint no longer matches	https://maths.news/	HTTP 403
 mathstutor.life	2026-12-15	blocked, but the game fingerprint no longer matches	https://mathstutor.life/	HTTP 403
+nordschleife-time-attack.davidiach.chatgpt.site	2026-12-16	blocked, but the game fingerprint no longer matches	https://nordschleife-time-attack.davidiach.chatgpt.site/	https://nordschleife-time-attack.davidiach.chatgpt.site/ HTTP 200 title='APEX · Nordschleife'
 notehaven.s3.amazonaws.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://notehaven.s3.amazonaws.com/app.html	HTTP 403
 play.pokemonblazeonline.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://play.pokemonblazeonline.com/	https://play.pokemonblazeonline.com/ HTTP 200 title='Pokemon Blaze Online'
 play.unity.com	2026-12-14	unity.com is a top-10000 site (Tranco #2158); confirm manually	https://play.unity.com/en/games/5c950d1a-4c72-4a25-9a55-4049d97e0c12/gta7	Made with Unity Spark' strong=[] weak=['games', 'leaderboard', 'n64'] proxy=[]
@@ -76,6 +77,7 @@ sumimath.s3.dualstack.us-east-1.amazonaws.com	2026-12-16	blocked, but the game f
 sumimath.s3.us-east-1.amazonaws.com	2026-12-16	blocked, but the game fingerprint no longer matches	https://sumimath.s3.us-east-1.amazonaws.com/index.html	HTTP 403
 thewebsitesbridge.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://thewebsitesbridge.com/apps/a/19900/b.html	HTTP 403
 tinygodsgame.com	2026-11-24	blocked, but the game fingerprint no longer matches	https://www.tinygodsgame.com/	https://www.tinygodsgame.com/ HTTP 200 title='Tiny Gods'
+titanic.polyworld.workers.dev	2026-12-16	blocked, but the game fingerprint no longer matches	https://titanic.polyworld.workers.dev/	https://titanic.polyworld.workers.dev/ HTTP 200 title='RMS Titanic — A Shipboard Walk'
 wekrigwseprikn.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://wekrigwseprikn.b-cdn.net	HTTP 403
 xn--31byd1i.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://xn--31byd1i.net/	HTTP 403
 ip:142.180.236.249	2026-12-05	13 names on one dedicated server, none confirmable (e.g. behind a challenge); names like coolmathgamesforkids.org, gamesunblocked.io, geodashunblocked.com	server: coolmathgamesforkids.org freefungames.dumbosdiary.com games.doomsplay.com gamesunblocked.io geodashunblocked.com papasgaming.com	block -> add the IP to seeds/proxyips-confirmed.txt

@@ -241,6 +241,7 @@ classic.splash.best	confirmed	different-servers-than-parent	github-readme:rhenry
 classroom.the-game-vault.men	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 clear.web.freeunblockedgames.com	confirmed	different-servers-than-parent	list:josuha-games
 clearfacts.vidanimal.ar	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+clerk.retrogamesnexus.com	pending	different-servers-than-parent	page-script:retrogamesnexus.com
 clever.com.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 client.eaglercraft.win	confirmed	different-servers-than-parent	redirect:eaglercraftx1-8.github.io
 cnameonly.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -374,6 +375,7 @@ good.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://
 goodmathsir.srivaishnavam.org.au	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 goodmathsirok.srivaishnavam.org.au	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 goodtung.roje.com.br	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+googlecrumbs.birdriver.org	confirmed	different-servers-than-parent	urlscan:filename:"baremux/worker.js"
 googmamdir.parcomunica.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 gradebookmaster.thebrittainlawfirm.com	confirmed	different-servers-than-parent	youtube:nFO2y9n4Boc
 grames.jogr.tech	confirmed	different-servers-than-parent	github:joshgrul/grames
@@ -588,6 +590,7 @@ quotes.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https:
 qxew.jbworks.com	confirmed	different-servers-than-parent	youtube:xORV7ef2jNM
 rawoprrrrawirpoeiwafazzz.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 rawrwoariapwriaw.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+reactiongame.qzz.io	confirmed	different-servers-than-parent	github:AmanByte1/reaction-game
 readingclass.20hr53.fr	confirmed	different-servers-than-parent	youtube:ksJN5ShhbbU
 readingclass.allsafevideo.com	confirmed	different-servers-than-parent	youtube:Vl7tXzn5I2s
 readinglog-107-172-75-192.xip.lhjmmc.cn	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
