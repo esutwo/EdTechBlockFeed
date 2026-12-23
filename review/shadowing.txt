@@ -417,6 +417,7 @@ jagjy.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://ra
 jihgnotexists097update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 jl9ggw4b9j.jacqandwillwentupthehill.com	confirmed	different-servers-than-parent	youtube:ZIycTLD4IIY
 jzxgm.tozsugianto.com	confirmed	different-servers-than-parent	youtube:0QWi8UAr2gA
+kaito-7.googleapis.hospitaldelninodif.gob.mx	confirmed	different-servers-than-parent	urlscan:filename:"epoxy/index.mjs"
 keepcontent.gd1code.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 kisida-u-1.hospitaldelninodif.gob.mx	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 kite.catnode.de	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
@@ -562,7 +563,6 @@ play.btownbrief.com	confirmed	cname->btown-play.pages.dev,different-servers-than
 play.jiogames.com	confirmed	different-servers-than-parent	github-readme:Playgama/bridge-unity
 play.lakera.ai	confirmed	different-servers-than-parent	github-readme:nilveryboring/awesome-ai-browser-games
 play.mint.gg	confirmed	different-servers-than-parent	github:mintdotgg/mint-playground
-play.pokemonblazeonline.com	confirmed	different-servers-than-parent	list:josuha-games
 play.unity.com	pending	different-servers-than-parent	github-readme:german-krasnikov/biome-html
 play.woodle.today	confirmed	cname->d244qxv724hj4j.cloudfront.net,different-servers-than-parent	github-readme:ryviuszero/awesome-daily-games
 playbull.stockfun.net	confirmed	different-servers-than-parent	youtube:4iP6TQswis4

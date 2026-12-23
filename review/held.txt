@@ -8,47 +8,10 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
-d1b37nav7ubkpu.cloudfront.net	2026-12-02	blocked, but the game fingerprint no longer matches	https://d1b37nav7ubkpu.cloudfront.net	https://d1b37nav7ubkpu.cloudfront.net HTTP 200 title='Strawberri'
-d2vf22km7u4b9e.cloudfront.net	2026-12-02	blocked, but the game fingerprint no longer matches	https://d2vf22km7u4b9e.cloudfront.net	https://d2vf22km7u4b9e.cloudfront.net HTTP 200 title='Strawberri'
-d33hpawf66ez1i.cloudfront.net	2026-12-09	blocked, but the game fingerprint no longer matches	https://d33hpawf66ez1i.cloudfront.net/	https://d33hpawf66ez1i.cloudfront.net/ HTTP 200 title='Strawberri'
-d3cvhs4q9o1ase.cloudfront.net	2026-12-22	stalled bypass-list site with registers a service worker	https://d3cvhs4q9o1ase.cloudfront.net	https://d3cvhs4q9o1ase.cloudfront.net HTTP 200 title='fern'
-dci9lbq2mmf2k.cloudfront.net	2026-12-16	blocked, but the game fingerprint no longer matches	https://dci9lbq2mmf2k.cloudfront.net	https://dci9lbq2mmf2k.cloudfront.net HTTP 200 title='Strawberri'
-ducklet.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://ducklet.net/	HTTP 429
-endurance-racing.vercel.app	2026-12-15	blocked, but the game fingerprint no longer matches	https://endurance-racing.vercel.app/	Rain-soaked racing game in WebGPU & Three.js by Anderson Man'
-erathul.itch.io	2026-12-23	itch.io is a top-10000 site (Tranco #696); confirm manually	https://erathul.itch.io/frosted	https://erathul.itch.io/frosted title='Frosted! by Erathul' strong=[] weak=['games', 'leaderboard', 'slope'] proxy=[]
-freecell-game.pages.dev	2026-12-15	blocked, but the game fingerprint no longer matches	https://freecell-game.pages.dev/	https://freecell-game.pages.dev/ HTTP 200 title='FreeCell Solitaire – Play Online &amp; Learn Supermoves'
 friv.com	2026-12-15	friv.com is a top-10000 site (Tranco #7757); confirm manually	https://friv.com/	Juegos]' strong=['/games/blumgislime/index.html', 'play free online games', 'ruffle', 'unblocked games'] weak=['2048', 'bas
-games76-walker.blogspot.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://games76-walker.blogspot.com/	HTTP 429
-geometrydashio.online	2026-12-15	blocked, but the game fingerprint no longer matches	https://geometrydashio.online/	https://geometrydashio.online/ HTTP 200 title=''
 gremlin-child-studios.my.canva.site	2026-12-15	canva.site is a top-10000 site (Tranco #3144); confirm manually	https://gremlin-child-studios.my.canva.site/	https://gremlin-child-studios.my.canva.site/ title='Unblocked Games Made Avalible' strong=['eaglercraft', 'unblocked games'] weak=['games', 'geometry dash', 'minecraft', 'pokemon', 'run 3'] proxy=[]
 instructure.storage.googleapis.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://instructure.storage.googleapis.com/index.svg	https://instructure.storage.googleapis.com/index.svg svg foreignObject=True xhtml=True fullview=True active=['<script', "createelement('scrip", 'location.replace']
-ivory-yard-g0ehzl.s3-us-west-1.amazonaws.com	2026-12-16	blocked, but the game fingerprint no longer matches	https://ivory-yard-g0ehzl.s3-us-west-1.amazonaws.com/index.html	https://ivory-yard-g0ehzl.s3-us-west-1.amazonaws.com/index.html HTTP 200 title='Strawberri'
 ixlwork.storage.googleapis.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://ixlwork.storage.googleapis.com/	https://ixlwork.storage.googleapis.com/ title='' strong=['3kh0', 'gnmath', 'selenite', 'truffled'] weak=['games', 'minecraft'] proxy=['/baremux/index.js', '/libcurl/index.mjs', '/scram/scramjet']
-nordschleife-time-attack.davidiach.chatgpt.site	2026-12-16	blocked, but the game fingerprint no longer matches	https://nordschleife-time-attack.davidiach.chatgpt.site/	https://nordschleife-time-attack.davidiach.chatgpt.site/ HTTP 200 title='APEX · Nordschleife'
-notehaven.s3.amazonaws.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://notehaven.s3.amazonaws.com/app.html	HTTP 403
-play.pokemonblazeonline.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://play.pokemonblazeonline.com/	https://play.pokemonblazeonline.com/ HTTP 200 title='Pokemon Blaze Online'
 play.unity.com	2026-12-14	unity.com is a top-10000 site (Tranco #2158); confirm manually	https://play.unity.com/en/games/5c950d1a-4c72-4a25-9a55-4049d97e0c12/gta7	Made with Unity Spark' strong=[] weak=['games', 'leaderboard', 'n64'] proxy=[]
 poki.us.org	2026-12-15	us.org is a top-10000 site (Tranco #7444); confirm manually	https://poki.us.org/	https://poki.us.org/ title='Poki - Play Online Games for Free' strong=['games unblocked'] weak=['2048', 'basketball stars', 'cookie clicker', 'games', 'leaderboard'] proxy=[]
-quillstudy.s3.amazonaws.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://quillstudy.s3.amazonaws.com/index.html	HTTP 403
-ruby-games.blogspot.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://ruby-games.blogspot.com/	HTTP 429
-s3.amazonaws.com/notehaven	2026-12-02	blocked, but the game fingerprint no longer matches	https://s3.amazonaws.com/notehaven/app.html	HTTP 403
-s3.amazonaws.com/quillstudy	2026-12-02	blocked, but the game fingerprint no longer matches	https://s3.amazonaws.com/quillstudy/index.html	HTTP 403
-s3.amazonaws.com/strawberri-261110-p2cvcz	2026-12-02	blocked, but the game fingerprint no longer matches	https://s3.amazonaws.com/strawberri-261110-p2cvcz/index.html	https://s3.amazonaws.com/strawberri-261110-p2cvcz/index.html HTTP 200 title='Strawberri'
-s3.amazonaws.com/strawbloom	2026-12-02	blocked, but the game fingerprint no longer matches	https://s3.amazonaws.com/strawbloom/index.svg	HTTP 403
-s3.amazonaws.com/studyorbit	2026-12-02	blocked, but the game fingerprint no longer matches	https://s3.amazonaws.com/studyorbit/index.svg	HTTP 403
-s3.amazonaws.com/sumimath	2026-12-16	blocked, but the game fingerprint no longer matches	https://s3.amazonaws.com/sumimath/index.html	HTTP 403
-s3.dualstack.us-east-1.amazonaws.com/sumimath	2026-12-16	blocked, but the game fingerprint no longer matches	https://s3.dualstack.us-east-1.amazonaws.com/sumimath/index.html	HTTP 403
-s3.us-east-1.amazonaws.com/studyorbit	2026-12-02	blocked, but the game fingerprint no longer matches	https://s3.us-east-1.amazonaws.com/studyorbit/index.svg	HTTP 403
-s3.us-east-1.amazonaws.com/sumimath	2026-12-16	blocked, but the game fingerprint no longer matches	https://s3.us-east-1.amazonaws.com/sumimath/index.html	HTTP 403
-smashkarts2.io	2026-12-15	blocked, but the game fingerprint no longer matches	https://smashkarts2.io/	HTTP 403
-solar-yard-v518q8.s3.dualstack.us-west-1.amazonaws.com	2026-12-22	stalled bypass-list site with registers a service worker	https://solar-yard-v518q8.s3.dualstack.us-west-1.amazonaws.com/index.html	https://solar-yard-v518q8.s3.dualstack.us-west-1.amazonaws.com/index.html HTTP 200 title='fern'
-strawberri-261110-p2cvcz.s3.us-east-1.amazonaws.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://strawberri-261110-p2cvcz.s3.us-east-1.amazonaws.com/index.html	https://strawberri-261110-p2cvcz.s3.us-east-1.amazonaws.com/index.html HTTP 200 title='Strawberri'
-strawbloom.s3.amazonaws.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://strawbloom.s3.amazonaws.com/index.svg	HTTP 403
-studyorbit.s3.amazonaws.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://studyorbit.s3.amazonaws.com/index.svg	HTTP 403
-sumimath.s3-fips.dualstack.us-east-1.amazonaws.com	2026-12-16	blocked, but the game fingerprint no longer matches	https://sumimath.s3-fips.dualstack.us-east-1.amazonaws.com/index.html	HTTP 403
-sumimath.s3-fips.us-east-1.amazonaws.com	2026-12-16	blocked, but the game fingerprint no longer matches	https://sumimath.s3-fips.us-east-1.amazonaws.com/index.html	HTTP 403
-sumimath.s3.amazonaws.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://sumimath.s3.amazonaws.com/index.html	HTTP 403
-sumimath.s3.dualstack.us-east-1.amazonaws.com	2026-12-16	blocked, but the game fingerprint no longer matches	https://sumimath.s3.dualstack.us-east-1.amazonaws.com/index.html	HTTP 403
-sumimath.s3.us-east-1.amazonaws.com	2026-12-16	blocked, but the game fingerprint no longer matches	https://sumimath.s3.us-east-1.amazonaws.com/index.html	HTTP 403
-titanic.polyworld.workers.dev	2026-12-16	blocked, but the game fingerprint no longer matches	https://titanic.polyworld.workers.dev/	https://titanic.polyworld.workers.dev/ HTTP 200 title='RMS Titanic — A Shipboard Walk'
 ip:142.180.236.249	2026-12-05	13 names on one dedicated server, none confirmable (e.g. behind a challenge); names like coolmathgamesforkids.org, gamesunblocked.io, geodashunblocked.com	server: coolmathgamesforkids.org freefungames.dumbosdiary.com games.doomsplay.com gamesunblocked.io geodashunblocked.com papasgaming.com	block -> add the IP to seeds/proxyips-confirmed.txt

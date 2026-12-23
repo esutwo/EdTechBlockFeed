@@ -161,6 +161,7 @@ pixelarena.netlify.app
 playing-hub.netlify.app
 playmap.netlify.app
 prigames.netlify.app
+prompted-worlds.netlify.app
 puzzle-games.netlify.app
 raghio.netlify.app
 reidsgameoffun.netlify.app
@@ -1112,6 +1113,7 @@ amber-vista-7odydp.s3.dualstack.us-west-1.amazonaws.com
 fern-261203-fequiy.s3.dualstack.us-west-1.amazonaws.com
 river-meadow-z65apw.s3.dualstack.us-west-1.amazonaws.com
 solar-graph-9vin3c.s3.dualstack.us-west-1.amazonaws.com
+solar-yard-v518q8.s3.dualstack.us-west-1.amazonaws.com
 south-focus-mcgtys.s3.dualstack.us-west-1.amazonaws.com
 amber-creek-ptlam7.s3.us-west-1.amazonaws.com
 amber-vista-7odydp.s3.us-west-1.amazonaws.com
@@ -1257,7 +1259,6 @@ games76-walker.blogspot.com
 gamesgizmo.blogspot.com
 millseagles.blogspot.com
 proxybyte2u.blogspot.com
-ruby-games.blogspot.com
 run4unblocked.blogspot.com
 skbytesprpxies.blogspot.com
 skeducationyt.blogspot.com
@@ -2016,6 +2017,8 @@ kizi4school.com
 cheerfulpoems.kodkert.com
 *.kongregate.com
 kongregate.com
+*.kozmdev.com
+kozmdev.com
 m8ne.kozow.com
 notexists9neexfpcjhdgtsco.dev.m8ne.kozow.com
 notexistsen.www.nuihythe.m8ne.kozow.com
@@ -5246,6 +5249,7 @@ jeremieagee.github.io
 jereybeni.github.io
 jetpack-joyride.github.io
 jetyehs.github.io
+jiangweiken22-cmd.github.io
 jiidu.github.io
 jkmcfi.github.io
 jmoneywinzzzz8.github.io
@@ -6766,6 +6770,7 @@ classroom.the-game-vault.men
 geometry.monster
 curiousscience.garoli.com.mx
 bestspark.oxsec.com.mx
+kaito-7.googleapis.hospitaldelninodif.gob.mx
 kisida-u-1.hospitaldelninodif.gob.mx
 pgis.x10.mx
 games.comanta.com.my
@@ -6963,6 +6968,7 @@ d36yrfrbgi2kuu.cloudfront.net
 d37ji9khy9zypl.cloudfront.net
 d3803b01c4c5b5.cloudfront.net
 d39oh9su86okeq.cloudfront.net
+d3cvhs4q9o1ase.cloudfront.net
 d3ff66h1gfilcx.cloudfront.net
 d3ibccrnysoogk.cloudfront.net
 d3j2fw3nov9m2w.cloudfront.net
@@ -7586,8 +7592,6 @@ crazy-games.online
 dragonballbt3.online
 *.drivemadunblocked.online
 drivemadunblocked.online
-*.geometrydashio.online
-geometrydashio.online
 *.grames.online
 grames.online
 *.johnnystudy.online
