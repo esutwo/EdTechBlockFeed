@@ -992,6 +992,7 @@ aibuiltgames.com
 aigameshare.com
 *.aisloparcade.com
 aisloparcade.com
+c100ktu7wp.alalalal.com
 no.alalalal.com
 purz9dmi.allsafevideo.com
 readingclass.allsafevideo.com
@@ -1174,11 +1175,15 @@ askthew.com
 *.asmallworldcupunblocked.com
 asmallworldcupunblocked.com
 bestaccountingclass.assistenciapc.com
+cancer.assistenciapc.com
+cancereducation.assistenciapc.com
 cinera.assistenciapc.com
+doyouknowthemuffinmanfromxylora.assistenciapc.com
 financeinstitute.assistenciapc.com
 lunar.assistenciapc.com
 mindgrove.assistenciapc.com
 prepstudy.assistenciapc.com
+research.assistenciapc.com
 rook.assistenciapc.com
 solara.assistenciapc.com
 space.assistenciapc.com
@@ -2670,6 +2675,8 @@ slopegamebox.com
 slopegameonline.com
 *.slopewave.com
 slopewave.com
+*.slowden.com
+slowden.com
 frogiee.slpssupersearch.com
 math.slpssupersearch.com
 rexploit.slpssupersearch.com
@@ -6955,6 +6962,7 @@ d2wrgv73b8q5r2.cloudfront.net
 d2xwcv6le5oreh.cloudfront.net
 d2yxzf1jqcjimt.cloudfront.net
 d2zlw84lqlxzic.cloudfront.net
+d30bpjdffju596.cloudfront.net
 d30qtox6ouy7dv.cloudfront.net
 d323rdogls0vjj.cloudfront.net
 d326ftpa2j9l5n.cloudfront.net
@@ -6970,6 +6978,8 @@ d3803b01c4c5b5.cloudfront.net
 d39oh9su86okeq.cloudfront.net
 d3cvhs4q9o1ase.cloudfront.net
 d3ff66h1gfilcx.cloudfront.net
+d3g28gj5eux08q.cloudfront.net
+d3hh03y3bp9umu.cloudfront.net
 d3ibccrnysoogk.cloudfront.net
 d3j2fw3nov9m2w.cloudfront.net
 d3j9h66py48dt2.cloudfront.net
@@ -6984,6 +6994,7 @@ d3u0ui99s4kkgt.cloudfront.net
 d3ucodflcfzisg.cloudfront.net
 d58b6j797id0l.cloudfront.net
 d6lbcec5d412s.cloudfront.net
+d7s2a4v1bw130.cloudfront.net
 dareypamv3a16.cloudfront.net
 dbzfherunw3ob.cloudfront.net
 dci9lbq2mmf2k.cloudfront.net
@@ -7013,6 +7024,7 @@ dtv4i5fuw7r64.cloudfront.net
 duccucm47tqtd.cloudfront.net
 dxi6kxkjfsswh.cloudfront.net
 dzbjxct0c9fxq.cloudfront.net
+dzciv20816tx5.cloudfront.net
 dzuoaemof16w7.cloudfront.net
 foxes.computersforpeace.net
 *.cookieclicker-unblocked.net
@@ -8332,6 +8344,7 @@ mathfun.rocks
 yolk.rocks
 totallynotsuspicious.at.all.biblosconsulting.ru
 bulet.biletscaner.ru
+brc916bbda.divniybereg.ru
 bike.flyredwing.ru
 arcade.hefest.ru
 cinra.malenkiy-karavan.ru

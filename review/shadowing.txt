@@ -191,6 +191,7 @@ boot.ljhb.se	confirmed	different-servers-than-parent	aggregator:https://raw.gith
 born.jundy.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 boss.igotwasted.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 bout.awiki.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+brc916bbda.divniybereg.ru	confirmed	different-servers-than-parent	youtube:1gMRXHsN2Xw
 brew.120v.ac	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 brief.tophatfox.net	confirmed	different-servers-than-parent	youtube:3FfWE4k1hwA
 bros.dstand.com.au	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -211,10 +212,13 @@ bums.edificare.cl	confirmed	different-servers-than-parent	aggregator:https://raw
 butidontwanttacos.duia.us	confirmed	different-servers-than-parent	list:game-proxy-gist
 c.animaapp.com	confirmed	cname->d22cil8nwr517l.cloudfront.net	youtube:3FfWE4k1hwA
 c00lkiddtech.15-204-116-29.my.local-ip.co	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+c100ktu7wp.alalalal.com	confirmed	different-servers-than-parent	youtube:1gMRXHsN2Xw
 cafe.paobistrospringfield.com	confirmed	different-servers-than-parent	youtube:mya3dlVGafU
 calmthread.tribeoftwo.com	confirmed	different-servers-than-parent	youtube:4S2ONHpA2HM
 came.confiarriendo.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+cancer.assistenciapc.com	confirmed	different-servers-than-parent	youtube:1gMRXHsN2Xw
 cancer.hardinmt.com	confirmed	different-servers-than-parent	youtube:5oLyaGgu94Q
+cancereducation.assistenciapc.com	confirmed	different-servers-than-parent	youtube:1gMRXHsN2Xw
 cancerhealth.hardinmt.com	confirmed	different-servers-than-parent	youtube:5oLyaGgu94Q
 cancerresearch.eromaxe.com	confirmed	different-servers-than-parent	youtube:I2YXz9PpPK4
 canvas.instructure.page.gd	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -286,6 +290,7 @@ docs.zokogames.com	confirmed	different-servers-than-parent	redirect:zokogames.co
 doge.jedimasters.net	pending	different-servers-than-parent	youtube:8YCGeSRRvPo
 doge.mnode.net	pending	different-servers-than-parent	youtube:8YCGeSRRvPo
 dogey-dogcare.tehachapisportsmanclub.com	confirmed	different-servers-than-parent	youtube:nFO2y9n4Boc
+doyouknowthemuffinmanfromxylora.assistenciapc.com	confirmed	different-servers-than-parent	youtube:1gMRXHsN2Xw
 dphckbc9.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 dreams.night.int.yt	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 duck.coldcallbot.com	confirmed	different-servers-than-parent	list:josuha-games
@@ -597,6 +602,7 @@ readinglog-107-172-75-192.xip.lhjmmc.cn	confirmed	different-servers-than-parent	
 readisfun.localization.ee	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 refugeehelp.axsetubal.pt	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
 remember-i.tried.potomacriversafetycommittee.org	confirmed	different-servers-than-parent	youtube:nFO2y9n4Boc
+research.assistenciapc.com	confirmed	different-servers-than-parent	youtube:1gMRXHsN2Xw
 researchhealth.eromaxe.com	confirmed	different-servers-than-parent	youtube:I2YXz9PpPK4
 researchplanets.eromaxe.com	confirmed	different-servers-than-parent	youtube:I2YXz9PpPK4
 researchscience.eromaxe.com	confirmed	different-servers-than-parent	youtube:I2YXz9PpPK4
@@ -871,6 +877,7 @@ xn--sg4a9a4a5j3i.govt.hu	confirmed	different-servers-than-parent	youtube:aoxgI0I
 xoeand.glamourfreaks.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 xy.ricas.eu	confirmed	different-servers-than-parent	youtube:xORV7ef2jNM
 xy.snapframework.com	confirmed	different-servers-than-parent	youtube:xORV7ef2jNM
+xylora-is-vibecoded.now-dns.org	pending	different-servers-than-parent	youtube:1gMRXHsN2Xw
 yd0yf9ydpyr.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 ydmcwapp.hikaru.wan64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 ydtjut.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -891,7 +898,7 @@ bitbucket.io	70	1v1-lol-unblocked.bitbucket.io 1v1lol-unblocked.bitbucket.io 6x-
 accesscam.org	32	43update.cyberspeedtech.accesscam.org 654www.notexistswww.update.cyberspeedtech.accesscam.org 65notexistsmvl.3dev.update.cyberspeedtech.accesscam.org 765notexistsmvl.3dev.update.cyberspeedtech.accesscam.org 7en.update.axekqshr.scantemeh23ye32yeh.accesscam.org
 vpn64.de	22	a.yuzu-4.vpn64.de al.eu.yuzu-4.vpn64.de au.yuzu-4.vpn64.de beta.e.yuzu-4.vpn64.de dev.en.yuzu-2.vpn64.de
 backname.io	19	0dev.update.104-243-38-18.backname.io 0uxsocen.update.104-243-38-18.backname.io 10whm.whm.update.104-243-38-18.backname.io 210whm.whm.update.104-243-38-18.backname.io 3w8eu7tf2t29z0iw.update.104-243-38-18.backname.io
-assistenciapc.com	14	aurora.assistenciapc.com bestaccountingclass.assistenciapc.com cinera.assistenciapc.com financeinstitute.assistenciapc.com lunar.assistenciapc.com
+assistenciapc.com	19	aurora.assistenciapc.com bestaccountingclass.assistenciapc.com cancer.assistenciapc.com cancereducation.assistenciapc.com cinera.assistenciapc.com
 hciledcloud.com	14	boba.hciledcloud.com cinera.hciledcloud.com kite.hciledcloud.com lunr.hciledcloud.com onyx.hciledcloud.com
 rublconxray.com	13	cin.rublconxray.com flver.rublconxray.com kite.rublconxray.com lunar.rublconxray.com rook.rublconxray.com
 trustpty.com	13	cinera.trustpty.com flver.trustpty.com kite.trustpty.com lunar.trustpty.com rook.trustpty.com
