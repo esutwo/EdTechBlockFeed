@@ -659,6 +659,7 @@ siryessir.srivaishnavam.org.au	confirmed	different-servers-than-parent	aggregato
 sky.haze.bumon.ar	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 slate.3czyf26.ubernerden.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.9bkiuwd.garantialibre.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+slate.f4qjxfs.warhawkenterprises.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.fxqxjjn.meridiano.com.br	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slopcade.agnostify.com	confirmed	different-servers-than-parent	github-readme:agnostify/bitcade
 slungbung73tutoring.potomacriversafetycommittee.org	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg

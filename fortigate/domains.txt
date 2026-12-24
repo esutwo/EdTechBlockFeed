@@ -1400,6 +1400,8 @@ classrooms-6x.com
 classroomunblockedgames.com
 *.claudecodegames.com
 claudecodegames.com
+*.claudegamestudio.com
+claudegamestudio.com
 hotdog.clicademia.com
 hotdoggoodatfortnite.clicademia.com
 hotdoggy.clicademia.com
@@ -3020,6 +3022,7 @@ vividcoder.com
 vnagame.com
 *.wardlegame.com
 wardlegame.com
+slate.f4qjxfs.warhawkenterprises.com
 *.wasmarcade.com
 wasmarcade.com
 *.waterhealstheworld.com
@@ -3463,6 +3466,7 @@ egg-gambit.pages.dev
 egg-inc-play-unblocked.pages.dev
 eggycar-game.pages.dev
 egzyda-games.pages.dev
+electircal-updates.pages.dev
 emul8me.pages.dev
 endcyclist.pages.dev
 escape-road.pages.dev
