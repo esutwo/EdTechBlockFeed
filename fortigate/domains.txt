@@ -274,11 +274,13 @@ ccparty.vercel.app
 ccport.vercel.app
 channelthree.vercel.app
 check-the-game.vercel.app
+chromebook-gamez.vercel.app
 classroom-for-education.vercel.app
 classroom-games-ashy.vercel.app
 classroomlite.vercel.app
 classrooom-resources.vercel.app
 cloudfuntime.vercel.app
+coal-uranium-plutonium.vercel.app
 coinless-surfers.vercel.app
 color-switch-game.vercel.app
 cool-games-two.vercel.app
@@ -586,6 +588,7 @@ who-know-web.vercel.app
 yuki-exe.vercel.app
 yummyfood-tk.vercel.app
 z-games-zobro.vercel.app
+zinc-browser.vercel.app
 zohair-racing-portfolio.vercel.app
 zoidgames.vercel.app
 diablo2.virtastic.app
@@ -759,6 +762,7 @@ techlearners.mine.bz
 phi.bz
 login.360technologies.ca
 nyxeducation.blueprintdigital.ca
+tung.canadapowerline.ca
 guestlist.mridulmerges.ca
 hiring.phire.ca
 linewise.samandjen.ca
@@ -823,6 +827,7 @@ h3.xcel.ch
 duck.freezenova.chat
 *.isle.city
 isle.city
+tung.callmark.cl
 work.casaskrater.cl
 approving.at.certified.cl
 not.claravia.cl
@@ -850,7 +855,9 @@ ajar.jpleventos.cl
 brad.kitayori.cl
 beni.loscantarostemuco.cl
 buff.loscantarostemuco.cl
+tung.loscantarostemuco.cl
 flver.montanalibre.cl
+tung.parapentemanquehue.cl
 strob.proasist.cl
 ford.setto.cl
 adds.vaizer.cl
@@ -999,6 +1006,7 @@ readingclass.allsafevideo.com
 v94h4qd5tc.allsafevideo.com
 match-fire.alto-games.com
 vending-machine.alto-games.com
+tung.alwaysabroad.com
 algebranotebook.s3.amazonaws.com
 atlasgeography.s3.amazonaws.com
 biologyworkbook.s3.amazonaws.com
@@ -1482,6 +1490,7 @@ diceydeal.com
 digamore.com
 *.digimillennials.com
 digimillennials.com
+tung.digitalwimp.com
 bede.dinator.com
 *.doctoraux.com
 doctoraux.com
@@ -1844,6 +1853,7 @@ lesson.glamourfreaks.com
 xoeand.glamourfreaks.com
 *.glazegames.com
 glazegames.com
+tung.globalwireandcable.com
 *.glorpmath.com
 glorpmath.com
 *.gogy.com
@@ -3000,6 +3010,7 @@ thearchive.us.com
 usaunblockedgames.com
 *.usernamle.com
 usernamle.com
+tung.utrealestatedreamteam.com
 *.vaigames.com
 vaigames.com
 games.vanshul.com
@@ -3022,6 +3033,7 @@ vitalitygames.com
 vividcoder.com
 *.vnagame.com
 vnagame.com
+tung.wallpaperimg.com
 *.wardlegame.com
 wardlegame.com
 slate.f4qjxfs.warhawkenterprises.com
@@ -3969,6 +3981,7 @@ wordle-unblocked.pages.dev
 worthy-mobile-games-site.pages.dev
 yee.pages.dev
 yuguang-islands.pages.dev
+zaparcade.pages.dev
 zc13.pages.dev
 zero-gravity-arcade-88.pages.dev
 *.playhorizon.dev
@@ -4157,6 +4170,8 @@ tunesfortales.fun
 violentegg.fun
 *.webmc.fun
 webmc.fun
+*.wordjump.fun
+wordjump.fun
 *.aha.game
 aha.game
 *.couples.game
@@ -4615,6 +4630,8 @@ gamerelay.io
 gamesfree.io
 *.gamesunblocked.io
 gamesunblocked.io
+*.gamie.io
+gamie.io
 *.gartic.io
 gartic.io
 wiki.gdevelop.io
@@ -4851,6 +4868,7 @@ buttersflyin.github.io
 byteboss8.github.io
 bytenimble.github.io
 c0dewiz4rd010.github.io
+c0rsap.github.io
 c333s-wq.github.io
 cadawnofthedead.github.io
 cakegamesa.github.io
@@ -5608,6 +5626,7 @@ retrobowlunblocked6x.github.io
 retroromrunner.github.io
 reunbozdo.github.io
 revisionformaths.github.io
+rexgu9911.github.io
 rezona-ai.github.io
 rhs-games.github.io
 richardawe.github.io
@@ -6791,6 +6810,7 @@ maths.media
 classroom.the-game-vault.men
 *.geometry.monster
 geometry.monster
+tung.apscreativas.mx
 curiousscience.garoli.com.mx
 bestspark.oxsec.com.mx
 kaito-7.googleapis.hospitaldelninodif.gob.mx
@@ -7262,6 +7282,7 @@ dean.global.ssl.fastly.net
 decision.global.ssl.fastly.net
 definitely.global.ssl.fastly.net
 divinity.global.ssl.fastly.net
+doctor-ge-lao-shi.global.ssl.fastly.net
 doctor-ge-laoshi.global.ssl.fastly.net
 dr-ge-laoshi.global.ssl.fastly.net
 duck-2.global.ssl.fastly.net
@@ -7461,6 +7482,7 @@ ourgames.net
 *.ovogame.net
 ovogame.net
 curiousphysics.paken.net
+tung.pakese.net
 *.papagames.net
 papagames.net
 *.planet-clicker.net
@@ -7576,6 +7598,7 @@ spillarena.no
 larp.now
 river.wave.bhimupadhyaya.com.np
 bull.bkartgallery.com.np
+tung.dipendrapokharel.com.np
 bestspark.windowpublication.com.np
 no.maryadafoundation.org.np
 *.gameshub.nz
@@ -8349,6 +8372,7 @@ student-671b51e3e8.meowd.rest
 mexi.rest
 *.wasm.rip
 wasm.rip
+tungtung.cnstefancelmare.ro
 beau.coral-shop.ro
 bona.corvette.ro
 ford.ekocleaner.ro
@@ -8504,6 +8528,7 @@ santa-cluck.oaken-deer-4977.chatgpt.site
 hold-the-lift.oklauuuuu.chatgpt.site
 changfeng-guizang.op7418.chatgpt.site
 afterlight-piscine-des-ormes.openai.chatgpt.site
+crystal-crash.pearly-haven-3558.chatgpt.site
 bull-tap-arena.proud-giant-2359.chatgpt.site
 velora-vol-musical.pulssart.chatgpt.site
 blackglass-operations.rationalmorel32.chatgpt.site
@@ -8720,6 +8745,8 @@ soace.urrutia.us
 strob.urrutia.us
 *.wildcatstudio.us
 wildcatstudio.us
+*.agame.uz
+agame.uz
 linewize.ferreindustrialtocome.com.ve
 *.gamemonetize.video
 gamemonetize.video

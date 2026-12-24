@@ -256,6 +256,7 @@ core.ruiz-tagle.com	confirmed	different-servers-than-parent	list:josuha-games
 cot.kevinliu.studio	confirmed	different-servers-than-parent	github-readme:JefferyLee/awesome-vibe-coded-apps
 course.tashihaig.com	confirmed	different-servers-than-parent	youtube:ZIycTLD4IIY
 creativeidea.segvlab.com	confirmed	different-servers-than-parent	youtube:4S2ONHpA2HM
+cs2go.3kh0.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/Carter54git/Ult
 curiousphysics.paken.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 curiousscience.garoli.com.mx	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 cvv.dpdenton.com	confirmed	different-servers-than-parent	youtube:CYr_s5UjomA
@@ -767,9 +768,17 @@ ttpscience.mantavyagajjar.com	confirmed	different-servers-than-parent	aggregator
 ttt.hciledcloud.com	confirmed	different-servers-than-parent	youtube:5fAwBDifDwk
 tung-math.inmobiliariamardelplata.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 tung-school.dila.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+tung.alwaysabroad.com	confirmed	different-servers-than-parent	youtube:yzcmj1FMhwc
+tung.apscreativas.mx	confirmed	different-servers-than-parent	youtube:yzcmj1FMhwc
+tung.callmark.cl	confirmed	different-servers-than-parent	youtube:yzcmj1FMhwc
+tung.canadapowerline.ca	confirmed	different-servers-than-parent	youtube:yzcmj1FMhwc
 tung.catnode.de	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
+tung.digitalwimp.com	confirmed	different-servers-than-parent	youtube:yzcmj1FMhwc
 tung.malenkiy-karavan.ru	confirmed	different-servers-than-parent	youtube:6uy4YXrmGEY
+tung.parapentemanquehue.cl	confirmed	different-servers-than-parent	youtube:yzcmj1FMhwc
 tung.sarkargroup.asia	confirmed	different-servers-than-parent	youtube:TixqpXOVRyU
+tung.utrealestatedreamteam.com	confirmed	different-servers-than-parent	youtube:yzcmj1FMhwc
+tung.wallpaperimg.com	confirmed	different-servers-than-parent	youtube:yzcmj1FMhwc
 tungtung.assistenciapc.com	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
 tungtung.gandhinagar.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 tungtung.ronginbari.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -876,6 +885,7 @@ work.raps.net.au	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 work.webinfinite.com	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 worship.sarkargroup.asia	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
 wp.nmyjjas.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+ww19.unblocked66.games	confirmed	different-servers-than-parent	redirect:unblocked66.games
 wwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 x5kzw0j7k1.shadowsushi.com	confirmed	different-servers-than-parent	youtube:0QWi8UAr2gA
 xmaaxeyq0m.jacqandwillwentupthehill.com	confirmed	different-servers-than-parent	youtube:ZIycTLD4IIY
