@@ -1218,6 +1218,8 @@ utopia.assistenciapc.com
 *.astraclient.com
 astraclient.com
 poemspractice.atlconsultings.com
+*.audaxrally.com
+audaxrally.com
 *.autocode.com
 autocode.com
 *.autowebgames.com
@@ -2107,6 +2109,8 @@ thinkbaby5.us-lax-4.linodeobjects.com
 thinkbaby6.us-lax-4.linodeobjects.com
 thinkbaby7.us-lax-4.linodeobjects.com
 thinkbaby8.us-lax-4.linodeobjects.com
+*.littlegamehall.com
+littlegamehall.com
 1ubbzwi4r4ntvxfv.www.don3hi3docaakabm.asdf.loseyourip.com
 blog.don3hi3docaakabm.en.asdf.loseyourip.com
 ro40pwre16oz165e.en.asdf.loseyourip.com
@@ -5233,8 +5237,10 @@ gta6unblocked.github.io
 gun-games.github.io
 gunbloodunblocked.github.io
 gunmayhemunblocked.github.io
+guptaaarush2018-prog.github.io
 gx-launcher.github.io
 hafizabdulrafay2010-hub.github.io
+hahaitstejas.github.io
 haixin-zhang.github.io
 hammermasterio.github.io
 hangerunblocked.github.io
@@ -5469,6 +5475,7 @@ mutualstand2187.github.io
 my-unblocked-games.github.io
 mynewwish.github.io
 mysocksaregone-dev.github.io
+mysticalg.github.io
 nabilkhondaker.github.io
 nano-proxy.github.io
 ndshuge.github.io
@@ -5722,6 +5729,7 @@ sketchy426.github.io
 skibiditoiletonline.github.io
 skiingbeast2025.github.io
 skribbl-io-game.github.io
+skythenerd.github.io
 slope-3-game.github.io
 slope-freeonline.github.io
 slope-game-3d.github.io
