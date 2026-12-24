@@ -803,6 +803,7 @@ update.beta.ci.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-th
 update.dev.ci.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.dev.login.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.dev.qa-jenkins.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+update.dev.ugwcscan3015facfee9d60ab6cacd31481871b45.v220221183800208764.goodsrv.de	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 update.dihuyekl.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.e.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.en.mw.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -938,6 +939,7 @@ ricas.eu	5	chemistrylab.ricas.eu history.ricas.eu smartbio.ricas.eu studymateria
 nanashi.site	5	cnotexistsytonmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site ihwvutsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site mlkfedcbanotexists321notexistsosjs.shadow.nanashi.site profundis-wildcard-d842c0ed7ae7637ed214a474ec1eed73.shadow.nanashi.site tonmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
 eromaxe.com	4	cancerresearch.eromaxe.com researchhealth.eromaxe.com researchplanets.eromaxe.com researchscience.eromaxe.com
 zentrohub.online	4	kibana.zentrohub.online login.zentrohub.online sso.zentrohub.online vpn.zentrohub.online
+goodsrv.de	4	tsupdate.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de update.dev.ugwcscan3015facfee9d60ab6cacd31481871b45.v220221183800208764.goodsrv.de update.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de w0usupdate.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 api64.de	3	1bbdhxyf23pa9zy6emso23.fooooooooo.api64.de 5vtyq51o2g6vaade.fooooooooo.api64.de i9qwzrudg1l97v34.rl615loxluq1d1d7.orbqmhavpa5ye8sl.fooooooooo.api64.de
 xcel.ch	3	3.xcel.ch 4.xcel.ch h3.xcel.ch
 rockinghameducationalfoundation.org	3	base.rockinghameducationalfoundation.org lightworks.rockinghameducationalfoundation.org woah.rockinghameducationalfoundation.org
@@ -948,4 +950,3 @@ dpdenton.com	3	cvv.dpdenton.com qfjun.dpdenton.com wnpt.dpdenton.com
 slpssupersearch.com	3	frogiee.slpssupersearch.com math.slpssupersearch.com rexploit.slpssupersearch.com
 allsafevideo.com	3	purz9dmi.allsafevideo.com readingclass.allsafevideo.com v94h4qd5tc.allsafevideo.com
 govt.hu	3	taxes.govt.hu xn--qcka1pmc0174d7wta.govt.hu xn--sg4a9a4a5j3i.govt.hu
-goodsrv.de	3	tsupdate.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de update.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de w0usupdate.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de

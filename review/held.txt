@@ -8,39 +8,10 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
-ad3333m.github.io	2026-11-19	blocked, but the game fingerprint no longer matches	https://ad3333m.github.io/brickyprocky/	HTTP 503
-cdn:gh/GrilledCheeseHub/Grilled-Cheese-Hub/image.svg	2026-11-19	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/GrilledCheeseHub/Grilled-Cheese-Hub/image.svg	HTTP 403
-cdn:gh/Mtreasur0133-bit/yukiyukiyooo-m9o-1/yukiEDU-5.svg	2026-12-17	blocked, but the game fingerprint no longer matches	https://esm.sh/gh/Mtreasur0133-bit/yukiyukiyooo-m9o-1@main/yukiEDU-5.svg	https://esm.sh/gh/Mtreasur0133-bit/yukiyukiyooo-m9o-1@c79b863/yukiEDU-5.svg HTTP 200 title=''
-cdn:gh/nautilus-os/GUST/svg/site.svg	2026-11-19	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/nautilus-os/GUST@main/svg/site.svg	https://cdn.jsdelivr.net/gh/nautilus-os/GUST@main/svg/site.svg HTTP 200 title=''
-d1ayloh2acu2ga.cloudfront.net	2026-12-10	blocked, but the game fingerprint no longer matches	https://d1ayloh2acu2ga.cloudfront.net/	https://d1ayloh2acu2ga.cloudfront.net/ HTTP 200 title='Strawberri'
-d1rfp96tsy4brs.cloudfront.net	2026-12-10	blocked, but the game fingerprint no longer matches	https://d1rfp96tsy4brs.cloudfront.net/	https://d1rfp96tsy4brs.cloudfront.net/ HTTP 200 title='Strawberri'
-d32sqp2bxs0v1w.cloudfront.net	2026-12-17	blocked, but the game fingerprint no longer matches	https://d32sqp2bxs0v1w.cloudfront.net/	https://d32sqp2bxs0v1w.cloudfront.net/ HTTP 200 title='Strawberri'
 friv.com	2026-12-15	friv.com is a top-10000 site (Tranco #7757); confirm manually	https://friv.com/	Juegos]' strong=['/games/blumgislime/index.html', 'play free online games', 'ruffle', 'unblocked games'] weak=['2048', 'bas
-gamebrain.co	2026-11-19	blocked, but the game fingerprint no longer matches	https://gamebrain.co/api	GameBrain'
-games.carrick7.com	2026-11-19	blocked, but the game fingerprint no longer matches	https://games.carrick7.com/	https://games.carrick7.com/ HTTP 200 title='Carrick Games'
-git.gay	2026-11-19	established site: game content only at a sub-page, homepage is not a game site	https://git.gay/portmirrors/agafabh	https://git.gay/portmirrors/agafabh (via scripts) title='portmirrors/agafabh: a game about feeding a black hole - grassports - git.gay' strong=[] weak=['2048'] proxy=[]
 gremlin-child-studios.my.canva.site	2026-12-15	canva.site is a top-10000 site (Tranco #3144); confirm manually	https://gremlin-child-studios.my.canva.site/	https://gremlin-child-studios.my.canva.site/ title='Unblocked Games Made Avalible' strong=['eaglercraft', 'unblocked games'] weak=['games', 'geometry dash', 'minecraft', 'pokemon', 'run 3'] proxy=[]
-huedle.uk	2026-11-19	blocked, but the game fingerprint no longer matches	https://www.huedle.uk/?utm_source=bestdaily.games&utm_medium=referral	Daily Colour Gradient Puzzle'
 instructure.storage.googleapis.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://instructure.storage.googleapis.com/index.svg	https://instructure.storage.googleapis.com/index.svg svg foreignObject=True xhtml=True fullview=True active=['<script', "createelement('scrip", 'location.replace']
 ixlwork.storage.googleapis.com	2026-12-02	blocked, but the game fingerprint no longer matches	https://ixlwork.storage.googleapis.com/	https://ixlwork.storage.googleapis.com/ title='' strong=['3kh0', 'gnmath', 'selenite', 'truffled'] weak=['games', 'minecraft'] proxy=['/baremux/index.js', '/libcurl/index.mjs', '/scram/scramjet']
-laoshi-ge.global.ssl.fastly.net	2026-11-19	blocked, but the game fingerprint no longer matches	https://laoshi-ge.global.ssl.fastly.net	HTTP 403
-lt-algebra0l2go.157-173-199-182.ip.educationfr.dpdns.org	2026-12-10	blocked, but the game fingerprint no longer matches	https://lt-algebra0l2go.157-173-199-182.ip.educationfr.dpdns.org/	HTTP 403
-lt-algebra0l2go.157-173-199-182.nip.io	2026-12-10	blocked, but the game fingerprint no longer matches	https://lt-algebra0l2go.157-173-199-182.nip.io/	HTTP 403
-lt-algebra0l2go.157-173-199-182.sslip.io	2026-12-10	blocked, but the game fingerprint no longer matches	https://lt-algebra0l2go.157-173-199-182.sslip.io/	HTTP 403
-lt-algebranz8pg.157-173-199-182.ip.educationfr.dpdns.org	2026-12-10	blocked, but the game fingerprint no longer matches	https://lt-algebranz8pg.157-173-199-182.ip.educationfr.dpdns.org/	HTTP 403
-lt-elaggf7i.157-173-199-182.nip.io	2026-12-10	blocked, but the game fingerprint no longer matches	https://lt-elaggf7i.157-173-199-182.nip.io/	HTTP 403
-lt-elaggf7i.157-173-199-182.sslip.io	2026-12-10	blocked, but the game fingerprint no longer matches	https://lt-elaggf7i.157-173-199-182.sslip.io/	HTTP 403
-lt-ssx53ar.157-173-199-182.sslip.io	2026-12-10	blocked, but the game fingerprint no longer matches	https://lt-ssx53ar.157-173-199-182.sslip.io/	HTTP 403
 play.unity.com	2026-12-14	unity.com is a top-10000 site (Tranco #2158); confirm manually	https://play.unity.com/en/games/5c950d1a-4c72-4a25-9a55-4049d97e0c12/gta7	Made with Unity Spark' strong=[] weak=['games', 'leaderboard', 'n64'] proxy=[]
 poki.us.org	2026-12-15	us.org is a top-10000 site (Tranco #7444); confirm manually	https://poki.us.org/	https://poki.us.org/ title='Poki - Play Online Games for Free' strong=['games unblocked'] weak=['2048', 'basketball stars', 'cookie clicker', 'games', 'leaderboard'] proxy=[]
-retrobowlgames.app	2026-12-15	blocked, but the game fingerprint no longer matches	https://retrobowlgames.app/	HTTP 403
-s3.amazonaws.com/kitestudy	2026-12-10	blocked, but the game fingerprint no longer matches	https://s3.amazonaws.com/kitestudy/index.html	HTTP 403
-shifter.io	2026-11-20	established site: game content only at a sub-page, homepage is not a game site	https://shifter.io/web-proxy	Shifter' strong=[] weak=['games'] proxy=['rammerhead']
-snyk.io	2026-11-19	blocked, but the game fingerprint no longer matches	https://snyk.io	Secure Code, Agents &amp; Apps | Snyk'
-south-focus-mcgtys.s3.us-west-1.amazonaws.com	2026-12-17	blocked, but the game fingerprint no longer matches	https://south-focus-mcgtys.s3.us-west-1.amazonaws.com/index.html	https://south-focus-mcgtys.s3.us-west-1.amazonaws.com/index.html HTTP 200 title='Strawberri'
-turbowarp.freetls.fastly.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://turbowarp.freetls.fastly.net/	https://turbowarp.freetls.fastly.net/ HTTP 200 title='TurboWarp - Run Scratch projects faster'
-turbowarp.global.ssl.fastly.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://turbowarp.global.ssl.fastly.net/	https://turbowarp.global.ssl.fastly.net/ HTTP 200 title='TurboWarp - Run Scratch projects faster'
-tyronegame.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://tyronegame.com/	https://tyronegame.com/ HTTP 200 title=''
-vitalitygames.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://vitalitygames.com/	HTTP 403
-wirestone-park.helpful-learning.workers.dev	2026-11-19	blocked, but the game fingerprint no longer matches	https://wirestone-park.helpful-learning.workers.dev/	https://wirestone-park.helpful-learning.workers.dev/ HTTP 200 title='StudyReady - Free Tools for Every Learner'
 ip:142.180.236.249	2026-12-05	13 names on one dedicated server, none confirmable (e.g. behind a challenge); names like coolmathgamesforkids.org, gamesunblocked.io, geodashunblocked.com	server: coolmathgamesforkids.org freefungames.dumbosdiary.com games.doomsplay.com gamesunblocked.io geodashunblocked.com papasgaming.com	block -> add the IP to seeds/proxyips-confirmed.txt
