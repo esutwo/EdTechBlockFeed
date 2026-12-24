@@ -429,6 +429,7 @@ kottbullar-metal.vercel.app
 krunker-game-frontend.vercel.app
 kwazyisntgay.vercel.app
 kz-game-hub.vercel.app
+lowdown-proxy.vercel.app
 luckbox-kappa.vercel.app
 lullwood.vercel.app
 madeleine-os2.vercel.app
@@ -572,6 +573,7 @@ v0-unblocked-game-site.vercel.app
 v0-v0-games-blond.vercel.app
 v2-disaster-arena-poki-unblocked.vercel.app
 v2steam.vercel.app
+v4-ai14.vercel.app
 vault-ubg.vercel.app
 vector-wake.vercel.app
 vercel-nine-wheat.vercel.app
@@ -589,6 +591,7 @@ who-know-web.vercel.app
 yuki-exe.vercel.app
 yummyfood-tk.vercel.app
 z-games-zobro.vercel.app
+zatoga.vercel.app
 zinc-browser.vercel.app
 zohair-racing-portfolio.vercel.app
 zoidgames.vercel.app
@@ -597,6 +600,7 @@ diablo2.virtastic.app
 wasmarcade.app
 adrift-6c1f6.web.app
 among-us-unblocked.web.app
+anchorboard.web.app
 asmallworldcup.web.app
 basketball-stars-unblocked.web.app
 burnoutdrift.web.app
@@ -2670,6 +2674,7 @@ shellsocks.com
 h.shuttlemath.com
 *.shuttleproxy.com
 shuttleproxy.com
+blog.silencestar.com
 githubgames.silkandpepper.com
 *.silvergames.com
 silvergames.com
@@ -4403,6 +4408,8 @@ games.aiandsons.io
 aicharts.io
 *.amongus2.io
 amongus2.io
+*.andro.io
+andro.io
 *.arcadiagames.io
 arcadiagames.io
 *.asmallworldcup.io
@@ -4440,6 +4447,8 @@ en.www.update.104-243-38-18.backname.io
 whm.www.update.104-243-38-18.backname.io
 z0yc0nkgtwf913s2.update.104-243-38-18.backname.io
 dauafwww.update.www.104-243-38-18.backname.io
+*.balldontlie.io
+balldontlie.io
 docs.bananagun.io
 *.baseballbrosunblocked.io
 baseballbrosunblocked.io
@@ -4556,6 +4565,8 @@ classroom10x.io
 classroomgames.io
 *.clickergames.io
 clickergames.io
+*.codex.io
+codex.io
 *.coloruno.io
 coloruno.io
 *.cookieclickerunblocked.io
@@ -4706,6 +4717,7 @@ geometrydashlitepc.io
 979031-star.github.io
 995465698756624895295rizz.github.io
 a-australian.github.io
+a5000original-cloud.github.io
 aaqibhafeezkhan.github.io
 aaronpang496.github.io
 ab-613.github.io
@@ -6406,6 +6418,8 @@ igry.io
 imposketch.io
 *.infinitecrafts.io
 infinitecrafts.io
+*.internetdata.io
+internetdata.io
 *.iogamesunblocked.io
 iogamesunblocked.io
 *.kabloom.io
