@@ -81,9 +81,11 @@ gamestudio-demo.kumodeck.app
 cardsgames.lovable.app
 classicludo.lovable.app
 dailyplayme.lovable.app
+drift-demon.lovable.app
 flamehubgames.lovable.app
 gamezone-live.lovable.app
 level36arcade.lovable.app
+sulgames.lovable.app
 *.miniforge.app
 miniforge.app
 1v1-lol-unblocked.netlify.app
@@ -985,6 +987,7 @@ bras.a-pratama.com
 actingoutdoor.com
 *.addictinggames.com
 addictinggames.com
+canceredu.adirondack-camp.com
 *.adityaravishankar.com
 adityaravishankar.com
 *.adogames.com

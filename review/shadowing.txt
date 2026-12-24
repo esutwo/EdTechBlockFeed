@@ -217,6 +217,7 @@ calmthread.tribeoftwo.com	confirmed	different-servers-than-parent	youtube:4S2ONH
 came.confiarriendo.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 cancer.assistenciapc.com	confirmed	different-servers-than-parent	youtube:1gMRXHsN2Xw
 cancer.hardinmt.com	confirmed	different-servers-than-parent	youtube:5oLyaGgu94Q
+canceredu.adirondack-camp.com	confirmed	different-servers-than-parent	youtube:QMI2HYI-cpI
 cancereducation.assistenciapc.com	confirmed	different-servers-than-parent	youtube:1gMRXHsN2Xw
 cancerhealth.hardinmt.com	confirmed	different-servers-than-parent	youtube:5oLyaGgu94Q
 cancerresearch.eromaxe.com	confirmed	different-servers-than-parent	youtube:I2YXz9PpPK4
