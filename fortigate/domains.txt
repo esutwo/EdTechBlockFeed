@@ -470,6 +470,7 @@ ownd-rose.vercel.app
 pip-games.vercel.app
 play-dupe.vercel.app
 playitall.vercel.app
+playland-virid.vercel.app
 playscramble.vercel.app
 playsunblocked.vercel.app
 playvault-black.vercel.app
@@ -814,6 +815,8 @@ velara.cc
 zem.cc
 super.churchofsaintjohn.cfd
 sowepartnercapiche.clearbeat.cfd
+*.omniman.cfd
+omniman.cfd
 *.scramupdate.cfd
 scramupdate.cfd
 math.sealiesarcade.cfd
@@ -2277,6 +2280,7 @@ nicmath.com
 nihogames.com
 *.nikitaberger.com
 nikitaberger.com
+games.no7z.com
 alas.noamank.com
 bate.noamank.com
 *.nodes-game.com
@@ -3594,6 +3598,7 @@ impostergamegenerator-click.pages.dev
 incrediboxunblocked.pages.dev
 indian-games-in-roblox.pages.dev
 infinite-craft.pages.dev
+interesting-articles.pages.dev
 interstellar-edu.pages.dev
 interstellar-unblocked-games-roblox.pages.dev
 italian-brainrot-games.pages.dev
@@ -3626,6 +3631,7 @@ looper-music-game.pages.dev
 ludora-8m4.pages.dev
 magic-tiles-unblocked-games.pages.dev
 marselok-games-preview.pages.dev
+mathgames66-github-io.pages.dev
 mathlete.pages.dev
 mega-drift-heroes-82.pages.dev
 memcat.pages.dev
@@ -4267,6 +4273,8 @@ serp.games
 slew.games
 *.spunky.games
 spunky.games
+*.stelight.games
+stelight.games
 *.stoop.games
 stoop.games
 *.sums.games
@@ -7353,6 +7361,7 @@ mr-ge.global.ssl.fastly.net
 mr-ge-is-so-cool.global.ssl.fastly.net
 mr-ge-tuff.global.ssl.fastly.net
 mr-gelao-shi.global.ssl.fastly.net
+mrge-lao-shi.global.ssl.fastly.net
 mrgelao-shi.global.ssl.fastly.net
 nebula.global.ssl.fastly.net
 nes.global.ssl.fastly.net
@@ -8495,6 +8504,7 @@ anthonyisgooningat3am.site
 basketballbros.site
 *.bitlifeunblocked.site
 bitlifeunblocked.site
+arete-climb.aidaredevils.chatgpt.site
 canakkale-1915-son-telgraf.alibeyyoutube.chatgpt.site
 nightline-coast-drive.basicdough1.chatgpt.site
 last-signal-shibuya.blackabode4.chatgpt.site
@@ -8814,6 +8824,8 @@ lazilydev.xyz
 main1.macbooksuck.xyz
 *.mathactivity.xyz
 mathactivity.xyz
+*.nfs3.xyz
+nfs3.xyz
 *.nfscrb.xyz
 nfscrb.xyz
 *.nfsmw-web.xyz

@@ -108,6 +108,7 @@ arena.gtsfun.com	confirmed	cname->gtsfun-arena.pages.dev,different-servers-than-
 ares.imexsac.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 aria.joeliriano.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 arsenic.smartfoloo.space	confirmed	different-servers-than-parent	github:smartfoloo/arsenic
+artstep.ai.studio	pending	different-servers-than-parent	github-readme:roidayan/game-bite
 assar.languageandthought.com	confirmed	different-servers-than-parent	youtube:azF3aFmgf7Q
 atom.fuckwikia.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 atop.pixelfucker.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -361,6 +362,7 @@ games.aiandsons.io	confirmed	different-servers-than-parent	github:LEnc95/games.a
 games.beginnersblog.org	confirmed	different-servers-than-parent	github-readme:JackChen-me/awesome-gpt-6.3-astra-games
 games.duodev.in	confirmed	different-servers-than-parent	github-readme:drewbitt/browser-game-night
 games.mynewwish.com	confirmed	different-servers-than-parent	github:MyNewWish/games
+games.no7z.com	confirmed	different-servers-than-parent	github:no7z/awesome-rebuilt-games
 games.okhten.com	confirmed	different-servers-than-parent	github-readme:NikaGeospatial/awesome-office-gg
 games.wyf0931.cn	confirmed	cname->oma-games.pages.dev,different-servers-than-parent	github-readme:wyf0931/games
 gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
