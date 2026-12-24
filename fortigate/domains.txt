@@ -453,6 +453,7 @@ mintiendo.vercel.app
 mintplay-agent.vercel.app
 moto-x3m-io.vercel.app
 moto-x3m-unblocked.vercel.app
+muscle-map-v2.vercel.app
 musclelove-games.vercel.app
 my-arcade-hub.vercel.app
 my-game-hub-lemon.vercel.app
