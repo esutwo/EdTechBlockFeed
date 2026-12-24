@@ -760,6 +760,7 @@ well.roje.com.br
 barb.viktor.com.br
 *.viktorkav.com.br
 viktorkav.com.br
+slate.6d4pvrz.gparente.net.br
 bestspark.gparente.net.br
 bill.greengarden.net.br
 agar.seprotec.net.br
@@ -3487,6 +3488,7 @@ eaglercraftz.pages.dev
 eagxlauncher.pages.dev
 eduacademy-en.pages.dev
 education-3fn.pages.dev
+education-5.pages.dev
 edugames-ja.pages.dev
 edulab-en.pages.dev
 eduplay-es.pages.dev
@@ -3752,6 +3754,7 @@ polytrack-unblocked-games.pages.dev
 polytrackgame.pages.dev
 polytrackunblocked.pages.dev
 precisionclient-88k.pages.dev
+prey-f.pages.dev
 protypinggames.pages.dev
 puzzle-games.pages.dev
 puzzle-games-io.pages.dev
@@ -7510,6 +7513,7 @@ sushi.nigami.net
 northstarprime.net
 *.optijuegos.net
 optijuegos.net
+slate.sjeurwj.orns.net
 *.ourgames.net
 ourgames.net
 *.ovogame.net
@@ -7634,6 +7638,7 @@ bull.bkartgallery.com.np
 tung.dipendrapokharel.com.np
 bestspark.windowpublication.com.np
 no.maryadafoundation.org.np
+slate.g38yq55.kompaniet.nu
 *.gameshub.nz
 gameshub.nz
 *.blockpuzzletorture.one
