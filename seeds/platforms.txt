@@ -106,3 +106,4 @@ chatgpt.site                       # 2026-12-14 review: ChatGPT-built app hostin
 eu.org                             # 2026-12-17 review: free EU.org domain registry; anyone registers <name>.eu.org (Eaglercraft site found there)
 webnode.page                       # 2026-12-17 review: Webnode website builder; one <name>.webnode.page per user ("Unblocked Games" site found there)
 mooo.com                           # 2026-12-17 review: FreeDNS (afraid.org) shared dynamic-DNS domain; one subdomain per user (disguised games site found there)
+dpdns.org                          # 2026-12-24 review: DigitalPlat FreeDomain shared domain; anyone registers <name>.dpdns.org (wildcard proxy names found there)

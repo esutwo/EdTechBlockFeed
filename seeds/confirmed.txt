@@ -282,3 +282,22 @@ sumimath.s3.us-east-1.amazonaws.com                       # 2026-12-23 review: "
 sumimath.s3.dualstack.us-east-1.amazonaws.com             # 2026-12-23 review: "sumimath" bucket that served a loader from a bypass video; now private (403), kept blocked
 sumimath.s3-fips.us-east-1.amazonaws.com                  # 2026-12-23 review: "sumimath" bucket that served a loader from a bypass video; now private (403), kept blocked
 sumimath.s3-fips.dualstack.us-east-1.amazonaws.com        # 2026-12-23 review: "sumimath" bucket that served a loader from a bypass video; now private (403), kept blocked
+ad3333m.github.io                                         # 2026-12-24 review: "BrickyProcky" code-locked Scramjet proxy page on a personal GitHub Pages site; kept blocked
+d1ayloh2acu2ga.cloudfront.net                             # 2026-12-24 review: "Strawberri" Study Portal decoy, byte-identical to the blocked strawberri buckets; kept blocked
+d1rfp96tsy4brs.cloudfront.net                             # 2026-12-24 review: "Strawberri" Study Portal decoy, byte-identical to the blocked strawberri buckets; kept blocked
+d32sqp2bxs0v1w.cloudfront.net                             # 2026-12-24 review: "Strawberri" Study Portal decoy, byte-identical to the blocked strawberri buckets; kept blocked
+south-focus-mcgtys.s3.us-west-1.amazonaws.com             # 2026-12-24 review: "Strawberri" Study Portal decoy in its own S3 bucket, byte-identical; kept blocked
+games.carrick7.com                                        # 2026-12-24 review: "Carrick Games" browser game portal; kept blocked
+huedle.uk                                                 # 2026-12-24 review: "Huedle" daily colour puzzle game site; kept blocked
+laoshi-ge.global.ssl.fastly.net                           # 2026-12-24 review: ge-laoshi proxy family from a bypass list; now behind a bot wall (403), kept blocked
+lt-algebra0l2go.157-173-199-182.ip.educationfr.dpdns.org  # 2026-12-24 review: wildcard-DNS proxy name for a Contabo VPS from a bypass video; bot wall (403), kept blocked
+lt-algebra0l2go.157-173-199-182.nip.io                    # 2026-12-24 review: wildcard-DNS proxy name for the same Contabo VPS; bot wall (403), kept blocked
+lt-algebra0l2go.157-173-199-182.sslip.io                  # 2026-12-24 review: wildcard-DNS proxy name for the same Contabo VPS; bot wall (403), kept blocked
+lt-algebranz8pg.157-173-199-182.ip.educationfr.dpdns.org  # 2026-12-24 review: wildcard-DNS proxy name for the same Contabo VPS; bot wall (403), kept blocked
+lt-elaggf7i.157-173-199-182.nip.io                        # 2026-12-24 review: wildcard-DNS proxy name for the same Contabo VPS; bot wall (403), kept blocked
+lt-elaggf7i.157-173-199-182.sslip.io                      # 2026-12-24 review: wildcard-DNS proxy name for the same Contabo VPS; bot wall (403), kept blocked
+lt-ssx53ar.157-173-199-182.sslip.io                       # 2026-12-24 review: wildcard-DNS proxy name for the same Contabo VPS; bot wall (403), kept blocked
+retrobowlgames.app                                        # 2026-12-24 review: Retro Bowl game site; kept blocked
+shifter.io                                                # 2026-12-24 review: commercial proxy vendor whose /web-proxy page is a working free web proxy (enter a URL, browse via 120 countries)
+vitalitygames.com                                         # 2026-12-24 review: "Play Free Games" browser game portal; kept blocked
+wirestone-park.helpful-learning.workers.dev               # 2026-12-24 review: "StudyReady" decoy that swaps itself for a games hub (Eaglercraft) after 1.5 s; kept blocked

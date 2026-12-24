@@ -33,3 +33,4 @@ gh srcxs           # 2026-12-14 review: "Greed" Scramjet/Wisp proxy SVG loader (
 npm @dogesploitdev # 2026-12-14 review: Dogesploit proxy packages (gn-math "Workspace", Browser.js Wisp proxy front end)
 npm dogesploitdev-browserjs-launcher  # 2026-12-14 review: Browser.js Wisp proxy launcher by the same author
 gh frozenfinale    # 2026-12-22 review: "secrecy" repo serves an "Overdrive | Cloud Gaming" page loaded by CloudMoon SVG loaders
+gh Mtreasur0133-bit # 2026-12-24 review: "yukiEDU" SVG game bundles and a Neo OS page (3 confirmed loader files)
