@@ -306,3 +306,32 @@ s3.amazonaws.com/strawberri-261110-p2cvcz # 2026-12-23 review: kept blocked (see
 erathul.itch.io # 2026-12-23 review: itch.io game page (major game platform, not in this feed); left to the FortiGates' Games category, as with play.unity.com
 geometrydashio.online # 2026-12-23 review: domain registration expired (registrar expiry page); no longer a game site
 ruby-games.blogspot.com # 2026-12-23 review: abandoned 2008 link blog titled "Free Online Games" with no games on it; not a game site
+ad3333m.github.io # 2026-12-24 review: blocked (seeds/confirmed.txt)
+d1ayloh2acu2ga.cloudfront.net # 2026-12-24 review: blocked (seeds/confirmed.txt)
+d1rfp96tsy4brs.cloudfront.net # 2026-12-24 review: blocked (seeds/confirmed.txt)
+d32sqp2bxs0v1w.cloudfront.net # 2026-12-24 review: blocked (seeds/confirmed.txt)
+south-focus-mcgtys.s3.us-west-1.amazonaws.com # 2026-12-24 review: blocked (seeds/confirmed.txt)
+games.carrick7.com # 2026-12-24 review: blocked (seeds/confirmed.txt)
+huedle.uk # 2026-12-24 review: blocked (seeds/confirmed.txt)
+laoshi-ge.global.ssl.fastly.net # 2026-12-24 review: blocked (seeds/confirmed.txt)
+lt-algebra0l2go.157-173-199-182.ip.educationfr.dpdns.org # 2026-12-24 review: blocked (seeds/confirmed.txt)
+lt-algebra0l2go.157-173-199-182.nip.io # 2026-12-24 review: blocked (seeds/confirmed.txt)
+lt-algebra0l2go.157-173-199-182.sslip.io # 2026-12-24 review: blocked (seeds/confirmed.txt)
+lt-algebranz8pg.157-173-199-182.ip.educationfr.dpdns.org # 2026-12-24 review: blocked (seeds/confirmed.txt)
+lt-elaggf7i.157-173-199-182.nip.io # 2026-12-24 review: blocked (seeds/confirmed.txt)
+lt-elaggf7i.157-173-199-182.sslip.io # 2026-12-24 review: blocked (seeds/confirmed.txt)
+lt-ssx53ar.157-173-199-182.sslip.io # 2026-12-24 review: blocked (seeds/confirmed.txt)
+retrobowlgames.app # 2026-12-24 review: blocked (seeds/confirmed.txt)
+shifter.io # 2026-12-24 review: blocked (seeds/confirmed.txt)
+vitalitygames.com # 2026-12-24 review: blocked (seeds/confirmed.txt)
+wirestone-park.helpful-learning.workers.dev # 2026-12-24 review: blocked (seeds/confirmed.txt)
+s3.amazonaws.com/kitestudy # 2026-12-24 review: kept blocked (seeds/confirmed-urls.txt)
+cdn:gh/GrilledCheeseHub/Grilled-Cheese-Hub/image.svg # 2026-12-24 review: live EaglercraftX SVG loader; owner gh GrilledCheeseHub already blocked on every mirror
+cdn:gh/nautilus-os/GUST/svg/site.svg # 2026-12-24 review: live GUST Wisp proxy browser SVG; owner gh nautilus-os already blocked on every mirror
+cdn:gh/Mtreasur0133-bit/yukiyukiyooo-m9o-1/yukiEDU-5.svg # 2026-12-24 review: live 14 MB SVG game bundle; owner added to cdn-owners-block.txt
+gamebrain.co # 2026-12-24 review: video-game database and API site, not a playable game site
+git.gay # 2026-12-24 review: public Git forge; game only in one user's repository page, not a game site
+snyk.io # 2026-12-24 review: developer security company (found via a public-APIs list); not a game site
+turbowarp.freetls.fastly.net # 2026-12-24 review: official TurboWarp (Scratch) app on Fastly; a coding tool, consistent with scratch.mit.edu being allowed and turbowarp.org not in the feed
+turbowarp.global.ssl.fastly.net # 2026-12-24 review: official TurboWarp (Scratch) app on Fastly; same as turbowarp.freetls.fastly.net
+tyronegame.com # 2026-12-24 review: domain registration expired (registrar expiry page); no longer a game site

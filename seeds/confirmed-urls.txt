@@ -57,3 +57,5 @@ s3.us-east-1.amazonaws.com/sumimath
 s3.dualstack.us-east-1.amazonaws.com/sumimath
 # 2026-12-23 review: path-style URL of the "Strawberri" decoy bucket; kept blocked
 s3.amazonaws.com/strawberri-261110-p2cvcz
+# 2026-12-24 review: "kitestudy" bucket that served a proxy from a bypass video; now private (403), kept blocked
+s3.amazonaws.com/kitestudy
