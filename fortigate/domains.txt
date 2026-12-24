@@ -1785,6 +1785,8 @@ gamesunblockedgames.com
 gameszur.com
 *.gametaffy.com
 gametaffy.com
+*.gamezebo.com
+gamezebo.com
 *.gamezipper.com
 gamezipper.com
 triplet.gandhinagar.com
@@ -4280,8 +4282,6 @@ weplaydos.games
 weplayretro.games
 *.wiz.games
 wiz.games
-*.git.gay
-git.gay
 canvas.instructure.page.gd
 band.info.gf
 *.1v1lol.gg
@@ -8656,6 +8656,8 @@ playsnow.top
 unblocked-games.top
 *.unblockedgames911.top
 unblockedgames911.top
+*.xpguardcap.top
+xpguardcap.top
 *.zakaon.top
 zakaon.top
 *.partyjam.tv

@@ -113,9 +113,6 @@ atom.fuckwikia.com	confirmed	different-servers-than-parent	aggregator:https://ra
 atop.pixelfucker.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 au.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 aura.music-menges.si	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-aurora.assistenciapc.com	pending	different-servers-than-parent	youtube:yTpsS5TqgYY
-aurora.bine.me	pending	different-servers-than-parent	youtube:yTpsS5TqgYY
-aurora.localghost.org	pending	different-servers-than-parent	youtube:yTpsS5TqgYY
 automobiles.lkmobility.es	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 aver.pixelfucker.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 away.surukle.me	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -178,7 +175,6 @@ blog.da.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename
 blog.don3hi3docaakabm.en.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 blog.en.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 blog.free-dyndns.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-blog.kongregate.com	pending	different-servers-than-parent	github-readme:cy3329520/awesome-html5-game-portals
 bloxy.goguardian.site	confirmed	cname->ported.pages.dev,different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 blur.casadotricolor.com.br	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 boba.airlinemeals.net	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
@@ -586,7 +582,6 @@ practicesat.onehourmarriage.com	confirmed	different-servers-than-parent	youtube:
 prepstudy.assistenciapc.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 prodatawiz.kwgranitecountertops.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 profundis-wildcard-d842c0ed7ae7637ed214a474ec1eed73.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
-promote.mexc.com	pending	different-servers-than-parent	youtube:IV6yNo0tT1Y
 proreadinginstitute.hiddencuriosities.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 purz9dmi.allsafevideo.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 pyj721y1iu9ji1s0.2dev.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -818,7 +813,6 @@ update.www016.drgd.accesscam.org	confirmed	different-servers-than-parent	urlscan
 update.wwwe.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.wwwwwportal.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.wwwwww.wwwnkins.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
-us.support.blizzard.com	pending	different-servers-than-parent	youtube:IV6yNo0tT1Y
 use.dyndns.berlin	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 utopia.airlinemeals.net	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
 utopia.assistenciapc.com	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
@@ -909,10 +903,10 @@ zoom.volticsolar.co.za	confirmed	different-servers-than-parent	youtube:xWeM1QhsX
 # Parent domains with 3+ discovered subdomains in the last 14 days:
 # parent	subdomains	examples
 bitbucket.io	70	1v1-lol-unblocked.bitbucket.io 1v1lol-unblocked.bitbucket.io 6x-classroom.bitbucket.io 76-games.bitbucket.io anygames-ad.bitbucket.io
-accesscam.org	32	43update.cyberspeedtech.accesscam.org 654www.notexistswww.update.cyberspeedtech.accesscam.org 65notexistsmvl.3dev.update.cyberspeedtech.accesscam.org 765notexistsmvl.3dev.update.cyberspeedtech.accesscam.org 7en.update.axekqshr.scantemeh23ye32yeh.accesscam.org
-assistenciapc.com	27	aurora.assistenciapc.com bestaccountingclass.assistenciapc.com boba.assistenciapc.com cancer.assistenciapc.com cancereducation.assistenciapc.com
-vpn64.de	22	a.yuzu-4.vpn64.de al.eu.yuzu-4.vpn64.de au.yuzu-4.vpn64.de beta.e.yuzu-4.vpn64.de dev.en.yuzu-2.vpn64.de
-backname.io	19	0dev.update.104-243-38-18.backname.io 0uxsocen.update.104-243-38-18.backname.io 10whm.whm.update.104-243-38-18.backname.io 210whm.whm.update.104-243-38-18.backname.io 3w8eu7tf2t29z0iw.update.104-243-38-18.backname.io
+accesscam.org	29	43update.cyberspeedtech.accesscam.org 654www.notexistswww.update.cyberspeedtech.accesscam.org 65notexistsmvl.3dev.update.cyberspeedtech.accesscam.org 765notexistsmvl.3dev.update.cyberspeedtech.accesscam.org 7en.update.axekqshr.scantemeh23ye32yeh.accesscam.org
+assistenciapc.com	26	bestaccountingclass.assistenciapc.com boba.assistenciapc.com cancer.assistenciapc.com cancereducation.assistenciapc.com cinera.assistenciapc.com
+vpn64.de	18	a.yuzu-4.vpn64.de al.eu.yuzu-4.vpn64.de au.yuzu-4.vpn64.de dev.en.yuzu-2.vpn64.de dev.gwwea.yuzu-4.vpn64.de
+backname.io	16	0uxsocen.update.104-243-38-18.backname.io 10whm.whm.update.104-243-38-18.backname.io 210whm.whm.update.104-243-38-18.backname.io 3w8eu7tf2t29z0iw.update.104-243-38-18.backname.io 4notexistsen.update.104-243-38-18.backname.io
 hciledcloud.com	14	boba.hciledcloud.com cinera.hciledcloud.com kite.hciledcloud.com lunr.hciledcloud.com onyx.hciledcloud.com
 rublconxray.com	13	cin.rublconxray.com flver.rublconxray.com kite.rublconxray.com lunar.rublconxray.com rook.rublconxray.com
 trustpty.com	13	cinera.trustpty.com flver.trustpty.com kite.trustpty.com lunar.trustpty.com rook.trustpty.com
@@ -933,10 +927,7 @@ eromaxe.com	4	cancerresearch.eromaxe.com researchhealth.eromaxe.com researchplan
 zentrohub.online	4	kibana.zentrohub.online login.zentrohub.online sso.zentrohub.online vpn.zentrohub.online
 api64.de	3	1bbdhxyf23pa9zy6emso23.fooooooooo.api64.de 5vtyq51o2g6vaade.fooooooooo.api64.de i9qwzrudg1l97v34.rl615loxluq1d1d7.orbqmhavpa5ye8sl.fooooooooo.api64.de
 xcel.ch	3	3.xcel.ch 4.xcel.ch h3.xcel.ch
-bine.me	3	aurora.bine.me cinera.bine.me solara.bine.me
-localghost.org	3	aurora.localghost.org cinera.localghost.org solara.localghost.org
 rockinghameducationalfoundation.org	3	base.rockinghameducationalfoundation.org lightworks.rockinghameducationalfoundation.org woah.rockinghameducationalfoundation.org
-com.ar	3	bull.leonbenasayag.com.ar o18hypoew2.cjmax.com.ar utp.estudioagnetti.com.ar
 jcoenen.com	3	bull33sub.jcoenen.com hotdogisnice.jcoenen.com subtome.jcoenen.com
 hardinmt.com	3	cancer.hardinmt.com cancerhealth.hardinmt.com health.hardinmt.com
 dpdenton.com	3	cvv.dpdenton.com qfjun.dpdenton.com wnpt.dpdenton.com
