@@ -63,3 +63,5 @@ origin.secure.website              ignore     # 2026-12-18 review: WebStarts sit
 githubraw.com                      githack    # 2026-12-21 review: GitHub file mirror (/owner/repo/ref/file served byte-for-byte as JS)
 cdn.jsdelivr.us                    ignore     # 2026-12-21 review: parked look-alike domain (redirects to a parking page), not a mirror
 jsd.duolaa.top                     ignore     # 2026-12-21 review: hostname no longer resolves; not a working mirror
+# 2026-12-25 review of review/new-cdns.txt
+cdn.bili33.top                     jsdelivr   # 2026-12-25 review: personal jsDelivr proxy ("Bili CDN") on Tencent EdgeOne; seen serving a bypass-list loader path, currently rate-limited (429)
