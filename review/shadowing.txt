@@ -783,9 +783,13 @@ tung.callmark.cl	confirmed	different-servers-than-parent	youtube:yzcmj1FMhwc
 tung.canadapowerline.ca	confirmed	different-servers-than-parent	youtube:yzcmj1FMhwc
 tung.catnode.de	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
 tung.digitalwimp.com	confirmed	different-servers-than-parent	youtube:yzcmj1FMhwc
+tung.largent.org	confirmed	different-servers-than-parent	youtube:GNFB0XZmhQA
 tung.malenkiy-karavan.ru	confirmed	different-servers-than-parent	youtube:6uy4YXrmGEY
+tung.paperlyteclient.com	confirmed	different-servers-than-parent	youtube:GNFB0XZmhQA
 tung.parapentemanquehue.cl	confirmed	different-servers-than-parent	youtube:yzcmj1FMhwc
 tung.sarkargroup.asia	confirmed	different-servers-than-parent	youtube:TixqpXOVRyU
+tung.sobolewska.org	confirmed	different-servers-than-parent	youtube:GNFB0XZmhQA
+tung.tunguyen.ca	confirmed	different-servers-than-parent	youtube:GNFB0XZmhQA
 tung.utrealestatedreamteam.com	confirmed	different-servers-than-parent	youtube:yzcmj1FMhwc
 tung.wallpaperimg.com	confirmed	different-servers-than-parent	youtube:yzcmj1FMhwc
 tungtung.assistenciapc.com	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY

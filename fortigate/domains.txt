@@ -781,6 +781,7 @@ hiring.phire.ca
 linewise.samandjen.ca
 rogo.scarboroughgymelites.ca
 ably.surfnet.ca
+tung.tunguyen.ca
 *.zygote.cafe
 zygote.cafe
 *.1v1-lol.cc
@@ -2385,6 +2386,7 @@ papasgaming.com
 papaspizzeriatogo.com
 *.paper-io.com
 paper-io.com
+tung.paperlyteclient.com
 *.parcoil.com
 parcoil.com
 googmamdir.parcomunica.com
@@ -7661,6 +7663,7 @@ larp.now
 river.wave.bhimupadhyaya.com.np
 bull.bkartgallery.com.np
 tung.dipendrapokharel.com.np
+tung.qualitypaperindustries.com.np
 bestspark.windowpublication.com.np
 no.maryadafoundation.org.np
 slate.g38yq55.kompaniet.nu
@@ -8108,6 +8111,7 @@ kiwiclicker.org
 kizi10.org
 rb3hwx4r.lakehillpreschool.org
 arcs.largent.org
+tung.largent.org
 giving.learn-turbo.org
 help.linkeducationproject.org
 cinera.localghost.org
@@ -8254,6 +8258,7 @@ snowrider3d.org
 snowrider3dgame.org
 *.snowriderunblocked.org
 snowriderunblocked.org
+tung.sobolewska.org
 *.soccerrandom.org
 soccerrandom.org
 *.soccerskillsworldcup.org
