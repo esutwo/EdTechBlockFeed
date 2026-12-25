@@ -508,7 +508,6 @@ n8ld2g1oyg.hotelconsuladoinn.com	confirmed	different-servers-than-parent	youtube
 nathanmath.ultradec.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 nbepwwhm.dev.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 newsletter.stephens.page	confirmed	different-servers-than-parent	github-readme:JacobStephens2/games
-nichestudies.govt.hu	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 nickmathsir.art-motel.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 nmw.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 no-delay.scottbaptist.com	confirmed	different-servers-than-parent	youtube:6uy4YXrmGEY
@@ -664,6 +663,7 @@ slate.3czyf26.ubernerden.com	confirmed	different-servers-than-parent	urlscan:fil
 slate.9bkiuwd.garantialibre.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.ei5f7xs.marcman-perfume.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.f4qjxfs.warhawkenterprises.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+slate.fkbj9yy.southwestvoodoo.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.fxqxjjn.meridiano.com.br	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.g38yq55.kompaniet.nu	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.sjeurwj.orns.net	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"

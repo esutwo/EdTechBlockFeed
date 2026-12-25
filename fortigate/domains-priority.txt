@@ -2756,6 +2756,7 @@ soundboardguy.com
 utp.sourcescs.com
 *.southpadreislandkiteboarding.com
 southpadreislandkiteboarding.com
+slate.fkbj9yy.southwestvoodoo.com
 *.spacechakra.com
 spacechakra.com
 2dgame.specul.com
@@ -3412,6 +3413,7 @@ cargamesunblocked-click.pages.dev
 cc-party.pages.dev
 challengeskillarena.pages.dev
 champion-island.pages.dev
+cherri-cloudflare.pages.dev
 chess-unblocked.pages.dev
 chromedino-io.pages.dev
 clackzo.pages.dev
@@ -8874,6 +8876,8 @@ spellen.ws
 *.1b2t.xyz
 1b2t.xyz
 astra.abcya24.xyz
+*.aikidsgames.xyz
+aikidsgames.xyz
 *.classroomgames.xyz
 classroomgames.xyz
 *.dubedition.xyz
