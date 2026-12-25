@@ -779,6 +779,7 @@ tung.canadapowerline.ca
 guestlist.mridulmerges.ca
 hiring.phire.ca
 linewise.samandjen.ca
+mcoobpkglp.scarboroughgymelites.ca
 rogo.scarboroughgymelites.ca
 ably.surfnet.ca
 tung.tunguyen.ca
@@ -994,6 +995,9 @@ actingoutdoor.com
 *.addictinggames.com
 addictinggames.com
 canceredu.adirondack-camp.com
+educationforall.adirondack-camp.com
+health.adirondack-camp.com
+lausdedu.adirondack-camp.com
 *.adityaravishankar.com
 adityaravishankar.com
 *.adogames.com
@@ -1150,6 +1154,9 @@ south-focus-mcgtys.s3.us-west-1.amazonaws.com
 strawberri-261207-0dev11.s3.us-west-1.amazonaws.com
 urban-yard-h7v7dt.s3.us-west-1.amazonaws.com
 warm-quartz-v9ta45.s3.us-west-1.amazonaws.com
+studydeck-library.s3.us-west-2.amazonaws.com
+studydeck-notes.s3.us-west-2.amazonaws.com
+studydeck-practice.s3.us-west-2.amazonaws.com
 balk.amber-cypress.com
 bare.ambiserve.com
 *.ampgames.com
@@ -1982,6 +1989,7 @@ boss.igotwasted.com
 *.ilovewebgames.com
 ilovewebgames.com
 ares.imexsac.com
+ryd6t2d588.indiaguru.com
 *.infinitecraftonline.com
 infinitecraftonline.com
 *.infinitecraftunblocked.com
@@ -3173,6 +3181,7 @@ tswhm.update.kugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goods
 update.dev.ugwcscan3015facfee9d60ab6cacd31481871b45.v220221183800208764.goodsrv.de
 tsupdate.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 update.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
+update.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 w0usupdate.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 arcade.graf-cedric.de
 notexistsen.backend.v2202211108857209545.megasrv.de
@@ -7515,6 +7524,7 @@ geometrylitepc.net
 ghproxy.net
 *.gunblood.net
 gunblood.net
+splattershot.gurtt.net
 bait.hbmc.net
 fdi6qjze47.hjshop.net
 gbz0dtl907.hjshop.net

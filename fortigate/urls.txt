@@ -12461,6 +12461,7 @@ s3.amazonaws.com/sumimath*
 s3.amazonaws.com/superbull*
 s3.dualstack.us-east-1.amazonaws.com/bullproxmwah*
 s3.dualstack.us-east-1.amazonaws.com/bullpxbk*
+s3.dualstack.us-east-1.amazonaws.com/ferndc*
 s3.dualstack.us-east-1.amazonaws.com/strawbloom*
 s3.dualstack.us-east-1.amazonaws.com/sumimath*
 s3.dualstack.us-east-1.amazonaws.com/superbull*

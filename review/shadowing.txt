@@ -205,6 +205,7 @@ bull.c00lkiddtech.live	confirmed	different-servers-than-parent	youtube:4iP6TQswi
 bull.edu.unbendingwill.ru	confirmed	different-servers-than-parent	youtube:4S2ONHpA2HM
 bull.education.nexvoltepcbd.com	confirmed	different-servers-than-parent	youtube:Fu5-REbcvIs
 bull.myapl.org	confirmed	different-servers-than-parent	youtube:AqAjpSn37r8
+bull.onlyfriendz.shop	pending	different-servers-than-parent	youtube:rO9iICvphy8
 bull.studypath.academy	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
 bull.techmaxasia.com	confirmed	different-servers-than-parent	youtube:Eco6Cyw83ZA
 bull33sub.jcoenen.com	confirmed	different-servers-than-parent	youtube:azF3aFmgf7Q
@@ -308,6 +309,7 @@ edu.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://
 edu4u.dyndns.berlin	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 education.despla.in	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 education1.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+educationforall.adirondack-camp.com	confirmed	different-servers-than-parent	youtube:QMI2HYI-cpI
 educationforall.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 edudash.edu-spark.top	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 eejezys7ha.polariband.com	confirmed	different-servers-than-parent	youtube:4hxVmGem9IQ
@@ -397,6 +399,7 @@ h3.xcel.ch	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.j
 h3206dd.wechchile.cl	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 h9161ce.badrag.net	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 hba2335.adiwarna.id	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
+health.adirondack-camp.com	confirmed	different-servers-than-parent	youtube:QMI2HYI-cpI
 health.hardinmt.com	confirmed	different-servers-than-parent	youtube:5oLyaGgu94Q
 hfogfuok.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 hgfedcben.hgkf01001-fukuharakokihakami-sh1.camdvr.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -440,6 +443,7 @@ kp.zx2lom.casacam.net	confirmed	different-servers-than-parent	urlscan:filename:"
 laptoppcok.art-motel.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 larp.vexr.dev	confirmed	cname->moonbase-mirror-k7q3.pages.dev,different-servers-than-parent	youtube:bXmP8R7W77E
 launcher.verxus.qzz.io	confirmed	different-servers-than-parent	github-readme:AkaziMC/operationbreaker
+lausdedu.adirondack-camp.com	confirmed	different-servers-than-parent	youtube:QMI2HYI-cpI
 learn.more.nexvoltepcbd.com	confirmed	different-servers-than-parent	youtube:Fu5-REbcvIs
 learningdash.edu-spark.top	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 learninglab02.spencerbosworth.com	confirmed	different-servers-than-parent	github-readme:shatwyatt-boop/Gay
@@ -484,6 +488,7 @@ math.sealiesarcade.cfd	confirmed	different-servers-than-parent	youtube:Fu5-REbcv
 mathnotes.us.to	confirmed	cname->education-2-6ax.pages.dev,different-servers-than-parent	github-readme:MonkeyTime3/unblocked-games-list
 mathsri.krepche.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 mathwhiz.cascadesterling.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
+mcoobpkglp.scarboroughgymelites.ca	confirmed	different-servers-than-parent	youtube:rO9iICvphy8
 mga-shadow-03.myaddr.dev	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 mhi.banglam.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 mindfulnursing.electricalone.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
@@ -626,6 +631,7 @@ rook.trustpty.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 rookis.vipnft.me	confirmed	different-servers-than-parent	youtube:Vl7tXzn5I2s
 rune.deepfundai.com	pending	cname->rune-ricochet-game.pages.dev,different-servers-than-parent	github-readme:buttercannfly/awesome-games
 rxjeve.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+ryd6t2d588.indiaguru.com	confirmed	different-servers-than-parent	youtube:QMI2HYI-cpI
 sand.deepfundai.com	pending	cname->kintsugi-sand-game.pages.dev,different-servers-than-parent	github-readme:buttercannfly/awesome-games
 santaxmas.thevoiceexchange.com	confirmed	different-servers-than-parent	youtube:Yx0TTX9J0Js
 sarkarbuddhastudies.sarkargroup.asia	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
@@ -828,6 +834,7 @@ update.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv
 update.league.0150.drgd.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.rxjeve.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.sandbox.dev.scantemeh23ye32yeh.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+update.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 update.uat.010.drgd.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.uat.dev.scantemeh23ye32yeh.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 update.ww.bebanndakorou-scandj.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -865,6 +872,7 @@ voya.malenkiy-karavan.ru	confirmed	different-servers-than-parent	youtube:6uy4YXr
 voya.rublconxray.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 voya.trustpty.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 voya.worldmicroscope.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+vps-4492c547.vps.ovh.ca	pending	different-servers-than-parent	youtube:QMI2HYI-cpI
 vps.15-204-116-29.my.local-ip.co	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 vrdtesucksatfortnite.clicademia.com	confirmed	different-servers-than-parent	youtube:26zKZ7pqrFs
 vu0f9yd9.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -951,9 +959,10 @@ syn-ack.eu	5	babo.syn-ack.eu lunar.syn-ack.eu onyx.syn-ack.eu space.syn-ack.eu s
 urrutia.us	5	babo.urrutia.us lunar.urrutia.us onyx.urrutia.us soace.urrutia.us strob.urrutia.us
 ricas.eu	5	chemistrylab.ricas.eu history.ricas.eu smartbio.ricas.eu studymaterials.ricas.eu xy.ricas.eu
 nanashi.site	5	cnotexistsytonmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site ihwvutsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site mlkfedcbanotexists321notexistsosjs.shadow.nanashi.site profundis-wildcard-d842c0ed7ae7637ed214a474ec1eed73.shadow.nanashi.site tonmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
+goodsrv.de	5	tsupdate.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de update.dev.ugwcscan3015facfee9d60ab6cacd31481871b45.v220221183800208764.goodsrv.de update.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de update.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de w0usupdate.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
+adirondack-camp.com	4	canceredu.adirondack-camp.com educationforall.adirondack-camp.com health.adirondack-camp.com lausdedu.adirondack-camp.com
 eromaxe.com	4	cancerresearch.eromaxe.com researchhealth.eromaxe.com researchplanets.eromaxe.com researchscience.eromaxe.com
 zentrohub.online	4	kibana.zentrohub.online login.zentrohub.online sso.zentrohub.online vpn.zentrohub.online
-goodsrv.de	4	tsupdate.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de update.dev.ugwcscan3015facfee9d60ab6cacd31481871b45.v220221183800208764.goodsrv.de update.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de w0usupdate.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 api64.de	3	1bbdhxyf23pa9zy6emso23.fooooooooo.api64.de 5vtyq51o2g6vaade.fooooooooo.api64.de i9qwzrudg1l97v34.rl615loxluq1d1d7.orbqmhavpa5ye8sl.fooooooooo.api64.de
 xcel.ch	3	3.xcel.ch 4.xcel.ch h3.xcel.ch
 ai.studio	3	artstep.ai.studio cyber-steel.ai.studio vitaltrack-ai-1.ai.studio
