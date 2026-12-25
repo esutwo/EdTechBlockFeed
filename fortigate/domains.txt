@@ -723,6 +723,8 @@ xnndgxyrwqu5mywn7dmflhsrsm0dlyms.lambda-url.us-east-2.on.aws
 yqe2pdradlcstftsdlgu6ytvwq0egtvc.lambda-url.us-east-2.on.aws
 *.catbox.beer
 catbox.beer
+*.vyvanse.beer
+vyvanse.beer
 edu4u.dyndns.berlin
 use.dyndns.berlin
 *.algebra.best
@@ -1473,6 +1475,8 @@ crazygames.com
 crazygamesfree.com
 *.crazyiogames.com
 crazyiogames.com
+*.crazyretrogame.com
+crazyretrogame.com
 *.crazyschoolgames.com
 crazyschoolgames.com
 *.crossy-roadgame.com
@@ -1556,6 +1560,8 @@ ducksum.com
 freefungames.dumbosdiary.com
 *.dunedashgame.com
 dunedashgame.com
+*.duomika.com
+duomika.com
 *.e-rackets.com
 e-rackets.com
 j4lm55jgca.e1racecar.com
@@ -2177,6 +2183,7 @@ ttpscience.mantavyagajjar.com
 maponica.com
 *.maps-mali.com
 maps-mali.com
+slate.ei5f7xs.marcman-perfume.com
 *.maskedgames.com
 maskedgames.com
 *.mathgptpro.com
@@ -2550,6 +2557,8 @@ pooplegame.com
 portedgames.com
 *.primarygames.com
 primarygames.com
+*.prnth.com
+prnth.com
 *.psychard.com
 psychard.com
 e0pnwikc9j.psychology48.com
@@ -3459,6 +3468,7 @@ diepio2.pages.dev
 dinogame-unblocked.pages.dev
 dinosaurgame-3d.pages.dev
 dirtline.pages.dev
+dm-me.pages.dev
 dm-unbl0cker-azg.pages.dev
 doodle-snake.pages.dev
 doodle-solitaire.pages.dev
@@ -5352,6 +5362,7 @@ justfall-online.github.io
 justfalllol.github.io
 jvaz-deveng.github.io
 kaboomcrew.github.io
+kaid666666.github.io
 kaloodinaz.github.io
 karlzer.github.io
 katherinebernstein.github.io
@@ -6402,6 +6413,7 @@ grannyfree.io
 *.grannyhorror.io
 grannyhorror.io
 arcade.happylight.io
+developer.heyvr.io
 *.highwayracer.io
 highwayracer.io
 *.horrorgames.io
@@ -8716,6 +8728,8 @@ yolk.today
 eaglercraft.tools
 duck.bestmath.top
 webmc.bestwutong.top
+*.ccgame.top
+ccgame.top
 *.duckcraft.top
 duckcraft.top
 *.duckmath.top

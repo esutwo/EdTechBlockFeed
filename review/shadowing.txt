@@ -281,11 +281,13 @@ dev.www.kokokokokokokokokokokkoookok.drgd.accesscam.org	confirmed	different-serv
 dev.www.mw.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.www.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dev.xwsqagwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+developer.heyvr.io	confirmed	different-servers-than-parent	github-readme:cy3329520/awesome-html5-game-portals
 developer.playgama.com	confirmed	different-servers-than-parent	github-readme:Playgama/bridge-unity
 dgzfgfyfz.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 dirty.schillingcompanies.com	confirmed	different-servers-than-parent	youtube:5kPI_yUmBEI
 docs.bananagun.io	confirmed	different-servers-than-parent	github-readme:itgoyo/awesome-telegram
 docs.crllect.dev	confirmed	cname->proxdocs.pages.dev,different-servers-than-parent	github:crllect/ProxDocs
+docs.heyvr.io	pending	different-servers-than-parent	github-readme:cy3329520/awesome-html5-game-portals
 docs.zokogames.com	confirmed	different-servers-than-parent	redirect:zokogames.com
 dogey-dogcare.tehachapisportsmanclub.com	confirmed	different-servers-than-parent	youtube:nFO2y9n4Boc
 doyouknowthemuffinmanfromxylora.assistenciapc.com	confirmed	different-servers-than-parent	youtube:1gMRXHsN2Xw
@@ -571,6 +573,7 @@ play.btownbrief.com	confirmed	cname->btown-play.pages.dev,different-servers-than
 play.jiogames.com	confirmed	different-servers-than-parent	github-readme:Playgama/bridge-unity
 play.lakera.ai	confirmed	different-servers-than-parent	github-readme:nilveryboring/awesome-ai-browser-games
 play.mint.gg	confirmed	different-servers-than-parent	github:mintdotgg/mint-playground
+play.solscape.fun	pending	different-servers-than-parent	github-readme:dexedrne/dexedrne
 play.unity.com	pending	different-servers-than-parent	github-readme:german-krasnikov/biome-html
 play.woodle.today	confirmed	cname->d244qxv724hj4j.cloudfront.net,different-servers-than-parent	github-readme:ryviuszero/awesome-daily-games
 playbull.stockfun.net	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
@@ -658,6 +661,7 @@ siryessir.srivaishnavam.org.au	confirmed	different-servers-than-parent	aggregato
 sky.haze.bumon.ar	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 slate.3czyf26.ubernerden.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.9bkiuwd.garantialibre.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+slate.ei5f7xs.marcman-perfume.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.f4qjxfs.warhawkenterprises.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.fxqxjjn.meridiano.com.br	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.g38yq55.kompaniet.nu	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -913,6 +917,7 @@ z0yc0nkgtwf913s2.update.104-243-38-18.backname.io	confirmed	different-servers-th
 z6ofyqwbgd.nosdisparus.com	confirmed	different-servers-than-parent	youtube:Eco6Cyw83ZA
 zinc.happy0.co.uk	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 zlami.unibutton.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+zombietardio.vyvanse.beer	confirmed	different-servers-than-parent	github-readme:dexedrne/dexedrne
 zoom.volticsolar.co.za	confirmed	different-servers-than-parent	youtube:xWeM1QhsXhI
 
 # Parent domains with 3+ discovered subdomains in the last 14 days:
