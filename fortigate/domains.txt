@@ -293,6 +293,7 @@ crazycattleunblocked.vercel.app
 cristian-finished-games-site.vercel.app
 cursor-cafe-game-portal.vercel.app
 cyberarcade.vercel.app
+czone-six.vercel.app
 daily-games-hub.vercel.app
 dice-hopper-16.vercel.app
 diddygame.vercel.app
@@ -5471,6 +5472,7 @@ mrvaporwave25.github.io
 msibragimov.github.io
 msn-21.github.io
 msn-21-unblocked.github.io
+muffinman025.github.io
 mukammilchy11-lang.github.io
 murder-unblocked.github.io
 musabbirrahman.github.io
@@ -5512,6 +5514,7 @@ nvshs.github.io
 oboyagirl.github.io
 obsidiangame.github.io
 octokatherine.github.io
+offcialblackyoshi-sketch.github.io
 ogrodmichal.github.io
 olivardo3.github.io
 olivia-games.github.io
@@ -5855,6 +5858,7 @@ sz-games-2027.github.io
 szgamesunblocked.github.io
 tag-unblocked-game.github.io
 tag-unblocked-online.github.io
+talal-sanhori.github.io
 talliounblocked.github.io
 tanghen2003.github.io
 tanukisunsetgame.github.io
@@ -6561,6 +6565,10 @@ run3.io
 run3unblocked.io
 *.saascity.io
 saascity.io
+*.searchapi.io
+searchapi.io
+*.secondstrike.io
+secondstrike.io
 *.seedle.io
 seedle.io
 *.shellshock.io
@@ -6585,6 +6593,8 @@ smashkarts.io
 smashkarts2.io
 *.snakegames.io
 snakegames.io
+*.snowsignals.io
+snowsignals.io
 *.soccerrandom.io
 soccerrandom.io
 *.spaceguard.io
