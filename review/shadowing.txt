@@ -298,6 +298,7 @@ duck.freezenova.chat	confirmed	different-servers-than-parent	aggregator:https://
 duck.revenuegames.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 dvv8mouqp2.72745.com	confirmed	different-servers-than-parent	youtube:4hxVmGem9IQ
 e0pnwikc9j.psychology48.com	confirmed	different-servers-than-parent	youtube:Eco6Cyw83ZA
+e7x3dbrddz.jacqandwillwentupthehill.com	confirmed	different-servers-than-parent	youtube:k70IHN1ILu8
 eagereconomicsmentor.cascadesterling.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 eaglercraft.42web.io	confirmed	different-servers-than-parent	list:josuha-games
 eaglercraft.brunys.org	confirmed	different-servers-than-parent	list:josuha-games
@@ -943,9 +944,9 @@ airlinemeals.net	10	boba.airlinemeals.net lunar.airlinemeals.net onyx.airlinemea
 camdvr.org	8	4www.7api.hgkf01001-fukuharakokihakami-sh1.camdvr.org 65432notexistsnotexistswww.whm.mvl.uhwhat123.camdvr.org 76543214jsenten.uhwhat123.camdvr.org hgfedcben.hgkf01001-fukuharakokihakami-sh1.camdvr.org hgfnotexistsdev.0869dev.nxngv.hgkf01001-fukuharakokihakami-sh1.camdvr.org
 thevoiceexchange.com	7	beautiful.thevoiceexchange.com bull-site.thevoiceexchange.com desync.thevoiceexchange.com ext.thevoiceexchange.com lowk.thevoiceexchange.com
 gitsites.io	6	2playergames.gitsites.io unblockedgames66.gitsites.io unblockedgames911.gitsites.io unblockedgamesmom.gitsites.io unblockedgamesworld.gitsites.io
+jacqandwillwentupthehill.com	6	ags8s32cdn.jacqandwillwentupthehill.com e7x3dbrddz.jacqandwillwentupthehill.com jl9ggw4b9j.jacqandwillwentupthehill.com muffinsmart.jacqandwillwentupthehill.com vcftjfy9k9.jacqandwillwentupthehill.com
 sarkargroup.asia	6	sarkarbuddhastudies.sarkargroup.asia sarkarkpreachings.sarkargroup.asia sarkatbuddhaworship.sarkargroup.asia sarkatreligious.sarkargroup.asia tung.sarkargroup.asia
 loseyourip.com	5	6d5tx3m6x95nnqpc.b4qell1puxkxbt4k.update.asdf.loseyourip.com isxtqtd4tnd8993e.097705370532dev.update.asdf.loseyourip.com mvd.40207705370532dev.update.asdf.loseyourip.com n0sy729ahd4r1h35.asdf.loseyourip.com pyj721y1iu9ji1s0.2dev.update.asdf.loseyourip.com
-jacqandwillwentupthehill.com	5	ags8s32cdn.jacqandwillwentupthehill.com jl9ggw4b9j.jacqandwillwentupthehill.com muffinsmart.jacqandwillwentupthehill.com vcftjfy9k9.jacqandwillwentupthehill.com xmaaxeyq0m.jacqandwillwentupthehill.com
 syn-ack.eu	5	babo.syn-ack.eu lunar.syn-ack.eu onyx.syn-ack.eu space.syn-ack.eu strob.syn-ack.eu
 urrutia.us	5	babo.urrutia.us lunar.urrutia.us onyx.urrutia.us soace.urrutia.us strob.urrutia.us
 ricas.eu	5	chemistrylab.ricas.eu history.ricas.eu smartbio.ricas.eu studymaterials.ricas.eu xy.ricas.eu

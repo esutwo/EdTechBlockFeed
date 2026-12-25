@@ -1109,6 +1109,7 @@ sumimath.s3.us-east-1.amazonaws.com
 superbull.s3.us-east-1.amazonaws.com
 superreadsheets.s3.us-east-1.amazonaws.com
 thinkbabyy.s3.us-east-1.amazonaws.com
+tungmath.s3.us-east-1.amazonaws.com
 st3lla.s3-fips.us-east-1.amazonaws.com
 sumimath.s3-fips.us-east-1.amazonaws.com
 thinkbabyy.s3-fips.us-east-1.amazonaws.com
@@ -2018,6 +2019,7 @@ sleigh.itihasagames.com
 ivigames.com
 botcade.jacob-alspaw.com
 ags8s32cdn.jacqandwillwentupthehill.com
+e7x3dbrddz.jacqandwillwentupthehill.com
 jl9ggw4b9j.jacqandwillwentupthehill.com
 muffinsmart.jacqandwillwentupthehill.com
 vcftjfy9k9.jacqandwillwentupthehill.com
@@ -7639,6 +7641,7 @@ inkhaven.z13.web.core.windows.net
 mgefc2db30.z13.web.core.windows.net
 notelark.z13.web.core.windows.net
 nutrition80874.z13.web.core.windows.net
+quillnest.z13.web.core.windows.net
 robotics58512.z13.web.core.windows.net
 speech21031.z13.web.core.windows.net
 utcm.z13.web.core.windows.net
