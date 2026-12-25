@@ -622,6 +622,7 @@ rook.rublconxray.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 rook.trustpty.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 rookis.vipnft.me	confirmed	different-servers-than-parent	youtube:Vl7tXzn5I2s
 rxjeve.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+sand.deepfundai.com	pending	cname->kintsugi-sand-game.pages.dev,different-servers-than-parent	github-readme:buttercannfly/awesome-games
 santaxmas.thevoiceexchange.com	confirmed	different-servers-than-parent	youtube:Yx0TTX9J0Js
 sarkarbuddhastudies.sarkargroup.asia	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
 sarkarkpreachings.sarkargroup.asia	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
