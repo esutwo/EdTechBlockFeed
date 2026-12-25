@@ -624,6 +624,7 @@ rook.malenkiy-karavan.ru	confirmed	different-servers-than-parent	youtube:6uy4YXr
 rook.rublconxray.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 rook.trustpty.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 rookis.vipnft.me	confirmed	different-servers-than-parent	youtube:Vl7tXzn5I2s
+rune.deepfundai.com	pending	cname->rune-ricochet-game.pages.dev,different-servers-than-parent	github-readme:buttercannfly/awesome-games
 rxjeve.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 sand.deepfundai.com	pending	cname->kintsugi-sand-game.pages.dev,different-servers-than-parent	github-readme:buttercannfly/awesome-games
 santaxmas.thevoiceexchange.com	confirmed	different-servers-than-parent	youtube:Yx0TTX9J0Js
@@ -739,6 +740,7 @@ sumi.assistenciapc.com	confirmed	different-servers-than-parent	youtube:yTpsS5Tqg
 sumi.hciledcloud.com	confirmed	different-servers-than-parent	youtube:5fAwBDifDwk
 sumi.syn-ack.eu	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 superaccountingdesk.electricalone.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
+support.lenovo.com	pending	different-servers-than-parent	youtube:MMTG2caw_Hc
 sushi.nigami.net	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
 taco.tux.to	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 talkloud.thevoiceexchange.com	confirmed	different-servers-than-parent	youtube:6uy4YXrmGEY
@@ -852,6 +854,7 @@ uxsocwhm.en.update.104-243-38-18.backname.io	confirmed	different-servers-than-pa
 v94h4qd5tc.allsafevideo.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 vcftjfy9k9.jacqandwillwentupthehill.com	confirmed	different-servers-than-parent	youtube:stShddvOsLQ
 vdrtes.clicademia.com	confirmed	different-servers-than-parent	youtube:26zKZ7pqrFs
+vitaltrack-ai-1.ai.studio	pending	different-servers-than-parent	github-readme:JefferyLee/awesome-vibe-coded-apps
 vlr6ys2rs0tnh3mt.en.zx2lom.casacam.net	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 voya.buf2.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 voya.catnode.de	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
@@ -952,6 +955,7 @@ zentrohub.online	4	kibana.zentrohub.online login.zentrohub.online sso.zentrohub.
 goodsrv.de	4	tsupdate.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de update.dev.ugwcscan3015facfee9d60ab6cacd31481871b45.v220221183800208764.goodsrv.de update.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de w0usupdate.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 api64.de	3	1bbdhxyf23pa9zy6emso23.fooooooooo.api64.de 5vtyq51o2g6vaade.fooooooooo.api64.de i9qwzrudg1l97v34.rl615loxluq1d1d7.orbqmhavpa5ye8sl.fooooooooo.api64.de
 xcel.ch	3	3.xcel.ch 4.xcel.ch h3.xcel.ch
+ai.studio	3	artstep.ai.studio cyber-steel.ai.studio vitaltrack-ai-1.ai.studio
 rockinghameducationalfoundation.org	3	base.rockinghameducationalfoundation.org lightworks.rockinghameducationalfoundation.org woah.rockinghameducationalfoundation.org
 jcoenen.com	3	bull33sub.jcoenen.com hotdogisnice.jcoenen.com subtome.jcoenen.com
 hardinmt.com	3	cancer.hardinmt.com cancerhealth.hardinmt.com health.hardinmt.com

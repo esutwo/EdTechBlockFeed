@@ -81,8 +81,8 @@ mystery unblocked	18
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
 UCj7OncPzm-B2TLUiu4P4Hsw	27	2026-12-25	Yakton Games
+UCm3HqPQ4kLEpOwjUxinnFPA	25	2026-12-25	Dr Niki
 UCAV2yhlqJIod-WXIsXbpBkw	23	2026-12-25	Halcyon
-UCm3HqPQ4kLEpOwjUxinnFPA	23	2026-12-25	Dr Niki
 UC56NNsXxRLgiAwkzgzl2rJA	18	2026-12-25	RandomNoobWasTaken
 UCY1l4dll-5eJLywZLwJo3ow	18	2026-12-25	Xcloud (Ink Network)
 UCKq_bSh9ZFERcv6YVPWdE_Q	17	2026-12-15	caynine
@@ -144,6 +144,7 @@ UCbqjEcUqWhA9srHKwavvVHw	5	2026-12-17	Unblocked Links for YOU
 UCd8cM1c1pWSQ3aoISqjlwCw	5	2026-12-17	Online Games io
 UCi88QWfxsjavhArizBteMUg	5	2026-12-18	Tung Tung
 UCjsLgkS_hPHz0cBAzu7gMEw	5	2026-12-15	Highway Hesi
+UCs-b2S1fMPqJJZscc9dyaIg	5	2026-12-25	Blobigames
 UC3VeRAtdJMjvVzpezE4UbzA	4	2026-12-22	Freaky Play
 UC82nXwK7s9B_SzC6B2MRIGQ	4	2026-12-21	iBellyGirl
 UCFiUkIEgXLEzDxrgMYF2-ww	4	2026-12-17	--𝙴𝚡𝚊𝚜™--
@@ -170,7 +171,6 @@ UCIYqzXHoFGo52-W6sdeP6NA	3	2026-12-18	xracky
 UCWCmE2Y6hE8e1v-WaYszWGQ	3	2026-12-24	AudaxRally
 UCbGyY8RetTq7XUolpjITRMw	3	2026-12-21	JEROX GAMING
 UCmWtD5sHS8qX3vihY-D0gTw	3	2026-12-23	Z3RO
-UCs-b2S1fMPqJJZscc9dyaIg	3	2026-12-25	Blobigames
 UC-DnYDWN8ejz2TQIykwskfg	2	2026-12-16	shushlad
 UC48FgMbDU2V8PuzRKhuA9tg	2	2026-12-22	GalliumOS
 UC4rA5UMCP5VmVUYKiL5HH-Q	2	2026-12-17	clarG

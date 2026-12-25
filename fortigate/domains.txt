@@ -5499,6 +5499,7 @@ mysocksaregone-dev.github.io
 mysticalg.github.io
 nabilkhondaker.github.io
 nano-proxy.github.io
+nareshsinhaoi.github.io
 ndshuge.github.io
 needlestack.github.io
 neonracergame.github.io
@@ -7598,6 +7599,8 @@ thedictionarygame.net
 tombofthemask.net
 brief.tophatfox.net
 google.taildad5f7.ts.net
+*.two-player-games.net
+two-player-games.net
 *.ubg100.net
 ubg100.net
 *.ubg911.net
