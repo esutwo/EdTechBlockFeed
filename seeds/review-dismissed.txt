@@ -335,3 +335,17 @@ snyk.io # 2026-12-24 review: developer security company (found via a public-APIs
 turbowarp.freetls.fastly.net # 2026-12-24 review: official TurboWarp (Scratch) app on Fastly; a coding tool, consistent with scratch.mit.edu being allowed and turbowarp.org not in the feed
 turbowarp.global.ssl.fastly.net # 2026-12-24 review: official TurboWarp (Scratch) app on Fastly; same as turbowarp.freetls.fastly.net
 tyronegame.com # 2026-12-24 review: domain registration expired (registrar expiry page); no longer a game site
+befields.github.io # 2026-12-25 review: blocked (seeds/confirmed.txt)
+classlink-3qs.pages.dev # 2026-12-25 review: blocked (seeds/confirmed.txt)
+d1q4jayz7w1jl4.cloudfront.net # 2026-12-25 review: blocked (seeds/confirmed.txt)
+d1ubu4nywcy8no.cloudfront.net # 2026-12-25 review: blocked (seeds/confirmed.txt)
+dd10t3yw24hp9.cloudfront.net # 2026-12-25 review: blocked (seeds/confirmed.txt)
+dntimje5ox7f3.cloudfront.net # 2026-12-25 review: blocked (seeds/confirmed.txt)
+nichestudies.govt.hu # 2026-12-25 review: blocked (seeds/confirmed.txt)
+sktechhh.blogspot.com # 2026-12-25 review: blocked (seeds/confirmed.txt)
+south-focus-mcgtys.s3-us-west-1.amazonaws.com # 2026-12-25 review: blocked (seeds/confirmed.txt)
+strawberri-261110-p2cvcz.s3.dualstack.us-east-1.amazonaws.com # 2026-12-25 review: blocked (seeds/confirmed.txt)
+strawberri-261207-0dev11.s3-us-west-1.amazonaws.com # 2026-12-25 review: blocked (seeds/confirmed.txt)
+trashedloader2627.pages.dev # 2026-12-25 review: blocked (seeds/confirmed.txt)
+s3.us-west-1.amazonaws.com/south-focus-mcgtys # 2026-12-25 review: kept blocked (seeds/confirmed-urls.txt)
+pcgamer.com # 2026-12-25 review: PC gaming news site (held for an article about OS age-verification law); not a playable game site
