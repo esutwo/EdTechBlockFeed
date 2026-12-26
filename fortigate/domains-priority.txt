@@ -1366,6 +1366,7 @@ bestspark.buf2.com
 voya.buf2.com
 *.burritobison-unblocked.com
 burritobison-unblocked.com
+oyun.candiscovery.com
 *.caperarcade.com
 caperarcade.com
 *.car-simulator.com
@@ -1510,6 +1511,7 @@ golf.dayplaygames.com
 dcwireworks.com
 *.deadlyegg.com
 deadlyegg.com
+sand.deepfundai.com
 duck.deepresearch2markdown.com
 *.desura.com
 desura.com
@@ -4763,6 +4765,7 @@ aaronpang496.github.io
 ab-613.github.io
 abdullahbinfahad.github.io
 abduzeedo.github.io
+abhigyanchaturvedi02.github.io
 abisdbest.github.io
 accessgames.github.io
 aciderix.github.io
@@ -7088,6 +7091,7 @@ d30bpjdffju596.cloudfront.net
 d30qtox6ouy7dv.cloudfront.net
 d323rdogls0vjj.cloudfront.net
 d326ftpa2j9l5n.cloudfront.net
+d32e9m8hriznot.cloudfront.net
 d32ios4n4x92rk.cloudfront.net
 d32sqp2bxs0v1w.cloudfront.net
 d33hpawf66ez1i.cloudfront.net
@@ -7098,6 +7102,7 @@ d36yrfrbgi2kuu.cloudfront.net
 d37ji9khy9zypl.cloudfront.net
 d3803b01c4c5b5.cloudfront.net
 d39oh9su86okeq.cloudfront.net
+d3aub3gxhy4br7.cloudfront.net
 d3cvhs4q9o1ase.cloudfront.net
 d3ff66h1gfilcx.cloudfront.net
 d3g28gj5eux08q.cloudfront.net
@@ -7105,6 +7110,7 @@ d3hh03y3bp9umu.cloudfront.net
 d3ibccrnysoogk.cloudfront.net
 d3j2fw3nov9m2w.cloudfront.net
 d3j9h66py48dt2.cloudfront.net
+d3jjkrc6c2xnpm.cloudfront.net
 d3jlmewtg0zask.cloudfront.net
 d3kua6r3wlxxjl.cloudfront.net
 d3o6z6s3qpvfhj.cloudfront.net
@@ -7138,12 +7144,14 @@ dk6ijbdjs7v13.cloudfront.net
 dkcvfn1433o8l.cloudfront.net
 dlobaeybcelhg.cloudfront.net
 dlxd3op99bvou.cloudfront.net
+dmw3f3bi1nqmn.cloudfront.net
 dnrweqffuwjtx.cloudfront.net
 dntimje5ox7f3.cloudfront.net
 doan7waz393gm.cloudfront.net
 dq9p2q0f232z6.cloudfront.net
 dtv4i5fuw7r64.cloudfront.net
 duccucm47tqtd.cloudfront.net
+duce4m91eypey.cloudfront.net
 dxi6kxkjfsswh.cloudfront.net
 dzbjxct0c9fxq.cloudfront.net
 dzciv20816tx5.cloudfront.net
