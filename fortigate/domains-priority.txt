@@ -918,6 +918,7 @@ basketrandom.co
 *.blockblast.co
 blockblast.co
 arsenicsection.carrd.co
+jacksong113.carrd.co
 *.catninja.co
 catninja.co
 *.classroom6x.co
@@ -1979,6 +1980,8 @@ hotandcoldgame.com
 n8ld2g1oyg.hotelconsuladoinn.com
 h114a0e.htcengineers.com
 hb1ce54.htcengineers.com
+*.html5gamedevs.com
+html5gamedevs.com
 *.html5gamesstudio.com
 html5gamesstudio.com
 *.htmlgamescode.com
@@ -2904,6 +2907,8 @@ tiptapgames.com
 todayesports.com
 *.tofubi.com
 tofubi.com
+*.toolgiga.com
+toolgiga.com
 *.topeaglerservers.com
 topeaglerservers.com
 appeal.tozsugianto.com
@@ -6132,6 +6137,7 @@ unblockgameplus.github.io
 unblockl.github.io
 unblokedgames.github.io
 unblokedgamzone.github.io
+unicalus.github.io
 unoonlineunblocked.github.io
 urosdrnovsek.github.io
 ux-67.github.io

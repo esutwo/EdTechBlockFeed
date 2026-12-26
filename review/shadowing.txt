@@ -362,6 +362,7 @@ frog.hpsschools.org	confirmed	different-servers-than-parent	aggregator:https://r
 fsdoifasfiao.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 full.boxathome.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 fyxogsit.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+game-archive-42247.app.workbuddy.host	pending	different-servers-than-parent	github:ShaddockNH3/game-archive
 games.abdullahbinfahad.info	confirmed	cname->abdullahbinfahad.github.io	github:abdullahbinfahad/Online-Fun-Games
 games.aiandsons.io	confirmed	different-servers-than-parent	github:LEnc95/games.aiandsons.io
 games.beginnersblog.org	confirmed	different-servers-than-parent	github-readme:JackChen-me/awesome-gpt-6.3-astra-games
@@ -754,6 +755,7 @@ sumi.assistenciapc.com	confirmed	different-servers-than-parent	youtube:yTpsS5Tqg
 sumi.hciledcloud.com	confirmed	different-servers-than-parent	youtube:5fAwBDifDwk
 sumi.syn-ack.eu	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 superaccountingdesk.electricalone.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
+support.7daystodie.com	pending	different-servers-than-parent	youtube:kJ1rsDX0R5M
 support.lenovo.com	pending	different-servers-than-parent	youtube:MMTG2caw_Hc
 sushi.nigami.net	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
 taco.tux.to	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
