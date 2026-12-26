@@ -3152,6 +3152,8 @@ thesmallmathidea.whatastupididea.com
 willinggames.com
 *.wirekaz.com
 wirekaz.com
+*.wittolo.com
+wittolo.com
 abnormaldesigns0.wixsite.com
 stock95633.wixsite.com
 *.wobjoy.com
@@ -4993,6 +4995,7 @@ cegc-7.github.io
 celestialdevsalot.github.io
 chadyi.github.io
 chainedtogethergame.github.io
+chetaslua.github.io
 chill-guyclicker.github.io
 chimithechango.github.io
 chinachingchongballs-a11y.github.io
@@ -5931,6 +5934,7 @@ supertornadoio.github.io
 svyatcave-crypto.github.io
 swing-monkey.github.io
 swingounblocked.github.io
+syunkuro123.github.io
 sz-games.github.io
 sz-games-2027.github.io
 szgamesunblocked.github.io
