@@ -513,6 +513,7 @@ shrcade.vercel.app
 shuttle-virid-ten.vercel.app
 sketchpad-arcade.vercel.app
 skibidi-1v1lol.vercel.app
+skyball-mt-games.vercel.app
 slick-flame.vercel.app
 slopegame-game.vercel.app
 slopegameunblocked.vercel.app
