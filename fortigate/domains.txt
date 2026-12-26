@@ -1027,6 +1027,7 @@ aigameshare.com
 *.aisloparcade.com
 aisloparcade.com
 c100ktu7wp.alalalal.com
+ferkmztjzi.alalalal.com
 no.alalalal.com
 purz9dmi.allsafevideo.com
 readingclass.allsafevideo.com
@@ -2007,6 +2008,8 @@ boss.igotwasted.com
 *.ilovewebgames.com
 ilovewebgames.com
 ares.imexsac.com
+fiwej538ey.indiaguru.com
+n5i3mfjo5w.indiaguru.com
 ryd6t2d588.indiaguru.com
 *.infinitecraftonline.com
 infinitecraftonline.com
@@ -7103,6 +7106,7 @@ d25zfsncm5pcv5.cloudfront.net
 d26cbsj8um1ici.cloudfront.net
 d26g2itkjq338c.cloudfront.net
 d27kls5vqpzzgb.cloudfront.net
+d288l1qu7lqos2.cloudfront.net
 d29nzunukwpbhb.cloudfront.net
 d2akpib8xistlj.cloudfront.net
 d2b4cttsht5mgv.cloudfront.net
@@ -8335,6 +8339,7 @@ tung.sobolewska.org
 soccerrandom.org
 *.soccerskillsworldcup.org
 soccerskillsworldcup.org
+dogeys.sourcequote.org
 *.stickgame.org
 stickgame.org
 *.stickmanhook.org
@@ -8532,6 +8537,7 @@ yolk.rocks
 totallynotsuspicious.at.all.biblosconsulting.ru
 bulet.biletscaner.ru
 brc916bbda.divniybereg.ru
+c2rjjr9084.divniybereg.ru
 bike.flyredwing.ru
 arcade.hefest.ru
 cinra.malenkiy-karavan.ru
