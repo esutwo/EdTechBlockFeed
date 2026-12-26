@@ -5,42 +5,42 @@
 # Query yield since tracking began. A query with runs but no 'new' for weeks
 # belongs in rotating_queries (or can be removed).
 # query	kind	runs	videos_returned	new_videos	relevant	links	last_new
-unblocked games new site	core	23	1350	133	133	336	2026-12-25
-unblocked games 2026	core	23	1200	80	80	66	2026-12-24
-unblocked proxy	core	23	1135	76	76	307	2026-12-25
-unblocked games chromebook	core	23	1150	48	48	107	2026-12-25
-unblocked youtube at school	core	23	1100	23	22	12	2026-12-23
-games unblocked at school	core	23	1150	21	21	66	2026-12-25
-how to unblock websites on school chromebook	core	23	1150	19	19	36	2026-12-23
-unblocked games 2026 new [relevance]	relevance	23	1150	16	16	24	2026-12-23
-unblocked proxy new link	core	23	770	13	13	116	2026-12-25
-unblocker websites links 2026 [relevance]	relevance	23	1100	12	7	60	2026-12-18
-unblocked roblox school	core	23	1100	9	9	6	2026-12-25
-unblocked websites for school 2026 [relevance]	relevance	23	1100	9	8	34	2026-12-21
-best unblocked games 2026 [relevance]	relevance	23	1150	8	7	23	2026-12-22
-unblocked websites for school 2026	core	23	1150	8	8	18	2026-12-20
-new unblocked links 2026	core	23	1100	5	5	60	2026-12-21
-unblocked proxy 2026 [relevance]	relevance	23	1100	5	5	23	2026-12-15
-unblocked sites for school chromebook	core	23	1150	5	5	5	2026-12-22
-ubg new link	rotating	3	9	4	1	1	2026-12-19
-unblocked proxy school chromebook	core	23	974	4	4	17	2026-12-24
-unblocked websites for school chromebook 2026 [relevance]	relevance	23	1100	4	4	4	2026-12-16
-unblocked discord school	core	23	338	3	3	1	2026-12-20
+unblocked games new site	core	24	1400	133	133	336	2026-12-25
+unblocked games 2026	core	24	1250	82	82	69	2026-12-26
+unblocked proxy	core	24	1168	76	76	307	2026-12-25
+unblocked games chromebook	core	24	1200	48	48	107	2026-12-25
+unblocked youtube at school	core	24	1150	23	22	12	2026-12-23
+games unblocked at school	core	24	1200	21	21	66	2026-12-25
+how to unblock websites on school chromebook	core	24	1200	19	19	36	2026-12-23
+unblocked games 2026 new [relevance]	relevance	24	1200	16	16	24	2026-12-23
+unblocked proxy new link	core	24	793	13	13	116	2026-12-25
+unblocker websites links 2026 [relevance]	relevance	24	1150	12	7	60	2026-12-18
+unblocked roblox school	core	24	1150	9	9	6	2026-12-25
+unblocked websites for school 2026	core	24	1200	9	9	33	2026-12-26
+unblocked websites for school 2026 [relevance]	relevance	24	1150	9	8	34	2026-12-21
+best unblocked games 2026 [relevance]	relevance	24	1200	8	7	23	2026-12-22
+ubg new link	rotating	4	11	6	1	1	2026-12-26
+new unblocked links 2026	core	24	1150	5	5	60	2026-12-21
+unblocked proxy 2026 [relevance]	relevance	24	1150	5	5	23	2026-12-15
+unblocked sites for school chromebook	core	24	1200	5	5	5	2026-12-22
+unblocked proxy school chromebook	core	24	1003	4	4	17	2026-12-24
+unblocked websites for school chromebook 2026 [relevance]	relevance	24	1150	4	4	4	2026-12-16
+unblocked discord school	core	24	351	3	3	1	2026-12-20
 unblocker for school chromebook 2026	rotating	3	150	3	3	5	2026-12-21
-bypass goguardian	core	23	60	1	1	0	2026-12-24
+bypass goguardian	core	24	61	1	1	0	2026-12-24
 bypass lightspeed filter	rotating	3	1	1	1	0	2026-12-19
 bypass linewize	rotating	3	1	1	1	1	2026-12-23
 classroom 6x	rotating	3	2	1	0	0	2026-12-20
 unblocked websites for school new	rotating	3	150	1	1	1	2026-12-20
-bypass securly	rotating	3	0	0	0	0	-
+bypass securly	rotating	4	0	0	0	0	-
 eaglercraft unblocked	rotating	3	5	0	0	0	-
 gn math unblocked	rotating	3	0	0	0	0	-
 holy unblocker link	rotating	4	1	0	0	0	-
 interstellar proxy link	rotating	4	7	0	0	0	-
 nebula proxy link	rotating	4	5	0	0	0	-
 now.gg unblocked	rotating	3	5	0	0	0	-
-rammerhead proxy link	rotating	3	0	0	0	0	-
-school proxy link in description	core	23	217	0	0	0	-
+rammerhead proxy link	rotating	4	0	0	0	0	-
+school proxy link in description	core	24	222	0	0	0	-
 scramjet proxy link	rotating	4	0	0	0	0	-
 shadow proxy unblocked	rotating	4	1	0	0	0	-
 ublocked websites for school	rotating	3	150	0	0	0	-
@@ -52,13 +52,13 @@ unblocked tiktok school	rotating	3	19	0	0	0	-
 # Suggested queries: phrases from the titles of relevant videos that no
 # configured query covers. To use one, add it to queries in sources.toml.
 # phrase	videos
-links unblocked websites	59
-websites links unblocked	50
-school chromebook {year} new	49
-new mystery unblocker	47
-mystery unblocker websites links	45
-new mystery unblocker websites	45
-unblocker websites links unblocked	45
+links unblocked websites	60
+websites links unblocked	51
+school chromebook {year} new	50
+new mystery unblocker	48
+mystery unblocker websites links	46
+new mystery unblocker websites	46
+unblocker websites links unblocked	46
 school chromebook games	34
 school chromebook gaming	34
 school chromebook gaming browsing	31
@@ -81,8 +81,8 @@ unblocked website	19
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
 UCj7OncPzm-B2TLUiu4P4Hsw	29	2026-12-26	Yakton Games
-UCm3HqPQ4kLEpOwjUxinnFPA	25	2026-12-25	Dr Niki
-UCAV2yhlqJIod-WXIsXbpBkw	24	2026-12-26	Halcyon
+UCm3HqPQ4kLEpOwjUxinnFPA	26	2026-12-26	Dr Niki
+UCAV2yhlqJIod-WXIsXbpBkw	25	2026-12-26	Halcyon
 UC56NNsXxRLgiAwkzgzl2rJA	19	2026-12-25	RandomNoobWasTaken
 UCY1l4dll-5eJLywZLwJo3ow	19	2026-12-26	Xcloud (Ink Network)
 UCKq_bSh9ZFERcv6YVPWdE_Q	17	2026-12-15	caynine
@@ -146,6 +146,7 @@ UCd8cM1c1pWSQ3aoISqjlwCw	5	2026-12-17	Online Games io
 UCi88QWfxsjavhArizBteMUg	5	2026-12-18	Tung Tung
 UCjsLgkS_hPHz0cBAzu7gMEw	5	2026-12-15	Highway Hesi
 UCs-b2S1fMPqJJZscc9dyaIg	5	2026-12-25	Blobigames
+UCwKR088yw2w4cwtqau7Jx1w	5	2026-12-26	Pho_oenix
 UCyB-aAIGV4M1uLb9oTxALdA	5	2026-12-26	LoganUBG
 UC3VeRAtdJMjvVzpezE4UbzA	4	2026-12-22	Freaky Play
 UC82nXwK7s9B_SzC6B2MRIGQ	4	2026-12-21	iBellyGirl
@@ -161,7 +162,6 @@ UCgvvRo1zM_yTbueTaoBKSVw	4	2026-12-18	UnblockedGamesLegend
 UChh8vqxQYBmwrBNV-LOlSXA	4	2026-12-22	Unblocked Game Galaxy
 UClRfhbf3Er6Br4RkEuz0k4g	4	2026-12-15	Teddo 
 UCsy4QbEbugQRAgjEW-l51yw	4	2026-12-22	nicklepickles
-UCwKR088yw2w4cwtqau7Jx1w	4	2026-12-23	Pho_oenix
 UCwcKnLpZQJADBguMF4w6aKg	4	2026-12-24	Top School Games
 UC3KyvEjjNDj-4StVLDs5DdA	3	2026-12-15	I Wanna Be Famous
 UC3OfOxv_7lU-EprHNORGjtA	3	2026-12-23	蛋黄堡

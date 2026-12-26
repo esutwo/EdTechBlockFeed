@@ -126,6 +126,7 @@ awifjafjaoifa.educationlearningcollege.lovestoblog.com	confirmed	different-serve
 awry.letorlease.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 axes.awiki.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 axis.wild1.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+az-mathtyucqwas.forss.to	pending	different-servers-than-parent	youtube:9HS9zyBQL0g
 babo.syn-ack.eu	confirmed	different-servers-than-parent	youtube:4myUnGqi2Ho
 babo.urrutia.us	confirmed	different-servers-than-parent	youtube:4myUnGqi2Ho
 baby.stocktester.ru	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -258,6 +259,7 @@ cot.kevinliu.studio	confirmed	different-servers-than-parent	github-readme:Jeffer
 course.tashihaig.com	confirmed	different-servers-than-parent	youtube:ZIycTLD4IIY
 creativeidea.segvlab.com	confirmed	different-servers-than-parent	youtube:4S2ONHpA2HM
 cs2go.3kh0.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/Carter54git/Ult
+ctc.zka.fwh.is	pending	different-servers-than-parent	youtube:9HS9zyBQL0g
 curiousphysics.paken.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 curiousscience.garoli.com.mx	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 cvv.dpdenton.com	confirmed	different-servers-than-parent	youtube:CYr_s5UjomA
@@ -305,6 +307,7 @@ eaglercraft.brunys.org	confirmed	different-servers-than-parent	list:josuha-games
 eaglercraft.vexr.dev	confirmed	different-servers-than-parent	redirect:miractr.github.io
 edu.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 edu.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+edu.totallynotx.com	pending	different-servers-than-parent	youtube:9HS9zyBQL0g
 edu4u.dyndns.berlin	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 education.despla.in	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 education1.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -406,6 +409,7 @@ hi.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-par
 history.ricas.eu	confirmed	different-servers-than-parent	youtube:ZIycTLD4IIY
 homeworkmath.parcomunica.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 homie.bumon.ar	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+homo.fomo.at	pending	different-servers-than-parent	youtube:9HS9zyBQL0g
 honk.novalis.org	confirmed	different-servers-than-parent	github-readme:rarelygoeshere/WordleWeb
 hotdog.clicademia.com	confirmed	different-servers-than-parent	youtube:26zKZ7pqrFs
 hotdoggoodatfortnite.clicademia.com	confirmed	different-servers-than-parent	youtube:26zKZ7pqrFs
@@ -419,6 +423,7 @@ ihwvutsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site	confi
 infinityfreeisactuallypeakbutnotfast.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 instructure.storage.googleapis.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 internet.isageek.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+ireadylearning.com.allisons.org	pending	different-servers-than-parent	youtube:9HS9zyBQL0g
 isxtqtd4tnd8993e.097705370532dev.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 ixlwork.storage.googleapis.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 j4lm55jgca.e1racecar.com	confirmed	different-servers-than-parent	youtube:4hxVmGem9IQ
@@ -555,6 +560,7 @@ ogdoh.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https:
 oksirtkhmm.srivaishnavam.org.au	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 old.en.a.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 old.en.wwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+omg.wtf.ham.gd	pending	different-servers-than-parent	youtube:9HS9zyBQL0g
 onyx.airlinemeals.net	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
 onyx.assistenciapc.com	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
 onyx.hciledcloud.com	confirmed	different-servers-than-parent	youtube:5fAwBDifDwk
@@ -602,6 +608,10 @@ qfjun.dpdenton.com	confirmed	different-servers-than-parent	youtube:CYr_s5UjomA
 qponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 quotes.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 qxew.jbworks.com	confirmed	different-servers-than-parent	youtube:xORV7ef2jNM
+rammer.nana.sinewave.cc	pending	different-servers-than-parent	youtube:9HS9zyBQL0g
+rammer.nana.stabbed.me	pending	different-servers-than-parent	youtube:9HS9zyBQL0g
+rammer.nana.underthebulb.co	pending	different-servers-than-parent	youtube:9HS9zyBQL0g
+rammer4.zenith.feedcube.org	pending	different-servers-than-parent	youtube:9HS9zyBQL0g
 rawoprrrrawirpoeiwafazzz.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 rawrwoariapwriaw.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 reactiongame.qzz.io	confirmed	different-servers-than-parent	github:AmanByte1/reaction-game

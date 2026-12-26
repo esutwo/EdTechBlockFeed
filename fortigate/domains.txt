@@ -3158,6 +3158,7 @@ zujoki.com
 zyforix.com
 *.agx.cool
 agx.cool
+arcade.manasonroads.cv
 akin.1337.cx
 *.undogames.cz
 undogames.cz
@@ -3447,6 +3448,7 @@ classroom6xgame.pages.dev
 classroom8x.pages.dev
 classroomgames.pages.dev
 clephu-games.pages.dev
+cloudflare-education-26c.pages.dev
 cloudmoonapp.pages.dev
 codecube-edu-github-io.pages.dev
 codyshack.pages.dev
@@ -3489,6 +3491,7 @@ dinosaurgame-3d.pages.dev
 dirtline.pages.dev
 dm-me.pages.dev
 dm-unbl0cker-azg.pages.dev
+dm-unbl0cker2.pages.dev
 doodle-snake.pages.dev
 doodle-solitaire.pages.dev
 doodlejump-unblocked.pages.dev
@@ -4011,6 +4014,7 @@ unblockedgames77.pages.dev
 unblockedgameswtf.pages.dev
 unixgame-github-io.pages.dev
 untitledproxy.pages.dev
+use-brunysixl.pages.dev
 userplay.pages.dev
 vault-ubg.pages.dev
 vaultedd.pages.dev
@@ -5352,6 +5356,7 @@ jcytech.github.io
 jeevannar16-web.github.io
 jeffhou.github.io
 jellytruckunblocked.github.io
+jenam977-dot.github.io
 jeremieagee.github.io
 jereybeni.github.io
 jetpack-joyride.github.io
@@ -5933,6 +5938,7 @@ thepizzaeditionunblocked.github.io
 theslope.github.io
 theslope-game.github.io
 thestolentoas-max.github.io
+thetokendesk.github.io
 thevette67-yt.github.io
 thorgods1117.github.io
 time-shooter-game.github.io
@@ -8606,6 +8612,7 @@ nordschleife-time-attack.davidiach.chatgpt.site
 body-atlas-drift.divyaansh.chatgpt.site
 stay-ten-seconds.duola.chatgpt.site
 slipstream-kestrel-run.dvke7.chatgpt.site
+compute-frontier.eggsyzac85545.chatgpt.site
 hidden-leaf.feistywillow32.chatgpt.site
 the-last-link.fluxx.chatgpt.site
 orbit-bmx-ride.holasoygus.chatgpt.site

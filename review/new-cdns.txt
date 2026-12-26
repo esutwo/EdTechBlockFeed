@@ -4,6 +4,7 @@
 # suspect   = CDN-shaped links to several owners, but no loader confirmed yet.
 # watch     = CDN-shaped links seen, too few owners to test yet.
 # host	status	style	first_seen	links	owners	known_owners	issue	evidence
+cdn.gitdelivr.in	confirmed	jsdelivr	2026-12-26	1	1	1	https://github.com/esutwo/EdTechBlockFeed/issues/69	https://cdn.gitdelivr.in/gh/username9927282/catclass@main/index.svg is byte-identical to https://cdn.jsdelivr.net/gh/username9927282/catclass@main/index.svg
 cdn.jsdelivr.net.cn	confirmed	jsdelivr	2026-12-06	1	1	1	https://github.com/esutwo/EdTechBlockFeed/issues/34	https://cdn.jsdelivr.net.cn/gh/ltorl/knoiren-svg/open.svg is byte-identical to https://cdn.jsdelivr.net/gh/ltorl/knoiren-svg/open.svg
 code.webcache.cn	confirmed	jsdelivr	2026-12-06	1	1	1	https://github.com/esutwo/EdTechBlockFeed/issues/35	https://code.webcache.cn/gh/ltorl/knoiren-svg/open.svg is byte-identical to https://cdn.jsdelivr.net/gh/ltorl/knoiren-svg/open.svg
 jsd.yizex.cn	confirmed	jsdelivr	2026-12-06	1	1	1	https://github.com/esutwo/EdTechBlockFeed/issues/36	https://jsd.yizex.cn/gh/ltorl/knoiren-svg/open.svg is byte-identical to https://cdn.jsdelivr.net/gh/ltorl/knoiren-svg/open.svg
