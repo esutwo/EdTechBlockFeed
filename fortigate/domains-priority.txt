@@ -88,6 +88,8 @@ level36arcade.lovable.app
 sulgames.lovable.app
 *.miniforge.app
 miniforge.app
+*.myvoyage.app
+myvoyage.app
 1v1-lol-unblocked.netlify.app
 1v1lol-online.netlify.app
 1v1lolunblocked.netlify.app
@@ -707,6 +709,7 @@ tung.sarkargroup.asia
 worship.sarkargroup.asia
 beat.me.at
 bros.dstand.com.au
+slate.rxybeh9.sensibleinvesting.com.au
 bestspark.bielenberg.id.au
 voya.bielenberg.id.au
 work.raps.net.au
@@ -974,6 +977,7 @@ baht.100mountain.com
 2048gamefree.com
 *.2048hub.com
 2048hub.com
+slate.7uuk497.20pack.com
 *.247solitaire.com
 247solitaire.com
 *.360playzone.com
@@ -1180,6 +1184,8 @@ animalgames247.com
 animalpetgames.com
 *.animalwebgames.com
 animalwebgames.com
+*.annamath.com
+annamath.com
 *.answerharbor.com
 answerharbor.com
 *.apkblade.com
@@ -1196,6 +1202,7 @@ arcadino.com
 bled.argusdenshi.com
 *.armchairtrading.com
 armchairtrading.com
+slate.j2tc8m8.armeniaincentives.com
 *.armorgames.com
 armorgames.com
 cellmathsch.art-motel.com
@@ -1386,6 +1393,9 @@ eagereconomicsmentor.cascadesterling.com
 mathwhiz.cascadesterling.com
 *.catninja-unblocked.com
 catninja-unblocked.com
+*.cdnmath.com
+cdnmath.com
+slate.5z9k68p.celticnorse.com
 game.cenaca.com
 town.charlestonwvhotel.com
 *.chesswai.com
@@ -2003,6 +2013,7 @@ infinitecraftonline.com
 *.infinitecraftunblocked.com
 infinitecraftunblocked.com
 api.infocommthailand.com
+slate.i3dpd2g.infocommthailand.com
 *.inkwellgames.com
 inkwellgames.com
 chat.inmobiliariamardelplata.com
@@ -2068,6 +2079,7 @@ justbuild-lol.com
 justgames.com
 *.justplayweb.com
 justplayweb.com
+slate.fy5ehrm.kawa-kun.com
 *.kbhgames.com
 kbhgames.com
 airs.keybusinessconnection.com
@@ -2109,6 +2121,8 @@ lanplays.com
 launchkoi.com
 *.learninggames247.com
 learninggames247.com
+*.leastgame.com
+leastgame.com
 *.lemonarcade.com
 lemonarcade.com
 awry.letorlease.com
@@ -2458,6 +2472,8 @@ playboardit.com
 playcladder.com
 *.playclassroom6x.com
 playclassroom6x.com
+*.playdailychase.com
+playdailychase.com
 *.playdica.com
 playdica.com
 *.playdisorderly.com
@@ -2493,6 +2509,8 @@ playobsidian.com
 playonhub.com
 *.playorbits.com
 playorbits.com
+*.playoutlier.com
+playoutlier.com
 *.playovounblocked.com
 playovounblocked.com
 *.playpocketqb.com
@@ -2535,6 +2553,8 @@ playszgames.com
 playtak.com
 *.playtapatan.com
 playtapatan.com
+*.playticksix.com
+playticksix.com
 *.playtoria.com
 playtoria.com
 *.playunb.com
@@ -2585,10 +2605,14 @@ e0pnwikc9j.psychology48.com
 berg.ptgrowthasia.com
 *.pushtolearn.com
 pushtolearn.com
+*.puzzlday.com
+puzzlday.com
 *.puzzleplayground.com
 puzzleplayground.com
 *.puzzlewebgames.com
 puzzlewebgames.com
+*.puzzlitapp.com
+puzzlitapp.com
 eaglercraft.q13x.com
 *.q3js.com
 q3js.com
@@ -3611,6 +3635,7 @@ getaway-shootout-games.pages.dev
 gettingoverit.pages.dev
 github-io-games.pages.dev
 githubgamesforschool.pages.dev
+githubiogames.pages.dev
 globle-game.pages.dev
 godenotjogodeterrorroblox.pages.dev
 gold-static.pages.dev
@@ -3691,6 +3716,7 @@ mega-drift-heroes-82.pages.dev
 memcat.pages.dev
 meme-game-on-roblox.pages.dev
 mergefellas.pages.dev
+microsoftwebservices.pages.dev
 minecraft-free-online.pages.dev
 minecraft-text-for-roblox.pages.dev
 minecraft-unblocked-games.pages.dev
@@ -4297,6 +4323,8 @@ iospace.games
 *.kevin.games
 kevin.games
 comdh.krig.games
+*.lodge.games
+lodge.games
 *.maddox.games
 maddox.games
 *.megaclip.games
@@ -4938,6 +4966,7 @@ burritobison-online.github.io
 burritobisonrevenge.github.io
 buttercannfly.github.io
 buttersflyin.github.io
+byakko-the-kat.github.io
 byteboss8.github.io
 bytenimble.github.io
 c0dewiz4rd010.github.io
@@ -7760,6 +7789,8 @@ drivemadunblocked.online
 grames.online
 *.johnnystudy.online
 johnnystudy.online
+*.mahjonggame.online
+mahjonggame.online
 *.megaapps.online
 megaapps.online
 *.midnighhtclub3.online
@@ -8608,6 +8639,7 @@ bitlifeunblocked.site
 arete-climb.aidaredevils.chatgpt.site
 canakkale-1915-son-telgraf.alibeyyoutube.chatgpt.site
 nightline-coast-drive.basicdough1.chatgpt.site
+taller-ri.bgkd2xmk45.chatgpt.site
 last-signal-shibuya.blackabode4.chatgpt.site
 monaco-riviera-time-trial.brainy-rice-4552.chatgpt.site
 bull-run-world-tour.cheicolate.chatgpt.site
@@ -8950,6 +8982,7 @@ zvlabs.xyz
 dreams.night.int.yt
 bestspark.freshmilk.co.za
 flvr.mydreamworld.co.za
+slate.iirbr35.qr-code.co.za
 abrakadabra.roader247assist.co.za
 zoom.volticsolar.co.za
 *.boardgames.zone
