@@ -429,6 +429,7 @@ insperity-games-website.vercel.app
 interactive-games-vercel.vercel.app
 iogames.vercel.app
 iready-bay.vercel.app
+jakobe-games.vercel.app
 kates-game-night.vercel.app
 kenji-games.vercel.app
 keyboard-warrior-stickman.vercel.app
@@ -835,6 +836,7 @@ unblocked-games.cc
 velara.cc
 *.zem.cc
 zem.cc
+jakobegames.cc.cd
 super.churchofsaintjohn.cfd
 sowepartnercapiche.clearbeat.cfd
 *.omniman.cfd
@@ -1259,6 +1261,7 @@ science-tungtung.avenuecarriagecrossing.com
 awsomebot.com
 *.ayngames.com
 ayngames.com
+santa.backriverphotography.com
 *.bad-icecream3.com
 bad-icecream3.com
 *.badicecreamgame.com
@@ -1739,6 +1742,8 @@ fnafunblocked.com
 fnfgame24.com
 *.fog.com
 fog.com
+*.foolfishgames.com
+foolfishgames.com
 *.foony.com
 foony.com
 l.formandotec.com
@@ -2014,6 +2019,7 @@ ares.imexsac.com
 fiwej538ey.indiaguru.com
 n5i3mfjo5w.indiaguru.com
 ryd6t2d588.indiaguru.com
+santa.indiaguru.com
 *.infinitecraftonline.com
 infinitecraftonline.com
 *.infinitecraftunblocked.com
@@ -2059,6 +2065,8 @@ vcftjfy9k9.jacqandwillwentupthehill.com
 xmaaxeyq0m.jacqandwillwentupthehill.com
 *.jambandgames.com
 jambandgames.com
+*.jamesarslan.com
+jamesarslan.com
 qxew.jbworks.com
 bull33sub.jcoenen.com
 hotdogisnice.jcoenen.com
@@ -2801,6 +2809,8 @@ snowriderio.com
 soccerrandomgame.com
 *.soccerskills-worldcup.com
 soccerskills-worldcup.com
+fhhvimmul2.solidaritysafaris.com
+zmp3gsr8b5.solidaritysafaris.com
 *.sopa-de-letras.com
 sopa-de-letras.com
 *.soundboardguy.com
@@ -2897,6 +2907,8 @@ testafortearcade.com
 *.tetrisnow.com
 tetrisnow.com
 gradebookmaster.thebrittainlawfirm.com
+*.thecalcgame.com
+thecalcgame.com
 *.thecalcsolver.com
 thecalcsolver.com
 *.thedressingupgames.com
@@ -6569,6 +6581,8 @@ mineplay.io
 miniblox.io
 *.monopoly-game.io
 monopoly-game.io
+*.monstillion.io
+monstillion.io
 *.moomoo.io
 moomoo.io
 *.motox3munblocked.io

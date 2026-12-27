@@ -265,6 +265,7 @@ curiousphysics.paken.net	confirmed	different-servers-than-parent	aggregator:http
 curiousscience.garoli.com.mx	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 cvv.dpdenton.com	confirmed	different-servers-than-parent	youtube:CYr_s5UjomA
 cyber-steel.ai.studio	confirmed	different-servers-than-parent	github-readme:no7z/awesome-built-games
+daily.melbees.games	pending	different-servers-than-parent	github-readme:rarelygoeshere/WordleWeb
 dauafupdate.104-243-38-18.backname.io	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 dauafwww.update.www.104-243-38-18.backname.io	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 deend.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -340,6 +341,7 @@ family.touchgrassnow.org	confirmed	different-servers-than-parent	youtube:SOwjId8
 fdi6qjze47.hjshop.net	confirmed	different-servers-than-parent	youtube:Eco6Cyw83ZA
 felt.cthulhu.li	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 ferkmztjzi.alalalal.com	confirmed	different-servers-than-parent	youtube:0Z5LJp0S8VQ
+fhhvimmul2.solidaritysafaris.com	confirmed	different-servers-than-parent	youtube:SarMd9O9JZ4
 financeinstitute.assistenciapc.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 fiwej538ey.indiaguru.com	confirmed	different-servers-than-parent	youtube:0Z5LJp0S8VQ
 flver.customiseta.com.br	confirmed	different-servers-than-parent	youtube:nNusmTT5wSk
@@ -437,6 +439,7 @@ isxtqtd4tnd8993e.097705370532dev.update.asdf.loseyourip.com	confirmed	different-
 ixlwork.storage.googleapis.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 j4lm55jgca.e1racecar.com	confirmed	different-servers-than-parent	youtube:4hxVmGem9IQ
 jagjy.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+jakobegames.cc.cd	confirmed	different-servers-than-parent	github:raaidpkpkpk-hue/jakobe-games
 jihgnotexists097update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 jl9ggw4b9j.jacqandwillwentupthehill.com	confirmed	different-servers-than-parent	youtube:ZIycTLD4IIY
 jzxgm.tozsugianto.com	confirmed	different-servers-than-parent	youtube:0QWi8UAr2gA
@@ -655,6 +658,8 @@ rookis.vipnft.me	confirmed	different-servers-than-parent	youtube:Vl7tXzn5I2s
 rxjeve.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 ryd6t2d588.indiaguru.com	confirmed	different-servers-than-parent	youtube:QMI2HYI-cpI
 sand.deepfundai.com	confirmed	cname->kintsugi-sand-game.pages.dev,different-servers-than-parent	github-readme:buttercannfly/awesome-games
+santa.backriverphotography.com	confirmed	different-servers-than-parent	youtube:SarMd9O9JZ4
+santa.indiaguru.com	confirmed	different-servers-than-parent	youtube:SarMd9O9JZ4
 santaxmas.thevoiceexchange.com	confirmed	different-servers-than-parent	youtube:Yx0TTX9J0Js
 sarkarbuddhastudies.sarkargroup.asia	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
 sarkarkpreachings.sarkargroup.asia	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
@@ -962,6 +967,7 @@ z0yc0nkgtwf913s2.update.104-243-38-18.backname.io	confirmed	different-servers-th
 z6ofyqwbgd.nosdisparus.com	confirmed	different-servers-than-parent	youtube:Eco6Cyw83ZA
 zinc.happy0.co.uk	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 zlami.unibutton.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+zmp3gsr8b5.solidaritysafaris.com	confirmed	different-servers-than-parent	youtube:SarMd9O9JZ4
 zombietardio.vyvanse.beer	confirmed	different-servers-than-parent	github-readme:dexedrne/dexedrne
 zoom.volticsolar.co.za	confirmed	different-servers-than-parent	youtube:xWeM1QhsXhI
 
@@ -991,13 +997,14 @@ nanashi.site	5	cnotexistsytonmlkjihgfedcbnotexists87654321notexistsosjs.shadow.n
 goodsrv.de	5	tsupdate.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de update.dev.ugwcscan3015facfee9d60ab6cacd31481871b45.v220221183800208764.goodsrv.de update.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de update.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de w0usupdate.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 adirondack-camp.com	4	canceredu.adirondack-camp.com educationforall.adirondack-camp.com health.adirondack-camp.com lausdedu.adirondack-camp.com
 eromaxe.com	4	cancerresearch.eromaxe.com researchhealth.eromaxe.com researchplanets.eromaxe.com researchscience.eromaxe.com
+solidaritysafaris.com	4	fhhvimmul2.solidaritysafaris.com void-edu.solidaritysafaris.com void.solidaritysafaris.com zmp3gsr8b5.solidaritysafaris.com
+indiaguru.com	4	fiwej538ey.indiaguru.com n5i3mfjo5w.indiaguru.com ryd6t2d588.indiaguru.com santa.indiaguru.com
 zentrohub.online	4	kibana.zentrohub.online login.zentrohub.online sso.zentrohub.online vpn.zentrohub.online
 xcel.ch	3	3.xcel.ch 4.xcel.ch h3.xcel.ch
 rockinghameducationalfoundation.org	3	base.rockinghameducationalfoundation.org lightworks.rockinghameducationalfoundation.org woah.rockinghameducationalfoundation.org
 jcoenen.com	3	bull33sub.jcoenen.com hotdogisnice.jcoenen.com subtome.jcoenen.com
 hardinmt.com	3	cancer.hardinmt.com cancerhealth.hardinmt.com health.hardinmt.com
 dpdenton.com	3	cvv.dpdenton.com qfjun.dpdenton.com wnpt.dpdenton.com
-indiaguru.com	3	fiwej538ey.indiaguru.com n5i3mfjo5w.indiaguru.com ryd6t2d588.indiaguru.com
 slpssupersearch.com	3	frogiee.slpssupersearch.com math.slpssupersearch.com rexploit.slpssupersearch.com
 allsafevideo.com	3	purz9dmi.allsafevideo.com readingclass.allsafevideo.com v94h4qd5tc.allsafevideo.com
 govt.hu	3	taxes.govt.hu xn--qcka1pmc0174d7wta.govt.hu xn--sg4a9a4a5j3i.govt.hu
