@@ -81,7 +81,7 @@ mystery unblocked	19
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
 UCj7OncPzm-B2TLUiu4P4Hsw	31	2026-12-27	Yakton Games
-UCm3HqPQ4kLEpOwjUxinnFPA	30	2026-12-27	Dr Niki
+UCm3HqPQ4kLEpOwjUxinnFPA	31	2026-12-27	Dr Niki
 UCAV2yhlqJIod-WXIsXbpBkw	27	2026-12-27	Halcyon
 UC56NNsXxRLgiAwkzgzl2rJA	22	2026-12-27	RandomNoobWasTaken
 UCY1l4dll-5eJLywZLwJo3ow	20	2026-12-27	Xcloud (Ink Network)
@@ -139,6 +139,7 @@ UCIDq_QkSB12BvihSU0p57ow	6	2026-12-27	Zinda
 UCLQn6HK6qpx9CVByELoR80Q	6	2026-12-19	AWS unblocked 
 UCO4qv2StB4I0Q_L39cIHfCg	6	2026-12-25	SENDIT
 UCcDBokDZCw0twwpwTqSINAw	6	2026-12-18	Totally Science
+UChAvouvNO2X1OD6HQ4qM5Vw	6	2026-12-27	Liarcade
 UCyB-aAIGV4M1uLb9oTxALdA	6	2026-12-27	LoganUBG
 UC51uj1OPvyMjxkfOXqcx7xA	5	2026-12-17	cromebook 1
 UC9BkYZ6lh4Vak8DouzBYPJA	5	2026-12-24	kyro
@@ -162,6 +163,7 @@ UCd4cdTMkm77RD3Y9byGaqCg	4	2026-12-23	ARIS FF
 UCdZTRJV5PL2etkuJgLVt1Mw	4	2026-12-27	Infinitian Official
 UCgvvRo1zM_yTbueTaoBKSVw	4	2026-12-18	UnblockedGamesLegend
 UChh8vqxQYBmwrBNV-LOlSXA	4	2026-12-22	Unblocked Game Galaxy
+UCieOzGYCwguQ42KqY116Itw	4	2026-12-27	SuperFunGames
 UClRfhbf3Er6Br4RkEuz0k4g	4	2026-12-15	Teddo 
 UCsy4QbEbugQRAgjEW-l51yw	4	2026-12-22	nicklepickles
 UCv6eq-hK0gTsQVmCpkNiRGA	4	2026-12-27	GameCore Corp.
@@ -169,6 +171,7 @@ UCwcKnLpZQJADBguMF4w6aKg	4	2026-12-24	Top School Games
 UC3KyvEjjNDj-4StVLDs5DdA	3	2026-12-15	I Wanna Be Famous
 UC3OfOxv_7lU-EprHNORGjtA	3	2026-12-23	蛋黄堡
 UC4rnWT2i4si9RPd-v-l1d6A	3	2026-12-24	ProxyProvider
+UC6LMxd61BG1MQFqP7U3RECw	3	2026-12-27	umbriance
 UCFZ4dstHXlZrTMU2R5AAMEQ	3	2026-12-19	robloxdevhelp
 UCIL9bGUNopxR9pTQ2NrDeGA	3	2026-12-24	StudyShelf
 UCIYqzXHoFGo52-W6sdeP6NA	3	2026-12-18	xracky
@@ -177,15 +180,12 @@ UC-DnYDWN8ejz2TQIykwskfg	2	2026-12-16	shushlad
 UC48FgMbDU2V8PuzRKhuA9tg	2	2026-12-22	GalliumOS
 UC4rA5UMCP5VmVUYKiL5HH-Q	2	2026-12-17	clarG
 UC58yH19KjlC4BYdBAUFdBag	2	2026-12-20	Duckiezfr
-UC6LMxd61BG1MQFqP7U3RECw	2	2026-12-27	umbriance
 UC9WNYUaCmTuNQCIdu3RBzHg	2	2026-12-18	qZen
 UCAYlBjpLCMLp8arzY9CgB4g	2	2026-12-18	GammyMemes
 UCMXJnFxq2DDQuUoVLs5DrwQ	2	2026-12-20	GooGooGagaSanta
 UCOJXV02xEUis8GgOrvKc1hw	2	2026-12-21	Zinda
 UCWpN-Ig1IWWV17iv4piP8fw	2	2026-12-22	SooliS
 UCXRkQ1tSsDJ3AJ2sugH-hxA	2	2026-12-19	Unblocked Games
-UChAvouvNO2X1OD6HQ4qM5Vw	2	2026-12-27	Liarcade
-UCieOzGYCwguQ42KqY116Itw	2	2026-12-27	SuperFunGames
 UCjojsEoe96ZQZCJ3XnBAsJQ	2	2026-12-24	Nicolas Parra-Koehrmann Guinea pigs are the best
 UCs3za-3xz6kHaBERHfBe7fA	2	2026-12-17	Unblocked games
 UCubksWTMncR0a7WMHsGVHKA	2	2026-12-26	VPN for Pakistan

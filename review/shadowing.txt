@@ -409,6 +409,7 @@ h9161ce.badrag.net	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 hba2335.adiwarna.id	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 health.adirondack-camp.com	confirmed	different-servers-than-parent	youtube:QMI2HYI-cpI
 health.hardinmt.com	confirmed	different-servers-than-parent	youtube:5oLyaGgu94Q
+helpx.adobe.com	pending	different-servers-than-parent	youtube:dmFDc58doj4
 hfogfuok.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 hgfedcben.hgkf01001-fukuharakokihakami-sh1.camdvr.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 hgfnotexistsdev.0869dev.nxngv.hgkf01001-fukuharakokihakami-sh1.camdvr.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -599,6 +600,7 @@ pleasejoin.onehourmarriage.com	confirmed	different-servers-than-parent	youtube:V
 poemspractice.atlconsultings.com	confirmed	different-servers-than-parent	youtube:h_OgHGklLRo
 poki.us.org	pending	different-servers-than-parent	list:nuneze54-games
 portal.eu.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+portal.opentopography.org	pending	different-servers-than-parent	github-readme:public-apis/public-apis
 pote-shadow01.swanndvr.net	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 poteito-shadow.easterndns.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 practicesat.onehourmarriage.com	confirmed	different-servers-than-parent	youtube:ksJN5ShhbbU
