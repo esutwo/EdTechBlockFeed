@@ -6772,6 +6772,8 @@ zgames.io
 zombs.io
 *.zombsroyale.io
 zombsroyale.io
+*.zondex.io
+zondex.io
 *.eaglercraft.ir
 eaglercraft.ir
 *.deev.is
@@ -8456,7 +8458,9 @@ support.www.u.104-243-38-18.plesk.page
 ntauhupdate.en.89-58-60-184.plesk.page
 update.en.89-58-60-184.plesk.page
 update.www.en.89-58-60-184.plesk.page
+2update.staging.89-58-60-184.plesk.page
 whm.6042update.staging.89-58-60-184.plesk.page
+update.test.89-58-60-184.plesk.page
 update.www.test.89-58-60-184.plesk.page
 ksfgpwhm.test.www.89-58-60-184.plesk.page
 games.stephens.page
