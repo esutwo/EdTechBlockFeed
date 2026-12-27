@@ -1047,11 +1047,13 @@ bullbstlol.s3.amazonaws.com
 bulliscute.s3.amazonaws.com
 bullproxmwah.s3.amazonaws.com
 bullsobk.s3.amazonaws.com
+caddyprep.s3.amazonaws.com
 cedarprep.s3.amazonaws.com
 chemistryworkshop.s3.amazonaws.com
 chridec.s3.amazonaws.com
 cleverlearning.s3.amazonaws.com
 fern-261203-fequiy.s3.amazonaws.com
+ferndc.s3.amazonaws.com
 fklarpers.s3.amazonaws.com
 lessonloft.s3.amazonaws.com
 lightspeeds.s3.amazonaws.com
@@ -1089,6 +1091,7 @@ brightdesk.s3.dualstack.us-east-1.amazonaws.com
 bullbstlol.s3.dualstack.us-east-1.amazonaws.com
 bullchri.s3.dualstack.us-east-1.amazonaws.com
 chridec.s3.dualstack.us-east-1.amazonaws.com
+ferndc.s3.dualstack.us-east-1.amazonaws.com
 fklarpers.s3.dualstack.us-east-1.amazonaws.com
 forsurereading.s3.dualstack.us-east-1.amazonaws.com
 lessonloft.s3.dualstack.us-east-1.amazonaws.com
@@ -1112,6 +1115,7 @@ bullmwah.s3.us-east-1.amazonaws.com
 bullproxmwah.s3.us-east-1.amazonaws.com
 bullsobk.s3.us-east-1.amazonaws.com
 chridec.s3.us-east-1.amazonaws.com
+ferndc.s3.us-east-1.amazonaws.com
 fklarpers.s3.us-east-1.amazonaws.com
 ilybull.s3.us-east-1.amazonaws.com
 lessonloft.s3.us-east-1.amazonaws.com
@@ -3382,6 +3386,8 @@ manalens.dev
 *.monoxide.dev
 monoxide.dev
 mga-shadow-03.myaddr.dev
+*.orcblood.dev
+orcblood.dev
 071616-com-games.pages.dev
 100-games.pages.dev
 1990-arcade.pages.dev
@@ -5094,6 +5100,7 @@ dakotamaccree2.github.io
 damonrosshutchins-boop.github.io
 daniel-hanrahan-tools-and-games.github.io
 daniil-athyx.github.io
+dannialima.github.io
 dappls.github.io
 dashgeometrydash.github.io
 datamoc.github.io
@@ -8241,6 +8248,7 @@ motox3munblocked.org
 bull.myapl.org
 *.myperfecthotel.org
 myperfecthotel.org
+solara.mysanctuary.org
 sni.educations.mytunnel.org
 *.nabendu.org
 nabendu.org
@@ -8679,6 +8687,7 @@ bitlifeunblocked.site
 arete-climb.aidaredevils.chatgpt.site
 canakkale-1915-son-telgraf.alibeyyoutube.chatgpt.site
 nightline-coast-drive.basicdough1.chatgpt.site
+skyline-run.basicdough1.chatgpt.site
 taller-ri.bgkd2xmk45.chatgpt.site
 last-signal-shibuya.blackabode4.chatgpt.site
 monaco-riviera-time-trial.brainy-rice-4552.chatgpt.site
@@ -8999,6 +9008,7 @@ eggboy.xyz
 frogiesarcade.xyz
 *.ftgames.xyz
 ftgames.xyz
+arcade.goldy.xyz
 *.huisky.xyz
 huisky.xyz
 *.lazilydev.xyz

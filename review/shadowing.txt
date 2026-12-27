@@ -192,6 +192,7 @@ born.jundy.org	confirmed	different-servers-than-parent	aggregator:https://raw.gi
 boss.igotwasted.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 bout.awiki.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 brc916bbda.divniybereg.ru	confirmed	different-servers-than-parent	youtube:1gMRXHsN2Xw
+break.learn-math.space	pending	different-servers-than-parent	youtube:0Z5LJp0S8VQ
 brew.120v.ac	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 brief.tophatfox.net	confirmed	different-servers-than-parent	youtube:3FfWE4k1hwA
 bros.dstand.com.au	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -342,6 +343,7 @@ fdi6qjze47.hjshop.net	confirmed	different-servers-than-parent	youtube:Eco6Cyw83Z
 felt.cthulhu.li	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 ferkmztjzi.alalalal.com	confirmed	different-servers-than-parent	youtube:0Z5LJp0S8VQ
 fhhvimmul2.solidaritysafaris.com	confirmed	different-servers-than-parent	youtube:SarMd9O9JZ4
+fight.neets.fun	pending	cname->eclectic-meerkat-669668.netlify.app	github-readme:path3studio/ai-made-games
 financeinstitute.assistenciapc.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 fiwej538ey.indiaguru.com	confirmed	different-servers-than-parent	youtube:0Z5LJp0S8VQ
 flver.customiseta.com.br	confirmed	different-servers-than-parent	youtube:nNusmTT5wSk
@@ -379,6 +381,7 @@ games.mynewwish.com	confirmed	different-servers-than-parent	github:MyNewWish/gam
 games.no7z.com	confirmed	different-servers-than-parent	github:no7z/awesome-rebuilt-games
 games.okhten.com	confirmed	different-servers-than-parent	github-readme:NikaGeospatial/awesome-office-gg
 games.wyf0931.cn	confirmed	cname->oma-games.pages.dev,different-servers-than-parent	github-readme:wyf0931/games
+gandhinagarcleaners.ronginbari.com	pending	different-servers-than-parent	youtube:0Z5LJp0S8VQ
 gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 gbz0dtl907.hjshop.net	confirmed	different-servers-than-parent	youtube:Eco6Cyw83ZA
 gclassroom.storage.googleapis.com	confirmed	different-servers-than-parent	youtube:G5OEb1P0lhs
@@ -638,6 +641,7 @@ readingclass.20hr53.fr	confirmed	different-servers-than-parent	youtube:ksJN5Shhb
 readingclass.allsafevideo.com	confirmed	different-servers-than-parent	youtube:Vl7tXzn5I2s
 readinglog-107-172-75-192.xip.lhjmmc.cn	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 readisfun.localization.ee	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+recreo.path3studio.app	pending	different-servers-than-parent	github:path3studio/ai-made-games
 refugeehelp.axsetubal.pt	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
 remember-i.tried.potomacriversafetycommittee.org	confirmed	different-servers-than-parent	youtube:nFO2y9n4Boc
 research.assistenciapc.com	confirmed	different-servers-than-parent	youtube:1gMRXHsN2Xw
@@ -718,12 +722,14 @@ smartstudy.bumon.ar	confirmed	different-servers-than-parent	aggregator:https://r
 sni.educations.mytunnel.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 snoopy663.sunny-screw.com	confirmed	different-servers-than-parent	youtube:ksJN5ShhbbU
 soace.urrutia.us	confirmed	different-servers-than-parent	youtube:4myUnGqi2Ho
+sokode-imports.itafricagroup.com	pending	different-servers-than-parent	youtube:0Z5LJp0S8VQ
 solara.assistenciapc.com	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
 solara.bine.me	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
 solara.hciledcloud.com	confirmed	different-servers-than-parent	youtube:sNAYOD26SEE
 solara.localghost.org	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
 solara.magmaproject.net	confirmed	different-servers-than-parent	youtube:RoqnmXnpoeU
 solara.malenkiy-karavan.ru	confirmed	different-servers-than-parent	youtube:6uy4YXrmGEY
+solara.mysanctuary.org	confirmed	different-servers-than-parent	youtube:gNT34teoP8k
 solara.rublconxray.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 solara.trustpty.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 space.airlinemeals.net	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
@@ -1002,6 +1008,7 @@ indiaguru.com	4	fiwej538ey.indiaguru.com n5i3mfjo5w.indiaguru.com ryd6t2d588.ind
 zentrohub.online	4	kibana.zentrohub.online login.zentrohub.online sso.zentrohub.online vpn.zentrohub.online
 xcel.ch	3	3.xcel.ch 4.xcel.ch h3.xcel.ch
 rockinghameducationalfoundation.org	3	base.rockinghameducationalfoundation.org lightworks.rockinghameducationalfoundation.org woah.rockinghameducationalfoundation.org
+learn-math.space	3	break.learn-math.space friend.learn-math.space light.learn-math.space
 jcoenen.com	3	bull33sub.jcoenen.com hotdogisnice.jcoenen.com subtome.jcoenen.com
 hardinmt.com	3	cancer.hardinmt.com cancerhealth.hardinmt.com health.hardinmt.com
 dpdenton.com	3	cvv.dpdenton.com qfjun.dpdenton.com wnpt.dpdenton.com
