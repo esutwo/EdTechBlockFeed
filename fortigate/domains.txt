@@ -8800,6 +8800,8 @@ edudeck.tech
 grames.jogr.tech
 *.scrambled.tech
 scrambled.tech
+*.webscult.tech
+webscult.tech
 *.yolk.tech
 yolk.tech
 entrance.epind.tk
