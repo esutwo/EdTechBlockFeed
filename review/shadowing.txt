@@ -205,7 +205,6 @@ bull.c00lkiddtech.live	confirmed	different-servers-than-parent	youtube:4iP6TQswi
 bull.edu.unbendingwill.ru	confirmed	different-servers-than-parent	youtube:4S2ONHpA2HM
 bull.education.nexvoltepcbd.com	confirmed	different-servers-than-parent	youtube:Fu5-REbcvIs
 bull.myapl.org	confirmed	different-servers-than-parent	youtube:AqAjpSn37r8
-bull.onlyfriendz.shop	pending	different-servers-than-parent	youtube:rO9iICvphy8
 bull.studypath.academy	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
 bull.techmaxasia.com	confirmed	different-servers-than-parent	youtube:Eco6Cyw83ZA
 bull33sub.jcoenen.com	confirmed	different-servers-than-parent	youtube:azF3aFmgf7Q
@@ -290,7 +289,6 @@ dgzfgfyfz.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:ht
 dirty.schillingcompanies.com	confirmed	different-servers-than-parent	youtube:5kPI_yUmBEI
 docs.bananagun.io	confirmed	different-servers-than-parent	github-readme:itgoyo/awesome-telegram
 docs.crllect.dev	confirmed	cname->proxdocs.pages.dev,different-servers-than-parent	github:crllect/ProxDocs
-docs.heyvr.io	pending	different-servers-than-parent	github-readme:cy3329520/awesome-html5-game-portals
 docs.unity.com	pending	different-servers-than-parent	youtube:JaZoNw3WLVM
 docs.zokogames.com	confirmed	different-servers-than-parent	redirect:zokogames.com
 dogey-dogcare.tehachapisportsmanclub.com	confirmed	different-servers-than-parent	youtube:nFO2y9n4Boc
@@ -590,7 +588,6 @@ play.btownbrief.com	confirmed	cname->btown-play.pages.dev,different-servers-than
 play.jiogames.com	confirmed	different-servers-than-parent	github-readme:Playgama/bridge-unity
 play.lakera.ai	confirmed	different-servers-than-parent	github-readme:nilveryboring/awesome-ai-browser-games
 play.mint.gg	confirmed	different-servers-than-parent	github:mintdotgg/mint-playground
-play.solscape.fun	pending	different-servers-than-parent	github-readme:dexedrne/dexedrne
 play.unity.com	pending	different-servers-than-parent	github-readme:german-krasnikov/biome-html
 play.woodle.today	confirmed	cname->d244qxv724hj4j.cloudfront.net,different-servers-than-parent	github-readme:ryviuszero/awesome-daily-games
 playbull.stockfun.net	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
@@ -645,7 +642,6 @@ rook.malenkiy-karavan.ru	confirmed	different-servers-than-parent	youtube:6uy4YXr
 rook.rublconxray.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 rook.trustpty.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 rookis.vipnft.me	confirmed	different-servers-than-parent	youtube:Vl7tXzn5I2s
-rune.deepfundai.com	pending	cname->rune-ricochet-game.pages.dev,different-servers-than-parent	github-readme:buttercannfly/awesome-games
 rxjeve.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 ryd6t2d588.indiaguru.com	confirmed	different-servers-than-parent	youtube:QMI2HYI-cpI
 sand.deepfundai.com	confirmed	cname->kintsugi-sand-game.pages.dev,different-servers-than-parent	github-readme:buttercannfly/awesome-games
@@ -771,7 +767,6 @@ sumi.hciledcloud.com	confirmed	different-servers-than-parent	youtube:5fAwBDifDwk
 sumi.syn-ack.eu	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 superaccountingdesk.electricalone.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 support.7daystodie.com	pending	different-servers-than-parent	youtube:kJ1rsDX0R5M
-support.lenovo.com	pending	different-servers-than-parent	youtube:MMTG2caw_Hc
 sushi.nigami.net	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
 taco.tux.to	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 talkloud.thevoiceexchange.com	confirmed	different-servers-than-parent	youtube:6uy4YXrmGEY
@@ -887,7 +882,6 @@ v94h4qd5tc.allsafevideo.com	confirmed	different-servers-than-parent	youtube:8YCG
 vcftjfy9k9.jacqandwillwentupthehill.com	confirmed	different-servers-than-parent	youtube:stShddvOsLQ
 vdrtes.clicademia.com	confirmed	different-servers-than-parent	youtube:26zKZ7pqrFs
 videosdk.titliapp.com	pending	different-servers-than-parent	github-readme:marcelscruz/public-apis
-vitaltrack-ai-1.ai.studio	pending	different-servers-than-parent	github-readme:JefferyLee/awesome-vibe-coded-apps
 vlr6ys2rs0tnh3mt.en.zx2lom.casacam.net	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 voya.buf2.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 voya.catnode.de	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
@@ -897,7 +891,6 @@ voya.malenkiy-karavan.ru	confirmed	different-servers-than-parent	youtube:6uy4YXr
 voya.rublconxray.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 voya.trustpty.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 voya.worldmicroscope.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-vps-4492c547.vps.ovh.ca	pending	different-servers-than-parent	youtube:QMI2HYI-cpI
 vps.15-204-116-29.my.local-ip.co	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 vrdtesucksatfortnite.clicademia.com	confirmed	different-servers-than-parent	youtube:26zKZ7pqrFs
 vu0f9yd9.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -965,15 +958,15 @@ zoom.volticsolar.co.za	confirmed	different-servers-than-parent	youtube:xWeM1QhsX
 # parent	subdomains	examples
 bitbucket.io	70	1v1-lol-unblocked.bitbucket.io 1v1lol-unblocked.bitbucket.io 6x-classroom.bitbucket.io 76-games.bitbucket.io anygames-ad.bitbucket.io
 assistenciapc.com	24	bestaccountingclass.assistenciapc.com boba.assistenciapc.com cancer.assistenciapc.com cancereducation.assistenciapc.com cinera.assistenciapc.com
-accesscam.org	22	43update.cyberspeedtech.accesscam.org 654www.notexistswww.update.cyberspeedtech.accesscam.org 7en.update.axekqshr.scantemeh23ye32yeh.accesscam.org 7update.cyberspeedtech.accesscam.org 8update.portal.jenkins.bebanndakorou-scandj.accesscam.org
-backname.io	14	0uxsocen.update.104-243-38-18.backname.io 10whm.whm.update.104-243-38-18.backname.io 210whm.whm.update.104-243-38-18.backname.io 4notexistsen.update.104-243-38-18.backname.io 5dgsudwhm.whm.update.104-243-38-18.backname.io
+accesscam.org	18	43update.cyberspeedtech.accesscam.org 654www.notexistswww.update.cyberspeedtech.accesscam.org 7en.update.axekqshr.scantemeh23ye32yeh.accesscam.org 8update.portal.jenkins.bebanndakorou-scandj.accesscam.org accounting.0081.drgd.accesscam.org
+backname.io	13	10whm.whm.update.104-243-38-18.backname.io 210whm.whm.update.104-243-38-18.backname.io 4notexistsen.update.104-243-38-18.backname.io 5dgsudwhm.whm.update.104-243-38-18.backname.io 7210whm.update.104-243-38-18.backname.io
 rublconxray.com	13	cin.rublconxray.com flver.rublconxray.com kite.rublconxray.com lunar.rublconxray.com rook.rublconxray.com
 trustpty.com	13	cinera.trustpty.com flver.trustpty.com kite.trustpty.com lunar.trustpty.com rook.trustpty.com
 malenkiy-karavan.ru	12	cinra.malenkiy-karavan.ru flver.malenkiy-karavan.ru kite.malenkiy-karavan.ru lunr.malenkiy-karavan.ru rook.malenkiy-karavan.ru
-vpn64.de	11	al.eu.yuzu-4.vpn64.de dev.en.yuzu-2.vpn64.de dev.www.ehckke.yuzu-4.vpn64.de dev.www.mw.yuzu-4.vpn64.de en.cbuohhfopapp.we.yuzu-4.vpn64.de
 catnode.de	11	cinera.catnode.de kite.catnode.de lur.catnode.de rook.catnode.de space.catnode.de
 airlinemeals.net	10	boba.airlinemeals.net lunar.airlinemeals.net onyx.airlinemeals.net qasar.airlinemeals.net space.airlinemeals.net
 hciledcloud.com	10	boba.hciledcloud.com kite.hciledcloud.com lunr.hciledcloud.com onyx.hciledcloud.com shub.hciledcloud.com
+vpn64.de	9	al.eu.yuzu-4.vpn64.de dev.en.yuzu-2.vpn64.de dev.www.ehckke.yuzu-4.vpn64.de en.cbuohhfopapp.we.yuzu-4.vpn64.de en.rxjeve.yuzu-4.vpn64.de
 gitsites.io	6	2playergames.gitsites.io unblockedgames66.gitsites.io unblockedgames911.gitsites.io unblockedgamesmom.gitsites.io unblockedgamesworld.gitsites.io
 camdvr.org	6	4www.7api.hgkf01001-fukuharakokihakami-sh1.camdvr.org 65432notexistsnotexistswww.whm.mvl.uhwhat123.camdvr.org 76543214jsenten.uhwhat123.camdvr.org hgfedcben.hgkf01001-fukuharakokihakami-sh1.camdvr.org hgfnotexistsdev.0869dev.nxngv.hgkf01001-fukuharakokihakami-sh1.camdvr.org
 jacqandwillwentupthehill.com	6	ags8s32cdn.jacqandwillwentupthehill.com e7x3dbrddz.jacqandwillwentupthehill.com jl9ggw4b9j.jacqandwillwentupthehill.com muffinsmart.jacqandwillwentupthehill.com vcftjfy9k9.jacqandwillwentupthehill.com
@@ -988,7 +981,6 @@ goodsrv.de	5	tsupdate.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v22022118380
 adirondack-camp.com	4	canceredu.adirondack-camp.com educationforall.adirondack-camp.com health.adirondack-camp.com lausdedu.adirondack-camp.com
 eromaxe.com	4	cancerresearch.eromaxe.com researchhealth.eromaxe.com researchplanets.eromaxe.com researchscience.eromaxe.com
 zentrohub.online	4	kibana.zentrohub.online login.zentrohub.online sso.zentrohub.online vpn.zentrohub.online
-api64.de	3	1bbdhxyf23pa9zy6emso23.fooooooooo.api64.de 5vtyq51o2g6vaade.fooooooooo.api64.de i9qwzrudg1l97v34.rl615loxluq1d1d7.orbqmhavpa5ye8sl.fooooooooo.api64.de
 xcel.ch	3	3.xcel.ch 4.xcel.ch h3.xcel.ch
 rockinghameducationalfoundation.org	3	base.rockinghameducationalfoundation.org lightworks.rockinghameducationalfoundation.org woah.rockinghameducationalfoundation.org
 jcoenen.com	3	bull33sub.jcoenen.com hotdogisnice.jcoenen.com subtome.jcoenen.com
