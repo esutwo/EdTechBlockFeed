@@ -425,6 +425,7 @@ hotdoggy.clicademia.com	confirmed	different-servers-than-parent	youtube:26zKZ7pq
 hotdogisnice.jcoenen.com	confirmed	different-servers-than-parent	youtube:azF3aFmgf7Q
 housingsociety.20hr53.fr	confirmed	different-servers-than-parent	youtube:Vl7tXzn5I2s
 i9qwzrudg1l97v34.rl615loxluq1d1d7.orbqmhavpa5ye8sl.fooooooooo.api64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+id.embark.games	confirmed	different-servers-than-parent	youtube:smPEQCsINQw
 idk-w.dpdenton.com	confirmed	different-servers-than-parent	youtube:AqAjpSn37r8
 ihgnotexists097update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 ihwvutsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -439,6 +440,7 @@ jagjy.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://ra
 jihgnotexists097update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 jl9ggw4b9j.jacqandwillwentupthehill.com	confirmed	different-servers-than-parent	youtube:ZIycTLD4IIY
 jzxgm.tozsugianto.com	confirmed	different-servers-than-parent	youtube:0QWi8UAr2gA
+k-id.zendesk.com	pending	different-servers-than-parent	youtube:m12eUQR0PcI
 kaito-7.googleapis.hospitaldelninodif.gob.mx	confirmed	different-servers-than-parent	urlscan:filename:"epoxy/index.mjs"
 keepcontent.gd1code.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 kisida-u-1.hospitaldelninodif.gob.mx	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -699,6 +701,7 @@ slate.g38yq55.kompaniet.nu	confirmed	different-servers-than-parent	urlscan:filen
 slate.i3dpd2g.infocommthailand.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.iirbr35.qr-code.co.za	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.j2tc8m8.armeniaincentives.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+slate.j3q2bdp.custombisolutions.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.rxybeh9.sensibleinvesting.com.au	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.sjeurwj.orns.net	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slopcade.agnostify.com	confirmed	different-servers-than-parent	github-readme:agnostify/bitcade

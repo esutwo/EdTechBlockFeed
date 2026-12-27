@@ -80,13 +80,13 @@ mystery unblocked	19
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
+UCm3HqPQ4kLEpOwjUxinnFPA	34	2026-12-27	Dr Niki
 UCj7OncPzm-B2TLUiu4P4Hsw	31	2026-12-27	Yakton Games
-UCm3HqPQ4kLEpOwjUxinnFPA	31	2026-12-27	Dr Niki
 UCAV2yhlqJIod-WXIsXbpBkw	27	2026-12-27	Halcyon
 UC56NNsXxRLgiAwkzgzl2rJA	22	2026-12-27	RandomNoobWasTaken
 UCY1l4dll-5eJLywZLwJo3ow	20	2026-12-27	Xcloud (Ink Network)
+UCpo2WYwG2Xge-1nfuVb8Tbw	18	2026-12-27	Larp Legend
 UCKq_bSh9ZFERcv6YVPWdE_Q	17	2026-12-15	caynine
-UCpo2WYwG2Xge-1nfuVb8Tbw	17	2026-12-26	Larp Legend
 UCW7-y5r0IrqTOTPGIMQTh6A	16	2026-12-27	Historias Mafiosas
 UCzd54wNuNpnFLGK4zsaM6cw	16	2026-12-27	MiniViral
 UC1huXyQF0nXQqdlM8Zxy00g	15	2026-12-27	Cromebook 1
@@ -176,6 +176,7 @@ UCFZ4dstHXlZrTMU2R5AAMEQ	3	2026-12-19	robloxdevhelp
 UCIL9bGUNopxR9pTQ2NrDeGA	3	2026-12-24	StudyShelf
 UCIYqzXHoFGo52-W6sdeP6NA	3	2026-12-18	xracky
 UCmWtD5sHS8qX3vihY-D0gTw	3	2026-12-23	Z3RO
+UCubksWTMncR0a7WMHsGVHKA	3	2026-12-27	VPN for Pakistan
 UC-DnYDWN8ejz2TQIykwskfg	2	2026-12-16	shushlad
 UC48FgMbDU2V8PuzRKhuA9tg	2	2026-12-22	GalliumOS
 UC4rA5UMCP5VmVUYKiL5HH-Q	2	2026-12-17	clarG
@@ -188,7 +189,6 @@ UCWpN-Ig1IWWV17iv4piP8fw	2	2026-12-22	SooliS
 UCXRkQ1tSsDJ3AJ2sugH-hxA	2	2026-12-19	Unblocked Games
 UCjojsEoe96ZQZCJ3XnBAsJQ	2	2026-12-24	Nicolas Parra-Koehrmann Guinea pigs are the best
 UCs3za-3xz6kHaBERHfBe7fA	2	2026-12-17	Unblocked games
-UCubksWTMncR0a7WMHsGVHKA	2	2026-12-26	VPN for Pakistan
 UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 
 # Videos removed after the collector read them (deleted, private or taken down).

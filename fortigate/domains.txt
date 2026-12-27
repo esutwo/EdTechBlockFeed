@@ -421,6 +421,7 @@ html5-games.vercel.app
 html5-games-deploy.vercel.app
 html5-games-wheat.vercel.app
 huebreak-card-game.vercel.app
+ight.vercel.app
 infinite-hub-chi.vercel.app
 infinitrix-games.vercel.app
 infinityforever.vercel.app
@@ -540,6 +541,7 @@ studio-games.vercel.app
 studyflow-one-pi.vercel.app
 sudoku-online-free.vercel.app
 summit-valley.vercel.app
+sureee.vercel.app
 surviv-io.vercel.app
 tabletop-games.vercel.app
 taimoor-amin.vercel.app
@@ -1511,6 +1513,7 @@ crossyroad-unblocked.com
 *.crossyroadfree.com
 crossyroadfree.com
 bans.crum-family.com
+slate.j3q2bdp.custombisolutions.com
 axjcou67ax5a.compat.objectstorage.us-sanjose-1.oci.customer-oci.com
 *.dailiesplay.com
 dailiesplay.com
@@ -2251,6 +2254,8 @@ minamisoft.com
 minecraft-unblocked.com
 *.minecraftforfreex.com
 minecraftforfreex.com
+*.minelliongames.com
+minelliongames.com
 *.minesweeperunblocked.com
 minesweeperunblocked.com
 *.miniclip.com
@@ -2516,6 +2521,8 @@ playorbits.com
 playoutlier.com
 *.playovounblocked.com
 playovounblocked.com
+*.playowdle.com
+playowdle.com
 *.playpocketqb.com
 playpocketqb.com
 *.playproracer.com
@@ -3526,6 +3533,7 @@ dinosaurgame-3d.pages.dev
 dirtline.pages.dev
 dm-me.pages.dev
 dm-unbl0cker-azg.pages.dev
+dm-unbl0cker-gold-edition.pages.dev
 dm-unbl0cker2.pages.dev
 doodle-snake.pages.dev
 doodle-solitaire.pages.dev
@@ -4307,6 +4315,7 @@ coffeefirst.games
 deckchair.games
 *.duckmath.games
 duckmath.games
+id.embark.games
 *.fable52.games
 fable52.games
 *.freepopular.games
