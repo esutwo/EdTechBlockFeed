@@ -431,10 +431,8 @@ idk-w.dpdenton.com	confirmed	different-servers-than-parent	youtube:AqAjpSn37r8
 ihgnotexists097update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 ihwvutsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 infinityfreeisactuallypeakbutnotfast.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-instructure.storage.googleapis.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 internet.isageek.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 isxtqtd4tnd8993e.097705370532dev.update.asdf.loseyourip.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
-ixlwork.storage.googleapis.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 j4lm55jgca.e1racecar.com	confirmed	different-servers-than-parent	youtube:4hxVmGem9IQ
 jagjy.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 jakobegames.cc.cd	confirmed	different-servers-than-parent	github:raaidpkpkpk-hue/jakobe-games
@@ -597,13 +595,11 @@ play.btownbrief.com	confirmed	cname->btown-play.pages.dev,different-servers-than
 play.jiogames.com	confirmed	different-servers-than-parent	github-readme:Playgama/bridge-unity
 play.lakera.ai	confirmed	different-servers-than-parent	github-readme:nilveryboring/awesome-ai-browser-games
 play.mint.gg	confirmed	different-servers-than-parent	github:mintdotgg/mint-playground
-play.unity.com	pending	different-servers-than-parent	github-readme:german-krasnikov/biome-html
 play.woodle.today	confirmed	cname->d244qxv724hj4j.cloudfront.net,different-servers-than-parent	github-readme:ryviuszero/awesome-daily-games
 playbull.stockfun.net	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
 playdeck.omsingh.me	confirmed	different-servers-than-parent	github:omsingh02/playdeck
 pleasejoin.onehourmarriage.com	confirmed	different-servers-than-parent	youtube:Vl7tXzn5I2s
 poemspractice.atlconsultings.com	confirmed	different-servers-than-parent	youtube:h_OgHGklLRo
-poki.us.org	pending	different-servers-than-parent	list:nuneze54-games
 portal.eu.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 portal.opentopography.org	pending	different-servers-than-parent	github-readme:public-apis/public-apis
 pote-shadow01.swanndvr.net	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -708,6 +704,8 @@ slate.j2tc8m8.armeniaincentives.com	confirmed	different-servers-than-parent	urls
 slate.j3q2bdp.custombisolutions.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.rxybeh9.sensibleinvesting.com.au	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.sjeurwj.orns.net	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+slate.v9nz9qb.networkoutpost.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+slate.xdw9f8k.embedded-controls.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slopcade.agnostify.com	confirmed	different-servers-than-parent	github-readme:agnostify/bitcade
 slungbung73tutoring.potomacriversafetycommittee.org	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
 smartbio.elemporio.ar	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm

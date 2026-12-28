@@ -1047,6 +1047,7 @@ algebranotebook.s3.amazonaws.com
 atlasgeography.s3.amazonaws.com
 biologyworkbook.s3.amazonaws.com
 brightdesk.s3.amazonaws.com
+bullbk.s3.amazonaws.com
 bullbstlol.s3.amazonaws.com
 bulliscute.s3.amazonaws.com
 bullproxmwah.s3.amazonaws.com
@@ -1059,6 +1060,7 @@ cleverlearning.s3.amazonaws.com
 fern-261203-fequiy.s3.amazonaws.com
 ferndc.s3.amazonaws.com
 fklarpers.s3.amazonaws.com
+frnsobk.s3.amazonaws.com
 lessonloft.s3.amazonaws.com
 lightspeeds.s3.amazonaws.com
 maplelearn.s3.amazonaws.com
@@ -1094,6 +1096,7 @@ warm-quartz-v9ta45.s3-us-west-1.amazonaws.com
 brightdesk.s3.dualstack.us-east-1.amazonaws.com
 bullbstlol.s3.dualstack.us-east-1.amazonaws.com
 bullchri.s3.dualstack.us-east-1.amazonaws.com
+bullproxmwah.s3.dualstack.us-east-1.amazonaws.com
 chridec.s3.dualstack.us-east-1.amazonaws.com
 ferndc.s3.dualstack.us-east-1.amazonaws.com
 fklarpers.s3.dualstack.us-east-1.amazonaws.com
@@ -1107,6 +1110,7 @@ strawberri-261110-p2cvcz.s3.dualstack.us-east-1.amazonaws.com
 strawbloom.s3.dualstack.us-east-1.amazonaws.com
 sumimath.s3.dualstack.us-east-1.amazonaws.com
 superbull.s3.dualstack.us-east-1.amazonaws.com
+superreadsheets.s3.dualstack.us-east-1.amazonaws.com
 willumarrymebull.s3.dualstack.us-east-1.amazonaws.com
 st3lla.s3-fips.dualstack.us-east-1.amazonaws.com
 sumimath.s3-fips.dualstack.us-east-1.amazonaws.com
@@ -1641,6 +1645,7 @@ eggsarecool.com
 eggycarofficial.com
 mindfulnursing.electricalone.com
 superaccountingdesk.electricalone.com
+slate.xdw9f8k.embedded-controls.com
 *.enclavegames.com
 enclavegames.com
 account.englishbridalcouture.com
@@ -2339,6 +2344,7 @@ nemoplay.com
 neongamewall.com
 *.nettleweb.com
 nettleweb.com
+slate.v9nz9qb.networkoutpost.com
 *.newgrounds.com
 newgrounds.com
 *.newtechportal.com
@@ -3425,6 +3431,7 @@ agario-unblocked.pages.dev
 alpine-rush-exr.pages.dev
 aluraos-proxy.pages.dev
 amongus-unblocked.pages.dev
+an-arcade.pages.dev
 apk0-com-games.pages.dev
 appleflyernano.pages.dev
 arcadegalaxy49.pages.dev
@@ -5203,6 +5210,7 @@ eaglerports.github.io
 eaglerunblocked.github.io
 earntodie.github.io
 eatthefishio.github.io
+ednotsheeran.github.io
 eggy-car-unblocked.github.io
 eggycar76.github.io
 eggycarunblocked.github.io
@@ -8487,6 +8495,7 @@ unblockedgames67.org
 unblockedgames76.org
 *.unblockedgameswtf.org
 unblockedgameswtf.org
+poki.us.org
 *.vallejocharterschool.org
 vallejocharterschool.org
 *.vex7games.org
@@ -8716,6 +8725,7 @@ anthonyisgooningat3am.site
 basketballbros.site
 *.bitlifeunblocked.site
 bitlifeunblocked.site
+gremlin-child-studios.my.canva.site
 arete-climb.aidaredevils.chatgpt.site
 canakkale-1915-son-telgraf.alibeyyoutube.chatgpt.site
 nightline-coast-drive.basicdough1.chatgpt.site
