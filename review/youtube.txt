@@ -59,15 +59,15 @@ new mystery unblocker	49
 mystery unblocker websites links	47
 new mystery unblocker websites	47
 unblocker websites links unblocked	47
+free unblocked	35
 school chromebook games	34
 school chromebook gaming	34
-free unblocked	34
 school chromebook gaming browsing	31
+free unblocked games	31
 links for school	31
-free unblocked games	30
+3 free unblocked games	28
 unblocked games website	28
-3 free unblocked games	27
-unblocked game	25
+unblocked game	26
 chromebook gaming browsing etc	24
 school chromebook {year} gaming	24
 opens school chromebook games	23
@@ -81,10 +81,10 @@ links for school chromebook	19
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
 UCm3HqPQ4kLEpOwjUxinnFPA	34	2026-12-27	Dr Niki
-UCj7OncPzm-B2TLUiu4P4Hsw	32	2026-12-27	Yakton Games
-UCAV2yhlqJIod-WXIsXbpBkw	27	2026-12-27	Halcyon
+UCj7OncPzm-B2TLUiu4P4Hsw	33	2026-12-28	Yakton Games
+UCAV2yhlqJIod-WXIsXbpBkw	28	2026-12-28	Halcyon
 UC56NNsXxRLgiAwkzgzl2rJA	23	2026-12-27	RandomNoobWasTaken
-UCY1l4dll-5eJLywZLwJo3ow	20	2026-12-27	Xcloud (Ink Network)
+UCY1l4dll-5eJLywZLwJo3ow	21	2026-12-28	Xcloud (Ink Network)
 UCpo2WYwG2Xge-1nfuVb8Tbw	18	2026-12-27	Larp Legend
 UCKq_bSh9ZFERcv6YVPWdE_Q	17	2026-12-15	caynine
 UCW7-y5r0IrqTOTPGIMQTh6A	17	2026-12-27	Historias Mafiosas
@@ -111,12 +111,13 @@ UCquMaheFiQxPeRelpcWOzeA	12	2026-12-23	Honex-49
 UC86j9uxiHpWDBCU4foYS7LQ	11	2026-12-27	Arcadino
 UCG9zd3pB7nlZawpsrEWGJZQ	11	2026-12-24	School Games Unblocked
 UC_RKYeMRt2zuqKVsCdi4N3Q	11	2026-12-24	Unblocked Games Play
+UChAvouvNO2X1OD6HQ4qM5Vw	11	2026-12-28	Liarcade
+UC1um4Ex4qvYANHY54nIyImA	10	2026-12-28	Drift Unlocked
 UCBgvmrFtJj2tM4xUhokiZ4A	10	2026-12-24	Purple Clash X
 UCCSvKT14g-wgydKV8L36AEQ	10	2026-12-17	square hippo
 UCShAj8m6NNiAZPY4ToqSK-w	10	2026-12-25	Tech insider 
 UCnE2iGXPlsgJJnvZscD3TYA	10	2026-12-15	AIGAMESNET
 UCv2E5ffNxHmxtUvj_lssWgQ	10	2026-12-22	offaniche
-UC1um4Ex4qvYANHY54nIyImA	9	2026-12-27	Drift Unlocked
 UC7p7x4e5EFtblmqQe3smvRA	9	2026-12-21	Unblocked Arcade
 UCNKT5aZqeeF5UzHHwAWHVvg	9	2026-12-23	MightBePurge
 UCTfPtnKzvF4RqXOLCfvpUeA	9	2026-12-24	HH GRACE
@@ -127,7 +128,6 @@ UCiCWHHXzUZNlw236ee43dHw	9	2026-12-24	Sk Techh
 UCrn27wbkGa_32-APv4EzZxQ	9	2026-12-23	Canguro Math
 UCt-iXMS-Ejs2LBsTQAlfdpg	9	2026-12-24	hansonitizer
 UCd8cM1c1pWSQ3aoISqjlwCw	8	2026-12-26	Online Games io
-UChAvouvNO2X1OD6HQ4qM5Vw	8	2026-12-27	Liarcade
 UCi1OPeClM4rFs4Xv7O1gm9A	8	2026-12-26	The_Somniva
 UC-gRgwT_CRn-SP5vMKDzDMg	7	2026-12-18	Bull-33
 UC8cyf8lem5M2R40vQ9uEp4w	7	2026-12-15	Macrolo
