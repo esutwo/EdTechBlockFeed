@@ -163,6 +163,7 @@ parkour-race.netlify.app
 pcgamesmeycauayan.netlify.app
 pixelarena.netlify.app
 playing-hub.netlify.app
+playjoydrop.netlify.app
 playmap.netlify.app
 prigames.netlify.app
 prompted-worlds.netlify.app
@@ -1663,6 +1664,8 @@ escaperoad2unblocked.com
 everygamemade.com
 *.evolutionaryarcade.com
 evolutionaryarcade.com
+*.eyelashgames.com
+eyelashgames.com
 *.ezclasswork.com
 ezclasswork.com
 *.ezpzunblockedgames.com
@@ -5211,6 +5214,7 @@ eml0073.github.io
 enzo-lamanna.github.io
 epixunblocked.github.io
 er3694637-cpu.github.io
+erikburdett.github.io
 erniebruney-beep.github.io
 escape-road-2-unblocked.github.io
 escape-road-city-unblocked.github.io
@@ -6658,6 +6662,8 @@ ponggame.io
 poople.io
 *.prisma.io
 prisma.io
+*.productwatch.io
+productwatch.io
 *.puzzle-games.io
 puzzle-games.io
 *.quizio.io
@@ -8742,6 +8748,7 @@ dots-afterglow.samuravid.chatgpt.site
 trader-life-studio.scalygem256.chatgpt.site
 sunfall-curse-of-the-nile.sholzie.chatgpt.site
 whiteout.sholzie.chatgpt.site
+harmonic-observatory.shudoof.chatgpt.site
 memory-basin-tidecourt.shudoof.chatgpt.site
 sundive-pulse.silkensardine6.chatgpt.site
 ocean-drive-bobby.slyswine.chatgpt.site
@@ -8835,6 +8842,8 @@ stockbloc.ai.studio
 *.eaglercraft.studio
 eaglercraft.studio
 cot.kevinliu.studio
+*.paperfox.studio
+paperfox.studio
 plantmath.root.sx
 *.codeplaygames.tech
 codeplaygames.tech

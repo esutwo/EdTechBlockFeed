@@ -306,7 +306,7 @@ e7x3dbrddz.jacqandwillwentupthehill.com	confirmed	different-servers-than-parent	
 eagereconomicsmentor.cascadesterling.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 eaglercraft.42web.io	confirmed	different-servers-than-parent	list:josuha-games
 eaglercraft.brunys.org	confirmed	different-servers-than-parent	list:josuha-games
-eaglercraft.vexr.dev	confirmed	different-servers-than-parent	redirect:miractr.github.io
+eaglercraft.vexr.dev	confirmed	different-servers-than-parent	github:MiracTR/Eaglercraft-Launcher
 edu.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 edu.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 edu4u.dyndns.berlin	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -340,6 +340,7 @@ felt.cthulhu.li	confirmed	different-servers-than-parent	aggregator:https://raw.g
 ferkmztjzi.alalalal.com	confirmed	different-servers-than-parent	youtube:0Z5LJp0S8VQ
 fhhvimmul2.solidaritysafaris.com	confirmed	different-servers-than-parent	youtube:SarMd9O9JZ4
 fight.neets.fun	pending	cname->eclectic-meerkat-669668.netlify.app	github-readme:path3studio/ai-made-games
+files.crazygames.com	pending	different-servers-than-parent	github-readme:cy3329520/awesome-html5-game-portals
 financeinstitute.assistenciapc.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 fiwej538ey.indiaguru.com	confirmed	different-servers-than-parent	youtube:0Z5LJp0S8VQ
 flver.customiseta.com.br	confirmed	different-servers-than-parent	youtube:nNusmTT5wSk
@@ -777,6 +778,7 @@ sumi.hciledcloud.com	confirmed	different-servers-than-parent	youtube:5fAwBDifDwk
 sumi.syn-ack.eu	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 superaccountingdesk.electricalone.com	confirmed	different-servers-than-parent	youtube:8YCGeSRRvPo
 sushi.nigami.net	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
+system.traffichub.vn	pending	different-servers-than-parent	youtube:y1dvBTzweuM
 taco.tux.to	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 talkloud.thevoiceexchange.com	confirmed	different-servers-than-parent	youtube:6uy4YXrmGEY
 taxes.govt.hu	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
