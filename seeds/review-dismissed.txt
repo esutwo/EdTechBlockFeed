@@ -369,3 +369,10 @@ three-point-club-shotmaker.vercel.app # 2026-12-28 review: kept blocked (seeds/c
 unblockedgamesclassroom.github.io # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
 vipgame24.com # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
 volt-rush-9xc.pages.dev # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
+# 2026-12-28: carried over from the unmerged 2026-12-16 daily review (PR #60)
+friv.com                           # general game portal; still in fortigate/domains.txt
+play.unity.com                     # Unity Play, Unity's hosting for user-made games; major platform, left to the FortiGates' Games category
+ip:142.180.236.249                 # Bell Canada line running one operator's WordPress sites; ordinary game sites already blocked by domain, plus non-game blogs
+instructure.storage.googleapis.com # kept blocked (seeds/confirmed.txt)
+ixlwork.storage.googleapis.com     # kept blocked (seeds/confirmed.txt)
+poki.us.org                        # kept blocked (seeds/confirmed.txt)
