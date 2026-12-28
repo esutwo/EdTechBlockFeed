@@ -1182,8 +1182,6 @@ ampgames.com
 main.dh7legjxmt1f4.amplifyapp.com
 *.amusehall.com
 amusehall.com
-*.anchorterminal.com
-anchorterminal.com
 *.andkon.com
 andkon.com
 bock.anich-anich.com
@@ -1545,8 +1543,6 @@ desura.com
 diceydeal.com
 *.digamore.com
 digamore.com
-*.digimillennials.com
-digimillennials.com
 tung.digitalwimp.com
 bede.dinator.com
 *.doctoraux.com
@@ -5975,6 +5971,7 @@ supertornadoio.github.io
 svyatcave-crypto.github.io
 swing-monkey.github.io
 swingounblocked.github.io
+swissdev-ch.github.io
 syunkuro123.github.io
 sz-games.github.io
 sz-games-2027.github.io
@@ -7029,7 +7026,9 @@ uohlqsfi2d4.map.azionedge.net
 delightful-pebble-0477dc310.6.azurestaticapps.net
 green-sea-0d3c6490f.6.azurestaticapps.net
 blue-flower-093ff020f.8.azurestaticapps.net
+0cymg2sza0.b-cdn.net
 anchor3.b-cdn.net
+aptitude-bunny.b-cdn.net
 atlas49.b-cdn.net
 bloom13.b-cdn.net
 brook50.b-cdn.net
@@ -7040,6 +7039,7 @@ cxvvxsvxszxdvsvd.b-cdn.net
 d22cacc37ef3cc12d1ff.b-cdn.net
 dfffffgwsrfrg.b-cdn.net
 dfgvsdfg.b-cdn.net
+diesel-jungle.b-cdn.net
 drift45.b-cdn.net
 duck-math.b-cdn.net
 educationals.b-cdn.net
@@ -7059,10 +7059,12 @@ fththfdrhtddhtgr.b-cdn.net
 fvsedgrdtgerrt.b-cdn.net
 galliumos.b-cdn.net
 ghfdrsd.b-cdn.net
+hollow-earth.b-cdn.net
 homeworkpad.b-cdn.net
 icecreamyouscream.b-cdn.net
 ironoxide.b-cdn.net
 ivory11.b-cdn.net
+johnscookingchannel.b-cdn.net
 kfmsdkm.b-cdn.net
 learnspace9.b-cdn.net
 lts-4p7zhg.b-cdn.net

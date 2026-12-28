@@ -286,7 +286,6 @@ dev.www.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename
 dev.xwsqagwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 developer.heyvr.io	confirmed	different-servers-than-parent	github-readme:cy3329520/awesome-html5-game-portals
 developer.playgama.com	confirmed	different-servers-than-parent	github-readme:Playgama/bridge-unity
-developers.coolmathgames.com	pending	different-servers-than-parent	github-readme:cy3329520/awesome-html5-game-portals
 dgzfgfyfz.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 dirty.schillingcompanies.com	confirmed	different-servers-than-parent	youtube:5kPI_yUmBEI
 docs.bananagun.io	confirmed	different-servers-than-parent	github-readme:itgoyo/awesome-telegram

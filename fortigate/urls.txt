@@ -1,3 +1,4 @@
+anchorterminal.com/games*
 api.tuplantaforma.com
 bulsobk.s3.amazonaws.com/index.svg*
 bulsobk.s3.amazonaws.com/math.html*
@@ -5812,6 +5813,7 @@ codehs.com/sandbox/id/html-ZhExDL*
 codehs.com/uploads/033846bd276f79816d02dc24efd7ee2c*
 codehs.com/uploads/0b54c1966feda9db6885a632dcd9031a*
 codehs.com/uploads/edf989a37aad2e8e728ece9cf58a778a*
+digimillennials.com/play*
 esm.sh/@dogesploitdev/*
 esm.sh/@dogesploitdev@*
 esm.sh/@educationpete/lee-proxy/*
@@ -15011,4 +15013,5 @@ unpkg.com/whyureadingthis/*
 unpkg.com/whyureadingthis@*
 unpkg.com/youareabadapple/*
 unpkg.com/youareabadapple@*
+www.anchorterminal.com/games*
 www.sololearn.com/en/compiler-playground/w6oap0w77da1*
