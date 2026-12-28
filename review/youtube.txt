@@ -70,13 +70,13 @@ unblocked games website	28
 unblocked game	26
 chromebook gaming browsing etc	25
 school chromebook {year} gaming	25
+games for school	24
 opens school chromebook games	23
-games for school	23
 unblocked gaming	23
 links for school chromebook	22
+unblocked games for school	21
 play at school	21
 mystery unblocked	21
-unblocked games for school	20
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
@@ -86,6 +86,7 @@ UCAV2yhlqJIod-WXIsXbpBkw	29	2026-12-28	Halcyon
 UC56NNsXxRLgiAwkzgzl2rJA	23	2026-12-27	RandomNoobWasTaken
 UCY1l4dll-5eJLywZLwJo3ow	21	2026-12-28	Xcloud (Ink Network)
 UCpo2WYwG2Xge-1nfuVb8Tbw	19	2026-12-28	Larp Legend
+UCqyOPt6_GI7KECgzcOuyNig	19	2026-12-28	Rusty Lab
 UCKq_bSh9ZFERcv6YVPWdE_Q	17	2026-12-15	caynine
 UCW7-y5r0IrqTOTPGIMQTh6A	17	2026-12-27	Historias Mafiosas
 UCzd54wNuNpnFLGK4zsaM6cw	17	2026-12-27	MiniViral
@@ -96,18 +97,18 @@ UCMN7quPhlO_GuN5YA4nmpvg	15	2026-12-15	Unblock Site
 UC3NeuNigMypYmn45Fgdkqlg	14	2026-12-27	Fhgfvj
 UC90B1DjihRKajJ3AzBpGWeA	14	2026-12-26	Orbital Games
 UCFPONDHyefpy0rQx3jWAqQw	14	2026-12-27	LIGHTSPEED ZONE
+UCJ6-81NVuKHUAZllOcygTGA	14	2026-12-28	Playmap Gaming
 UCLH7CW_bO-wd0kY_Arqi1Dw	14	2026-12-26	Lorithm
 UCrKXHzMylZnNPcIRF2MoebQ	14	2026-12-22	Luck44🍀gvmt
 UC6-RMWEX33q2Jqp5WG_TtKg	13	2026-12-27	Dera
 UC6u6TM1sfl_gKwkJOnTaOnw	13	2026-12-15	Unblocked Games Classroom
-UCJ6-81NVuKHUAZllOcygTGA	13	2026-12-27	Playmap Gaming
 UCLDQA3YABup_PkBPc9VQDkQ	13	2026-12-28	WireKaz - Best unblocked games 
 UCSYYL7wIE0zC0P8mEir_CUQ	13	2026-12-27	crypto analysis live  
 UCZtAt6R2VUzNw4NqS_dqE2w	13	2026-12-24	Secret Games
+UChAvouvNO2X1OD6HQ4qM5Vw	13	2026-12-28	Liarcade
 UC2ixAOC8VAGQPqVj09Dg9pA	12	2026-12-26	Galatrix
 UCKB5H7PogGR1--lOlQk6KjQ	12	2026-12-27	cryptohit
 UCazFPjoou7j5Uk-NUhBYZ7g	12	2026-12-27	Become intrested
-UChAvouvNO2X1OD6HQ4qM5Vw	12	2026-12-28	Liarcade
 UCquMaheFiQxPeRelpcWOzeA	12	2026-12-23	Honex-49
 UC86j9uxiHpWDBCU4foYS7LQ	11	2026-12-27	Arcadino
 UCG9zd3pB7nlZawpsrEWGJZQ	11	2026-12-24	School Games Unblocked
@@ -119,7 +120,6 @@ UCCSvKT14g-wgydKV8L36AEQ	10	2026-12-17	square hippo
 UCTfPtnKzvF4RqXOLCfvpUeA	10	2026-12-28	HH GRACE
 UCiCWHHXzUZNlw236ee43dHw	10	2026-12-28	Sk Techh
 UCnE2iGXPlsgJJnvZscD3TYA	10	2026-12-15	AIGAMESNET
-UCqyOPt6_GI7KECgzcOuyNig	10	2026-12-28	Rusty Lab
 UCv2E5ffNxHmxtUvj_lssWgQ	10	2026-12-22	offaniche
 UC7p7x4e5EFtblmqQe3smvRA	9	2026-12-21	Unblocked Arcade
 UCNKT5aZqeeF5UzHHwAWHVvg	9	2026-12-23	MightBePurge
@@ -129,19 +129,21 @@ UCgP0qBMt1XMHPMY-vlHBYxg	9	2026-12-19	TeddiTechz
 UCrn27wbkGa_32-APv4EzZxQ	9	2026-12-23	Canguro Math
 UCt-iXMS-Ejs2LBsTQAlfdpg	9	2026-12-24	hansonitizer
 UC-gRgwT_CRn-SP5vMKDzDMg	8	2026-12-28	Bull-33
+UCQ6L1pWYUV-cJVY2rMg8KOQ	8	2026-12-28	ProxyPro
 UCd8cM1c1pWSQ3aoISqjlwCw	8	2026-12-26	Online Games io
+UCdZTRJV5PL2etkuJgLVt1Mw	8	2026-12-28	Infinitian Official
 UCi1OPeClM4rFs4Xv7O1gm9A	8	2026-12-26	The_Somniva
 UC8cyf8lem5M2R40vQ9uEp4w	7	2026-12-15	Macrolo
 UCIDq_QkSB12BvihSU0p57ow	7	2026-12-27	Zinda
 UCO4qv2StB4I0Q_L39cIHfCg	7	2026-12-28	SENDIT
-UCQ6L1pWYUV-cJVY2rMg8KOQ	7	2026-12-20	ProxyPro
+UCYWn_o390F4inJZeMZncU9Q	7	2026-12-28	BrookWay lee
 UCaHxh_suH2QnI7fZ8BVZ5oA	7	2026-12-22	Nexora
 UCb7rllTPaHB2VGOylr0NvnQ	7	2026-12-25	Christopher 2U
-UCdZTRJV5PL2etkuJgLVt1Mw	7	2026-12-28	Infinitian Official
 UCqib_Gr4XrQ9mud4jsIfPdw	7	2026-12-27	Phantom Games
 UCvt2HBVcz-d6Fa5vW8vD8Zg	7	2026-12-22	ManiMan
 UCLQn6HK6qpx9CVByELoR80Q	6	2026-12-19	AWS unblocked 
 UCcDBokDZCw0twwpwTqSINAw	6	2026-12-18	Totally Science
+UCieOzGYCwguQ42KqY116Itw	6	2026-12-28	SuperFunGames
 UCyB-aAIGV4M1uLb9oTxALdA	6	2026-12-27	LoganUBG
 UC3VeRAtdJMjvVzpezE4UbzA	5	2026-12-28	Freaky Play
 UC51uj1OPvyMjxkfOXqcx7xA	5	2026-12-17	cromebook 1
@@ -152,7 +154,6 @@ UCbGyY8RetTq7XUolpjITRMw	5	2026-12-28	JEROX GAMING
 UCbqjEcUqWhA9srHKwavvVHw	5	2026-12-17	Unblocked Links for YOU
 UCd4cdTMkm77RD3Y9byGaqCg	5	2026-12-28	ARIS FF
 UCi88QWfxsjavhArizBteMUg	5	2026-12-18	Tung Tung
-UCieOzGYCwguQ42KqY116Itw	5	2026-12-27	SuperFunGames
 UCjsLgkS_hPHz0cBAzu7gMEw	5	2026-12-15	Highway Hesi
 UCs-b2S1fMPqJJZscc9dyaIg	5	2026-12-25	Blobigames
 UCwKR088yw2w4cwtqau7Jx1w	5	2026-12-26	Pho_oenix
@@ -189,7 +190,6 @@ UCMXJnFxq2DDQuUoVLs5DrwQ	2	2026-12-20	GooGooGagaSanta
 UCOJXV02xEUis8GgOrvKc1hw	2	2026-12-21	Zinda
 UCWpN-Ig1IWWV17iv4piP8fw	2	2026-12-22	SooliS
 UCXRkQ1tSsDJ3AJ2sugH-hxA	2	2026-12-19	Unblocked Games
-UCYWn_o390F4inJZeMZncU9Q	2	2026-12-28	BrookWay lee
 UCjojsEoe96ZQZCJ3XnBAsJQ	2	2026-12-24	Nicolas Parra-Koehrmann Guinea pigs are the best
 UCs3za-3xz6kHaBERHfBe7fA	2	2026-12-17	Unblocked games
 UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
