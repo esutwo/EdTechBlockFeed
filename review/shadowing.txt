@@ -77,6 +77,7 @@ aero.uitgavepatroon.nl	confirmed	different-servers-than-parent	aggregator:https:
 afar.euasazic.ro	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 afro.carcano.me	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 afro.ladatap.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+afterschoolcamp.adirondack-camp.com	confirmed	different-servers-than-parent	youtube:MLtfjsrLoxc
 ags8s32cdn.jacqandwillwentupthehill.com	confirmed	different-servers-than-parent	youtube:stShddvOsLQ
 aircargo.maasrazinternational.com	confirmed	different-servers-than-parent	youtube:Fu5-REbcvIs
 airs.crisdantas.com.br	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -309,6 +310,7 @@ eaglercraft.vexr.dev	confirmed	different-servers-than-parent	github:MiracTR/Eagl
 edu.67lol.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 edu.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 edu4u.dyndns.berlin	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+educare.adirondack-camp.com	confirmed	different-servers-than-parent	youtube:MLtfjsrLoxc
 education.despla.in	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 education1.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 educationforall.adirondack-camp.com	confirmed	different-servers-than-parent	youtube:QMI2HYI-cpI
@@ -405,6 +407,7 @@ h2fdf5e.primebuildings.bg	confirmed	different-servers-than-parent	youtube:SOwjId
 h3.xcel.ch	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 h3206dd.wechchile.cl	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 h9161ce.badrag.net	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
+happydays.adirondack-camp.com	confirmed	different-servers-than-parent	youtube:MLtfjsrLoxc
 hba2335.adiwarna.id	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 health.adirondack-camp.com	confirmed	different-servers-than-parent	youtube:QMI2HYI-cpI
 health.hardinmt.com	confirmed	different-servers-than-parent	youtube:5oLyaGgu94Q
@@ -467,6 +470,7 @@ lightspeed3.spboootransauto.ru	confirmed	different-servers-than-parent	youtube:i
 lightspeedsystems.com.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 lightspeedsystems.coma.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 linewise.samandjen.ca	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+ll7xmnhzsw.my-ns.com	confirmed	different-servers-than-parent	youtube:MLtfjsrLoxc
 llm.gateway.tsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 login-live.blogbott.com	confirmed	different-servers-than-parent	list:josuha-games
 login.360technologies.ca	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -529,6 +533,7 @@ newsletter.stephens.page	confirmed	different-servers-than-parent	github-readme:J
 nickmathsir.art-motel.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 nmw.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 nnhswordpress.naperville203.org	confirmed	different-servers-than-parent	youtube:oLq9lD20vtU
+nnsxgx4oix.cascadesterling.com	confirmed	different-servers-than-parent	youtube:MLtfjsrLoxc
 no-delay.scottbaptist.com	confirmed	different-servers-than-parent	youtube:6uy4YXrmGEY
 no.alalalal.com	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 no.explomillacura.cl	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
@@ -615,6 +620,7 @@ qasar.assistenciapc.com	confirmed	different-servers-than-parent	youtube:yTpsS5Tq
 qasar.hciledcloud.com	confirmed	different-servers-than-parent	youtube:PxWs2C12u2M
 qasar.syn-ack.eu	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 qasar.urrutia.us	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
+qc8fl58gf4.naudszus-cloud.de	confirmed	different-servers-than-parent	youtube:MLtfjsrLoxc
 qfjun.dpdenton.com	confirmed	different-servers-than-parent	youtube:CYr_s5UjomA
 qponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 quotes.gcpservicios.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -904,6 +910,7 @@ voya.worldmicroscope.com	confirmed	different-servers-than-parent	aggregator:http
 vps.15-204-116-29.my.local-ip.co	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 vrdtesucksatfortnite.clicademia.com	confirmed	different-servers-than-parent	youtube:26zKZ7pqrFs
 vu0f9yd9.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+vys4sqjtvv.centrodiagnosticogenetico.com	confirmed	different-servers-than-parent	youtube:MLtfjsrLoxc
 w.afba2694552b4a73.2ww63sh5zc1fkxwt.website123.giize.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 w0usupdate.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 wages-amount-56232105.figma.site	confirmed	different-servers-than-parent	youtube:sHIUpDqqkpY
@@ -978,6 +985,7 @@ catnode.de	11	cinera.catnode.de kite.catnode.de lur.catnode.de rook.catnode.de s
 airlinemeals.net	10	boba.airlinemeals.net lunar.airlinemeals.net onyx.airlinemeals.net qasar.airlinemeals.net space.airlinemeals.net
 hciledcloud.com	10	boba.hciledcloud.com kite.hciledcloud.com lunr.hciledcloud.com onyx.hciledcloud.com shub.hciledcloud.com
 vpn64.de	9	al.eu.yuzu-4.vpn64.de dev.en.yuzu-2.vpn64.de dev.www.ehckke.yuzu-4.vpn64.de en.cbuohhfopapp.we.yuzu-4.vpn64.de en.rxjeve.yuzu-4.vpn64.de
+adirondack-camp.com	7	afterschoolcamp.adirondack-camp.com canceredu.adirondack-camp.com educare.adirondack-camp.com educationforall.adirondack-camp.com happydays.adirondack-camp.com
 gitsites.io	6	2playergames.gitsites.io unblockedgames66.gitsites.io unblockedgames911.gitsites.io unblockedgamesmom.gitsites.io unblockedgamesworld.gitsites.io
 jacqandwillwentupthehill.com	6	ags8s32cdn.jacqandwillwentupthehill.com e7x3dbrddz.jacqandwillwentupthehill.com jl9ggw4b9j.jacqandwillwentupthehill.com muffinsmart.jacqandwillwentupthehill.com vcftjfy9k9.jacqandwillwentupthehill.com
 thevoiceexchange.com	6	beautiful.thevoiceexchange.com bull-site.thevoiceexchange.com desync.thevoiceexchange.com ext.thevoiceexchange.com lowk.thevoiceexchange.com
@@ -987,7 +995,6 @@ urrutia.us	5	babo.urrutia.us lunar.urrutia.us onyx.urrutia.us soace.urrutia.us s
 ricas.eu	5	chemistrylab.ricas.eu history.ricas.eu smartbio.ricas.eu studymaterials.ricas.eu xy.ricas.eu
 nanashi.site	5	cnotexistsytonmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site ihwvutsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site mlkfedcbanotexists321notexistsosjs.shadow.nanashi.site profundis-wildcard-d842c0ed7ae7637ed214a474ec1eed73.shadow.nanashi.site tonmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
 goodsrv.de	5	tsupdate.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de update.dev.ugwcscan3015facfee9d60ab6cacd31481871b45.v220221183800208764.goodsrv.de update.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de update.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de w0usupdate.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
-adirondack-camp.com	4	canceredu.adirondack-camp.com educationforall.adirondack-camp.com health.adirondack-camp.com lausdedu.adirondack-camp.com
 eromaxe.com	4	cancerresearch.eromaxe.com researchhealth.eromaxe.com researchplanets.eromaxe.com researchscience.eromaxe.com
 solidaritysafaris.com	4	fhhvimmul2.solidaritysafaris.com void-edu.solidaritysafaris.com void.solidaritysafaris.com zmp3gsr8b5.solidaritysafaris.com
 indiaguru.com	4	fiwej538ey.indiaguru.com n5i3mfjo5w.indiaguru.com ryd6t2d588.indiaguru.com santa.indiaguru.com
@@ -999,6 +1006,7 @@ learn-math.space	3	break.learn-math.space friend.learn-math.space light.learn-ma
 jcoenen.com	3	bull33sub.jcoenen.com hotdogisnice.jcoenen.com subtome.jcoenen.com
 hardinmt.com	3	cancer.hardinmt.com cancerhealth.hardinmt.com health.hardinmt.com
 dpdenton.com	3	cvv.dpdenton.com qfjun.dpdenton.com wnpt.dpdenton.com
+cascadesterling.com	3	eagereconomicsmentor.cascadesterling.com mathwhiz.cascadesterling.com nnsxgx4oix.cascadesterling.com
 slpssupersearch.com	3	frogiee.slpssupersearch.com math.slpssupersearch.com rexploit.slpssupersearch.com
 allsafevideo.com	3	purz9dmi.allsafevideo.com readingclass.allsafevideo.com v94h4qd5tc.allsafevideo.com
 govt.hu	3	taxes.govt.hu xn--qcka1pmc0174d7wta.govt.hu xn--sg4a9a4a5j3i.govt.hu

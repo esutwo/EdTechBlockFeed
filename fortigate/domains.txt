@@ -1007,8 +1007,11 @@ bras.a-pratama.com
 actingoutdoor.com
 *.addictinggames.com
 addictinggames.com
+afterschoolcamp.adirondack-camp.com
 canceredu.adirondack-camp.com
+educare.adirondack-camp.com
 educationforall.adirondack-camp.com
+happydays.adirondack-camp.com
 health.adirondack-camp.com
 lausdedu.adirondack-camp.com
 *.adityaravishankar.com
@@ -1400,12 +1403,14 @@ carnadogames.com
 games.carrick7.com
 eagereconomicsmentor.cascadesterling.com
 mathwhiz.cascadesterling.com
+nnsxgx4oix.cascadesterling.com
 *.catninja-unblocked.com
 catninja-unblocked.com
 *.cdnmath.com
 cdnmath.com
 slate.5z9k68p.celticnorse.com
 game.cenaca.com
+vys4sqjtvv.centrodiagnosticogenetico.com
 town.charlestonwvhotel.com
 *.chesswai.com
 chesswai.com
@@ -2310,6 +2315,7 @@ msgameonline.com
 multiplayer-quiz.com
 *.multiplayeragent.com
 multiplayeragent.com
+ll7xmnhzsw.my-ns.com
 *.mygamecloset.com
 mygamecloset.com
 *.myinstants.com
@@ -3253,6 +3259,7 @@ w0usupdate.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goo
 arcade.graf-cedric.de
 notexistsen.backend.v2202211108857209545.megasrv.de
 update.www.status.v2202211108857209545.megasrv.de
+qc8fl58gf4.naudszus-cloud.de
 *.playfestival.de
 playfestival.de
 notexistsdev.dev.yuzu-1.vpn64.de
@@ -7122,8 +7129,10 @@ classroom15x.net
 *.classroom20x.net
 classroom20x.net
 d11jzht7mj96rr.cloudfront.net
+d12ubpderm37hl.cloudfront.net
 d142mknyuqbi9m.cloudfront.net
 d15mrrzk9a0jxh.cloudfront.net
+d16n3d6o1xvsfo.cloudfront.net
 d17bjo1w105jgx.cloudfront.net
 d17nx4g3fstbb9.cloudfront.net
 d182tful7jn2eq.cloudfront.net
@@ -7188,6 +7197,7 @@ d2wrgv73b8q5r2.cloudfront.net
 d2xwcv6le5oreh.cloudfront.net
 d2yxzf1jqcjimt.cloudfront.net
 d2zlw84lqlxzic.cloudfront.net
+d301fvomme4v3w.cloudfront.net
 d30bpjdffju596.cloudfront.net
 d30qtox6ouy7dv.cloudfront.net
 d323rdogls0vjj.cloudfront.net
@@ -7196,6 +7206,7 @@ d32e9m8hriznot.cloudfront.net
 d32ios4n4x92rk.cloudfront.net
 d32sqp2bxs0v1w.cloudfront.net
 d33hpawf66ez1i.cloudfront.net
+d34fsmt5t275t.cloudfront.net
 d34lrzi53hlhqm.cloudfront.net
 d34sov1mcu3i46.cloudfront.net
 d36l8uvdr9o0bm.cloudfront.net
@@ -7223,6 +7234,7 @@ d3u0ui99s4kkgt.cloudfront.net
 d3ucodflcfzisg.cloudfront.net
 d58b6j797id0l.cloudfront.net
 d6lbcec5d412s.cloudfront.net
+d7avtx7hmfvmv.cloudfront.net
 d7s2a4v1bw130.cloudfront.net
 dareypamv3a16.cloudfront.net
 dbzfherunw3ob.cloudfront.net
@@ -7250,6 +7262,7 @@ dnrweqffuwjtx.cloudfront.net
 dntimje5ox7f3.cloudfront.net
 doan7waz393gm.cloudfront.net
 dq9p2q0f232z6.cloudfront.net
+drzmnz84far02.cloudfront.net
 dtv4i5fuw7r64.cloudfront.net
 duccucm47tqtd.cloudfront.net
 duce4m91eypey.cloudfront.net
