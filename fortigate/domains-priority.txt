@@ -1487,6 +1487,8 @@ cookieclickernew.com
 cookieduck.com
 *.coolbrnd.com
 coolbrnd.com
+*.coolmath.com
+coolmath.com
 *.coolmathcoolgames.com
 coolmathcoolgames.com
 *.coolmathgames.com
@@ -2453,6 +2455,7 @@ passandplaygames.com
 games.pavi2410.com
 *.pc-makers.com
 pc-makers.com
+blog.petehouston.com
 *.petezahgames.com
 petezahgames.com
 arcade.photonstorm.com
@@ -2899,6 +2902,8 @@ tankstroubleunblocked.com
 course.tashihaig.com
 *.techgrapple.com
 techgrapple.com
+*.techlearning.com
+techlearning.com
 bull.techmaxasia.com
 securly.ai.tedbuy.com
 dogey-dogcare.tehachapisportsmanclub.com
@@ -4092,6 +4097,7 @@ volt-rush-9xc.pages.dev
 water-island.pages.dev
 watermelon-game.pages.dev
 wavedash.pages.dev
+web-vpn.pages.dev
 wellgame.pages.dev
 whitespider.pages.dev
 wordle-connections.pages.dev
@@ -5972,6 +5978,7 @@ szgamesunblocked.github.io
 tag-unblocked-game.github.io
 tag-unblocked-online.github.io
 talal-sanhori.github.io
+talentlesssghoul.github.io
 talliounblocked.github.io
 tanghen2003.github.io
 tanukisunsetgame.github.io
@@ -7649,6 +7656,7 @@ nativegames.net
 sushi.nigami.net
 *.northstarprime.net
 northstarprime.net
+rvpn.opik.net
 *.optijuegos.net
 optijuegos.net
 slate.sjeurwj.orns.net
@@ -8253,6 +8261,7 @@ solara.mysanctuary.org
 sni.educations.mytunnel.org
 *.nabendu.org
 nabendu.org
+nnhswordpress.naperville203.org
 contracts.ncuca.org
 *.neal-fun.org
 neal-fun.org
@@ -8840,6 +8849,7 @@ scrambled.tech
 webscult.tech
 *.yolk.tech
 yolk.tech
+play.oneable.co.th
 entrance.epind.tk
 *.geometrydash.to
 geometrydash.to
