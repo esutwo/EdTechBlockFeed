@@ -332,3 +332,12 @@ aptitude-bunny.b-cdn.net                                  # 2026-12-28 review: g
 diesel-jungle.b-cdn.net                                   # 2026-12-28 review: galliumOS service-worker proxy (Scramjet/UV/wisp) mirror, listed live by galliumos.b-cdn.net link tester
 hollow-earth.b-cdn.net                                    # 2026-12-28 review: galliumOS service-worker proxy (Scramjet/UV/wisp) mirror, listed live by galliumos.b-cdn.net link tester
 johnscookingchannel.b-cdn.net                             # 2026-12-28 review: galliumOS service-worker proxy (Scramjet/UV/wisp) mirror, listed live by galliumos.b-cdn.net link tester
+# 2026-12-28: carried over from the unmerged 2026-12-16 daily review (PR #60); each re-checked live 2026-12-28
+bullbk.s3.amazonaws.com                                   # "fern" web proxy front end (service worker + wisp transport) in its own S3 bucket
+frnsobk.s3.amazonaws.com                                  # same "fern" wisp proxy page, byte-identical to bullbk
+bullproxmwah.s3.dualstack.us-east-1.amazonaws.com         # "BullBooks" decoy page that registers a service worker and runs a wisp proxy
+superreadsheets.s3.dualstack.us-east-1.amazonaws.com      # same "BullBooks" decoy wisp proxy page, byte-identical to bullproxmwah
+gremlin-child-studios.my.canva.site                       # Canva site titled "Unblocked Games Made Avalible" linking Eaglercraft and game lists
+instructure.storage.googleapis.com                        # GCS bucket named after Canvas's vendor serving an SVG foreignObject mirror loader
+ixlwork.storage.googleapis.com                            # GCS bucket named after IXL holding a Scramjet / bare-mux / gn-math / Selenite bundle
+poki.us.org                                               # Poki look-alike ("Unblocked for Free on Poki"); was blocked only via the josuha list, which no longer carries it

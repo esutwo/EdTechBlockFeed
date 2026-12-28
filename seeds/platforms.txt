@@ -107,3 +107,5 @@ eu.org                             # 2026-12-17 review: free EU.org domain regis
 webnode.page                       # 2026-12-17 review: Webnode website builder; one <name>.webnode.page per user ("Unblocked Games" site found there)
 mooo.com                           # 2026-12-17 review: FreeDNS (afraid.org) shared dynamic-DNS domain; one subdomain per user (disguised games site found there)
 dpdns.org                          # 2026-12-24 review: DigitalPlat FreeDomain shared domain; anyone registers <name>.dpdns.org (wildcard proxy names found there)
+canva.site                         # 2026-12-28 (from 2026-12-16 review): Canva website builder; one <name>.my.canva.site per user ("Unblocked Games" site found there)
+us.org                             # 2026-12-28 (from 2026-12-16 review): shared second-level domain (like us.com); anyone registers names under it
