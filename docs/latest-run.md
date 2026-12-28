@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-28 09:09 UTC  
+Run: 2026-12-28 13:04 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -10,68 +10,68 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Curated lists downloaded | 6 |
 | List entries parsed and normalized | 16,352 |
 | GitHub repository searches | 35 |
-| GitHub repositories examined | 2,143 |
-| README files scanned for links | 77 |
+| GitHub repositories examined | 2,144 |
+| README files scanned for links | 67 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 6,953 |
 | YouTube searches (video descriptions and comments) | 0 |
 |   extra result pages fetched for full queries | 0 |
 |   channels followed | 111 |
 |   channel upload lists checked | 111 |
-|   new videos found through followed channels | 17 |
-|   videos examined | 17 |
-|   videos relevant (bypass wording in title/description) | 5 |
-|   videos re-read for links added after upload | 79 |
+|   new videos found through followed channels | 14 |
+|   videos examined | 14 |
+|   videos relevant (bypass wording in title/description) | 2 |
+|   videos re-read for links added after upload | 76 |
 |   videos removed since they were first read | 0 |
-|   links harvested | 9 |
-|     from titles and descriptions | 7 |
-|     from comments only | 2 |
+|   links harvested | 3 |
+|     from titles and descriptions | 3 |
+|     from comments only | 0 |
 |     added after the first read | 0 |
 |   videos with comments disabled or unavailable | 2 |
-|   API quota units used, searches excluded (10,000/day) | 197 |
+|   API quota units used, searches excluded (10,000/day) | 191 |
 |   search calls so far today (100/day) | 0 |
 |   searches left for a later run (daily search cap) | 0 |
 |   skipped: YOUTUBE_API_KEY not set | 0 |
 |   daily quota exhausted | 0 |
-| npm registry: publishes scanned from the changes feed | 12,196 |
-|   name hits in the changes feed | 185 |
+| npm registry: publishes scanned from the changes feed | 15,374 |
+|   name hits in the changes feed | 355 |
 |   registry searches (seed words, learned words, maintainers) | 21 |
 |   maintainer accounts expanded | 0 |
 |   maintainer accounts skipped (company-sized, >100 packages) | 0 |
-|   packages triaged (packument + file listing) | 35 |
-|   rejected at triage: listed but no page-like file inside | 30 |
-|   rejected at triage: pages only under test/example/docs | 1 |
-|   rejected at triage: generic word (game, math...) without a static-site shape | 3 |
+|   packages triaged (packument + file listing) | 164 |
+|   rejected at triage: listed but no page-like file inside | 73 |
+|   rejected at triage: pages only under test/example/docs | 0 |
+|   rejected at triage: generic word (game, math...) without a static-site shape | 90 |
 |   rejected at triage: no file listing and not static-shaped | 0 |
-|   candidates handed to the fingerprint | 0 |
+|   candidates handed to the fingerprint | 1 |
 |   already removed by npm (security holding package) | 0 |
 |   decoy words learned from confirmed names | 38 |
 |   changes feed unavailable | 0 |
-| Certificate Transparency queries | 16 |
+| Certificate Transparency queries | 0 |
 | Certificate names examined (last few days only) | 0 |
 |   names matching a keyword or look-alike term | 0 |
-|   certificate-log source unreachable this run (skipped) | 0 |
-| CDN owners expanded (repo listings) | 40 |
-| CDN owner repositories listed | 931 |
-| CDN entry files found in owner repos | 1,111 |
+|   certificate-log source unreachable this run (skipped) | 1 |
+| CDN owners expanded (repo listings) | 15 |
+| CDN owner repositories listed | 319 |
+| CDN entry files found in owner repos | 474 |
 | GitHub code searches for loader files | 6 |
-| Loader-candidate files from code search | 588 |
-|   code searches that failed (check CODE_SEARCH_TOKEN) | 0 |
-| Links examined by the filters | 62,893 |
-|   dropped: allowlist | 22,237 |
-|   dropped: known non-game service | 1,350 |
-|   dropped: bare hosting-platform domain | 3 |
-|   dropped: README link with no game/bypass hint | 11,077 |
+| Loader-candidate files from code search | 388 |
+|   code searches that failed (check CODE_SEARCH_TOKEN) | 2 |
+| Links examined by the filters | 47,943 |
+|   dropped: allowlist | 9,303 |
+|   dropped: known non-game service | 659 |
+|   dropped: bare hosting-platform domain | 2 |
+|   dropped: README link with no game/bypass hint | 9,788 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
-|   dropped: CDN file in a test/fixture folder | 4 |
-| urlscan.io searches (proxy framework files, page titles) | 0 |
-|   urlscan.io results examined | 0 |
-|   skipped as wildcard-DNS noise | 0 |
+|   dropped: CDN file in a test/fixture folder | 3 |
+| urlscan.io searches (proxy framework files, page titles) | 5 |
+|   urlscan.io results examined | 100 |
+|   skipped as wildcard-DNS noise | 46 |
 | Repositories listed from watched GitHub orgs | 135 |
 | Script URLs from confirmed pages re-queued for mirror detection | 0 |
 | Game engines (GitHub owners) newly confirmed from page scripts | 0 |
-| Sites with domain-shadowing DNS signals | 2 |
+| Sites with domain-shadowing DNS signals | 1 |
 | Sites re-queued after a fingerprint upgrade | 0 |
 | Links with a CDN path shape on unknown hosts | 0 |
 | Unknown hosts tested for being a new CDN/mirror | 0 |
@@ -95,7 +95,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Eval-first list sites confirmed as bypass-corridor sites | 0 |
 |   live sites that name themselves bypass sites (no page markers) | 0 |
 |   left out as ordinary game sites (FortiGate Games category) | 0 |
-| Hostnames resolved for proxy-server detection | 7 |
+| Hostnames resolved for proxy-server detection | 1 |
 |   servers excluded as shared hosting | 36 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 3 |
 |   proxy server IPs held for review | 1 |
@@ -106,16 +106,15 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Entry type | Result | Count |
 |---|---|---:|
 | cdn | alive | 1 |
-| host | alive | 21 |
-| host | game | 5 |
-| host | loader | 1 |
+| host | alive | 26 |
+| host | proxy | 1 |
 
 ## Feed output
 
 | Item | Count |
 |---|---:|
-| `domains.txt` entries | 9,069 |
-| `domains-priority.txt` entries | 9,069 |
+| `domains.txt` entries | 9,070 |
+| `domains-priority.txt` entries | 9,070 |
 | `urls.txt` entries | 15,014 |
 | `proxyips.txt` entries (proxy server IPs) | 59 |
 | CDN owners blocked at owner level | 95 |
@@ -131,11 +130,11 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |---|---|---:|
 | cdn | confirmed | 2,322 |
 | cdn | dismissed | 74 |
-| cdn | pending | 16 |
+| cdn | pending | 17 |
 | cdn | rejected | 3,163 |
-| host | confirmed | 6,907 |
+| host | confirmed | 6,908 |
 | host | dismissed | 269 |
-| host | pending | 183 |
+| host | pending | 209 |
 | host | rejected | 20,530 |
 | url | confirmed | 100 |
 | url | dismissed | 15 |

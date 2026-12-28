@@ -80,7 +80,7 @@ mystery unblocked	20
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
-UCm3HqPQ4kLEpOwjUxinnFPA	35	2026-12-28	Dr Niki
+UCm3HqPQ4kLEpOwjUxinnFPA	36	2026-12-28	Dr Niki
 UCj7OncPzm-B2TLUiu4P4Hsw	33	2026-12-28	Yakton Games
 UCAV2yhlqJIod-WXIsXbpBkw	29	2026-12-28	Halcyon
 UC56NNsXxRLgiAwkzgzl2rJA	23	2026-12-27	RandomNoobWasTaken
@@ -142,6 +142,7 @@ UCO4qv2StB4I0Q_L39cIHfCg	6	2026-12-25	SENDIT
 UCcDBokDZCw0twwpwTqSINAw	6	2026-12-18	Totally Science
 UCdZTRJV5PL2etkuJgLVt1Mw	6	2026-12-27	Infinitian Official
 UCyB-aAIGV4M1uLb9oTxALdA	6	2026-12-27	LoganUBG
+UC3VeRAtdJMjvVzpezE4UbzA	5	2026-12-28	Freaky Play
 UC51uj1OPvyMjxkfOXqcx7xA	5	2026-12-17	cromebook 1
 UC9BkYZ6lh4Vak8DouzBYPJA	5	2026-12-24	kyro
 UCHgocz1BSY5_6egd_gBro9A	5	2026-12-25	Chartfall
@@ -154,7 +155,6 @@ UCieOzGYCwguQ42KqY116Itw	5	2026-12-27	SuperFunGames
 UCjsLgkS_hPHz0cBAzu7gMEw	5	2026-12-15	Highway Hesi
 UCs-b2S1fMPqJJZscc9dyaIg	5	2026-12-25	Blobigames
 UCwKR088yw2w4cwtqau7Jx1w	5	2026-12-26	Pho_oenix
-UC3VeRAtdJMjvVzpezE4UbzA	4	2026-12-22	Freaky Play
 UC6LMxd61BG1MQFqP7U3RECw	4	2026-12-28	umbriance
 UC82nXwK7s9B_SzC6B2MRIGQ	4	2026-12-21	iBellyGirl
 UCFiUkIEgXLEzDxrgMYF2-ww	4	2026-12-17	--𝙴𝚡𝚊𝚜™--
