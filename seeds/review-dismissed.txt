@@ -349,3 +349,23 @@ strawberri-261207-0dev11.s3-us-west-1.amazonaws.com # 2026-12-25 review: blocked
 trashedloader2627.pages.dev # 2026-12-25 review: blocked (seeds/confirmed.txt)
 s3.us-west-1.amazonaws.com/south-focus-mcgtys # 2026-12-25 review: kept blocked (seeds/confirmed-urls.txt)
 pcgamer.com # 2026-12-25 review: PC gaming news site (held for an article about OS age-verification law); not a playable game site
+cdn:gh/zaka13alt/bio/index.html # 2026-12-28 review: personal bio page, not a game; owner gh zaka13alt already blocked at owner level (seeds/cdn-owners-block.txt)
+developers.coolmathgames.com # 2026-12-28 review: Coolmath Games developer submission page; coolmathgames.com already in fortigate/domains.txt
+minigamedaily.hashnode.dev # 2026-12-28 review: developer blog article about building a quiz game; not a playable game site
+wdweer123.itch.io # 2026-12-28 review: itch.io game page (major game platform, not in this feed); left to the FortiGates' Games category
+digimillennials.com # 2026-12-28 review: Nigerian music/culture magazine; only its /play/ game section is blocked (seeds/confirmed-urls.txt)
+anchorterminal.com # 2026-12-28 review: AI tool review site; only its /games/ section is blocked (seeds/confirmed-urls.txt)
+abduzeedo.github.io # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
+amusehall.com # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
+blackpoolafterdark.betterplaygames.com # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
+boardbattle.io # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
+cnedwin.github.io # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
+duroob-tarim.indigohost1.chatgpt.site # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
+educationals.b-cdn.net # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
+galliumos.b-cdn.net # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
+passandplaygames.com # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
+playsamefive.com # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
+three-point-club-shotmaker.vercel.app # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
+unblockedgamesclassroom.github.io # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
+vipgame24.com # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
+volt-rush-9xc.pages.dev # 2026-12-28 review: kept blocked (seeds/confirmed.txt)
