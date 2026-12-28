@@ -61,3 +61,7 @@ s3.amazonaws.com/strawberri-261110-p2cvcz
 s3.amazonaws.com/kitestudy
 # 2026-12-25 review: path-style URL of the "Strawberri" decoy bucket (south-focus-mcgtys); kept blocked
 s3.us-west-1.amazonaws.com/south-focus-mcgtys
+# 2026-12-28 review: game sections of non-game sites (domains dismissed, see review-dismissed.txt)
+digimillennials.com/play/
+anchorterminal.com/games/
+www.anchorterminal.com/games/

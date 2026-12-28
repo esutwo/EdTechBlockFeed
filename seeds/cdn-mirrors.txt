@@ -65,3 +65,5 @@ cdn.jsdelivr.us                    ignore     # 2026-12-21 review: parked look-a
 jsd.duolaa.top                     ignore     # 2026-12-21 review: hostname no longer resolves; not a working mirror
 # 2026-12-25 review of review/new-cdns.txt
 cdn.bili33.top                     jsdelivr   # 2026-12-25 review: personal jsDelivr proxy ("Bili CDN") on Tencent EdgeOne; seen serving a bypass-list loader path, currently rate-limited (429)
+# 2026-12-28 review of review/new-cdns.txt
+cdn.gitdelivr.in                   jsdelivr   # 2026-12-28 review: jsDelivr mirror; /gh loader SVG and /npm files byte-identical to cdn.jsdelivr.net (issue #69)

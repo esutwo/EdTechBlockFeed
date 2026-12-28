@@ -313,3 +313,22 @@ south-focus-mcgtys.s3-us-west-1.amazonaws.com             # 2026-12-25 review: "
 strawberri-261110-p2cvcz.s3.dualstack.us-east-1.amazonaws.com # 2026-12-25 review: "Strawberri" Study Portal decoy, byte-identical to the blocked strawberri buckets; kept blocked
 strawberri-261207-0dev11.s3-us-west-1.amazonaws.com       # 2026-12-25 review: "Strawberri" Study Portal decoy, byte-identical to the blocked strawberri buckets; kept blocked
 trashedloader2627.pages.dev                               # 2026-12-25 review: "NautilusOS" web OS with Ultraviolet/bare-mux/wisp proxy, tab cloak and games; kept blocked
+abduzeedo.github.io                                       # 2026-12-28 review: "Parasite Survival" 3D arcade surfing game on a github.io game page; kept blocked
+amusehall.com                                             # 2026-12-28 review: "Amusehall" directory of AI-made browser games with play-now links; kept blocked
+blackpoolafterdark.betterplaygames.com                    # 2026-12-28 review: "Blackpool After Dark" open-world driving/fighting browser game (has an 18+ version); kept blocked
+boardbattle.io                                            # 2026-12-28 review: "BoardBattle" multiplayer board-game site with leaderboards; kept blocked
+cnedwin.github.io                                         # 2026-12-28 review: "PortedGamesEgret" collection of ported browser games; kept blocked
+duroob-tarim.indigohost1.chatgpt.site                     # 2026-12-28 review: 3D driving/exploration browser game built on ChatGPT app hosting; kept blocked
+educationals.b-cdn.net                                    # 2026-12-28 review: "stella" Scramjet/Ultraviolet proxy with tab cloak behind an "educationals" decoy name; kept blocked
+galliumos.b-cdn.net                                       # 2026-12-28 review: "gallium links" tester that hands out working galliumOS proxy mirrors; kept blocked
+passandplaygames.com                                      # 2026-12-28 review: "Pass and Play Games" board and party game site (56 games); kept blocked
+playsamefive.com                                          # 2026-12-28 review: "Same Five" daily quiz game with versus mode and leaderboards; kept blocked
+three-point-club-shotmaker.vercel.app                     # 2026-12-28 review: "Shotmaker" streetball/three-point browser game; kept blocked
+unblockedgamesclassroom.github.io                         # 2026-12-28 review: "unblocked games" named page that redirects to the blocked classroomresources.github.io; kept blocked
+vipgame24.com                                             # 2026-12-28 review: "VIPGame 24" game portal advertised for "kids playing games in school"; kept blocked
+volt-rush-9xc.pages.dev                                   # 2026-12-28 review: "Volt Rush" electric-car racing browser game; kept blocked
+0cymg2sza0.b-cdn.net                                      # 2026-12-28 review: galliumOS service-worker proxy (Scramjet/UV/wisp) mirror, listed live by galliumos.b-cdn.net link tester
+aptitude-bunny.b-cdn.net                                  # 2026-12-28 review: galliumOS service-worker proxy (Scramjet/UV/wisp) mirror, listed live by galliumos.b-cdn.net link tester
+diesel-jungle.b-cdn.net                                   # 2026-12-28 review: galliumOS service-worker proxy (Scramjet/UV/wisp) mirror, listed live by galliumos.b-cdn.net link tester
+hollow-earth.b-cdn.net                                    # 2026-12-28 review: galliumOS service-worker proxy (Scramjet/UV/wisp) mirror, listed live by galliumos.b-cdn.net link tester
+johnscookingchannel.b-cdn.net                             # 2026-12-28 review: galliumOS service-worker proxy (Scramjet/UV/wisp) mirror, listed live by galliumos.b-cdn.net link tester
