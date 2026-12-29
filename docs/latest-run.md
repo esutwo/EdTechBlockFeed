@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2026-12-29 17:09 UTC  
+Run: 2026-12-29 17:51 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -11,7 +11,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | List entries parsed and normalized | 16,352 |
 | GitHub repository searches | 35 |
 | GitHub repositories examined | 2,149 |
-| README files scanned for links | 23 |
+| README files scanned for links | 32 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 7,010 |
 | YouTube searches (video descriptions and comments) | 0 |
@@ -55,16 +55,16 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | CDN owner repositories listed | 0 |
 | CDN entry files found in owner repos | 0 |
 | GitHub code searches for loader files | 6 |
-| Loader-candidate files from code search | 387 |
-|   code searches that failed (check CODE_SEARCH_TOKEN) | 2 |
-| Links examined by the filters | 26,136 |
-|   dropped: allowlist | 2,103 |
-|   dropped: known non-game service | 71 |
+| Loader-candidate files from code search | 488 |
+|   code searches that failed (check CODE_SEARCH_TOKEN) | 1 |
+| Links examined by the filters | 35,604 |
+|   dropped: allowlist | 4,959 |
+|   dropped: known non-game service | 132 |
 |   dropped: bare hosting-platform domain | 2 |
-|   dropped: README link with no game/bypass hint | 146 |
+|   dropped: README link with no game/bypass hint | 5,721 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
-|   dropped: CDN file in a test/fixture folder | 3 |
+|   dropped: CDN file in a test/fixture folder | 4 |
 | urlscan.io searches (proxy framework files, page titles) | 0 |
 |   urlscan.io results examined | 0 |
 |   skipped as wildcard-DNS noise | 0 |
@@ -99,12 +99,13 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 |   servers excluded as shared hosting | 42 |
 |   servers excluded by network owner (cloud, CDN, parking, shared) | 3 |
 |   proxy server IPs held for review | 0 |
-| Live checks performed this run | 0 |
+| Live checks performed this run | 3 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
+| host | alive | 3 |
 
 ## Feed output
 
@@ -131,7 +132,7 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | cdn | rejected | 3,170 |
 | host | confirmed | 6,929 |
 | host | dismissed | 305 |
-| host | pending | 180 |
+| host | pending | 183 |
 | host | rejected | 20,647 |
 | url | confirmed | 100 |
 | url | dismissed | 15 |
