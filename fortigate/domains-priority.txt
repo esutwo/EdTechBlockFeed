@@ -4804,7 +4804,8 @@ gamesunblocked.io
 gamie.io
 *.gartic.io
 gartic.io
-wiki.gdevelop.io
+*.gdevelop.io
+gdevelop.io
 *.geometry-dash-lite.io
 geometry-dash-lite.io
 *.geometry-dashpc.io
