@@ -976,8 +976,6 @@ baht.100mountain.com
 1v1lol-unblocked.com
 *.1v1lolunblocked.com
 1v1lolunblocked.com
-*.2048-games.com
-2048-games.com
 *.2048gamefree.com
 2048gamefree.com
 *.2048hub.com
@@ -1424,6 +1422,7 @@ chihuahuagames.com
 h118fb3.chloechu.com
 *.chronologygame.com
 chronologygame.com
+game.ckmkh.com
 *.clashroyaleunblocked.com
 clashroyaleunblocked.com
 *.classblitz.com
@@ -2484,6 +2483,8 @@ pizagame.com
 pizzaedition.com
 *.pizzaeditions.com
 pizzaeditions.com
+*.planelive.com
+planelive.com
 *.plausiblegame.com
 plausiblegame.com
 *.play-games.com
@@ -2738,6 +2739,8 @@ ksd-resource.sababat.com
 sameroundgames.com
 *.sandboxelsgame.com
 sandboxelsgame.com
+*.sandscp.com
+sandscp.com
 *.scalargame.com
 scalargame.com
 dirty.schillingcompanies.com
@@ -3811,6 +3814,7 @@ ovogameunblocked.pages.dev
 pacman-google.pages.dev
 pacman-online.pages.dev
 pacman-unblocked.pages.dev
+panyee-arcade.pages.dev
 paper-io-2.pages.dev
 paper-minecraft.pages.dev
 paperio.pages.dev
@@ -4155,6 +4159,7 @@ winf-dictionary.dk-ubg.workers.dev
 featherlauncher.eaglercraftlaunchers.workers.dev
 two-seouls.foliyo.workers.dev
 wirestone-park.helpful-learning.workers.dev
+airport-live.jaydrao215.workers.dev
 kestrel-open-skies.kestrelstudios.workers.dev
 nexus-games.metricsmedia.workers.dev
 cozy-farm-mmo.musen-ai-9527.workers.dev
@@ -5506,6 +5511,7 @@ krish2248.github.io
 krishthesmart.github.io
 krispy1424.github.io
 krunker-game.github.io
+kudala-bharani.github.io
 kungpowunicorn.github.io
 l3nn0n009.github.io
 lafeagle.github.io
@@ -5830,6 +5836,7 @@ s85gamer.github.io
 sacul-6.github.io
 saibzubayr8-debug.github.io
 saku-network.github.io
+salamsprograms.github.io
 sans-simulator.github.io
 satanas.github.io
 satoshishelf.github.io
@@ -7195,6 +7202,7 @@ d2i9nhcra9mtxp.cloudfront.net
 d2l1p6xdzd8kz3.cloudfront.net
 d2l99wghli9lz2.cloudfront.net
 d2lsurvbs0iffa.cloudfront.net
+d2medjlkax7243.cloudfront.net
 d2nz5cnyijiuet.cloudfront.net
 d2qoh9xq1neos5.cloudfront.net
 d2sbkzoihr0ox4.cloudfront.net
@@ -7233,6 +7241,7 @@ d3j2fw3nov9m2w.cloudfront.net
 d3j9h66py48dt2.cloudfront.net
 d3jjkrc6c2xnpm.cloudfront.net
 d3jlmewtg0zask.cloudfront.net
+d3kfllsrmt9u97.cloudfront.net
 d3kua6r3wlxxjl.cloudfront.net
 d3o6z6s3qpvfhj.cloudfront.net
 d3ob81qgfs16jg.cloudfront.net
@@ -8027,8 +8036,6 @@ baseball-bros.org
 basket-random.org
 *.basketballgames.org
 basketballgames.org
-*.basketballrandom.org
-basketballrandom.org
 *.basketrandom-unblocked.org
 basketrandom-unblocked.org
 w3cx-3of5.bauska.org
@@ -8711,6 +8718,7 @@ wavedash.surge.sh
 bloxy.kerboodle.shop
 *.mercurywork.shop
 mercurywork.shop
+bull.onlyfriendz.shop
 *.vibegame.shop
 vibegame.shop
 *.browsergame.si
@@ -8844,6 +8852,7 @@ drifthunters.space
 hihihi934-gn-math.static.hf.space
 *.iogames.space
 iogames.space
+break.learn-math.space
 friend.learn-math.space
 light.learn-math.space
 *.lrga.space
@@ -8931,6 +8940,7 @@ unblockedgames911.top
 xpguardcap.top
 *.zakaon.top
 zakaon.top
+turdumos.gen.tr
 *.partyjam.tv
 partyjam.tv
 babe.aptrc.tw

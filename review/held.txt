@@ -8,3 +8,7 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+arcade-1628.onrender.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://arcade-1628.onrender.com	https://arcade-1628.onrender.com HTTP 200 title='Arcade — party games with friends'
+fththfdrhtddhtgr.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://fththfdrhtddhtgr.b-cdn.net	HTTP 403
+ideaproof.io	2026-12-22	blocked, but the game fingerprint no longer matches	https://Ideaproof.io	IdeaProof'
+rgc.zone	2026-12-15	blocked, but the game fingerprint no longer matches	https://rgc.zone/decomplist/index.html	https://rgc.zone/decomplist/index.html HTTP 200 title='Web-порты и декомпиляции — Retro Games Center'
