@@ -2415,6 +2415,7 @@ ixl-signin.onrender.com
 ixl-testingiframes.onrender.com
 minecraft-v1-8-8.onrender.com
 obscuregamingui.onrender.com
+orbit-arcade.onrender.com
 partygrid.onrender.com
 pokigames.onrender.com
 retro-bowl-college.onrender.com
@@ -7162,6 +7163,7 @@ classroom15x.net
 classroom20x.net
 d11jzht7mj96rr.cloudfront.net
 d12ubpderm37hl.cloudfront.net
+d130u1asqcb9aj.cloudfront.net
 d142mknyuqbi9m.cloudfront.net
 d15mrrzk9a0jxh.cloudfront.net
 d16n3d6o1xvsfo.cloudfront.net
@@ -7179,6 +7181,7 @@ d1h4k1vme5sw1h.cloudfront.net
 d1kex5co58tux1.cloudfront.net
 d1ljihqku73jk2.cloudfront.net
 d1lz3jq1cuj0eh.cloudfront.net
+d1ogcpjc6a8dlh.cloudfront.net
 d1pd0c6ziqfumf.cloudfront.net
 d1q4jayz7w1jl4.cloudfront.net
 d1qh2ou2210k6v.cloudfront.net
@@ -7187,11 +7190,15 @@ d1sjxq8pnwjv9j.cloudfront.net
 d1t39rr18chwdu.cloudfront.net
 d1td65vbqwnkqq.cloudfront.net
 d1tmbzjih4bfq6.cloudfront.net
+d1tmpeefzd4xhm.cloudfront.net
 d1tpxtk5zfdapv.cloudfront.net
 d1tqnocz0lgdeg.cloudfront.net
 d1ubu4nywcy8no.cloudfront.net
 d1vo9e44ozbmkw.cloudfront.net
+d1wf806unwg9ni.cloudfront.net
 d1wfr79vb5q9bh.cloudfront.net
+d1xpyde0twof62.cloudfront.net
+d1ychrf61lbbrk.cloudfront.net
 d202l62z6jcm25.cloudfront.net
 d2099513gknizy.cloudfront.net
 d239rcypmdrr3x.cloudfront.net
@@ -7222,6 +7229,7 @@ d2medjlkax7243.cloudfront.net
 d2nz5cnyijiuet.cloudfront.net
 d2qoh9xq1neos5.cloudfront.net
 d2sbkzoihr0ox4.cloudfront.net
+d2shpdqssa358y.cloudfront.net
 d2smlxs3unap8j.cloudfront.net
 d2stkrd586kxhh.cloudfront.net
 d2upqxebgddmrs.cloudfront.net
@@ -7253,6 +7261,7 @@ d3ff66h1gfilcx.cloudfront.net
 d3g28gj5eux08q.cloudfront.net
 d3hh03y3bp9umu.cloudfront.net
 d3ibccrnysoogk.cloudfront.net
+d3ija5z1e0ngq9.cloudfront.net
 d3j2fw3nov9m2w.cloudfront.net
 d3j9h66py48dt2.cloudfront.net
 d3jjkrc6c2xnpm.cloudfront.net
@@ -7295,11 +7304,13 @@ dmw3f3bi1nqmn.cloudfront.net
 dnrweqffuwjtx.cloudfront.net
 dntimje5ox7f3.cloudfront.net
 doan7waz393gm.cloudfront.net
+dq4fxj5cw4bjd.cloudfront.net
 dq9p2q0f232z6.cloudfront.net
 drzmnz84far02.cloudfront.net
 dtv4i5fuw7r64.cloudfront.net
 duccucm47tqtd.cloudfront.net
 duce4m91eypey.cloudfront.net
+dv1i8xttn9v81.cloudfront.net
 dxi6kxkjfsswh.cloudfront.net
 dzbjxct0c9fxq.cloudfront.net
 dzciv20816tx5.cloudfront.net
@@ -8041,6 +8052,7 @@ notexistsupdate.update.ygtumdwc.scantemeh23ye32yeh.accesscam.org
 agarioonline.org
 anon.allisons.org
 bing.allisons.org
+slate-the-manta-marine.allisons.org
 duck.alltutors.org
 jet.applesecurity.org
 *.asmallworldcup.org

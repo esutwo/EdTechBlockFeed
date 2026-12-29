@@ -679,6 +679,7 @@ sinceregrammar.stofcheck-ballinger.com	confirmed	different-servers-than-parent	y
 sirmathgood.art-motel.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 siryessir.srivaishnavam.org.au	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 sky.haze.bumon.ar	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+slate-the-manta-marine.allisons.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.3czyf26.ubernerden.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.5z9k68p.celticnorse.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 slate.7uuk497.20pack.com	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
