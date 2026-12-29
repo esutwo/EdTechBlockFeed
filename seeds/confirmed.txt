@@ -341,3 +341,8 @@ gremlin-child-studios.my.canva.site                       # Canva site titled "U
 instructure.storage.googleapis.com                        # GCS bucket named after Canvas's vendor serving an SVG foreignObject mirror loader
 ixlwork.storage.googleapis.com                            # GCS bucket named after IXL holding a Scramjet / bare-mux / gn-math / Selenite bundle
 poki.us.org                                               # Poki look-alike ("Unblocked for Free on Poki"); was blocked only via the josuha list, which no longer carries it
+# 2026-12-29 review: kept blocked after the game fingerprint disappeared
+arcade-1628.onrender.com                                  # 2026-12-29 review: "Arcade — party games with friends", a browser party-game app (client-rendered, so the fingerprint no longer matches)
+fththfdrhtddhtgr.b-cdn.net                                # 2026-12-29 review: random-named BunnyCDN zone posing as "Noahs Tutoring | Math", from a bypass video; now answers 403
+rgc.zone                                                  # 2026-12-29 review: Retro Games Center, a catalog of playable web ports and decompilations of console games
+whodrew.io                                                # 2026-12-29 review: dedicated online multiplayer drawing game ("Find the Fake Artist")

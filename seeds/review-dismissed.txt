@@ -376,3 +376,15 @@ ip:142.180.236.249                 # Bell Canada line running one operator's Wor
 instructure.storage.googleapis.com # kept blocked (seeds/confirmed.txt)
 ixlwork.storage.googleapis.com     # kept blocked (seeds/confirmed.txt)
 poki.us.org                        # kept blocked (seeds/confirmed.txt)
+# 2026-12-29 review
+arcade-1628.onrender.com           # 2026-12-29 review: kept blocked (seeds/confirmed.txt)
+fththfdrhtddhtgr.b-cdn.net         # 2026-12-29 review: kept blocked (seeds/confirmed.txt)
+rgc.zone                           # 2026-12-29 review: kept blocked (seeds/confirmed.txt)
+whodrew.io                         # 2026-12-29 review: kept blocked (seeds/confirmed.txt)
+ideaproof.io                       # 2026-12-29 review: AI startup-idea validator from a vibe-coded-apps list, not a game site
+tawjihi27.pages.dev                # 2026-12-29 review: Palestinian Tawjihi (high-school exam) study library, not a game site
+change.org                         # 2026-12-29 review: petition page asking to unblock Coolmath Games; major site, not a game site
+newsweek.com                       # 2026-12-29 review: news article about Coolmath Games; major news site
+politifact.com                     # 2026-12-29 review: fact-check article about Coolmath Games; not a game site
+semrush.com                        # 2026-12-29 review: SEO traffic report for coolmathgames.com; marketing tool, not a game site
+sporcle.com                        # 2026-12-29 review: established trivia-quiz site; not a bypass site, left to the FortiGates' web-filter categories
