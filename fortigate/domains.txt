@@ -498,6 +498,7 @@ princeton-tower-defense.vercel.app
 prismscience.vercel.app
 project-87xpi.vercel.app
 project-kpmm0.vercel.app
+ps-arcade.vercel.app
 quenq-jade.vercel.app
 re-pack-delta.vercel.app
 recessgames.vercel.app
@@ -4019,7 +4020,6 @@ sys-administrator.pages.dev
 sys-bio.pages.dev
 sysadministrator.pages.dev
 tank-trouble.pages.dev
-tawjihi27.pages.dev
 telegram-board-games.pages.dev
 temple-run-2.pages.dev
 temple-run2.pages.dev
@@ -6061,6 +6061,7 @@ theslope-game.github.io
 thestolentoas-max.github.io
 thetokendesk.github.io
 thevette67-yt.github.io
+thirstygithub.github.io
 thorgods1117.github.io
 time-shooter-game.github.io
 timeshooter-2online.github.io
@@ -6594,8 +6595,6 @@ rv2yr-kyaaa-aaaad-qgaga-cai.icp0.io
 rw65p-2aaaa-aaaad-qesuq-cai.icp0.io
 v3pzv-jaaaa-aaaad-qesoq-cai.icp0.io
 xzhoq-qiaaa-aaaag-ay4wa-cai.icp0.io
-*.ideaproof.io
-ideaproof.io
 *.igry.io
 igry.io
 *.imposketch.io
@@ -7781,6 +7780,8 @@ ubg100.net
 ubg911.net
 *.ubgames.net
 ubgames.net
+*.uglygames.net
+uglygames.net
 *.unblockedgames66.net
 unblockedgames66.net
 *.unblockedgames76.net
@@ -8792,6 +8793,7 @@ santa-cluck.oaken-deer-4977.chatgpt.site
 hold-the-lift.oklauuuuu.chatgpt.site
 changfeng-guizang.op7418.chatgpt.site
 afterlight-piscine-des-ormes.openai.chatgpt.site
+cathedral-walk.openai.chatgpt.site
 crystal-crash.pearly-haven-3558.chatgpt.site
 bull-tap-arena.proud-giant-2359.chatgpt.site
 velora-vol-musical.pulssart.chatgpt.site
