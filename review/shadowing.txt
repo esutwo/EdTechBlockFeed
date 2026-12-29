@@ -727,6 +727,7 @@ sparklygames.lgbt.sh	confirmed	cname->mutualstand2187.github.io	github:MutualSta
 sportsnight.bunkermap.co.uk	confirmed	different-servers-than-parent	youtube:3FfWE4k1hwA
 staging.7053dev.update.cyberspeedtech.accesscam.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 staging.capi.hgkf01001-fukuharakokihakami-sh1.camdvr.org	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+static1.squarespace.com	pending	different-servers-than-parent	youtube:oLq9lD20vtU
 stockbloc.ai.studio	confirmed	different-servers-than-parent	github-readme:punkpeye/awesome-remote-mcp-servers
 stopchangingbyod.cfcentral.org	confirmed	different-servers-than-parent	youtube:u1wni4sErDQ
 store.en.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"

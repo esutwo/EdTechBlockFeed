@@ -420,6 +420,7 @@ highway-racer.vercel.app
 highwayracer.vercel.app
 hill-climb-racing.vercel.app
 hollowknightunblocked.vercel.app
+hottogol.vercel.app
 html5-games.vercel.app
 html5-games-deploy.vercel.app
 html5-games-wheat.vercel.app
@@ -790,6 +791,8 @@ nyxeducation.blueprintdigital.ca
 tung.canadapowerline.ca
 guestlist.mridulmerges.ca
 hiring.phire.ca
+*.poptropi.ca
+poptropi.ca
 linewise.samandjen.ca
 mcoobpkglp.scarboroughgymelites.ca
 rogo.scarboroughgymelites.ca
@@ -1632,6 +1635,8 @@ lab.edizegemercan.com
 abba.edrivensports.com
 *.educationbluemoon.com
 educationbluemoon.com
+*.educatorstechnology.com
+educatorstechnology.com
 *.edymath.com
 edymath.com
 *.egamesarcade.com
@@ -1864,6 +1869,8 @@ gamesunblockedgames.com
 gameszur.com
 *.gametaffy.com
 gametaffy.com
+*.gametwiz.com
+gametwiz.com
 *.gamezebo.com
 gamezebo.com
 *.gamezipper.com
@@ -2407,6 +2414,7 @@ ixl-signin.onrender.com
 ixl-testingiframes.onrender.com
 minecraft-v1-8-8.onrender.com
 obscuregamingui.onrender.com
+partygrid.onrender.com
 pokigames.onrender.com
 retro-bowl-college.onrender.com
 schoology-alt.onrender.com
@@ -4910,6 +4918,7 @@ apstudy.github.io
 aquaparkio.github.io
 arbyusuf.github.io
 archix-ubg.github.io
+arkhe-youth.github.io
 arkierelly.github.io
 arnavaggarwal-dev.github.io
 ashton20271.github.io
@@ -8107,6 +8116,8 @@ classroom-6x.org
 classroom6x.org
 *.clickerheroes.org
 clickerheroes.org
+*.commonsensemedia.org
+commonsensemedia.org
 *.community-scripts.org
 community-scripts.org
 *.cookieclicker-unblocked.org
