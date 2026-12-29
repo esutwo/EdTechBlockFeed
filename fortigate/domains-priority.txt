@@ -212,6 +212,8 @@ xenon-emulator.netlify.app
 xiafei.netlify.app
 *.partygamehub.app
 partygamehub.app
+*.playfutbol.app
+playfutbol.app
 web.pocketparty.app
 *.prinxy.app
 prinxy.app
@@ -2566,6 +2568,8 @@ playschoolrun.com
 playshellshockers.com
 *.playshople.com
 playshople.com
+*.playshotle.com
+playshotle.com
 *.playsillylittlegames.com
 playsillylittlegames.com
 *.playskillslab.com
@@ -4360,6 +4364,8 @@ duckmath.games
 id.embark.games
 *.fable52.games
 fable52.games
+*.footyiq.games
+footyiq.games
 *.freepopular.games
 freepopular.games
 *.gd.games
@@ -4495,6 +4501,7 @@ poly2.benlaunches.icu
 watch.benlaunches.icu
 hba2335.adiwarna.id
 games.mjyoke1111.biz.id
+games.cultiv.id
 athyx.kutakutik.or.id
 example.panel.web.id
 playbox.web.id

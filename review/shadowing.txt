@@ -290,6 +290,7 @@ dgzfgfyfz.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:ht
 dirty.schillingcompanies.com	confirmed	different-servers-than-parent	youtube:5kPI_yUmBEI
 docs.bananagun.io	confirmed	different-servers-than-parent	github-readme:itgoyo/awesome-telegram
 docs.crllect.dev	confirmed	cname->proxdocs.pages.dev,different-servers-than-parent	github:crllect/ProxDocs
+docs.openclaw.ai	pending	different-servers-than-parent	github-readme:AIPMAndy/awesome-openclaw-skills-CN
 docs.zokogames.com	confirmed	different-servers-than-parent	redirect:zokogames.com
 dogey-dogcare.tehachapisportsmanclub.com	confirmed	different-servers-than-parent	youtube:nFO2y9n4Boc
 dogeys.sourcequote.org	confirmed	different-servers-than-parent	youtube:0Z5LJp0S8VQ

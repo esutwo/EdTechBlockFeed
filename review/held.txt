@@ -12,3 +12,6 @@ arcade-1628.onrender.com	2026-12-15	blocked, but the game fingerprint no longer 
 fththfdrhtddhtgr.b-cdn.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://fththfdrhtddhtgr.b-cdn.net	HTTP 403
 ideaproof.io	2026-12-22	blocked, but the game fingerprint no longer matches	https://Ideaproof.io	IdeaProof'
 rgc.zone	2026-12-15	blocked, but the game fingerprint no longer matches	https://rgc.zone/decomplist/index.html	https://rgc.zone/decomplist/index.html HTTP 200 title='Web-порты и декомпиляции — Retro Games Center'
+sporcle.com	2026-12-29	sporcle.com is a top-10000 site (Tranco #6022); confirm manually	https://www.sporcle.com/games/category/soccer	https://www.sporcle.com/games/subcategory/soccer title='Soccer Quizzes and Games' strong=[] weak=['games', 'leaderboard', 'minecraft', 'pokemon'] proxy=[]
+tawjihi27.pages.dev	2026-12-21	blocked, but the game fingerprint no longer matches	https://tawjihi27.pages.dev	https://tawjihi27.pages.dev HTTP 200 title='مكتبة التوجيهي الفلسطيني'
+whodrew.io	2026-12-15	blocked, but the game fingerprint no longer matches	https://whodrew.io/	Find the Fake Artist'
