@@ -388,3 +388,24 @@ newsweek.com                       # 2026-12-29 review: news article about Coolm
 politifact.com                     # 2026-12-29 review: fact-check article about Coolmath Games; not a game site
 semrush.com                        # 2026-12-29 review: SEO traffic report for coolmathgames.com; marketing tool, not a game site
 sporcle.com                        # 2026-12-29 review: established trivia-quiz site; not a bypass site, left to the FortiGates' web-filter categories
+anotherbuild.itch.io               # 2026-12-30 review: itch.io game page from a cozy-games list; major platform left to the FortiGates' Games category (same as earlier itch.io items)
+beamish-lokum-1df263.netlify.app   # 2026-12-30 review: "SurePush" EMS drug-protocol reference app from a vibe-coded-apps list, not a game site
+boomcreators.com                   # 2026-12-30 review: "coming soon" creator marketplace; no game or proxy content found
+cdn:gh/Jxoj/SuperUser/singlefile/index.html   # 2026-12-30 review: SuperUser Scramjet proxy; owner gh/Jxoj already blocked at owner level on every mirror
+cdn:gh/fidgetsetc/fileexplorer/index.html   # 2026-12-30 review: Scratch-packaged project; owner gh fidgetsetc already in cdn-owners-block.txt
+ev.freetls.fastly.net              # 2026-12-30 review: shared Fastly hostname now serving an expired-domain parking page; fastly.net is a platform
+ev.global.ssl.fastly.net           # 2026-12-30 review: same Fastly hostname (other TLS name), now an expired-domain parking page
+nexkinproblog.com                  # 2026-12-30 review: tech blog with articles about unblocked games; no embedded games or proxy
+crossy-roadgame.com                # 2026-12-30 review: kept blocked (seeds/confirmed.txt)
+miniwebgames.com                   # 2026-12-30 review: kept blocked (seeds/confirmed.txt)
+duckcraft.top                      # 2026-12-30 review: kept blocked (seeds/confirmed.txt)
+pip-games.vercel.app               # 2026-12-30 review: kept blocked (seeds/confirmed.txt)
+course.tashihaig.com               # 2026-12-30 review: kept blocked (seeds/confirmed.txt)
+history.ricas.eu                   # 2026-12-30 review: kept blocked (seeds/confirmed.txt)
+selene-mirror-1.s3.amazonaws.com   # 2026-12-30 review: kept blocked (seeds/confirmed.txt)
+dfffffgwsrfrg.b-cdn.net            # 2026-12-30 review: kept blocked (seeds/confirmed.txt)
+dfgvsdfg.b-cdn.net                 # 2026-12-30 review: kept blocked (seeds/confirmed.txt)
+frdsgsrg.b-cdn.net                 # 2026-12-30 review: kept blocked (seeds/confirmed.txt)
+kfmsdkm.b-cdn.net                  # 2026-12-30 review: kept blocked (seeds/confirmed.txt)
+learnspace9.b-cdn.net              # 2026-12-30 review: kept blocked (seeds/confirmed.txt)
+quizpractice.b-cdn.net             # 2026-12-30 review: kept blocked (seeds/confirmed.txt)
