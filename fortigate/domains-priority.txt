@@ -991,6 +991,8 @@ slate.7uuk497.20pack.com
 247solitaire.com
 *.360playzone.com
 360playzone.com
+*.50-game.com
+50-game.com
 *.55gms.com
 55gms.com
 *.66unblocked.com
@@ -1502,8 +1504,6 @@ cookieduck.com
 coolbrnd.com
 *.coolmath.com
 coolmath.com
-*.coolmathcoolgames.com
-coolmathcoolgames.com
 *.coolmathgames.com
 coolmathgames.com
 *.coolmathgameskids.com
@@ -1863,6 +1863,8 @@ gamesdisney.com
 gamesdizi.com
 *.gamesgames.com
 gamesgames.com
+*.gamesorion.com
+gamesorion.com
 unblocked-games.gamesroid.com
 *.gamesunblockedgames.com
 gamesunblockedgames.com
@@ -2117,6 +2119,8 @@ justbuild-lol.com
 justgames.com
 *.justplayweb.com
 justplayweb.com
+*.justthewindgame.com
+justthewindgame.com
 slate.fy5ehrm.kawa-kun.com
 *.kbhgames.com
 kbhgames.com
@@ -2393,6 +2397,7 @@ officegamehour.com
 *.ofogames.com
 ofogames.com
 alga.ohbah.com
+game.ohmao.com
 games.okhten.com
 *.okonaonline.com
 okonaonline.com
@@ -5460,6 +5465,7 @@ its-onyx.github.io
 itsdorianlol.github.io
 itznisila.github.io
 itzpulsev2.github.io
+ivark.github.io
 jacksmith-unblocked.github.io
 jackvibez.github.io
 jacob257.github.io
@@ -6556,8 +6562,6 @@ unblockedgameswtf.gitsites.io
 gladihoppers.io
 *.globlegame.io
 globlegame.io
-*.granny-game.io
-granny-game.io
 *.granny-games.io
 granny-games.io
 *.grannyfree.io
@@ -8997,6 +9001,7 @@ aug66.mathematicsgcseguide.co.uk
 pastpapergenie.co.uk
 *.stickmanhooks.co.uk
 stickmanhooks.co.uk
+slop.tradingstack.co.uk
 *.unblockedgamespremium.co.uk
 unblockedgamespremium.co.uk
 *.gamehood.uk

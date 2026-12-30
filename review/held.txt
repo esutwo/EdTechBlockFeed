@@ -8,3 +8,16 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+anotherbuild.itch.io	2026-12-30	itch.io is a top-10000 site (Tranco #703); confirm manually	https://anotherbuild.itch.io/rob-a-dragon	https://anotherbuild.itch.io/rob-a-dragon title='Rob a Dragon by AnotherBuild' strong=[] weak=['games', 'play now', 'slope'] proxy=[]
+boomcreators.com	2026-12-16	blocked, but the game fingerprint no longer matches	https://boomcreators.com/	https://boomcreators.com/ HTTP 200 title='BOOM Creators &#8211; Multi-vendor marketplace'
+cdn:gh/Jxoj/SuperUser/singlefile/index.html	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/Jxoj/SuperUser@main/singlefile/index.html	https://cdn.jsdelivr.net/gh/Jxoj/SuperUser@main/singlefile/index.html HTTP 200 title=''
+cdn:gh/fidgetsetc/fileexplorer/index.html	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/fidgetsetc/fileexplorer@main/index.html	https://cdn.jsdelivr.net/gh/fidgetsetc/fileexplorer@main/index.html HTTP 200 title=''
+course.tashihaig.com	2026-12-22	blocked, but the game fingerprint no longer matches	https://course.tashihaig.com	HTTP 403
+crossy-roadgame.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://crossy-roadgame.com/	HTTP 403
+dfffffgwsrfrg.b-cdn.net	2026-12-16	blocked, but the game fingerprint no longer matches	https://dfffffgwsrfrg.b-cdn.net	HTTP 403
+dfgvsdfg.b-cdn.net	2026-12-16	blocked, but the game fingerprint no longer matches	https://dfgvsdfg.b-cdn.net	HTTP 403
+duckcraft.top	2026-12-15	blocked, but the game fingerprint no longer matches	https://duckcraft.top/	https://d1kxq06raqfnaw.cloudfront.net/map/duckcraft-world HTTP 200 title='Duckcraft World - Galatrix'
+ev.freetls.fastly.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://ev.freetls.fastly.net/	https://ev.freetls.fastly.net/ HTTP 200 title=''
+ev.global.ssl.fastly.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://ev.global.ssl.fastly.net/	https://ev.global.ssl.fastly.net/ HTTP 200 title=''
+frdsgsrg.b-cdn.net	2026-12-16	blocked, but the game fingerprint no longer matches	https://frdsgsrg.b-cdn.net	HTTP 403
+history.ricas.eu	2026-12-22	blocked, but the game fingerprint no longer matches	https://history.ricas.eu	HTTP 403

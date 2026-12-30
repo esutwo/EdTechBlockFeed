@@ -59,14 +59,14 @@ new mystery unblocker	49
 mystery unblocker websites links	47
 new mystery unblocker websites	47
 unblocker websites links unblocked	47
-free unblocked	38
+free unblocked	39
 chromebook gaming	36
+free unblocked games	35
 links for school	35
 school chromebook gaming	35
-free unblocked games	34
 school chromebook games	34
+3 free unblocked games	32
 school chromebook gaming browsing	32
-3 free unblocked games	31
 unblocked games website	28
 unblocked game	27
 chromebook gaming browsing etc	25
@@ -80,15 +80,15 @@ play at school	21
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
-UCj7OncPzm-B2TLUiu4P4Hsw	36	2026-12-29	Yakton Games
+UCj7OncPzm-B2TLUiu4P4Hsw	37	2026-12-30	Yakton Games
 UCm3HqPQ4kLEpOwjUxinnFPA	36	2026-12-28	Dr Niki
-UCAV2yhlqJIod-WXIsXbpBkw	31	2026-12-29	Halcyon
-UC56NNsXxRLgiAwkzgzl2rJA	23	2026-12-27	RandomNoobWasTaken
-UCY1l4dll-5eJLywZLwJo3ow	22	2026-12-29	Xcloud (Ink Network)
+UCAV2yhlqJIod-WXIsXbpBkw	32	2026-12-30	Halcyon
+UC56NNsXxRLgiAwkzgzl2rJA	24	2026-12-30	RandomNoobWasTaken
+UCY1l4dll-5eJLywZLwJo3ow	23	2026-12-30	Xcloud (Ink Network)
+UChAvouvNO2X1OD6HQ4qM5Vw	21	2026-12-30	Liarcade
 UCpo2WYwG2Xge-1nfuVb8Tbw	20	2026-12-29	Larp Legend
 UCqyOPt6_GI7KECgzcOuyNig	19	2026-12-28	Rusty Lab
 UCW7-y5r0IrqTOTPGIMQTh6A	18	2026-12-29	Historias Mafiosas
-UChAvouvNO2X1OD6HQ4qM5Vw	18	2026-12-29	Liarcade
 UCzd54wNuNpnFLGK4zsaM6cw	18	2026-12-29	MiniViral
 UC1huXyQF0nXQqdlM8Zxy00g	17	2026-12-29	Cromebook 1
 UCKq_bSh9ZFERcv6YVPWdE_Q	17	2026-12-15	caynine
@@ -100,10 +100,10 @@ UC90B1DjihRKajJ3AzBpGWeA	15	2026-12-29	Orbital Games
 UCFPONDHyefpy0rQx3jWAqQw	15	2026-12-29	LIGHTSPEED ZONE
 UCMN7quPhlO_GuN5YA4nmpvg	15	2026-12-15	Unblock Site
 UCSYYL7wIE0zC0P8mEir_CUQ	15	2026-12-29	crypto analysis live  
+UCrKXHzMylZnNPcIRF2MoebQ	15	2026-12-30	Luck44🍀gvmt
 UC6-RMWEX33q2Jqp5WG_TtKg	14	2026-12-29	Dera
 UCLDQA3YABup_PkBPc9VQDkQ	14	2026-12-29	WireKaz - Best unblocked games 
 UCLH7CW_bO-wd0kY_Arqi1Dw	14	2026-12-26	Lorithm
-UCrKXHzMylZnNPcIRF2MoebQ	14	2026-12-22	Luck44🍀gvmt
 UC6u6TM1sfl_gKwkJOnTaOnw	13	2026-12-15	Unblocked Games Classroom
 UCKB5H7PogGR1--lOlQk6KjQ	13	2026-12-29	cryptohit
 UCZtAt6R2VUzNw4NqS_dqE2w	13	2026-12-24	Secret Games
@@ -120,13 +120,13 @@ UCCSvKT14g-wgydKV8L36AEQ	10	2026-12-17	square hippo
 UCTfPtnKzvF4RqXOLCfvpUeA	10	2026-12-28	HH GRACE
 UCY4ckQfEbZNOvPHghhAuO4w	10	2026-12-29	RAJxINFINITExAURA
 UCZC4S0b7FJKq7DWRw-xCJwA	10	2026-12-29	Fatima Mails
+UCdZTRJV5PL2etkuJgLVt1Mw	10	2026-12-30	Infinitian Official
 UCiCWHHXzUZNlw236ee43dHw	10	2026-12-28	Sk Techh
 UCnE2iGXPlsgJJnvZscD3TYA	10	2026-12-15	AIGAMESNET
 UCv2E5ffNxHmxtUvj_lssWgQ	10	2026-12-22	offaniche
 UC7p7x4e5EFtblmqQe3smvRA	9	2026-12-21	Unblocked Arcade
 UCNKT5aZqeeF5UzHHwAWHVvg	9	2026-12-23	MightBePurge
 UCdGQD7mMhSc2pBbfMVdpKiA	9	2026-12-26	Duckmath Games
-UCdZTRJV5PL2etkuJgLVt1Mw	9	2026-12-29	Infinitian Official
 UCgP0qBMt1XMHPMY-vlHBYxg	9	2026-12-19	TeddiTechz
 UCrn27wbkGa_32-APv4EzZxQ	9	2026-12-23	Canguro Math
 UCt-iXMS-Ejs2LBsTQAlfdpg	9	2026-12-24	hansonitizer
@@ -198,6 +198,11 @@ UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 # Videos removed after the collector read them (deleted, private or taken down).
 # Their links were already handed to the filters.
 # removed	video_id	first_seen	channel_id	title	hosts
+2026-12-30	mqUYXgpufq4	2026-12-28	UCYWn_o390F4inJZeMZncU9Q	Best unblocked games for school 2026	elffix.com
+2026-12-30	kbQYJ8ZK1GI	2026-12-28	UCYWn_o390F4inJZeMZncU9Q	how to unlock your school cromebook	elffix.com
+2026-12-30	eN011jhsc8I	2026-12-28	UCYWn_o390F4inJZeMZncU9Q	40+ Unblocked Links | Cherri + Aether	elffix.com
+2026-12-30	THa9I6R2Wic	2026-12-28	UCYWn_o390F4inJZeMZncU9Q	How To Unblock All Websites On A School Chromebook	elffix.com
+2026-12-30	6r7Ef78Ico4	2026-12-28	UCYWn_o390F4inJZeMZncU9Q	How To Unblock All Websites On A School Chromebook	elffix.com
 2026-12-29	za8t3bUv7cc	2026-12-28	UCYWn_o390F4inJZeMZncU9Q	100+ New Random Working Unblockers 2026	elffix.com
 2026-12-29	x8TOuBQDf_k	2026-12-28	UCW5l0GTsoIS59wwNT8I3fTw	02   18 December 2026	
 2026-12-26	vpM9MqPLelM	2026-12-25	UCb7rllTPaHB2VGOylr0NvnQ	New Mystery Unblocker Websites Links - Unblocked Websites For School Chromebook 2026 new	cedarprep.s3.amazonaws.com deskhaven.z13.web.core.windows.net is16ed1f.z13.web.core.windows.net is720408.z13.web.core.windows.net maplelearn.s3.amazonaws.com notelark.z13.web.core.windows.net quillnest.z13.web.core.windows.net s3.amazonaws.com south-focus-mcgtys.s3.dualstack.us-west-1.amazonaws.com tungmath.s3.amazonaws.com tungmath.s3.us-east-1.amazonaws.com
