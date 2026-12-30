@@ -170,6 +170,7 @@ bing.allisons.org	confirmed	different-servers-than-parent	aggregator:https://raw
 bins.verymad.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 bird.hijaxdesigns.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 bite.svmblocker.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+blackjack.cardplay.life	pending	cname->dthblackjack.netlify.app,different-servers-than-parent	github-readme:agustinustheo/awesome-threejs-games
 blackmoon.blackstaropal.org	confirmed	different-servers-than-parent	youtube:yrStWDAW_zQ
 bled.argusdenshi.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 blew.carcano.me	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -292,6 +293,7 @@ dgzfgfyfz.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:ht
 dirty.schillingcompanies.com	confirmed	different-servers-than-parent	youtube:5kPI_yUmBEI
 docs.bananagun.io	confirmed	different-servers-than-parent	github-readme:itgoyo/awesome-telegram
 docs.crllect.dev	confirmed	cname->proxdocs.pages.dev,different-servers-than-parent	github:crllect/ProxDocs
+docs.gamepush.com	confirmed	different-servers-than-parent	github-readme:cy3329520/awesome-html5-game-portals
 docs.openclaw.ai	pending	different-servers-than-parent	github-readme:AIPMAndy/awesome-openclaw-skills-CN
 docs.zokogames.com	confirmed	different-servers-than-parent	redirect:zokogames.com
 dogey-dogcare.tehachapisportsmanclub.com	confirmed	different-servers-than-parent	youtube:nFO2y9n4Boc
@@ -400,6 +402,7 @@ gradebookmaster.thebrittainlawfirm.com	confirmed	different-servers-than-parent	y
 grames.jogr.tech	confirmed	different-servers-than-parent	github:joshgrul/grames
 greenlight.tanenbaumchat.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 greenlightrooms.melandbri.net	confirmed	different-servers-than-parent	youtube:Vl7tXzn5I2s
+greenroute.ai.studio	pending	different-servers-than-parent	github-readme:agustinustheo/awesome-threejs-games
 grove.cloud.suliaotongwang.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 gsigdigs.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 gsyostos9t.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -440,6 +443,7 @@ jl9ggw4b9j.jacqandwillwentupthehill.com	confirmed	different-servers-than-parent	
 jzxgm.tozsugianto.com	confirmed	different-servers-than-parent	youtube:0QWi8UAr2gA
 kaito-7.googleapis.hospitaldelninodif.gob.mx	confirmed	different-servers-than-parent	urlscan:filename:"epoxy/index.mjs"
 keepcontent.gd1code.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+kicker.kletse.dev	pending	cname->kicker-5oj.pages.dev,different-servers-than-parent	github-readme:agustinustheo/awesome-blood-games
 kisida-u-1.hospitaldelninodif.gob.mx	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 kite.catnode.de	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
 kite.hciledcloud.com	confirmed	different-servers-than-parent	youtube:5fAwBDifDwk
@@ -595,6 +599,7 @@ play.mint.gg	confirmed	different-servers-than-parent	github:mintdotgg/mint-playg
 play.woodle.today	confirmed	cname->d244qxv724hj4j.cloudfront.net,different-servers-than-parent	github-readme:ryviuszero/awesome-daily-games
 playbull.stockfun.net	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
 playdeck.omsingh.me	confirmed	different-servers-than-parent	github:omsingh02/playdeck
+playlet.bloodpkgs.org	pending	cname->bbarker.github.io,different-servers-than-parent	github-readme:agustinustheo/awesome-blood-games
 pleasejoin.onehourmarriage.com	confirmed	different-servers-than-parent	youtube:Vl7tXzn5I2s
 poemspractice.atlconsultings.com	confirmed	different-servers-than-parent	youtube:h_OgHGklLRo
 portal.eu.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
@@ -936,6 +941,7 @@ work.raps.net.au	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 work.webinfinite.com	confirmed	different-servers-than-parent	youtube:SOwjId8XOt0
 worship.sarkargroup.asia	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
 wp.nmyjjas.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+wushan.kw-aigc.cn	pending	cname->kevinyoung-kw.github.io,different-servers-than-parent	github-readme:agustinustheo/awesome-threejs-games
 ww19.unblocked66.games	confirmed	different-servers-than-parent	redirect:unblocked66.games
 wwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 x5kzw0j7k1.shadowsushi.com	confirmed	different-servers-than-parent	youtube:0QWi8UAr2gA
@@ -996,3 +1002,4 @@ slpssupersearch.com	3	frogiee.slpssupersearch.com math.slpssupersearch.com rexpl
 nanashi.site	3	ihwvutsrqponmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site profundis-wildcard-d842c0ed7ae7637ed214a474ec1eed73.shadow.nanashi.site tonmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site
 allsafevideo.com	3	purz9dmi.allsafevideo.com readingclass.allsafevideo.com v94h4qd5tc.allsafevideo.com
 govt.hu	3	taxes.govt.hu xn--qcka1pmc0174d7wta.govt.hu xn--sg4a9a4a5j3i.govt.hu
+com.np	3	tung.dipendrapokharel.com.np tung.qualitypaperindustries.com.np vespera.sijanbhandari.com.np

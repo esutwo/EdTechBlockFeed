@@ -267,6 +267,7 @@ backend-games-oddlatent.vercel.app
 bitcade-six.vercel.app
 bitlife-india.vercel.app
 blacksite-sable.vercel.app
+blaze-tau.vercel.app
 bloxcraft.vercel.app
 bloxcraftubg.vercel.app
 bloxorz-unblocked.vercel.app
@@ -500,6 +501,7 @@ project-87xpi.vercel.app
 project-kpmm0.vercel.app
 ps-arcade.vercel.app
 quenq-jade.vercel.app
+raphael-drive.vercel.app
 re-pack-delta.vercel.app
 recessgames.vercel.app
 resent4-0.vercel.app
@@ -1845,6 +1847,7 @@ gamemonetize.com
 gamepakin.com
 *.gamepix.com
 gamepix.com
+docs.gamepush.com
 *.gameravv.com
 gameravv.com
 *.gamerdam.com
@@ -2119,6 +2122,8 @@ justgames.com
 justplayweb.com
 *.justthewindgame.com
 justthewindgame.com
+*.k8sgames.com
+k8sgames.com
 slate.fy5ehrm.kawa-kun.com
 *.kbhgames.com
 kbhgames.com
@@ -2331,6 +2336,7 @@ msgameonline.com
 multiplayer-quiz.com
 *.multiplayeragent.com
 multiplayeragent.com
+games.musaddiqr.com
 ll7xmnhzsw.my-ns.com
 *.mygamecloset.com
 mygamecloset.com
@@ -2522,6 +2528,8 @@ playcladder.com
 playclassroom6x.com
 *.playdailychase.com
 playdailychase.com
+*.playdailynow.com
+playdailynow.com
 *.playdica.com
 playdica.com
 *.playdisorderly.com
@@ -3826,6 +3834,7 @@ our-games.pages.dev
 ovo2.pages.dev
 ovogame2.pages.dev
 ovogameunblocked.pages.dev
+pacific-flight-lab.pages.dev
 pacman-google.pages.dev
 pacman-online.pages.dev
 pacman-unblocked.pages.dev
@@ -4175,6 +4184,7 @@ two-seouls.foliyo.workers.dev
 wirestone-park.helpful-learning.workers.dev
 airport-live.jaydrao215.workers.dev
 kestrel-open-skies.kestrelstudios.workers.dev
+blood-watch.kit-langton.workers.dev
 nexus-games.metricsmedia.workers.dev
 cozy-farm-mmo.musen-ai-9527.workers.dev
 pixel-isle.musen-ai-9527.workers.dev
@@ -4184,6 +4194,7 @@ nexaplay.online-nexaplay.workers.dev
 theunblockedinitiative.p2pgames.workers.dev
 gotok-beta.parepmah000.workers.dev
 titanic.polyworld.workers.dev
+blood-games.pranavdhabale.workers.dev
 bloxcraft-ubg-worker-js.rnkiddo.workers.dev
 thegoat.rnkiddo.workers.dev
 cloudgamer.sansiscool58170.workers.dev
@@ -4476,6 +4487,8 @@ cloudgames.gg
 crazygames.gg
 *.dmnshd.gg
 dmnshd.gg
+*.gameghost.gg
+gameghost.gg
 *.ito.gg
 ito.gg
 *.micdrop.gg
@@ -4898,6 +4911,7 @@ aleksandr-litvinenko.github.io
 alexalesha.github.io
 alexanderdavies1st.github.io
 alexthegoat67-alt.github.io
+algovaultai.github.io
 algraculture.github.io
 amanbyte1.github.io
 amazingcoder86.github.io
@@ -5160,6 +5174,7 @@ defnotgames.github.io
 dengkai666666.github.io
 deskywesky.github.io
 devdynaf.github.io
+dhanushnehru.github.io
 dhyeybg.github.io
 dhyeytheeaglercrafter.github.io
 dinosaur-game-online.github.io
@@ -5542,6 +5557,7 @@ lazyguyy.github.io
 learn-to-fly-unblocked.github.io
 legalizenuclearbombs5.github.io
 lenodrips-create.github.io
+leoawen.github.io
 lesliedaft.github.io
 leveldevil-unblocked.github.io
 leveldevil2.github.io
@@ -5650,6 +5666,7 @@ nerdle-online.github.io
 nettleweb.github.io
 new-retro-bowl-36.github.io
 new66ez.github.io
+neyu703.github.io
 nezza.github.io
 nicknookneo.github.io
 nicosucksatamongus.github.io
@@ -8560,6 +8577,8 @@ worldcupgames.org
 zohoho.org
 *.messcraft.ovh
 messcraft.ovh
+*.paste.page
+paste.page
 whm.as.104-243-38-18.plesk.page
 dev.xcsvsadmin.au.104-243-38-18.plesk.page
 whm.dev.ea.104-243-38-18.plesk.page
