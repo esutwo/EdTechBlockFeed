@@ -168,6 +168,7 @@ bike.flyredwing.ru	confirmed	different-servers-than-parent	aggregator:https://ra
 bile.heliumcola.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 bing.allisons.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 bins.verymad.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+bio.dannialima.com	pending	different-servers-than-parent	github-readme:DanniaLima/gamecorner
 bird.hijaxdesigns.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 bite.svmblocker.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 blackjack.cardplay.life	pending	cname->dthblackjack.netlify.app,different-servers-than-parent	github-readme:agustinustheo/awesome-threejs-games
@@ -375,6 +376,7 @@ fyxogsit.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:htt
 games.abdullahbinfahad.info	confirmed	cname->abdullahbinfahad.github.io	github:abdullahbinfahad/Online-Fun-Games
 games.aiandsons.io	confirmed	different-servers-than-parent	github:LEnc95/games.aiandsons.io
 games.beginnersblog.org	confirmed	different-servers-than-parent	github-readme:JackChen-me/awesome-gpt-6.3-astra-games
+games.dannialima.com	confirmed	cname->dannialima.github.io,different-servers-than-parent	github:DanniaLima/gamecorner
 games.duodev.in	confirmed	different-servers-than-parent	github-readme:drewbitt/browser-game-night
 games.mynewwish.com	confirmed	different-servers-than-parent	github:MyNewWish/games
 games.no7z.com	confirmed	different-servers-than-parent	github:no7z/awesome-rebuilt-games

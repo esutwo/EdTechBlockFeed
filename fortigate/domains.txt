@@ -1541,6 +1541,7 @@ axjcou67ax5a.compat.objectstorage.us-sanjose-1.oci.customer-oci.com
 dailiesplay.com
 *.dailyorbs.com
 dailyorbs.com
+games.dannialima.com
 *.dartwords.com
 dartwords.com
 estra.daterchips.com
@@ -5056,6 +5057,7 @@ bubbleshooter-unblocked.github.io
 build-now-gg.github.io
 bulletforceonline.github.io
 bulletforceunblocked.github.io
+bumblefuzzz.github.io
 bunnelldp-sketch.github.io
 buraks1990.github.io
 burritobison.github.io
@@ -5179,6 +5181,7 @@ deepseekv4opencode.github.io
 deezlightlysaltednuts-bot.github.io
 defnotgames.github.io
 dengkai666666.github.io
+deoweb.github.io
 deskywesky.github.io
 devdynaf.github.io
 dhanushnehru.github.io
@@ -5264,6 +5267,7 @@ eggycarunblocked76.github.io
 ehassan256417-afk.github.io
 elgharibakram-star.github.io
 elhemsho.github.io
+elirulzetheoriginal.github.io
 ellieeet123.github.io
 emanperson.github.io
 emjay045.github.io
@@ -5454,6 +5458,7 @@ iammister1.github.io
 ice-wallo-come.github.io
 icrausxiii5513.github.io
 icycleunblocked.github.io
+idkwhattoputherebecauseiamdev.github.io
 idkwhattouseasausername.github.io
 idle-ants.github.io
 idle-breakout.github.io
@@ -5463,6 +5468,8 @@ idlebreakoutunblocked.github.io
 idledice.github.io
 idleminingempire.github.io
 idlestartuptycoonunblocked.github.io
+idontlikeproxies.github.io
+ieatsharksforbreakfast.github.io
 ihatecamouflage.github.io
 iker3329.github.io
 immcrab.github.io
@@ -5530,6 +5537,7 @@ kaid666666.github.io
 kaloodinaz.github.io
 karlzer.github.io
 katherinebernstein.github.io
+katsugachi.github.io
 kaushalmeena.github.io
 kbhgamesonline.github.io
 kbrown102.github.io
@@ -5537,6 +5545,8 @@ kdevarasetty7.github.io
 kenfin777.github.io
 kenlaufy.github.io
 keremcaliskann.github.io
+kevinyoung-kw.github.io
+kevsbuilds.github.io
 keyelifeai.github.io
 kiayodo.github.io
 kids-sudo.github.io
@@ -5600,6 +5610,7 @@ mattkienholz.github.io
 mboowaalizaid4-boop.github.io
 mcphq.github.io
 megabanana23.github.io
+megamind45.github.io
 megpurkis-cpu.github.io
 meharajm.github.io
 mewo010.github.io
@@ -5730,8 +5741,10 @@ ovoclassic-pro.github.io
 ovoclassicpro.github.io
 ovounblocked.github.io
 ovounblocked-game.github.io
+p0pgames.github.io
 pacman-games.github.io
 pacmanunblocked.github.io
+pandausa1453.github.io
 papas-bakeria-unblocked.github.io
 papas-freezeria-online.github.io
 papasfreezeria.github.io
@@ -5755,7 +5768,9 @@ penguinlikescode1010101.github.io
 pequalsnp-team.github.io
 phexus23.github.io
 picklekid31.github.io
+pie-software-dev.github.io
 pietroppeter.github.io
+pigg0twin.github.io
 pixel-shooter.github.io
 pixelwarfareio.github.io
 pizza-edition-unblocked.github.io
@@ -5787,9 +5802,12 @@ populardoodlegames.github.io
 portlandhodl.github.io
 prasenjit2010.github.io
 prateek121.github.io
+pretzer25.github.io
 pring-site.github.io
+pringlescan1.github.io
 progamerx4458.github.io
 project-nelsonreborn.github.io
+projjoshamaru.github.io
 promptpages.github.io
 proxiious.github.io
 psychard.github.io
@@ -5879,6 +5897,7 @@ rycellgames.github.io
 s2reetyt-png.github.io
 s85gamer.github.io
 sacul-6.github.io
+sadaxolotl.github.io
 saibzubayr8-debug.github.io
 saku-network.github.io
 salamsprograms.github.io
@@ -5898,6 +5917,7 @@ seagulgames.github.io
 senpailord.github.io
 seraph-games.github.io
 serpgames.github.io
+sewonzion86.github.io
 shahryartariq.github.io
 shahzaib2014khan1-hue.github.io
 shajhgsjhgajshgkjajasfhlkahlalfd.github.io
@@ -5919,6 +5939,7 @@ sirpeep.github.io
 sketchy426.github.io
 skibiditoiletonline.github.io
 skiingbeast2025.github.io
+skoopplayz.github.io
 skribbl-io-game.github.io
 skythenerd.github.io
 slope-3-game.github.io
@@ -6035,6 +6056,7 @@ superliquidsoccer.github.io
 superliquidsoccer-online.github.io
 superliquidsoccer-pro.github.io
 supermario-game.github.io
+superreactor.github.io
 superswatted.github.io
 supertornadoio.github.io
 svyatcave-crypto.github.io
@@ -6066,6 +6088,7 @@ templerun2unblocked.github.io
 templerungames.github.io
 templeruntopvaz.github.io
 templerununblocked.github.io
+testaccountu98.github.io
 tgs-tgm.github.io
 thanhtq2701-alt.github.io
 tharun9772.github.io
@@ -7776,6 +7799,8 @@ racinglimits.net
 retrobowls.net
 *.retrobowlunblocked.net
 retrobowlunblocked.net
+*.rfort.net
+rfort.net
 *.run3unblocked.net
 run3unblocked.net
 tutorhelpdesk.seburn.net
@@ -7930,6 +7955,8 @@ classplay.online
 classroom6x.online
 *.crazy-games.online
 crazy-games.online
+*.deep-seated-signal.online
+deep-seated-signal.online
 *.dragonballbt3.online
 dragonballbt3.online
 *.drivemadunblocked.online
