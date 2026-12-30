@@ -21,3 +21,10 @@ ev.freetls.fastly.net	2026-12-15	blocked, but the game fingerprint no longer mat
 ev.global.ssl.fastly.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://ev.global.ssl.fastly.net/	https://ev.global.ssl.fastly.net/ HTTP 200 title=''
 frdsgsrg.b-cdn.net	2026-12-16	blocked, but the game fingerprint no longer matches	https://frdsgsrg.b-cdn.net	HTTP 403
 history.ricas.eu	2026-12-22	blocked, but the game fingerprint no longer matches	https://history.ricas.eu	HTTP 403
+kfmsdkm.b-cdn.net	2026-12-16	blocked, but the game fingerprint no longer matches	https://kfmsdkm.b-cdn.net/	HTTP 403
+learnspace9.b-cdn.net	2026-12-02	blocked, but the game fingerprint no longer matches	https://learnspace9.b-cdn.net	HTTP 403
+miniwebgames.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://miniwebgames.com/	HTTP 403
+nexkinproblog.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://nexkinproblog.com/	https://nexkinproblog.com/ HTTP 200 title='Nexkinpro Blog'
+pip-games.vercel.app	2026-12-15	blocked, but the game fingerprint no longer matches	https://pip-games.vercel.app/	https://pip-games.vercel.app/ HTTP 200 title='pip install games: chess, backgammon, sudoku and more'
+quizpractice.b-cdn.net	2026-12-02	blocked, but the game fingerprint no longer matches	https://quizpractice.b-cdn.net	HTTP 403
+selene-mirror-1.s3.amazonaws.com	2026-12-23	blocked, but the game fingerprint no longer matches	https://selene-mirror-1.s3.amazonaws.com/index.html	https://selene-mirror-1.s3.amazonaws.com/index.html HTTP 200 title='Sixty Leaves: focus timer and to-do list'

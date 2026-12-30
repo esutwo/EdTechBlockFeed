@@ -828,8 +828,6 @@ gamecenterhub.cc
 *.homeworkhelp.cc
 homeworkhelp.cc
 client.knockback.cc
-*.paperio.cc
-paperio.cc
 *.sciencenews.cc
 sciencenews.cc
 *.selenite.cc
@@ -2351,8 +2349,6 @@ nargames.com
 nastolkionline.com
 *.nealfun-unblocked.com
 nealfun-unblocked.com
-*.nemoplay.com
-nemoplay.com
 *.neongamewall.com
 neongamewall.com
 *.nettleweb.com
@@ -8478,8 +8474,6 @@ ynlfqehb.stmpreschool.org
 subwaysurfersgame.org
 *.subwaysurfersunblocked.org
 subwaysurfersunblocked.org
-*.superliquidsoccer.org
-superliquidsoccer.org
 *.supermarket-simulator.org
 supermarket-simulator.org
 *.supersmashflash.org
