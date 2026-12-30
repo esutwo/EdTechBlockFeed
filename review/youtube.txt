@@ -147,13 +147,13 @@ UC3VeRAtdJMjvVzpezE4UbzA	6	2026-12-29	Freaky Play
 UCLQn6HK6qpx9CVByELoR80Q	6	2026-12-19	AWS unblocked 
 UCbGyY8RetTq7XUolpjITRMw	6	2026-12-30	JEROX GAMING
 UCcDBokDZCw0twwpwTqSINAw	6	2026-12-18	Totally Science
+UCd4cdTMkm77RD3Y9byGaqCg	6	2026-12-30	ARIS FF
 UCyB-aAIGV4M1uLb9oTxALdA	6	2026-12-27	LoganUBG
 UC51uj1OPvyMjxkfOXqcx7xA	5	2026-12-17	cromebook 1
 UC9BkYZ6lh4Vak8DouzBYPJA	5	2026-12-24	kyro
 UCHgocz1BSY5_6egd_gBro9A	5	2026-12-25	Chartfall
 UCO3KwL3f_u7u0Xq7V5lRyxg	5	2026-12-18	werid
 UCbqjEcUqWhA9srHKwavvVHw	5	2026-12-17	Unblocked Links for YOU
-UCd4cdTMkm77RD3Y9byGaqCg	5	2026-12-28	ARIS FF
 UCi88QWfxsjavhArizBteMUg	5	2026-12-18	Tung Tung
 UCjsLgkS_hPHz0cBAzu7gMEw	5	2026-12-15	Highway Hesi
 UCs-b2S1fMPqJJZscc9dyaIg	5	2026-12-25	Blobigames
@@ -198,6 +198,11 @@ UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 # Videos removed after the collector read them (deleted, private or taken down).
 # Their links were already handed to the filters.
 # removed	video_id	first_seen	channel_id	title	hosts
+2026-12-30	tK08wv6dCkU	2026-12-29	UCY4ckQfEbZNOvPHghhAuO4w	🔥 PARADOX PROXY FULL SHOWCASE! 😈 | 70+ MODULES & POWERFUL FEATURES | Minecraft Bedrock / M	
+2026-12-30	s6Ju7GtO4xE	2026-12-29	UCY4ckQfEbZNOvPHghhAuO4w	Minecraft Gameplay Hits Different 🔥💜 | MCPE #shorts	
+2026-12-30	WEe2O1grdxU	2026-12-29	UCY4ckQfEbZNOvPHghhAuO4w	BEST HACK CLIENT PROXY 🔥 THE POWER OF PARADOX! 😈 OP BARREL &  STORAGE ESP | Minecraft Life	
+2026-12-30	P3fjOrn_PGc	2026-12-29	UCY4ckQfEbZNOvPHghhAuO4w	🔥 PARADOX PROXY PLAYER FINDER! 😈 | Lifeboat SM61 Minecraft PE #shorts	
+2026-12-30	L2qjcRO-y8s	2026-12-29	UCY4ckQfEbZNOvPHghhAuO4w	THE POWER OF PARADOX PROXY 🔥👑 | No.1 Minecraft Proxy? #shorts	
 2026-12-30	mqUYXgpufq4	2026-12-28	UCYWn_o390F4inJZeMZncU9Q	Best unblocked games for school 2026	elffix.com
 2026-12-30	kbQYJ8ZK1GI	2026-12-28	UCYWn_o390F4inJZeMZncU9Q	how to unlock your school cromebook	elffix.com
 2026-12-30	eN011jhsc8I	2026-12-28	UCYWn_o390F4inJZeMZncU9Q	40+ Unblocked Links | Cherri + Aether	elffix.com
