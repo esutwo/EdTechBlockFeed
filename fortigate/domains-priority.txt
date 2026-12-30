@@ -4835,6 +4835,8 @@ geometryarrow.io
 geometrydashlite.io
 *.geometrydashlitepc.io
 geometrydashlitepc.io
+*.getalpaca.io
+getalpaca.io
 09angiegomez2020-ops.github.io
 0xr3tro.github.io
 1-v-1-lol-unblocked.github.io
@@ -6868,6 +6870,8 @@ wordfrontier.io
 wordledash.io
 *.wrdlink.io
 wrdlink.io
+*.writier.io
+writier.io
 *.wtfgames.io
 wtfgames.io
 *.yoplay.io
@@ -8937,6 +8941,7 @@ stockbloc.ai.studio
 *.eaglercraft.studio
 eaglercraft.studio
 cot.kevinliu.studio
+creator.nightcafe.studio
 *.paperfox.studio
 paperfox.studio
 plantmath.root.sx

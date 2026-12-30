@@ -453,6 +453,7 @@ kite.syn-ack.eu	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 kite.trustpty.com	confirmed	different-servers-than-parent	youtube:jZHzs_HEEow
 kite.urrutia.us	confirmed	different-servers-than-parent	youtube:WcVlQXLpd40
 kp.zx2lom.casacam.net	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
+kurogane.constech.dev	pending	cname->d1hiz3t86lltht.cloudfront.net,different-servers-than-parent	github-readme:JackChen-me/awesome-claude-opus-5.6-games
 laptoppcok.art-motel.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 larp.vexr.dev	confirmed	cname->moonbase-mirror-k7q3.pages.dev,different-servers-than-parent	youtube:bXmP8R7W77E
 launcher.verxus.qzz.io	confirmed	different-servers-than-parent	github-readme:AkaziMC/operationbreaker
@@ -790,6 +791,7 @@ test.en.yuzu-2.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename
 thankssir.srivaishnavam.org.au	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 that.meridiano.com.br	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 thd.catnode.de	confirmed	different-servers-than-parent	youtube:4iP6TQswis4
+theocracy.tihonove.dev	pending	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/Carter54git/Ult
 theselinksarntthatgoodtho.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 thesmallmathidea.whatastupididea.com	confirmed	different-servers-than-parent	youtube:aoxgI0IjvHg
 thg-ms.dila.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
