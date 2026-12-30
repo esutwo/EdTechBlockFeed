@@ -5624,6 +5624,7 @@ mountjustin.github.io
 moyaimoment.github.io
 mrbasuraj.github.io
 mrh0ql.github.io
+mrjoehier.github.io
 mrmrmrmruiop-gif.github.io
 mrvaporwave25.github.io
 msibragimov.github.io
@@ -5857,6 +5858,7 @@ sacul-6.github.io
 saibzubayr8-debug.github.io
 saku-network.github.io
 salamsprograms.github.io
+salashx.github.io
 sans-simulator.github.io
 satanas.github.io
 satoshishelf.github.io
@@ -7856,6 +7858,7 @@ tung.dipendrapokharel.com.np
 tung.qualitypaperindustries.com.np
 bestspark.windowpublication.com.np
 no.maryadafoundation.org.np
+clever.com.google.com.bot.nu
 slate.g38yq55.kompaniet.nu
 *.gameshub.nz
 gameshub.nz
@@ -9008,6 +9011,8 @@ baba.icemail.me.uk
 bloc.icemail.me.uk
 prayer.altarworship.org.uk
 nutritionportal.amurt.org.uk
+*.schoolbros.uk
+schoolbros.uk
 *.ubgames.uk
 ubgames.uk
 *.dinosaurgame.us

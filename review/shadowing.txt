@@ -251,6 +251,7 @@ classroom.the-game-vault.men	confirmed	different-servers-than-parent	urlscan:fil
 clear.web.freeunblockedgames.com	confirmed	different-servers-than-parent	list:josuha-games
 clearfacts.vidanimal.ar	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 clever.com.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+clever.com.google.com.bot.nu	confirmed	different-servers-than-parent	urlscan:filename:"scramjet.all.js"
 client.eaglercraft.win	confirmed	different-servers-than-parent	redirect:eaglercraftx1-8.github.io
 cnameonly.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 cnotexistsytonmlkjihgfedcbnotexists87654321notexistsosjs.shadow.nanashi.site	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"

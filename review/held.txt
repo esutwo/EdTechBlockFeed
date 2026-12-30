@@ -9,6 +9,7 @@
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
 anotherbuild.itch.io	2026-12-30	itch.io is a top-10000 site (Tranco #703); confirm manually	https://anotherbuild.itch.io/rob-a-dragon	https://anotherbuild.itch.io/rob-a-dragon title='Rob a Dragon by AnotherBuild' strong=[] weak=['games', 'play now', 'slope'] proxy=[]
+beamish-lokum-1df263.netlify.app	2026-12-22	blocked, but the game fingerprint no longer matches	https://beamish-lokum-1df263.netlify.app/	https://beamish-lokum-1df263.netlify.app/ HTTP 200 title=''
 boomcreators.com	2026-12-16	blocked, but the game fingerprint no longer matches	https://boomcreators.com/	https://boomcreators.com/ HTTP 200 title='BOOM Creators &#8211; Multi-vendor marketplace'
 cdn:gh/Jxoj/SuperUser/singlefile/index.html	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/Jxoj/SuperUser@main/singlefile/index.html	https://cdn.jsdelivr.net/gh/Jxoj/SuperUser@main/singlefile/index.html HTTP 200 title=''
 cdn:gh/fidgetsetc/fileexplorer/index.html	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/fidgetsetc/fileexplorer@main/index.html	https://cdn.jsdelivr.net/gh/fidgetsetc/fileexplorer@main/index.html HTTP 200 title=''
