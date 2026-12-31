@@ -295,6 +295,7 @@ classrooom-resources.vercel.app
 cloudfuntime.vercel.app
 coal-uranium-plutonium.vercel.app
 coinless-surfers.vercel.app
+cold-smoke-game.vercel.app
 color-switch-game.vercel.app
 cool-games-two.vercel.app
 copyofmasite.vercel.app
@@ -403,6 +404,7 @@ gameslab.vercel.app
 gamesutilityforum.vercel.app
 gamevado.vercel.app
 gameverse-10001.vercel.app
+gameverse-gray-six.vercel.app
 gamezone-snowy.vercel.app
 gaming-hub-kohl-delta.vercel.app
 gamivox-green.vercel.app
@@ -612,6 +614,7 @@ web-game-portal-siggraph-task-nu.vercel.app
 webeagler.vercel.app
 webretro-bay.vercel.app
 who-know-web.vercel.app
+yellow-shift-nyc.vercel.app
 yuki-exe.vercel.app
 yummyfood-tk.vercel.app
 z-games-zobro.vercel.app
@@ -961,6 +964,8 @@ fnaf.co
 fundradar.co
 *.happy-wheels.co
 happy-wheels.co
+*.humanome.co
+humanome.co
 15-204-116-29.my.local-ip.co
 api.15-204-116-29.my.local-ip.co
 c00lkiddtech.15-204-116-29.my.local-ip.co
@@ -3598,6 +3603,7 @@ crazy-cattle.pages.dev
 crazy-games-unblocked.pages.dev
 crazycattle3d.pages.dev
 crazycattlegame.pages.dev
+crazygol.pages.dev
 crossy-road-unblocked.pages.dev
 crossyroad.pages.dev
 crossyroad-unblocked.pages.dev
@@ -4289,6 +4295,8 @@ automobiles.lkmobility.es
 y8.org.es
 *.brawl-stars.eu
 brawl-stars.eu
+*.diceparty.eu
+diceparty.eu
 truffled.kaszonmuzeum.eu
 chemistrylab.ricas.eu
 history.ricas.eu
@@ -4367,6 +4375,8 @@ violentegg.fun
 webmc.fun
 *.wordjump.fun
 wordjump.fun
+*.wundr.fun
+wundr.fun
 *.aha.game
 aha.game
 *.couples.game
@@ -4740,6 +4750,8 @@ bonk.io
 boxgames.io
 *.brosgames.io
 brosgames.io
+*.californiagames.io
+californiagames.io
 *.capybaragame.io
 capybaragame.io
 *.cardsagainstformality.io
@@ -8901,6 +8913,7 @@ slipstream-kestrel-run.dvke7.chatgpt.site
 compute-frontier.eggsyzac85545.chatgpt.site
 hidden-leaf.feistywillow32.chatgpt.site
 the-last-link.fluxx.chatgpt.site
+sloptopia.gooooooooor.chatgpt.site
 orbit-bmx-ride.holasoygus.chatgpt.site
 linha-de-mare-arcade.hycept.chatgpt.site
 duroob-tarim.indigohost1.chatgpt.site
@@ -9023,6 +9036,8 @@ portal.kirby.stream
 onlinegames.stream
 cyber-steel.ai.studio
 stockbloc.ai.studio
+*.deduce.studio
+deduce.studio
 *.eaglercraft.studio
 eaglercraft.studio
 cot.kevinliu.studio

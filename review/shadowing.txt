@@ -375,6 +375,7 @@ ford.ekocleaner.ro	confirmed	different-servers-than-parent	aggregator:https://ra
 ford.setto.cl	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 formula.glamourfreaks.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 fortiguardsucks.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
+forum.gdevelop.io	confirmed	different-servers-than-parent	github-readme:cy3329520/awesome-html5-game-portals
 foxes.computersforpeace.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 free.drzags.com	confirmed	different-servers-than-parent	youtube:h_OgHGklLRo
 friend.learn-math.space	confirmed	different-servers-than-parent	youtube:ksJN5ShhbbU
