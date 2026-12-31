@@ -59,13 +59,13 @@ new mystery unblocker	49
 mystery unblocker websites links	47
 new mystery unblocker websites	47
 unblocker websites links unblocked	47
-free unblocked	40
+free unblocked	41
+free unblocked games	37
 links for school	37
 chromebook gaming	37
-free unblocked games	36
 school chromebook gaming	36
+3 free unblocked games	34
 school chromebook games	34
-3 free unblocked games	33
 school chromebook gaming browsing	33
 chromebook games viral foryou	29
 unblocked games website	29
@@ -80,14 +80,14 @@ play at school	22
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
-UCj7OncPzm-B2TLUiu4P4Hsw	38	2026-12-30	Yakton Games
+UCj7OncPzm-B2TLUiu4P4Hsw	39	2026-12-31	Yakton Games
 UCm3HqPQ4kLEpOwjUxinnFPA	37	2026-12-30	Dr Niki
-UCAV2yhlqJIod-WXIsXbpBkw	33	2026-12-30	Halcyon
+UCAV2yhlqJIod-WXIsXbpBkw	34	2026-12-31	Halcyon
 UCqyOPt6_GI7KECgzcOuyNig	29	2026-12-30	Rusty Lab
+UChAvouvNO2X1OD6HQ4qM5Vw	26	2026-12-31	Liarcade
 UC56NNsXxRLgiAwkzgzl2rJA	24	2026-12-30	RandomNoobWasTaken
-UCY1l4dll-5eJLywZLwJo3ow	23	2026-12-30	Xcloud (Ink Network)
-UChAvouvNO2X1OD6HQ4qM5Vw	23	2026-12-30	Liarcade
-UCpo2WYwG2Xge-1nfuVb8Tbw	21	2026-12-30	Larp Legend
+UCY1l4dll-5eJLywZLwJo3ow	24	2026-12-31	Xcloud (Ink Network)
+UCpo2WYwG2Xge-1nfuVb8Tbw	22	2026-12-31	Larp Legend
 UCW7-y5r0IrqTOTPGIMQTh6A	20	2026-12-30	Historias Mafiosas
 UC1huXyQF0nXQqdlM8Zxy00g	19	2026-12-30	Cromebook 1
 UCLRM_PfQi2BGFsqVyDgH7Sg	19	2026-12-30	Bloom Therapy
@@ -103,12 +103,12 @@ UCFPONDHyefpy0rQx3jWAqQw	15	2026-12-29	LIGHTSPEED ZONE
 UCLDQA3YABup_PkBPc9VQDkQ	15	2026-12-30	WireKaz - Best unblocked games 
 UCMN7quPhlO_GuN5YA4nmpvg	15	2026-12-15	Unblock Site
 UCazFPjoou7j5Uk-NUhBYZ7g	15	2026-12-30	Become intrested
+UCdZTRJV5PL2etkuJgLVt1Mw	15	2026-12-31	Infinitian Official
 UCrKXHzMylZnNPcIRF2MoebQ	15	2026-12-30	Luck44🍀gvmt
 UCKB5H7PogGR1--lOlQk6KjQ	14	2026-12-30	cryptohit
 UCLH7CW_bO-wd0kY_Arqi1Dw	14	2026-12-26	Lorithm
 UC6u6TM1sfl_gKwkJOnTaOnw	13	2026-12-15	Unblocked Games Classroom
 UCZtAt6R2VUzNw4NqS_dqE2w	13	2026-12-24	Secret Games
-UCdZTRJV5PL2etkuJgLVt1Mw	13	2026-12-30	Infinitian Official
 UC2ixAOC8VAGQPqVj09Dg9pA	12	2026-12-26	Galatrix
 UCZC4S0b7FJKq7DWRw-xCJwA	12	2026-12-30	Fatima Mails
 UCquMaheFiQxPeRelpcWOzeA	12	2026-12-23	Honex-49

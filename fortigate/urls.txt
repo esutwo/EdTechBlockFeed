@@ -249,6 +249,8 @@ cdn.bili33.top/combine/gh/talongames/*
 cdn.bili33.top/combine/gh/task4z/*
 cdn.bili33.top/combine/gh/tharun9772/*
 cdn.bili33.top/combine/gh/twilabs/*
+cdn.bili33.top/combine/gh/tysnbrawlstars2-star/patato/*
+cdn.bili33.top/combine/gh/tysnbrawlstars2-star/patato@*
 cdn.bili33.top/combine/gh/un-pkg/*
 cdn.bili33.top/combine/gh/unblockedgames99x-code/*
 cdn.bili33.top/combine/gh/unblockedgamesupreme-cmd/*
@@ -507,6 +509,8 @@ cdn.bili33.top/gh/talongames/*
 cdn.bili33.top/gh/task4z/*
 cdn.bili33.top/gh/tharun9772/*
 cdn.bili33.top/gh/twilabs/*
+cdn.bili33.top/gh/tysnbrawlstars2-star/patato/*
+cdn.bili33.top/gh/tysnbrawlstars2-star/patato@*
 cdn.bili33.top/gh/un-pkg/*
 cdn.bili33.top/gh/unblockedgames99x-code/*
 cdn.bili33.top/gh/unblockedgamesupreme-cmd/*
@@ -909,6 +913,8 @@ cdn.esm.sh/gh/talongames/*
 cdn.esm.sh/gh/task4z/*
 cdn.esm.sh/gh/tharun9772/*
 cdn.esm.sh/gh/twilabs/*
+cdn.esm.sh/gh/tysnbrawlstars2-star/patato/*
+cdn.esm.sh/gh/tysnbrawlstars2-star/patato@*
 cdn.esm.sh/gh/un-pkg/*
 cdn.esm.sh/gh/unblockedgames99x-code/*
 cdn.esm.sh/gh/unblockedgamesupreme-cmd/*
@@ -1223,6 +1229,8 @@ cdn.gitdelivr.in/combine/gh/talongames/*
 cdn.gitdelivr.in/combine/gh/task4z/*
 cdn.gitdelivr.in/combine/gh/tharun9772/*
 cdn.gitdelivr.in/combine/gh/twilabs/*
+cdn.gitdelivr.in/combine/gh/tysnbrawlstars2-star/patato/*
+cdn.gitdelivr.in/combine/gh/tysnbrawlstars2-star/patato@*
 cdn.gitdelivr.in/combine/gh/un-pkg/*
 cdn.gitdelivr.in/combine/gh/unblockedgames99x-code/*
 cdn.gitdelivr.in/combine/gh/unblockedgamesupreme-cmd/*
@@ -1481,6 +1489,8 @@ cdn.gitdelivr.in/gh/talongames/*
 cdn.gitdelivr.in/gh/task4z/*
 cdn.gitdelivr.in/gh/tharun9772/*
 cdn.gitdelivr.in/gh/twilabs/*
+cdn.gitdelivr.in/gh/tysnbrawlstars2-star/patato/*
+cdn.gitdelivr.in/gh/tysnbrawlstars2-star/patato@*
 cdn.gitdelivr.in/gh/un-pkg/*
 cdn.gitdelivr.in/gh/unblockedgames99x-code/*
 cdn.gitdelivr.in/gh/unblockedgamesupreme-cmd/*
@@ -1839,6 +1849,8 @@ cdn.githubraw.com/talongames/*
 cdn.githubraw.com/task4z/*
 cdn.githubraw.com/tharun9772/*
 cdn.githubraw.com/twilabs/*
+cdn.githubraw.com/tysnbrawlstars2-star/patato/*
+cdn.githubraw.com/tysnbrawlstars2-star/patato@*
 cdn.githubraw.com/un-pkg/*
 cdn.githubraw.com/unblockedgames99x-code/*
 cdn.githubraw.com/unblockedgamesupreme-cmd/*
@@ -2098,6 +2110,8 @@ cdn.jsdelivr.net.cn/combine/gh/talongames/*
 cdn.jsdelivr.net.cn/combine/gh/task4z/*
 cdn.jsdelivr.net.cn/combine/gh/tharun9772/*
 cdn.jsdelivr.net.cn/combine/gh/twilabs/*
+cdn.jsdelivr.net.cn/combine/gh/tysnbrawlstars2-star/patato/*
+cdn.jsdelivr.net.cn/combine/gh/tysnbrawlstars2-star/patato@*
 cdn.jsdelivr.net.cn/combine/gh/un-pkg/*
 cdn.jsdelivr.net.cn/combine/gh/unblockedgames99x-code/*
 cdn.jsdelivr.net.cn/combine/gh/unblockedgamesupreme-cmd/*
@@ -2356,6 +2370,8 @@ cdn.jsdelivr.net.cn/gh/talongames/*
 cdn.jsdelivr.net.cn/gh/task4z/*
 cdn.jsdelivr.net.cn/gh/tharun9772/*
 cdn.jsdelivr.net.cn/gh/twilabs/*
+cdn.jsdelivr.net.cn/gh/tysnbrawlstars2-star/patato/*
+cdn.jsdelivr.net.cn/gh/tysnbrawlstars2-star/patato@*
 cdn.jsdelivr.net.cn/gh/un-pkg/*
 cdn.jsdelivr.net.cn/gh/unblockedgames99x-code/*
 cdn.jsdelivr.net.cn/gh/unblockedgamesupreme-cmd/*
@@ -2714,6 +2730,8 @@ cdn.jsdelivr.net/combine/gh/talongames/*
 cdn.jsdelivr.net/combine/gh/task4z/*
 cdn.jsdelivr.net/combine/gh/tharun9772/*
 cdn.jsdelivr.net/combine/gh/twilabs/*
+cdn.jsdelivr.net/combine/gh/tysnbrawlstars2-star/patato/*
+cdn.jsdelivr.net/combine/gh/tysnbrawlstars2-star/patato@*
 cdn.jsdelivr.net/combine/gh/un-pkg/*
 cdn.jsdelivr.net/combine/gh/unblockedgames99x-code/*
 cdn.jsdelivr.net/combine/gh/unblockedgamesupreme-cmd/*
@@ -2972,6 +2990,8 @@ cdn.jsdelivr.net/gh/talongames/*
 cdn.jsdelivr.net/gh/task4z/*
 cdn.jsdelivr.net/gh/tharun9772/*
 cdn.jsdelivr.net/gh/twilabs/*
+cdn.jsdelivr.net/gh/tysnbrawlstars2-star/patato/*
+cdn.jsdelivr.net/gh/tysnbrawlstars2-star/patato@*
 cdn.jsdelivr.net/gh/un-pkg/*
 cdn.jsdelivr.net/gh/unblockedgames99x-code/*
 cdn.jsdelivr.net/gh/unblockedgamesupreme-cmd/*
@@ -3332,6 +3352,8 @@ cdn.jsdmirror.cn/combine/gh/talongames/*
 cdn.jsdmirror.cn/combine/gh/task4z/*
 cdn.jsdmirror.cn/combine/gh/tharun9772/*
 cdn.jsdmirror.cn/combine/gh/twilabs/*
+cdn.jsdmirror.cn/combine/gh/tysnbrawlstars2-star/patato/*
+cdn.jsdmirror.cn/combine/gh/tysnbrawlstars2-star/patato@*
 cdn.jsdmirror.cn/combine/gh/un-pkg/*
 cdn.jsdmirror.cn/combine/gh/unblockedgames99x-code/*
 cdn.jsdmirror.cn/combine/gh/unblockedgamesupreme-cmd/*
@@ -3590,6 +3612,8 @@ cdn.jsdmirror.cn/gh/talongames/*
 cdn.jsdmirror.cn/gh/task4z/*
 cdn.jsdmirror.cn/gh/tharun9772/*
 cdn.jsdmirror.cn/gh/twilabs/*
+cdn.jsdmirror.cn/gh/tysnbrawlstars2-star/patato/*
+cdn.jsdmirror.cn/gh/tysnbrawlstars2-star/patato@*
 cdn.jsdmirror.cn/gh/un-pkg/*
 cdn.jsdmirror.cn/gh/unblockedgames99x-code/*
 cdn.jsdmirror.cn/gh/unblockedgamesupreme-cmd/*
@@ -3948,6 +3972,8 @@ cdn.jsdmirror.com/combine/gh/talongames/*
 cdn.jsdmirror.com/combine/gh/task4z/*
 cdn.jsdmirror.com/combine/gh/tharun9772/*
 cdn.jsdmirror.com/combine/gh/twilabs/*
+cdn.jsdmirror.com/combine/gh/tysnbrawlstars2-star/patato/*
+cdn.jsdmirror.com/combine/gh/tysnbrawlstars2-star/patato@*
 cdn.jsdmirror.com/combine/gh/un-pkg/*
 cdn.jsdmirror.com/combine/gh/unblockedgames99x-code/*
 cdn.jsdmirror.com/combine/gh/unblockedgamesupreme-cmd/*
@@ -4206,6 +4232,8 @@ cdn.jsdmirror.com/gh/talongames/*
 cdn.jsdmirror.com/gh/task4z/*
 cdn.jsdmirror.com/gh/tharun9772/*
 cdn.jsdmirror.com/gh/twilabs/*
+cdn.jsdmirror.com/gh/tysnbrawlstars2-star/patato/*
+cdn.jsdmirror.com/gh/tysnbrawlstars2-star/patato@*
 cdn.jsdmirror.com/gh/un-pkg/*
 cdn.jsdmirror.com/gh/unblockedgames99x-code/*
 cdn.jsdmirror.com/gh/unblockedgamesupreme-cmd/*
@@ -4564,6 +4592,8 @@ cdn.statically.io/gh/talongames/*
 cdn.statically.io/gh/task4z/*
 cdn.statically.io/gh/tharun9772/*
 cdn.statically.io/gh/twilabs/*
+cdn.statically.io/gh/tysnbrawlstars2-star/patato/*
+cdn.statically.io/gh/tysnbrawlstars2-star/patato@*
 cdn.statically.io/gh/un-pkg/*
 cdn.statically.io/gh/unblockedgames99x-code/*
 cdn.statically.io/gh/unblockedgamesupreme-cmd/*
@@ -4822,6 +4852,8 @@ cdn.staticdelivr.com/combine/gh/talongames/*
 cdn.staticdelivr.com/combine/gh/task4z/*
 cdn.staticdelivr.com/combine/gh/tharun9772/*
 cdn.staticdelivr.com/combine/gh/twilabs/*
+cdn.staticdelivr.com/combine/gh/tysnbrawlstars2-star/patato/*
+cdn.staticdelivr.com/combine/gh/tysnbrawlstars2-star/patato@*
 cdn.staticdelivr.com/combine/gh/un-pkg/*
 cdn.staticdelivr.com/combine/gh/unblockedgames99x-code/*
 cdn.staticdelivr.com/combine/gh/unblockedgamesupreme-cmd/*
@@ -5080,6 +5112,8 @@ cdn.staticdelivr.com/gh/talongames/*
 cdn.staticdelivr.com/gh/task4z/*
 cdn.staticdelivr.com/gh/tharun9772/*
 cdn.staticdelivr.com/gh/twilabs/*
+cdn.staticdelivr.com/gh/tysnbrawlstars2-star/patato/*
+cdn.staticdelivr.com/gh/tysnbrawlstars2-star/patato@*
 cdn.staticdelivr.com/gh/un-pkg/*
 cdn.staticdelivr.com/gh/unblockedgames99x-code/*
 cdn.staticdelivr.com/gh/unblockedgamesupreme-cmd/*
@@ -5438,6 +5472,8 @@ code.webcache.cn/combine/gh/talongames/*
 code.webcache.cn/combine/gh/task4z/*
 code.webcache.cn/combine/gh/tharun9772/*
 code.webcache.cn/combine/gh/twilabs/*
+code.webcache.cn/combine/gh/tysnbrawlstars2-star/patato/*
+code.webcache.cn/combine/gh/tysnbrawlstars2-star/patato@*
 code.webcache.cn/combine/gh/un-pkg/*
 code.webcache.cn/combine/gh/unblockedgames99x-code/*
 code.webcache.cn/combine/gh/unblockedgamesupreme-cmd/*
@@ -5696,6 +5732,8 @@ code.webcache.cn/gh/talongames/*
 code.webcache.cn/gh/task4z/*
 code.webcache.cn/gh/tharun9772/*
 code.webcache.cn/gh/twilabs/*
+code.webcache.cn/gh/tysnbrawlstars2-star/patato/*
+code.webcache.cn/gh/tysnbrawlstars2-star/patato@*
 code.webcache.cn/gh/un-pkg/*
 code.webcache.cn/gh/unblockedgames99x-code/*
 code.webcache.cn/gh/unblockedgamesupreme-cmd/*
@@ -6105,6 +6143,8 @@ esm.sh/gh/talongames/*
 esm.sh/gh/task4z/*
 esm.sh/gh/tharun9772/*
 esm.sh/gh/twilabs/*
+esm.sh/gh/tysnbrawlstars2-star/patato/*
+esm.sh/gh/tysnbrawlstars2-star/patato@*
 esm.sh/gh/un-pkg/*
 esm.sh/gh/unblockedgames99x-code/*
 esm.sh/gh/unblockedgamesupreme-cmd/*
@@ -6420,6 +6460,8 @@ fastly.jsdelivr.net/combine/gh/talongames/*
 fastly.jsdelivr.net/combine/gh/task4z/*
 fastly.jsdelivr.net/combine/gh/tharun9772/*
 fastly.jsdelivr.net/combine/gh/twilabs/*
+fastly.jsdelivr.net/combine/gh/tysnbrawlstars2-star/patato/*
+fastly.jsdelivr.net/combine/gh/tysnbrawlstars2-star/patato@*
 fastly.jsdelivr.net/combine/gh/un-pkg/*
 fastly.jsdelivr.net/combine/gh/unblockedgames99x-code/*
 fastly.jsdelivr.net/combine/gh/unblockedgamesupreme-cmd/*
@@ -6678,6 +6720,8 @@ fastly.jsdelivr.net/gh/talongames/*
 fastly.jsdelivr.net/gh/task4z/*
 fastly.jsdelivr.net/gh/tharun9772/*
 fastly.jsdelivr.net/gh/twilabs/*
+fastly.jsdelivr.net/gh/tysnbrawlstars2-star/patato/*
+fastly.jsdelivr.net/gh/tysnbrawlstars2-star/patato@*
 fastly.jsdelivr.net/gh/un-pkg/*
 fastly.jsdelivr.net/gh/unblockedgames99x-code/*
 fastly.jsdelivr.net/gh/unblockedgamesupreme-cmd/*
@@ -7036,6 +7080,8 @@ gcore.jsdelivr.net/combine/gh/talongames/*
 gcore.jsdelivr.net/combine/gh/task4z/*
 gcore.jsdelivr.net/combine/gh/tharun9772/*
 gcore.jsdelivr.net/combine/gh/twilabs/*
+gcore.jsdelivr.net/combine/gh/tysnbrawlstars2-star/patato/*
+gcore.jsdelivr.net/combine/gh/tysnbrawlstars2-star/patato@*
 gcore.jsdelivr.net/combine/gh/un-pkg/*
 gcore.jsdelivr.net/combine/gh/unblockedgames99x-code/*
 gcore.jsdelivr.net/combine/gh/unblockedgamesupreme-cmd/*
@@ -7294,6 +7340,8 @@ gcore.jsdelivr.net/gh/talongames/*
 gcore.jsdelivr.net/gh/task4z/*
 gcore.jsdelivr.net/gh/tharun9772/*
 gcore.jsdelivr.net/gh/twilabs/*
+gcore.jsdelivr.net/gh/tysnbrawlstars2-star/patato/*
+gcore.jsdelivr.net/gh/tysnbrawlstars2-star/patato@*
 gcore.jsdelivr.net/gh/un-pkg/*
 gcore.jsdelivr.net/gh/unblockedgames99x-code/*
 gcore.jsdelivr.net/gh/unblockedgamesupreme-cmd/*
@@ -7652,6 +7700,8 @@ githubraw.com/talongames/*
 githubraw.com/task4z/*
 githubraw.com/tharun9772/*
 githubraw.com/twilabs/*
+githubraw.com/tysnbrawlstars2-star/patato/*
+githubraw.com/tysnbrawlstars2-star/patato@*
 githubraw.com/un-pkg/*
 githubraw.com/unblockedgames99x-code/*
 githubraw.com/unblockedgamesupreme-cmd/*
@@ -7910,6 +7960,8 @@ jsd.cdn.zzko.cn/combine/gh/talongames/*
 jsd.cdn.zzko.cn/combine/gh/task4z/*
 jsd.cdn.zzko.cn/combine/gh/tharun9772/*
 jsd.cdn.zzko.cn/combine/gh/twilabs/*
+jsd.cdn.zzko.cn/combine/gh/tysnbrawlstars2-star/patato/*
+jsd.cdn.zzko.cn/combine/gh/tysnbrawlstars2-star/patato@*
 jsd.cdn.zzko.cn/combine/gh/un-pkg/*
 jsd.cdn.zzko.cn/combine/gh/unblockedgames99x-code/*
 jsd.cdn.zzko.cn/combine/gh/unblockedgamesupreme-cmd/*
@@ -8168,6 +8220,8 @@ jsd.cdn.zzko.cn/gh/talongames/*
 jsd.cdn.zzko.cn/gh/task4z/*
 jsd.cdn.zzko.cn/gh/tharun9772/*
 jsd.cdn.zzko.cn/gh/twilabs/*
+jsd.cdn.zzko.cn/gh/tysnbrawlstars2-star/patato/*
+jsd.cdn.zzko.cn/gh/tysnbrawlstars2-star/patato@*
 jsd.cdn.zzko.cn/gh/un-pkg/*
 jsd.cdn.zzko.cn/gh/unblockedgames99x-code/*
 jsd.cdn.zzko.cn/gh/unblockedgamesupreme-cmd/*
@@ -8526,6 +8580,8 @@ jsd.liiiu.cn/combine/gh/talongames/*
 jsd.liiiu.cn/combine/gh/task4z/*
 jsd.liiiu.cn/combine/gh/tharun9772/*
 jsd.liiiu.cn/combine/gh/twilabs/*
+jsd.liiiu.cn/combine/gh/tysnbrawlstars2-star/patato/*
+jsd.liiiu.cn/combine/gh/tysnbrawlstars2-star/patato@*
 jsd.liiiu.cn/combine/gh/un-pkg/*
 jsd.liiiu.cn/combine/gh/unblockedgames99x-code/*
 jsd.liiiu.cn/combine/gh/unblockedgamesupreme-cmd/*
@@ -8784,6 +8840,8 @@ jsd.liiiu.cn/gh/talongames/*
 jsd.liiiu.cn/gh/task4z/*
 jsd.liiiu.cn/gh/tharun9772/*
 jsd.liiiu.cn/gh/twilabs/*
+jsd.liiiu.cn/gh/tysnbrawlstars2-star/patato/*
+jsd.liiiu.cn/gh/tysnbrawlstars2-star/patato@*
 jsd.liiiu.cn/gh/un-pkg/*
 jsd.liiiu.cn/gh/unblockedgames99x-code/*
 jsd.liiiu.cn/gh/unblockedgamesupreme-cmd/*
@@ -9142,6 +9200,8 @@ jsd.onmicrosoft.cn/combine/gh/talongames/*
 jsd.onmicrosoft.cn/combine/gh/task4z/*
 jsd.onmicrosoft.cn/combine/gh/tharun9772/*
 jsd.onmicrosoft.cn/combine/gh/twilabs/*
+jsd.onmicrosoft.cn/combine/gh/tysnbrawlstars2-star/patato/*
+jsd.onmicrosoft.cn/combine/gh/tysnbrawlstars2-star/patato@*
 jsd.onmicrosoft.cn/combine/gh/un-pkg/*
 jsd.onmicrosoft.cn/combine/gh/unblockedgames99x-code/*
 jsd.onmicrosoft.cn/combine/gh/unblockedgamesupreme-cmd/*
@@ -9400,6 +9460,8 @@ jsd.onmicrosoft.cn/gh/talongames/*
 jsd.onmicrosoft.cn/gh/task4z/*
 jsd.onmicrosoft.cn/gh/tharun9772/*
 jsd.onmicrosoft.cn/gh/twilabs/*
+jsd.onmicrosoft.cn/gh/tysnbrawlstars2-star/patato/*
+jsd.onmicrosoft.cn/gh/tysnbrawlstars2-star/patato@*
 jsd.onmicrosoft.cn/gh/un-pkg/*
 jsd.onmicrosoft.cn/gh/unblockedgames99x-code/*
 jsd.onmicrosoft.cn/gh/unblockedgamesupreme-cmd/*
@@ -9758,6 +9820,8 @@ jsd.yizex.cn/combine/gh/talongames/*
 jsd.yizex.cn/combine/gh/task4z/*
 jsd.yizex.cn/combine/gh/tharun9772/*
 jsd.yizex.cn/combine/gh/twilabs/*
+jsd.yizex.cn/combine/gh/tysnbrawlstars2-star/patato/*
+jsd.yizex.cn/combine/gh/tysnbrawlstars2-star/patato@*
 jsd.yizex.cn/combine/gh/un-pkg/*
 jsd.yizex.cn/combine/gh/unblockedgames99x-code/*
 jsd.yizex.cn/combine/gh/unblockedgamesupreme-cmd/*
@@ -10016,6 +10080,8 @@ jsd.yizex.cn/gh/talongames/*
 jsd.yizex.cn/gh/task4z/*
 jsd.yizex.cn/gh/tharun9772/*
 jsd.yizex.cn/gh/twilabs/*
+jsd.yizex.cn/gh/tysnbrawlstars2-star/patato/*
+jsd.yizex.cn/gh/tysnbrawlstars2-star/patato@*
 jsd.yizex.cn/gh/un-pkg/*
 jsd.yizex.cn/gh/unblockedgames99x-code/*
 jsd.yizex.cn/gh/unblockedgamesupreme-cmd/*
@@ -10374,6 +10440,8 @@ jsdelivr.b-cdn.net/combine/gh/talongames/*
 jsdelivr.b-cdn.net/combine/gh/task4z/*
 jsdelivr.b-cdn.net/combine/gh/tharun9772/*
 jsdelivr.b-cdn.net/combine/gh/twilabs/*
+jsdelivr.b-cdn.net/combine/gh/tysnbrawlstars2-star/patato/*
+jsdelivr.b-cdn.net/combine/gh/tysnbrawlstars2-star/patato@*
 jsdelivr.b-cdn.net/combine/gh/un-pkg/*
 jsdelivr.b-cdn.net/combine/gh/unblockedgames99x-code/*
 jsdelivr.b-cdn.net/combine/gh/unblockedgamesupreme-cmd/*
@@ -10632,6 +10700,8 @@ jsdelivr.b-cdn.net/gh/talongames/*
 jsdelivr.b-cdn.net/gh/task4z/*
 jsdelivr.b-cdn.net/gh/tharun9772/*
 jsdelivr.b-cdn.net/gh/twilabs/*
+jsdelivr.b-cdn.net/gh/tysnbrawlstars2-star/patato/*
+jsdelivr.b-cdn.net/gh/tysnbrawlstars2-star/patato@*
 jsdelivr.b-cdn.net/gh/un-pkg/*
 jsdelivr.b-cdn.net/gh/unblockedgames99x-code/*
 jsdelivr.b-cdn.net/gh/unblockedgamesupreme-cmd/*
@@ -10990,6 +11060,8 @@ jsdelivr.codeqihan.com/combine/gh/talongames/*
 jsdelivr.codeqihan.com/combine/gh/task4z/*
 jsdelivr.codeqihan.com/combine/gh/tharun9772/*
 jsdelivr.codeqihan.com/combine/gh/twilabs/*
+jsdelivr.codeqihan.com/combine/gh/tysnbrawlstars2-star/patato/*
+jsdelivr.codeqihan.com/combine/gh/tysnbrawlstars2-star/patato@*
 jsdelivr.codeqihan.com/combine/gh/un-pkg/*
 jsdelivr.codeqihan.com/combine/gh/unblockedgames99x-code/*
 jsdelivr.codeqihan.com/combine/gh/unblockedgamesupreme-cmd/*
@@ -11248,6 +11320,8 @@ jsdelivr.codeqihan.com/gh/talongames/*
 jsdelivr.codeqihan.com/gh/task4z/*
 jsdelivr.codeqihan.com/gh/tharun9772/*
 jsdelivr.codeqihan.com/gh/twilabs/*
+jsdelivr.codeqihan.com/gh/tysnbrawlstars2-star/patato/*
+jsdelivr.codeqihan.com/gh/tysnbrawlstars2-star/patato@*
 jsdelivr.codeqihan.com/gh/un-pkg/*
 jsdelivr.codeqihan.com/gh/unblockedgames99x-code/*
 jsdelivr.codeqihan.com/gh/unblockedgamesupreme-cmd/*
@@ -11607,6 +11681,8 @@ originfastly.jsdelivr.net/combine/gh/talongames/*
 originfastly.jsdelivr.net/combine/gh/task4z/*
 originfastly.jsdelivr.net/combine/gh/tharun9772/*
 originfastly.jsdelivr.net/combine/gh/twilabs/*
+originfastly.jsdelivr.net/combine/gh/tysnbrawlstars2-star/patato/*
+originfastly.jsdelivr.net/combine/gh/tysnbrawlstars2-star/patato@*
 originfastly.jsdelivr.net/combine/gh/un-pkg/*
 originfastly.jsdelivr.net/combine/gh/unblockedgames99x-code/*
 originfastly.jsdelivr.net/combine/gh/unblockedgamesupreme-cmd/*
@@ -11865,6 +11941,8 @@ originfastly.jsdelivr.net/gh/talongames/*
 originfastly.jsdelivr.net/gh/task4z/*
 originfastly.jsdelivr.net/gh/tharun9772/*
 originfastly.jsdelivr.net/gh/twilabs/*
+originfastly.jsdelivr.net/gh/tysnbrawlstars2-star/patato/*
+originfastly.jsdelivr.net/gh/tysnbrawlstars2-star/patato@*
 originfastly.jsdelivr.net/gh/un-pkg/*
 originfastly.jsdelivr.net/gh/unblockedgames99x-code/*
 originfastly.jsdelivr.net/gh/unblockedgamesupreme-cmd/*
@@ -12223,6 +12301,8 @@ quantil.jsdelivr.net/combine/gh/talongames/*
 quantil.jsdelivr.net/combine/gh/task4z/*
 quantil.jsdelivr.net/combine/gh/tharun9772/*
 quantil.jsdelivr.net/combine/gh/twilabs/*
+quantil.jsdelivr.net/combine/gh/tysnbrawlstars2-star/patato/*
+quantil.jsdelivr.net/combine/gh/tysnbrawlstars2-star/patato@*
 quantil.jsdelivr.net/combine/gh/un-pkg/*
 quantil.jsdelivr.net/combine/gh/unblockedgames99x-code/*
 quantil.jsdelivr.net/combine/gh/unblockedgamesupreme-cmd/*
@@ -12481,6 +12561,8 @@ quantil.jsdelivr.net/gh/talongames/*
 quantil.jsdelivr.net/gh/task4z/*
 quantil.jsdelivr.net/gh/tharun9772/*
 quantil.jsdelivr.net/gh/twilabs/*
+quantil.jsdelivr.net/gh/tysnbrawlstars2-star/patato/*
+quantil.jsdelivr.net/gh/tysnbrawlstars2-star/patato@*
 quantil.jsdelivr.net/gh/un-pkg/*
 quantil.jsdelivr.net/gh/unblockedgames99x-code/*
 quantil.jsdelivr.net/gh/unblockedgamesupreme-cmd/*
@@ -12883,6 +12965,8 @@ raw.esm.sh/gh/talongames/*
 raw.esm.sh/gh/task4z/*
 raw.esm.sh/gh/tharun9772/*
 raw.esm.sh/gh/twilabs/*
+raw.esm.sh/gh/tysnbrawlstars2-star/patato/*
+raw.esm.sh/gh/tysnbrawlstars2-star/patato@*
 raw.esm.sh/gh/un-pkg/*
 raw.esm.sh/gh/unblockedgames99x-code/*
 raw.esm.sh/gh/unblockedgamesupreme-cmd/*
@@ -13200,6 +13284,8 @@ raw.githack.com/task4z/*
 raw.githack.com/task4z/classroom-15x*
 raw.githack.com/tharun9772/*
 raw.githack.com/twilabs/*
+raw.githack.com/tysnbrawlstars2-star/patato/*
+raw.githack.com/tysnbrawlstars2-star/patato@*
 raw.githack.com/un-pkg/*
 raw.githack.com/un-pkg/npm*
 raw.githack.com/unblockedgames99x-code/*
@@ -13459,6 +13545,8 @@ rawcdn.githack.com/talongames/*
 rawcdn.githack.com/task4z/*
 rawcdn.githack.com/tharun9772/*
 rawcdn.githack.com/twilabs/*
+rawcdn.githack.com/tysnbrawlstars2-star/patato/*
+rawcdn.githack.com/tysnbrawlstars2-star/patato@*
 rawcdn.githack.com/un-pkg/*
 rawcdn.githack.com/unblockedgames99x-code/*
 rawcdn.githack.com/unblockedgamesupreme-cmd/*
@@ -13759,6 +13847,8 @@ s4.zstatic.net/combine/gh/talongames/*
 s4.zstatic.net/combine/gh/task4z/*
 s4.zstatic.net/combine/gh/tharun9772/*
 s4.zstatic.net/combine/gh/twilabs/*
+s4.zstatic.net/combine/gh/tysnbrawlstars2-star/patato/*
+s4.zstatic.net/combine/gh/tysnbrawlstars2-star/patato@*
 s4.zstatic.net/combine/gh/un-pkg/*
 s4.zstatic.net/combine/gh/unblockedgames99x-code/*
 s4.zstatic.net/combine/gh/unblockedgamesupreme-cmd/*
@@ -14017,6 +14107,8 @@ s4.zstatic.net/gh/talongames/*
 s4.zstatic.net/gh/task4z/*
 s4.zstatic.net/gh/tharun9772/*
 s4.zstatic.net/gh/twilabs/*
+s4.zstatic.net/gh/tysnbrawlstars2-star/patato/*
+s4.zstatic.net/gh/tysnbrawlstars2-star/patato@*
 s4.zstatic.net/gh/un-pkg/*
 s4.zstatic.net/gh/unblockedgames99x-code/*
 s4.zstatic.net/gh/unblockedgamesupreme-cmd/*
@@ -14444,6 +14536,8 @@ testingcf.jsdelivr.net/combine/gh/talongames/*
 testingcf.jsdelivr.net/combine/gh/task4z/*
 testingcf.jsdelivr.net/combine/gh/tharun9772/*
 testingcf.jsdelivr.net/combine/gh/twilabs/*
+testingcf.jsdelivr.net/combine/gh/tysnbrawlstars2-star/patato/*
+testingcf.jsdelivr.net/combine/gh/tysnbrawlstars2-star/patato@*
 testingcf.jsdelivr.net/combine/gh/un-pkg/*
 testingcf.jsdelivr.net/combine/gh/unblockedgames99x-code/*
 testingcf.jsdelivr.net/combine/gh/unblockedgamesupreme-cmd/*
@@ -14702,6 +14796,8 @@ testingcf.jsdelivr.net/gh/talongames/*
 testingcf.jsdelivr.net/gh/task4z/*
 testingcf.jsdelivr.net/gh/tharun9772/*
 testingcf.jsdelivr.net/gh/twilabs/*
+testingcf.jsdelivr.net/gh/tysnbrawlstars2-star/patato/*
+testingcf.jsdelivr.net/gh/tysnbrawlstars2-star/patato@*
 testingcf.jsdelivr.net/gh/un-pkg/*
 testingcf.jsdelivr.net/gh/unblockedgames99x-code/*
 testingcf.jsdelivr.net/gh/unblockedgamesupreme-cmd/*

@@ -225,6 +225,8 @@ retsurf.app
 ripplegame.app
 *.solvercalc.app
 solvercalc.app
+*.sulgames.app
+sulgames.app
 *.superuser.app
 superuser.app
 *.teambridge.app
@@ -484,6 +486,7 @@ overtime-hazel-three.vercel.app
 ownd-mainnet.vercel.app
 ownd-rose.vercel.app
 pip-games.vercel.app
+planeteer.vercel.app
 play-dupe.vercel.app
 playitall.vercel.app
 playland-virid.vercel.app
@@ -1013,6 +1016,8 @@ bras.a-pratama.com
 actingoutdoor.com
 *.addictinggames.com
 addictinggames.com
+*.adfirefly.com
+adfirefly.com
 afterschoolcamp.adirondack-camp.com
 canceredu.adirondack-camp.com
 educare.adirondack-camp.com
@@ -5614,6 +5619,7 @@ megabanana23.github.io
 megamind45.github.io
 megpurkis-cpu.github.io
 meharajm.github.io
+melonman106.github.io
 mewo010.github.io
 mgalternative.github.io
 mgg658.github.io
@@ -6671,6 +6677,8 @@ lewdlegame.io
 tinker.liriliri.io
 *.llmgateway.io
 llmgateway.io
+*.lycius.io
+lycius.io
 *.mafiagame.io
 mafiagame.io
 *.mageclash.io
