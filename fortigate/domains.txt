@@ -2043,6 +2043,7 @@ bird.hijaxdesigns.com
 yearbook.hindsightgames.com
 *.hole-io.com
 hole-io.com
+slate.n3fh7iy.hondascooterparts.com
 *.hoodamath.com
 hoodamath.com
 *.hotandcoldgame.com
@@ -3051,6 +3052,7 @@ triplethd.trustpty.com
 tungtung.trustpty.com
 utopia.trustpty.com
 voya.trustpty.com
+fitted-commitment-packard-income.trycloudflare.com
 *.trynowgames.com
 trynowgames.com
 *.tunnelrush-unblocked.com
@@ -4153,6 +4155,7 @@ unblocked-slope-game-school.pages.dev
 unblocked-tetris.pages.dev
 unblocked-web.pages.dev
 unblocked-wordle.pages.dev
+unblocked76-github-io.pages.dev
 unblockedgames66.pages.dev
 unblockedgames76.pages.dev
 unblockedgames76ubg.pages.dev
@@ -4950,6 +4953,7 @@ ahmadnaseem1223334444-web.github.io
 ai-fam-coders.github.io
 aidentrevino-droid.github.io
 airbus-a330-bruh.github.io
+airemolabs.github.io
 airoyale007.github.io
 akazimc.github.io
 akhmadgo.github.io
@@ -5471,6 +5475,7 @@ gyan565.github.io
 hafizabdulrafay2010-hub.github.io
 hahaitstejas.github.io
 haixin-zhang.github.io
+hamidxmester2001-lang.github.io
 hammermasterio.github.io
 hangerunblocked.github.io
 happinessad.github.io
