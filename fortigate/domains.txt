@@ -6709,6 +6709,8 @@ nanagrams.io
 lt-algebra0l2go.157-173-199-182.nip.io
 lt-elaggf7i.157-173-199-182.nip.io
 arcade.nitsuah.io
+*.oaio.io
+oaio.io
 *.odds-api.io
 odds-api.io
 *.omnistew.io

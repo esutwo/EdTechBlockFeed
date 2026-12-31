@@ -8,9 +8,11 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+andro.io	2026-11-19	blocked, but the game fingerprint no longer matches	https://andro.io/	Andro.io'
 anotherbuild.itch.io	2026-12-30	itch.io is a top-10000 site (Tranco #703); confirm manually	https://anotherbuild.itch.io/rob-a-dragon	TimeoutError: The read operation timed out
 audaxrally.com	2026-12-24	blocked, but the game fingerprint no longer matches	https://AudaxRally.com	https://AudaxRally.com HTTP 200 title=''
 beamish-lokum-1df263.netlify.app	2026-12-22	blocked, but the game fingerprint no longer matches	https://beamish-lokum-1df263.netlify.app/	https://beamish-lokum-1df263.netlify.app/ HTTP 200 title=''
+blog.silencestar.com	2026-11-19	blocked, but the game fingerprint no longer matches	https://blog.silencestar.com/posts/tilt-labyrinth/play/	https://blog.silencestar.com/posts/tilt-labyrinth/play/ HTTP 200 title='木盘迷宫'
 boomcreators.com	2026-12-16	blocked, but the game fingerprint no longer matches	https://boomcreators.com/	https://boomcreators.com/ HTTP 200 title='BOOM Creators &#8211; Multi-vendor marketplace'
 cdn:gh/Jxoj/SuperUser/singlefile/index.html	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/Jxoj/SuperUser@main/singlefile/index.html	https://cdn.jsdelivr.net/gh/Jxoj/SuperUser@main/singlefile/index.html HTTP 200 title=''
 cdn:gh/butterdogco/butterdogco.github.io/docs/tools/calculator.svg	2026-11-19	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/butterdogco/butterdogco.github.io/docs/tools/calculator.svg	HTTP 403
@@ -26,13 +28,16 @@ duckcraft.top	2026-12-15	blocked, but the game fingerprint no longer matches	htt
 ev.freetls.fastly.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://ev.freetls.fastly.net/	https://ev.freetls.fastly.net/ HTTP 200 title=''
 ev.global.ssl.fastly.net	2026-12-15	blocked, but the game fingerprint no longer matches	https://ev.global.ssl.fastly.net/	https://ev.global.ssl.fastly.net/ HTTP 200 title=''
 frdsgsrg.b-cdn.net	2026-12-16	blocked, but the game fingerprint no longer matches	https://frdsgsrg.b-cdn.net	HTTP 403
+gamezebo.com	2026-12-22	blocked, but the game fingerprint no longer matches	https://www.gamezebo.com/news/3dash/	https://www.gamezebo.com/news/3dash/ HTTP 200 title='Geometry Dash Is Back In 3D With 3Dash! &#8211; Gamezebo'
 geometrydash.ee	2026-12-15	blocked, but the game fingerprint no longer matches	https://geometrydash.ee/	HTTP 403
 googlesnake.org	2026-12-15	blocked, but the game fingerprint no longer matches	https://googlesnake.org/	HTTP 403
 hahaitstejas.github.io	2026-12-24	blocked, but the game fingerprint no longer matches	https://hahaitstejas.github.io/gridiron27/	https://hahaitstejas.github.io/gridiron27/ HTTP 200 title='Gridiron 27'
 hcemobile.com	2026-11-19	blocked, but the game fingerprint no longer matches	https://hcemobile.com/	https://hcemobile.com/ HTTP 200 title='Halo CE has moved to OGH.Live'
 history.ricas.eu	2026-12-22	blocked, but the game fingerprint no longer matches	https://history.ricas.eu	HTTP 403
+internetdata.io	2026-11-20	blocked, but the game fingerprint no longer matches	https://internetdata.io	https://internetdata.io HTTP 200 title='InternetData - Trusted IP data and domain intelligence'
 kfmsdkm.b-cdn.net	2026-12-16	blocked, but the game fingerprint no longer matches	https://kfmsdkm.b-cdn.net/	HTTP 403
 learnspace9.b-cdn.net	2026-12-02	blocked, but the game fingerprint no longer matches	https://learnspace9.b-cdn.net	HTTP 403
+lowdown-proxy.vercel.app	2026-11-19	blocked, but the game fingerprint no longer matches	https://lowdown-proxy.vercel.app	https://lowdown-proxy.vercel.app HTTP 200 title='Lowdown: daily evidence about MCP servers'
 miniwebgames.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://miniwebgames.com/	HTTP 403
 mr-ge.global.ssl.fastly.net	2026-11-19	blocked, but the game fingerprint no longer matches	https://mr-ge.global.ssl.fastly.net	HTTP 503
 nexkinproblog.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://nexkinproblog.com/	https://nexkinproblog.com/ HTTP 200 title='Nexkinpro Blog'
@@ -41,3 +46,6 @@ quizpractice.b-cdn.net	2026-12-02	blocked, but the game fingerprint no longer ma
 selene-mirror-1.s3.amazonaws.com	2026-12-23	blocked, but the game fingerprint no longer matches	https://selene-mirror-1.s3.amazonaws.com/index.html	https://selene-mirror-1.s3.amazonaws.com/index.html HTTP 200 title='Sixty Leaves: focus timer and to-do list'
 stillbound-arcade.vercel.app	2026-11-19	blocked, but the game fingerprint no longer matches	https://stillbound-arcade.vercel.app	https://stillbound.ai/arcade/ HTTP 200 title='Stillbound Arcade · Six small games from a working Irish distillery'
 stillbound.ai	2026-12-17	blocked, but the game fingerprint no longer matches	https://stillbound.ai/arcade/	https://stillbound.ai/arcade/ HTTP 200 title='Stillbound Arcade · Six small games from a working Irish distillery'
+uunnblockedgames.weebly.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://uunnblockedgames.weebly.com/	HTTP 429
+wirekaz.com	2026-12-10	blocked, but the game fingerprint no longer matches	https://wirekaz.com	https://wirekaz.com HTTP 200 title=''
+yellowbirdgames.weebly.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://yellowbirdgames.weebly.com/	HTTP 429
