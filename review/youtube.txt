@@ -81,7 +81,7 @@ play at school	23
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
 UCj7OncPzm-B2TLUiu4P4Hsw	39	2026-12-31	Yakton Games
-UCm3HqPQ4kLEpOwjUxinnFPA	37	2026-12-30	Dr Niki
+UCm3HqPQ4kLEpOwjUxinnFPA	39	2026-12-31	Dr Niki
 UCAV2yhlqJIod-WXIsXbpBkw	35	2026-12-31	Halcyon
 UCqyOPt6_GI7KECgzcOuyNig	29	2026-12-30	Rusty Lab
 UChAvouvNO2X1OD6HQ4qM5Vw	26	2026-12-31	Liarcade

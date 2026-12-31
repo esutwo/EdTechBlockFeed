@@ -1779,6 +1779,8 @@ flappydunk.com
 flashcheats.com
 *.flashgamesplayer.com
 flashgamesplayer.com
+*.flicktoy.com
+flicktoy.com
 *.fnaf-unblocked.com
 fnaf-unblocked.com
 *.fnafunblocked.com
@@ -2509,6 +2511,7 @@ passandplaygames.com
 games.pavi2410.com
 *.pc-makers.com
 pc-makers.com
+slate.rvkqwpn.per-head-price.com
 blog.petehouston.com
 *.petezahgames.com
 petezahgames.com
@@ -2624,6 +2627,8 @@ playslope.com
 playsonicgames.com
 *.playsprunkiphase10.com
 playsprunkiphase10.com
+*.playstillstars.com
+playstillstars.com
 *.playstrandsnyt.com
 playstrandsnyt.com
 *.playstunts.com
@@ -3238,6 +3243,8 @@ wesleyarcade.com
 *.wfhgames.com
 wfhgames.com
 thesmallmathidea.whatastupididea.com
+*.whattoplaynow.com
+whattoplaynow.com
 *.willinggames.com
 willinggames.com
 *.wirekaz.com
@@ -5723,6 +5730,7 @@ nano-proxy.github.io
 nareshsinhaoi.github.io
 ndshuge.github.io
 needlestack.github.io
+neerajjyadavv11.github.io
 neonracergame.github.io
 neosphereubg.github.io
 nerdle-online.github.io
@@ -7959,6 +7967,8 @@ utopia.zubex.net
 *.maths.news
 maths.news
 minor.anthony-air.nl
+*.gameprijs.nl
+gameprijs.nl
 *.speele.nl
 speele.nl
 aero.uitgavepatroon.nl
