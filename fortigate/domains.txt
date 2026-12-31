@@ -102,7 +102,6 @@ basketball-io.netlify.app
 basketballio.netlify.app
 basketballlegends.netlify.app
 basketballstarsunblocked.netlify.app
-beamish-lokum-1df263.netlify.app
 blockblast-online.netlify.app
 bored-exe.netlify.app
 boredomarcade.netlify.app
@@ -1385,8 +1384,6 @@ boardgameplay.com
 boardgames247.com
 *.boardgaminghub.com
 boardgaminghub.com
-*.boomcreators.com
-boomcreators.com
 *.boosteroid.com
 boosteroid.com
 ztw.born2host.com
@@ -2395,8 +2392,6 @@ newtechportal.com
 newunblockedgames.com
 *.newyokosuka.com
 newyokosuka.com
-*.nexkinproblog.com
-nexkinproblog.com
 bull.education.nexvoltepcbd.com
 learn.more.nexvoltepcbd.com
 strob.nexvoltepcbd.com
@@ -7506,7 +7501,6 @@ ducksum.freetls.fastly.net
 earthquake.freetls.fastly.net
 echo.freetls.fastly.net
 edu.freetls.fastly.net
-ev.freetls.fastly.net
 exploit.freetls.fastly.net
 f.freetls.fastly.net
 fatty.freetls.fastly.net
@@ -7660,7 +7654,6 @@ earthquake.global.ssl.fastly.net
 echo.global.ssl.fastly.net
 edu.global.ssl.fastly.net
 ello.global.ssl.fastly.net
-ev.global.ssl.fastly.net
 exploit.global.ssl.fastly.net
 fatty.global.ssl.fastly.net
 femboy.global.ssl.fastly.net
