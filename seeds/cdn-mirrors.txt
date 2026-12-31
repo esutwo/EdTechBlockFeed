@@ -69,3 +69,5 @@ cdn.bili33.top                     jsdelivr   # 2026-12-25 review: personal jsDe
 cdn.gitdelivr.in                   jsdelivr   # 2026-12-28 review: jsDelivr mirror; /gh loader SVG and /npm files byte-identical to cdn.jsdelivr.net (issue #69)
 # 2026-12-29 review of review/new-cdns.txt
 cdn.onmicrosoft.cn                 ignore     # 2026-12-29 review: landing page of the 渺软 CDN service, returned for every path; the actual mirror is jsd.onmicrosoft.cn (already listed)
+# 2026-12-30 review of review/new-cdns.txt
+finer-sculpin-3440.clerk.accounts.dev  ignore  # 2026-12-30 review: Clerk development instance (serves Clerk's own script), not a file mirror

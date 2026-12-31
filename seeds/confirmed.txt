@@ -346,3 +346,17 @@ arcade-1628.onrender.com                                  # 2026-12-29 review: "
 fththfdrhtddhtgr.b-cdn.net                                # 2026-12-29 review: random-named BunnyCDN zone posing as "Noahs Tutoring | Math", from a bypass video; now answers 403
 rgc.zone                                                  # 2026-12-29 review: Retro Games Center, a catalog of playable web ports and decompilations of console games
 whodrew.io                                                # 2026-12-29 review: dedicated online multiplayer drawing game ("Find the Fake Artist")
+# 2026-12-30 review: kept blocked after the game fingerprint disappeared
+crossy-roadgame.com                                       # 2026-12-30 review: game portal ("Crossyroad Game") with hundreds of browser games
+miniwebgames.com                                          # 2026-12-30 review: HTML5 browser-game portal with an "Unblocked Games" tag
+duckcraft.top                                             # 2026-12-30 review: redirects to a playable block-building browser game ("Duckcraft World" on Galatrix)
+pip-games.vercel.app                                      # 2026-12-30 review: "pip install games" chess/backgammon/sudoku browser-game site
+course.tashihaig.com                                      # 2026-12-30 review: "mizu" proxy on a hijacked subdomain, from a bypass video; now shows a gate page (403)
+history.ricas.eu                                          # 2026-12-30 review: same "mizu" proxy server as course.tashihaig.com, from the same bypass video; now 403
+selene-mirror-1.s3.amazonaws.com                          # 2026-12-30 review: "Selene" proxy disguised as a "Sixty Leaves" focus-timer page, from a bypass video
+dfffffgwsrfrg.b-cdn.net                                   # 2026-12-30 review: random-named BunnyCDN zone posing as "Jordan's Math Work | V5", from a bypass video; now 403
+dfgvsdfg.b-cdn.net                                        # 2026-12-30 review: random-named BunnyCDN zone from the same bypass video; now 403
+frdsgsrg.b-cdn.net                                        # 2026-12-30 review: random-named BunnyCDN zone from the same bypass video; now 403
+kfmsdkm.b-cdn.net                                         # 2026-12-30 review: random-named BunnyCDN zone from the same bypass video; now 403
+learnspace9.b-cdn.net                                     # 2026-12-30 review: "Strawberri" bypass site behind a "learnspace" decoy name, from a bypass video; now 403
+quizpractice.b-cdn.net                                    # 2026-12-30 review: "Strawberri" bypass site behind a "quizpractice" decoy name, same video; now 403
