@@ -84,7 +84,7 @@ UCj7OncPzm-B2TLUiu4P4Hsw	40	2026-12-31	Yakton Games
 UCm3HqPQ4kLEpOwjUxinnFPA	40	2026-12-31	Dr Niki
 UCqyOPt6_GI7KECgzcOuyNig	38	2026-12-31	Rusty Lab
 UCAV2yhlqJIod-WXIsXbpBkw	35	2026-12-31	Halcyon
-UChAvouvNO2X1OD6HQ4qM5Vw	27	2026-12-31	Liarcade
+UChAvouvNO2X1OD6HQ4qM5Vw	28	2026-12-31	Liarcade
 UC56NNsXxRLgiAwkzgzl2rJA	24	2026-12-30	RandomNoobWasTaken
 UCY1l4dll-5eJLywZLwJo3ow	24	2026-12-31	Xcloud (Ink Network)
 UCpo2WYwG2Xge-1nfuVb8Tbw	23	2026-12-31	Larp Legend
@@ -100,11 +100,11 @@ UCJ6-81NVuKHUAZllOcygTGA	17	2026-12-30	Playmap Gaming
 UCKq_bSh9ZFERcv6YVPWdE_Q	17	2026-12-15	caynine
 UCazFPjoou7j5Uk-NUhBYZ7g	17	2026-12-31	Become intrested
 UCLDQA3YABup_PkBPc9VQDkQ	16	2026-12-31	WireKaz - Best unblocked games 
+UCdZTRJV5PL2etkuJgLVt1Mw	16	2026-12-31	Infinitian Official
 UC90B1DjihRKajJ3AzBpGWeA	15	2026-12-29	Orbital Games
 UCFPONDHyefpy0rQx3jWAqQw	15	2026-12-29	LIGHTSPEED ZONE
 UCKB5H7PogGR1--lOlQk6KjQ	15	2026-12-31	cryptohit
 UCMN7quPhlO_GuN5YA4nmpvg	15	2026-12-15	Unblock Site
-UCdZTRJV5PL2etkuJgLVt1Mw	15	2026-12-31	Infinitian Official
 UCrKXHzMylZnNPcIRF2MoebQ	15	2026-12-30	Luck44🍀gvmt
 UCLH7CW_bO-wd0kY_Arqi1Dw	14	2026-12-26	Lorithm
 UC6u6TM1sfl_gKwkJOnTaOnw	13	2026-12-15	Unblocked Games Classroom
@@ -201,6 +201,7 @@ UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 # Videos removed after the collector read them (deleted, private or taken down).
 # Their links were already handed to the filters.
 # removed	video_id	first_seen	channel_id	title	hosts
+2026-12-31	Pw3u6fq4xU4	2026-12-28	UCDjMes5S1yCsiTe_pgauSyQ	🐉 Unlock Free Fire Max Proxy Server Secrets	
 2026-12-30	Sb9e65I46d0	2026-12-25	UCpB_YUS94_LqC7TjC-YZiAA	Best unblocked games to play at school! (RNGfinite.com)	rngfinite.com
 2026-12-30	JZTxin4wtbk	2026-12-27	UCYWn_o390F4inJZeMZncU9Q	100+ Random Unblocked Websites For School Chromebook!!! 2026 - Gaming, Browsers etc...	elffix.com
 2026-12-30	tK08wv6dCkU	2026-12-29	UCY4ckQfEbZNOvPHghhAuO4w	🔥 PARADOX PROXY FULL SHOWCASE! 😈 | 70+ MODULES & POWERFUL FEATURES | Minecraft Bedrock / M	
