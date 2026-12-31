@@ -710,6 +710,8 @@ smartbio.elemporio.ar
 triplet.elemporio.ar
 rammer.nana.nyxprint.ar
 clearfacts.vidanimal.ar
+*.offlinegames.art
+offlinegames.art
 *.unblockedgames.art
 unblockedgames.art
 goguardian.g2g.asia
@@ -2331,6 +2333,8 @@ minigamesville.com
 minijuegos.com
 *.miniwebgames.com
 miniwebgames.com
+*.miwanapp.com
+miwanapp.com
 *.monkey3three.com
 monkey3three.com
 *.monkeymart-unblocked.com
@@ -4942,6 +4946,7 @@ adamxstudios.github.io
 adarshprabhu31.github.io
 adfree-sz-games.github.io
 adventure2gameonline.github.io
+ahmadnaseem1223334444-web.github.io
 ai-fam-coders.github.io
 aidentrevino-droid.github.io
 airbus-a330-bruh.github.io
@@ -5586,6 +5591,7 @@ kaushalmeena.github.io
 kbhgamesonline.github.io
 kbrown102.github.io
 kdevarasetty7.github.io
+keblezhu-eng.github.io
 kenfin777.github.io
 kenlaufy.github.io
 keremcaliskann.github.io
@@ -6401,6 +6407,7 @@ xem.github.io
 xenooooss.github.io
 xrompf.github.io
 xxkuba59-sketch.github.io
+yan-xbt.github.io
 yaporaa.github.io
 yeet-games.github.io
 yezihack.github.io
@@ -7254,6 +7261,8 @@ bitlifeunblocked.net
 blockplay.net
 *.blossom-game.net
 blossom-game.net
+*.bohemia.net
+bohemia.net
 full.boxathome.net
 *.boxcasa.net
 boxcasa.net
@@ -9182,6 +9191,7 @@ gamemonetize.video
 *.algebra.vip
 algebra.vip
 proxy.micloud.website
+playbox.robertbuilds.website
 origin.secure.website
 *.classroom.wiki
 classroom.wiki
