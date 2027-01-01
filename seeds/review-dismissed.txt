@@ -409,3 +409,22 @@ frdsgsrg.b-cdn.net                 # 2026-12-30 review: kept blocked (seeds/conf
 kfmsdkm.b-cdn.net                  # 2026-12-30 review: kept blocked (seeds/confirmed.txt)
 learnspace9.b-cdn.net              # 2026-12-30 review: kept blocked (seeds/confirmed.txt)
 quizpractice.b-cdn.net             # 2026-12-30 review: kept blocked (seeds/confirmed.txt)
+andro.io                           # 2026-12-31 review: Android app/game download directory (from an llms.txt list), not a browser game or proxy
+blog.silencestar.com               # 2026-12-31 review: AI-agent developer blog; the held page is one demo game from a vibe-games list
+gamezebo.com                       # 2026-12-31 review: game news article (3Dash); news/reviews site, left to the FortiGates' web-filter categories
+internetdata.io                    # 2026-12-31 review: IP-geolocation data/API service, not a game site
+lowdown-proxy.vercel.app           # 2026-12-31 review: MCP-server monitoring site; "proxy" is only in the project name
+cdn:gh/butterdogco/butterdogco.github.io/docs/tools/calculator.svg # 2026-12-31 review: decoded SVG is a joke calculator (math.js), not a game or proxy loader
+cdn:gh/rykcbaoolNEW/duck/duckmath (2).svg # 2026-12-31 review: duckmath SVG loader; owner gh rykcbaoolNEW already blocked at owner level (seeds/cdn-owners-block.txt)
+cdn:gh/zaka13alt/novenerrrrr/reference/novene.svg # 2026-12-31 review: owner gh zaka13alt already blocked at owner level (seeds/cdn-owners-block.txt)
+audaxrally.com                     # 2026-12-31 review: kept blocked (seeds/confirmed.txt)
+geometrydash.ee                    # 2026-12-31 review: kept blocked (seeds/confirmed.txt)
+googlesnake.org                    # 2026-12-31 review: kept blocked (seeds/confirmed.txt)
+uunnblockedgames.weebly.com        # 2026-12-31 review: kept blocked (seeds/confirmed.txt)
+yellowbirdgames.weebly.com         # 2026-12-31 review: kept blocked (seeds/confirmed.txt)
+hahaitstejas.github.io             # 2026-12-31 review: kept blocked (seeds/confirmed.txt)
+diablo2.virtastic.app              # 2026-12-31 review: kept blocked (seeds/confirmed.txt)
+hcemobile.com                      # 2026-12-31 review: kept blocked (seeds/confirmed.txt)
+stillbound-arcade.vercel.app       # 2026-12-31 review: kept blocked (seeds/confirmed.txt)
+stillbound.ai                      # 2026-12-31 review: kept blocked (seeds/confirmed.txt)
+wirekaz.com                        # 2026-12-31 review: kept blocked (seeds/confirmed.txt)

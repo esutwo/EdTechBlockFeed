@@ -360,3 +360,18 @@ frdsgsrg.b-cdn.net                                        # 2026-12-30 review: r
 kfmsdkm.b-cdn.net                                         # 2026-12-30 review: random-named BunnyCDN zone from the same bypass video; now 403
 learnspace9.b-cdn.net                                     # 2026-12-30 review: "Strawberri" bypass site behind a "learnspace" decoy name, from a bypass video; now 403
 quizpractice.b-cdn.net                                    # 2026-12-30 review: "Strawberri" bypass site behind a "quizpractice" decoy name, same video; now 403
+# 2026-12-31 review: kept blocked after the game fingerprint disappeared
+audaxrally.com                                            # 2026-12-31 review: dedicated browser rally-driving game ("Audax Rally"), from a bypass video
+geometrydash.ee                                           # 2026-12-31 review: browser-game portal ("700 games") from a student unblocked-games list
+googlesnake.org                                           # 2026-12-31 review: "Play Google Snake Unblocked" game portal from a student unblocked-games list
+uunnblockedgames.weebly.com                               # 2026-12-31 review: "Play Unblocked Games" Weebly site from a student list; now behind a challenge
+yellowbirdgames.weebly.com                                # 2026-12-31 review: "Yellow Bird Games - Unblocked Games" Weebly site from a student list; now behind a challenge
+hahaitstejas.github.io                                    # 2026-12-31 review: "Gridiron 27" browser football game
+diablo2.virtastic.app                                     # 2026-12-31 review: Diablo II browser port; now a moved notice with save export, pointing to play.opend2.com
+hcemobile.com                                             # 2026-12-31 review: Halo CE browser port; now a moved notice with save export, pointing to ogh.live
+stillbound-arcade.vercel.app                              # 2026-12-31 review: redirects to the Stillbound Arcade (six browser games)
+stillbound.ai                                             # 2026-12-31 review: distillery-marketing site whose /arcade/ hosts six browser games; nothing students need
+wirekaz.com                                               # 2026-12-31 review: "kazwire" anagram mirror from a bypass video; domain now expired (registrar parking), kept in case it returns
+# 2026-12-31 review: successors named by the moved notices above
+play.opend2.com                                           # 2026-12-31 review: OpenD2, the Diablo II browser port that replaced diablo2.virtastic.app
+ogh.live                                                  # 2026-12-31 review: OGH.Live, Halo CE / Halo 2 browser ports that replaced hcemobile.com
