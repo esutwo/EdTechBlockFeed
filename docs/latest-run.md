@@ -1,6 +1,6 @@
 # Latest collector run
 
-Run: 2027-01-01 13:04 UTC  
+Run: 2027-01-01 13:23 UTC  
 Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-works.md) for what each check does.
 
 ## Checks performed
@@ -11,41 +11,41 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | List entries parsed and normalized | 16,352 |
 | GitHub repository searches | 35 |
 | GitHub repositories examined | 2,172 |
-| README files scanned for links | 80 |
+| README files scanned for links | 18 |
 | Student link-list pages scanned | 8 |
 | Links harvested from link lists | 7,044 |
 | YouTube searches (video descriptions and comments) | 0 |
 |   extra result pages fetched for full queries | 0 |
-|   channels followed | 122 |
-|   channel upload lists checked | 122 |
-|   new videos found through followed channels | 12 |
-|   videos examined | 12 |
-|   videos relevant (bypass wording in title/description) | 3 |
+|   channels followed | 0 |
+|   channel upload lists checked | 0 |
+|   new videos found through followed channels | 0 |
+|   videos examined | 0 |
+|   videos relevant (bypass wording in title/description) | 0 |
 |   videos re-read for links added after upload | 0 |
 |   videos removed since they were first read | 0 |
-|   links harvested | 20 |
-|     from titles and descriptions | 20 |
+|   links harvested | 0 |
+|     from titles and descriptions | 0 |
 |     from comments only | 0 |
 |     added after the first read | 0 |
 |   videos with comments disabled or unavailable | 0 |
-|   API quota units used, searches excluded (10,000/day) | 126 |
+|   API quota units used, searches excluded (10,000/day) | 0 |
 |   search calls so far today (100/day) | 0 |
 |   searches left for a later run (daily search cap) | 0 |
 |   skipped: YOUTUBE_API_KEY not set | 0 |
 |   daily quota exhausted | 0 |
-| npm registry: publishes scanned from the changes feed | 12,362 |
-|   name hits in the changes feed | 127 |
-|   registry searches (seed words, learned words, maintainers) | 21 |
+| npm registry: publishes scanned from the changes feed | 0 |
+|   name hits in the changes feed | 0 |
+|   registry searches (seed words, learned words, maintainers) | 0 |
 |   maintainer accounts expanded | 0 |
 |   maintainer accounts skipped (company-sized, >100 packages) | 0 |
-|   packages triaged (packument + file listing) | 10 |
-|   rejected at triage: listed but no page-like file inside | 9 |
+|   packages triaged (packument + file listing) | 0 |
+|   rejected at triage: listed but no page-like file inside | 0 |
 |   rejected at triage: pages only under test/example/docs | 0 |
-|   rejected at triage: generic word (game, math...) without a static-site shape | 1 |
+|   rejected at triage: generic word (game, math...) without a static-site shape | 0 |
 |   rejected at triage: no file listing and not static-shaped | 0 |
 |   candidates handed to the fingerprint | 0 |
 |   already removed by npm (security holding package) | 0 |
-|   decoy words learned from confirmed names | 38 |
+|   decoy words learned from confirmed names | 0 |
 |   changes feed unavailable | 0 |
 | Certificate Transparency queries | 16 |
 | Certificate names examined (last few days only) | 0 |
@@ -57,17 +57,17 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | GitHub code searches for loader files | 6 |
 | Loader-candidate files from code search | 489 |
 |   code searches that failed (check CODE_SEARCH_TOKEN) | 1 |
-| Links examined by the filters | 41,032 |
-|   dropped: allowlist | 7,986 |
-|   dropped: known non-game service | 503 |
+| Links examined by the filters | 26,210 |
+|   dropped: allowlist | 2,188 |
+|   dropped: known non-game service | 44 |
 |   dropped: bare hosting-platform domain | 2 |
-|   dropped: README link with no game/bypass hint | 5,142 |
+|   dropped: README link with no game/bypass hint | 125 |
 |   dropped: CDN file that isn't a page (js/css/img) | 1 |
 |   dropped: CDN owner on allowlist | 0 |
 |   dropped: CDN file in a test/fixture folder | 4 |
-| urlscan.io searches (proxy framework files, page titles) | 5 |
-|   urlscan.io results examined | 197 |
-|   skipped as wildcard-DNS noise | 7 |
+| urlscan.io searches (proxy framework files, page titles) | 0 |
+|   urlscan.io results examined | 0 |
+|   skipped as wildcard-DNS noise | 0 |
 | Repositories listed from watched GitHub orgs | 135 |
 | Script URLs from confirmed pages re-queued for mirror detection | 0 |
 | Game engines (GitHub owners) newly confirmed from page scripts | 0 |
@@ -95,45 +95,42 @@ Generated automatically by `collector/collect.py`. See [how-it-works.md](how-it-
 | Eval-first list sites confirmed as bypass-corridor sites | 0 |
 |   live sites that name themselves bypass sites (no page markers) | 0 |
 |   left out as ordinary game sites (FortiGate Games category) | 0 |
-| Hostnames resolved for proxy-server detection | 1 |
+| Hostnames resolved for proxy-server detection | 0 |
 |   servers excluded as shared hosting | 42 |
-|   servers excluded by network owner (cloud, CDN, parking, shared) | 5 |
+|   servers excluded by network owner (cloud, CDN, parking, shared) | 3 |
 |   proxy server IPs held for review | 0 |
-| Live checks performed this run | 52 |
+| Live checks performed this run | 0 |
 
 ## Live check results
 
 | Entry type | Result | Count |
 |---|---|---:|
-| host | alive | 39 |
-| host | dead | 10 |
-| host | game | 3 |
 
 ## Feed output
 
 | Item | Count |
 |---|---:|
-| `domains.txt` entries | 9,322 |
-| `domains-priority.txt` entries | 9,322 |
-| `urls.txt` entries | 15,215 |
+| `domains.txt` entries | 9,317 |
+| `domains-priority.txt` entries | 9,317 |
+| `urls.txt` entries | 15,119 |
 | `proxyips.txt` entries (proxy server IPs) | 59 |
 | CDN owners blocked at owner level | 95 |
-| CDN repos blocked at repo level | 32 |
+| CDN repos blocked at repo level | 31 |
 | npm packages blocked | 49 |
 | Game engines blocked at owner level (learned + seeded) | 31 |
 | CDN mirror hosts covered | 30 |
-| Waiting for a human decision (`review/held.txt`) | 30 |
+| Waiting for a human decision (`review/held.txt`) | 11 |
 
 ## Tracked discoveries
 
 | Entry type | Status | Count |
 |---|---|---:|
-| cdn | confirmed | 2,337 |
-| cdn | dismissed | 77 |
+| cdn | confirmed | 2,334 |
+| cdn | dismissed | 80 |
 | cdn | pending | 13 |
 | cdn | rejected | 3,204 |
-| host | confirmed | 7,082 |
-| host | dismissed | 324 |
+| host | confirmed | 7,066 |
+| host | dismissed | 340 |
 | host | pending | 169 |
 | host | rejected | 21,053 |
 | url | confirmed | 102 |

@@ -102,8 +102,6 @@ cdn.bili33.top/combine/gh/bombedbyxander/*
 cdn.bili33.top/combine/gh/breezeontop/svg/*
 cdn.bili33.top/combine/gh/breezeontop/svg@*
 cdn.bili33.top/combine/gh/bubbergamesites/*
-cdn.bili33.top/combine/gh/butterdogco/butterdogco.github.io/*
-cdn.bili33.top/combine/gh/butterdogco/butterdogco.github.io@*
 cdn.bili33.top/combine/gh/c00lkiddtech/*
 cdn.bili33.top/combine/gh/c3p0r2d2luke/*
 cdn.bili33.top/combine/gh/captaincss/*
@@ -362,8 +360,6 @@ cdn.bili33.top/gh/bombedbyxander/*
 cdn.bili33.top/gh/breezeontop/svg/*
 cdn.bili33.top/gh/breezeontop/svg@*
 cdn.bili33.top/gh/bubbergamesites/*
-cdn.bili33.top/gh/butterdogco/butterdogco.github.io/*
-cdn.bili33.top/gh/butterdogco/butterdogco.github.io@*
 cdn.bili33.top/gh/c00lkiddtech/*
 cdn.bili33.top/gh/c3p0r2d2luke/*
 cdn.bili33.top/gh/captaincss/*
@@ -770,8 +766,6 @@ cdn.esm.sh/gh/bombedbyxander/*
 cdn.esm.sh/gh/breezeontop/svg/*
 cdn.esm.sh/gh/breezeontop/svg@*
 cdn.esm.sh/gh/bubbergamesites/*
-cdn.esm.sh/gh/butterdogco/butterdogco.github.io/*
-cdn.esm.sh/gh/butterdogco/butterdogco.github.io@*
 cdn.esm.sh/gh/c00lkiddtech/*
 cdn.esm.sh/gh/c3p0r2d2luke/*
 cdn.esm.sh/gh/captaincss/*
@@ -1090,8 +1084,6 @@ cdn.gitdelivr.in/combine/gh/bombedbyxander/*
 cdn.gitdelivr.in/combine/gh/breezeontop/svg/*
 cdn.gitdelivr.in/combine/gh/breezeontop/svg@*
 cdn.gitdelivr.in/combine/gh/bubbergamesites/*
-cdn.gitdelivr.in/combine/gh/butterdogco/butterdogco.github.io/*
-cdn.gitdelivr.in/combine/gh/butterdogco/butterdogco.github.io@*
 cdn.gitdelivr.in/combine/gh/c00lkiddtech/*
 cdn.gitdelivr.in/combine/gh/c3p0r2d2luke/*
 cdn.gitdelivr.in/combine/gh/captaincss/*
@@ -1350,8 +1342,6 @@ cdn.gitdelivr.in/gh/bombedbyxander/*
 cdn.gitdelivr.in/gh/breezeontop/svg/*
 cdn.gitdelivr.in/gh/breezeontop/svg@*
 cdn.gitdelivr.in/gh/bubbergamesites/*
-cdn.gitdelivr.in/gh/butterdogco/butterdogco.github.io/*
-cdn.gitdelivr.in/gh/butterdogco/butterdogco.github.io@*
 cdn.gitdelivr.in/gh/c00lkiddtech/*
 cdn.gitdelivr.in/gh/c3p0r2d2luke/*
 cdn.gitdelivr.in/gh/captaincss/*
@@ -1714,8 +1704,6 @@ cdn.githubraw.com/bombedbyxander/*
 cdn.githubraw.com/breezeontop/svg/*
 cdn.githubraw.com/breezeontop/svg@*
 cdn.githubraw.com/bubbergamesites/*
-cdn.githubraw.com/butterdogco/butterdogco.github.io/*
-cdn.githubraw.com/butterdogco/butterdogco.github.io@*
 cdn.githubraw.com/c00lkiddtech/*
 cdn.githubraw.com/c3p0r2d2luke/*
 cdn.githubraw.com/captaincss/*
@@ -1975,8 +1963,6 @@ cdn.jsdelivr.net.cn/combine/gh/bombedbyxander/*
 cdn.jsdelivr.net.cn/combine/gh/breezeontop/svg/*
 cdn.jsdelivr.net.cn/combine/gh/breezeontop/svg@*
 cdn.jsdelivr.net.cn/combine/gh/bubbergamesites/*
-cdn.jsdelivr.net.cn/combine/gh/butterdogco/butterdogco.github.io/*
-cdn.jsdelivr.net.cn/combine/gh/butterdogco/butterdogco.github.io@*
 cdn.jsdelivr.net.cn/combine/gh/c00lkiddtech/*
 cdn.jsdelivr.net.cn/combine/gh/c3p0r2d2luke/*
 cdn.jsdelivr.net.cn/combine/gh/captaincss/*
@@ -2235,8 +2221,6 @@ cdn.jsdelivr.net.cn/gh/bombedbyxander/*
 cdn.jsdelivr.net.cn/gh/breezeontop/svg/*
 cdn.jsdelivr.net.cn/gh/breezeontop/svg@*
 cdn.jsdelivr.net.cn/gh/bubbergamesites/*
-cdn.jsdelivr.net.cn/gh/butterdogco/butterdogco.github.io/*
-cdn.jsdelivr.net.cn/gh/butterdogco/butterdogco.github.io@*
 cdn.jsdelivr.net.cn/gh/c00lkiddtech/*
 cdn.jsdelivr.net.cn/gh/c3p0r2d2luke/*
 cdn.jsdelivr.net.cn/gh/captaincss/*
@@ -2599,8 +2583,6 @@ cdn.jsdelivr.net/combine/gh/bombedbyxander/*
 cdn.jsdelivr.net/combine/gh/breezeontop/svg/*
 cdn.jsdelivr.net/combine/gh/breezeontop/svg@*
 cdn.jsdelivr.net/combine/gh/bubbergamesites/*
-cdn.jsdelivr.net/combine/gh/butterdogco/butterdogco.github.io/*
-cdn.jsdelivr.net/combine/gh/butterdogco/butterdogco.github.io@*
 cdn.jsdelivr.net/combine/gh/c00lkiddtech/*
 cdn.jsdelivr.net/combine/gh/c3p0r2d2luke/*
 cdn.jsdelivr.net/combine/gh/captaincss/*
@@ -2859,8 +2841,6 @@ cdn.jsdelivr.net/gh/bombedbyxander/*
 cdn.jsdelivr.net/gh/breezeontop/svg/*
 cdn.jsdelivr.net/gh/breezeontop/svg@*
 cdn.jsdelivr.net/gh/bubbergamesites/*
-cdn.jsdelivr.net/gh/butterdogco/butterdogco.github.io/*
-cdn.jsdelivr.net/gh/butterdogco/butterdogco.github.io@*
 cdn.jsdelivr.net/gh/c00lkiddtech/*
 cdn.jsdelivr.net/gh/c3p0r2d2luke/*
 cdn.jsdelivr.net/gh/captaincss/*
@@ -3225,8 +3205,6 @@ cdn.jsdmirror.cn/combine/gh/bombedbyxander/*
 cdn.jsdmirror.cn/combine/gh/breezeontop/svg/*
 cdn.jsdmirror.cn/combine/gh/breezeontop/svg@*
 cdn.jsdmirror.cn/combine/gh/bubbergamesites/*
-cdn.jsdmirror.cn/combine/gh/butterdogco/butterdogco.github.io/*
-cdn.jsdmirror.cn/combine/gh/butterdogco/butterdogco.github.io@*
 cdn.jsdmirror.cn/combine/gh/c00lkiddtech/*
 cdn.jsdmirror.cn/combine/gh/c3p0r2d2luke/*
 cdn.jsdmirror.cn/combine/gh/captaincss/*
@@ -3485,8 +3463,6 @@ cdn.jsdmirror.cn/gh/bombedbyxander/*
 cdn.jsdmirror.cn/gh/breezeontop/svg/*
 cdn.jsdmirror.cn/gh/breezeontop/svg@*
 cdn.jsdmirror.cn/gh/bubbergamesites/*
-cdn.jsdmirror.cn/gh/butterdogco/butterdogco.github.io/*
-cdn.jsdmirror.cn/gh/butterdogco/butterdogco.github.io@*
 cdn.jsdmirror.cn/gh/c00lkiddtech/*
 cdn.jsdmirror.cn/gh/c3p0r2d2luke/*
 cdn.jsdmirror.cn/gh/captaincss/*
@@ -3849,8 +3825,6 @@ cdn.jsdmirror.com/combine/gh/bombedbyxander/*
 cdn.jsdmirror.com/combine/gh/breezeontop/svg/*
 cdn.jsdmirror.com/combine/gh/breezeontop/svg@*
 cdn.jsdmirror.com/combine/gh/bubbergamesites/*
-cdn.jsdmirror.com/combine/gh/butterdogco/butterdogco.github.io/*
-cdn.jsdmirror.com/combine/gh/butterdogco/butterdogco.github.io@*
 cdn.jsdmirror.com/combine/gh/c00lkiddtech/*
 cdn.jsdmirror.com/combine/gh/c3p0r2d2luke/*
 cdn.jsdmirror.com/combine/gh/captaincss/*
@@ -4109,8 +4083,6 @@ cdn.jsdmirror.com/gh/bombedbyxander/*
 cdn.jsdmirror.com/gh/breezeontop/svg/*
 cdn.jsdmirror.com/gh/breezeontop/svg@*
 cdn.jsdmirror.com/gh/bubbergamesites/*
-cdn.jsdmirror.com/gh/butterdogco/butterdogco.github.io/*
-cdn.jsdmirror.com/gh/butterdogco/butterdogco.github.io@*
 cdn.jsdmirror.com/gh/c00lkiddtech/*
 cdn.jsdmirror.com/gh/c3p0r2d2luke/*
 cdn.jsdmirror.com/gh/captaincss/*
@@ -4473,8 +4445,6 @@ cdn.statically.io/gh/bombedbyxander/*
 cdn.statically.io/gh/breezeontop/svg/*
 cdn.statically.io/gh/breezeontop/svg@*
 cdn.statically.io/gh/bubbergamesites/*
-cdn.statically.io/gh/butterdogco/butterdogco.github.io/*
-cdn.statically.io/gh/butterdogco/butterdogco.github.io@*
 cdn.statically.io/gh/c00lkiddtech/*
 cdn.statically.io/gh/c3p0r2d2luke/*
 cdn.statically.io/gh/captaincss/*
@@ -4733,8 +4703,6 @@ cdn.staticdelivr.com/combine/gh/bombedbyxander/*
 cdn.staticdelivr.com/combine/gh/breezeontop/svg/*
 cdn.staticdelivr.com/combine/gh/breezeontop/svg@*
 cdn.staticdelivr.com/combine/gh/bubbergamesites/*
-cdn.staticdelivr.com/combine/gh/butterdogco/butterdogco.github.io/*
-cdn.staticdelivr.com/combine/gh/butterdogco/butterdogco.github.io@*
 cdn.staticdelivr.com/combine/gh/c00lkiddtech/*
 cdn.staticdelivr.com/combine/gh/c3p0r2d2luke/*
 cdn.staticdelivr.com/combine/gh/captaincss/*
@@ -4993,8 +4961,6 @@ cdn.staticdelivr.com/gh/bombedbyxander/*
 cdn.staticdelivr.com/gh/breezeontop/svg/*
 cdn.staticdelivr.com/gh/breezeontop/svg@*
 cdn.staticdelivr.com/gh/bubbergamesites/*
-cdn.staticdelivr.com/gh/butterdogco/butterdogco.github.io/*
-cdn.staticdelivr.com/gh/butterdogco/butterdogco.github.io@*
 cdn.staticdelivr.com/gh/c00lkiddtech/*
 cdn.staticdelivr.com/gh/c3p0r2d2luke/*
 cdn.staticdelivr.com/gh/captaincss/*
@@ -5357,8 +5323,6 @@ code.webcache.cn/combine/gh/bombedbyxander/*
 code.webcache.cn/combine/gh/breezeontop/svg/*
 code.webcache.cn/combine/gh/breezeontop/svg@*
 code.webcache.cn/combine/gh/bubbergamesites/*
-code.webcache.cn/combine/gh/butterdogco/butterdogco.github.io/*
-code.webcache.cn/combine/gh/butterdogco/butterdogco.github.io@*
 code.webcache.cn/combine/gh/c00lkiddtech/*
 code.webcache.cn/combine/gh/c3p0r2d2luke/*
 code.webcache.cn/combine/gh/captaincss/*
@@ -5617,8 +5581,6 @@ code.webcache.cn/gh/bombedbyxander/*
 code.webcache.cn/gh/breezeontop/svg/*
 code.webcache.cn/gh/breezeontop/svg@*
 code.webcache.cn/gh/bubbergamesites/*
-code.webcache.cn/gh/butterdogco/butterdogco.github.io/*
-code.webcache.cn/gh/butterdogco/butterdogco.github.io@*
 code.webcache.cn/gh/c00lkiddtech/*
 code.webcache.cn/gh/c3p0r2d2luke/*
 code.webcache.cn/gh/captaincss/*
@@ -6032,8 +5994,6 @@ esm.sh/gh/bombedbyxander/*
 esm.sh/gh/breezeontop/svg/*
 esm.sh/gh/breezeontop/svg@*
 esm.sh/gh/bubbergamesites/*
-esm.sh/gh/butterdogco/butterdogco.github.io/*
-esm.sh/gh/butterdogco/butterdogco.github.io@*
 esm.sh/gh/c00lkiddtech/*
 esm.sh/gh/c3p0r2d2luke/*
 esm.sh/gh/captaincss/*
@@ -6353,8 +6313,6 @@ fastly.jsdelivr.net/combine/gh/bombedbyxander/*
 fastly.jsdelivr.net/combine/gh/breezeontop/svg/*
 fastly.jsdelivr.net/combine/gh/breezeontop/svg@*
 fastly.jsdelivr.net/combine/gh/bubbergamesites/*
-fastly.jsdelivr.net/combine/gh/butterdogco/butterdogco.github.io/*
-fastly.jsdelivr.net/combine/gh/butterdogco/butterdogco.github.io@*
 fastly.jsdelivr.net/combine/gh/c00lkiddtech/*
 fastly.jsdelivr.net/combine/gh/c3p0r2d2luke/*
 fastly.jsdelivr.net/combine/gh/captaincss/*
@@ -6613,8 +6571,6 @@ fastly.jsdelivr.net/gh/bombedbyxander/*
 fastly.jsdelivr.net/gh/breezeontop/svg/*
 fastly.jsdelivr.net/gh/breezeontop/svg@*
 fastly.jsdelivr.net/gh/bubbergamesites/*
-fastly.jsdelivr.net/gh/butterdogco/butterdogco.github.io/*
-fastly.jsdelivr.net/gh/butterdogco/butterdogco.github.io@*
 fastly.jsdelivr.net/gh/c00lkiddtech/*
 fastly.jsdelivr.net/gh/c3p0r2d2luke/*
 fastly.jsdelivr.net/gh/captaincss/*
@@ -6977,8 +6933,6 @@ gcore.jsdelivr.net/combine/gh/bombedbyxander/*
 gcore.jsdelivr.net/combine/gh/breezeontop/svg/*
 gcore.jsdelivr.net/combine/gh/breezeontop/svg@*
 gcore.jsdelivr.net/combine/gh/bubbergamesites/*
-gcore.jsdelivr.net/combine/gh/butterdogco/butterdogco.github.io/*
-gcore.jsdelivr.net/combine/gh/butterdogco/butterdogco.github.io@*
 gcore.jsdelivr.net/combine/gh/c00lkiddtech/*
 gcore.jsdelivr.net/combine/gh/c3p0r2d2luke/*
 gcore.jsdelivr.net/combine/gh/captaincss/*
@@ -7237,8 +7191,6 @@ gcore.jsdelivr.net/gh/bombedbyxander/*
 gcore.jsdelivr.net/gh/breezeontop/svg/*
 gcore.jsdelivr.net/gh/breezeontop/svg@*
 gcore.jsdelivr.net/gh/bubbergamesites/*
-gcore.jsdelivr.net/gh/butterdogco/butterdogco.github.io/*
-gcore.jsdelivr.net/gh/butterdogco/butterdogco.github.io@*
 gcore.jsdelivr.net/gh/c00lkiddtech/*
 gcore.jsdelivr.net/gh/c3p0r2d2luke/*
 gcore.jsdelivr.net/gh/captaincss/*
@@ -7601,8 +7553,6 @@ githubraw.com/bombedbyxander/*
 githubraw.com/breezeontop/svg/*
 githubraw.com/breezeontop/svg@*
 githubraw.com/bubbergamesites/*
-githubraw.com/butterdogco/butterdogco.github.io/*
-githubraw.com/butterdogco/butterdogco.github.io@*
 githubraw.com/c00lkiddtech/*
 githubraw.com/c3p0r2d2luke/*
 githubraw.com/captaincss/*
@@ -7861,8 +7811,6 @@ jsd.cdn.zzko.cn/combine/gh/bombedbyxander/*
 jsd.cdn.zzko.cn/combine/gh/breezeontop/svg/*
 jsd.cdn.zzko.cn/combine/gh/breezeontop/svg@*
 jsd.cdn.zzko.cn/combine/gh/bubbergamesites/*
-jsd.cdn.zzko.cn/combine/gh/butterdogco/butterdogco.github.io/*
-jsd.cdn.zzko.cn/combine/gh/butterdogco/butterdogco.github.io@*
 jsd.cdn.zzko.cn/combine/gh/c00lkiddtech/*
 jsd.cdn.zzko.cn/combine/gh/c3p0r2d2luke/*
 jsd.cdn.zzko.cn/combine/gh/captaincss/*
@@ -8121,8 +8069,6 @@ jsd.cdn.zzko.cn/gh/bombedbyxander/*
 jsd.cdn.zzko.cn/gh/breezeontop/svg/*
 jsd.cdn.zzko.cn/gh/breezeontop/svg@*
 jsd.cdn.zzko.cn/gh/bubbergamesites/*
-jsd.cdn.zzko.cn/gh/butterdogco/butterdogco.github.io/*
-jsd.cdn.zzko.cn/gh/butterdogco/butterdogco.github.io@*
 jsd.cdn.zzko.cn/gh/c00lkiddtech/*
 jsd.cdn.zzko.cn/gh/c3p0r2d2luke/*
 jsd.cdn.zzko.cn/gh/captaincss/*
@@ -8485,8 +8431,6 @@ jsd.liiiu.cn/combine/gh/bombedbyxander/*
 jsd.liiiu.cn/combine/gh/breezeontop/svg/*
 jsd.liiiu.cn/combine/gh/breezeontop/svg@*
 jsd.liiiu.cn/combine/gh/bubbergamesites/*
-jsd.liiiu.cn/combine/gh/butterdogco/butterdogco.github.io/*
-jsd.liiiu.cn/combine/gh/butterdogco/butterdogco.github.io@*
 jsd.liiiu.cn/combine/gh/c00lkiddtech/*
 jsd.liiiu.cn/combine/gh/c3p0r2d2luke/*
 jsd.liiiu.cn/combine/gh/captaincss/*
@@ -8745,8 +8689,6 @@ jsd.liiiu.cn/gh/bombedbyxander/*
 jsd.liiiu.cn/gh/breezeontop/svg/*
 jsd.liiiu.cn/gh/breezeontop/svg@*
 jsd.liiiu.cn/gh/bubbergamesites/*
-jsd.liiiu.cn/gh/butterdogco/butterdogco.github.io/*
-jsd.liiiu.cn/gh/butterdogco/butterdogco.github.io@*
 jsd.liiiu.cn/gh/c00lkiddtech/*
 jsd.liiiu.cn/gh/c3p0r2d2luke/*
 jsd.liiiu.cn/gh/captaincss/*
@@ -9109,8 +9051,6 @@ jsd.onmicrosoft.cn/combine/gh/bombedbyxander/*
 jsd.onmicrosoft.cn/combine/gh/breezeontop/svg/*
 jsd.onmicrosoft.cn/combine/gh/breezeontop/svg@*
 jsd.onmicrosoft.cn/combine/gh/bubbergamesites/*
-jsd.onmicrosoft.cn/combine/gh/butterdogco/butterdogco.github.io/*
-jsd.onmicrosoft.cn/combine/gh/butterdogco/butterdogco.github.io@*
 jsd.onmicrosoft.cn/combine/gh/c00lkiddtech/*
 jsd.onmicrosoft.cn/combine/gh/c3p0r2d2luke/*
 jsd.onmicrosoft.cn/combine/gh/captaincss/*
@@ -9369,8 +9309,6 @@ jsd.onmicrosoft.cn/gh/bombedbyxander/*
 jsd.onmicrosoft.cn/gh/breezeontop/svg/*
 jsd.onmicrosoft.cn/gh/breezeontop/svg@*
 jsd.onmicrosoft.cn/gh/bubbergamesites/*
-jsd.onmicrosoft.cn/gh/butterdogco/butterdogco.github.io/*
-jsd.onmicrosoft.cn/gh/butterdogco/butterdogco.github.io@*
 jsd.onmicrosoft.cn/gh/c00lkiddtech/*
 jsd.onmicrosoft.cn/gh/c3p0r2d2luke/*
 jsd.onmicrosoft.cn/gh/captaincss/*
@@ -9733,8 +9671,6 @@ jsd.yizex.cn/combine/gh/bombedbyxander/*
 jsd.yizex.cn/combine/gh/breezeontop/svg/*
 jsd.yizex.cn/combine/gh/breezeontop/svg@*
 jsd.yizex.cn/combine/gh/bubbergamesites/*
-jsd.yizex.cn/combine/gh/butterdogco/butterdogco.github.io/*
-jsd.yizex.cn/combine/gh/butterdogco/butterdogco.github.io@*
 jsd.yizex.cn/combine/gh/c00lkiddtech/*
 jsd.yizex.cn/combine/gh/c3p0r2d2luke/*
 jsd.yizex.cn/combine/gh/captaincss/*
@@ -9993,8 +9929,6 @@ jsd.yizex.cn/gh/bombedbyxander/*
 jsd.yizex.cn/gh/breezeontop/svg/*
 jsd.yizex.cn/gh/breezeontop/svg@*
 jsd.yizex.cn/gh/bubbergamesites/*
-jsd.yizex.cn/gh/butterdogco/butterdogco.github.io/*
-jsd.yizex.cn/gh/butterdogco/butterdogco.github.io@*
 jsd.yizex.cn/gh/c00lkiddtech/*
 jsd.yizex.cn/gh/c3p0r2d2luke/*
 jsd.yizex.cn/gh/captaincss/*
@@ -10357,8 +10291,6 @@ jsdelivr.b-cdn.net/combine/gh/bombedbyxander/*
 jsdelivr.b-cdn.net/combine/gh/breezeontop/svg/*
 jsdelivr.b-cdn.net/combine/gh/breezeontop/svg@*
 jsdelivr.b-cdn.net/combine/gh/bubbergamesites/*
-jsdelivr.b-cdn.net/combine/gh/butterdogco/butterdogco.github.io/*
-jsdelivr.b-cdn.net/combine/gh/butterdogco/butterdogco.github.io@*
 jsdelivr.b-cdn.net/combine/gh/c00lkiddtech/*
 jsdelivr.b-cdn.net/combine/gh/c3p0r2d2luke/*
 jsdelivr.b-cdn.net/combine/gh/captaincss/*
@@ -10617,8 +10549,6 @@ jsdelivr.b-cdn.net/gh/bombedbyxander/*
 jsdelivr.b-cdn.net/gh/breezeontop/svg/*
 jsdelivr.b-cdn.net/gh/breezeontop/svg@*
 jsdelivr.b-cdn.net/gh/bubbergamesites/*
-jsdelivr.b-cdn.net/gh/butterdogco/butterdogco.github.io/*
-jsdelivr.b-cdn.net/gh/butterdogco/butterdogco.github.io@*
 jsdelivr.b-cdn.net/gh/c00lkiddtech/*
 jsdelivr.b-cdn.net/gh/c3p0r2d2luke/*
 jsdelivr.b-cdn.net/gh/captaincss/*
@@ -10981,8 +10911,6 @@ jsdelivr.codeqihan.com/combine/gh/bombedbyxander/*
 jsdelivr.codeqihan.com/combine/gh/breezeontop/svg/*
 jsdelivr.codeqihan.com/combine/gh/breezeontop/svg@*
 jsdelivr.codeqihan.com/combine/gh/bubbergamesites/*
-jsdelivr.codeqihan.com/combine/gh/butterdogco/butterdogco.github.io/*
-jsdelivr.codeqihan.com/combine/gh/butterdogco/butterdogco.github.io@*
 jsdelivr.codeqihan.com/combine/gh/c00lkiddtech/*
 jsdelivr.codeqihan.com/combine/gh/c3p0r2d2luke/*
 jsdelivr.codeqihan.com/combine/gh/captaincss/*
@@ -11241,8 +11169,6 @@ jsdelivr.codeqihan.com/gh/bombedbyxander/*
 jsdelivr.codeqihan.com/gh/breezeontop/svg/*
 jsdelivr.codeqihan.com/gh/breezeontop/svg@*
 jsdelivr.codeqihan.com/gh/bubbergamesites/*
-jsdelivr.codeqihan.com/gh/butterdogco/butterdogco.github.io/*
-jsdelivr.codeqihan.com/gh/butterdogco/butterdogco.github.io@*
 jsdelivr.codeqihan.com/gh/c00lkiddtech/*
 jsdelivr.codeqihan.com/gh/c3p0r2d2luke/*
 jsdelivr.codeqihan.com/gh/captaincss/*
@@ -11606,8 +11532,6 @@ originfastly.jsdelivr.net/combine/gh/bombedbyxander/*
 originfastly.jsdelivr.net/combine/gh/breezeontop/svg/*
 originfastly.jsdelivr.net/combine/gh/breezeontop/svg@*
 originfastly.jsdelivr.net/combine/gh/bubbergamesites/*
-originfastly.jsdelivr.net/combine/gh/butterdogco/butterdogco.github.io/*
-originfastly.jsdelivr.net/combine/gh/butterdogco/butterdogco.github.io@*
 originfastly.jsdelivr.net/combine/gh/c00lkiddtech/*
 originfastly.jsdelivr.net/combine/gh/c3p0r2d2luke/*
 originfastly.jsdelivr.net/combine/gh/captaincss/*
@@ -11866,8 +11790,6 @@ originfastly.jsdelivr.net/gh/bombedbyxander/*
 originfastly.jsdelivr.net/gh/breezeontop/svg/*
 originfastly.jsdelivr.net/gh/breezeontop/svg@*
 originfastly.jsdelivr.net/gh/bubbergamesites/*
-originfastly.jsdelivr.net/gh/butterdogco/butterdogco.github.io/*
-originfastly.jsdelivr.net/gh/butterdogco/butterdogco.github.io@*
 originfastly.jsdelivr.net/gh/c00lkiddtech/*
 originfastly.jsdelivr.net/gh/c3p0r2d2luke/*
 originfastly.jsdelivr.net/gh/captaincss/*
@@ -12230,8 +12152,6 @@ quantil.jsdelivr.net/combine/gh/bombedbyxander/*
 quantil.jsdelivr.net/combine/gh/breezeontop/svg/*
 quantil.jsdelivr.net/combine/gh/breezeontop/svg@*
 quantil.jsdelivr.net/combine/gh/bubbergamesites/*
-quantil.jsdelivr.net/combine/gh/butterdogco/butterdogco.github.io/*
-quantil.jsdelivr.net/combine/gh/butterdogco/butterdogco.github.io@*
 quantil.jsdelivr.net/combine/gh/c00lkiddtech/*
 quantil.jsdelivr.net/combine/gh/c3p0r2d2luke/*
 quantil.jsdelivr.net/combine/gh/captaincss/*
@@ -12490,8 +12410,6 @@ quantil.jsdelivr.net/gh/bombedbyxander/*
 quantil.jsdelivr.net/gh/breezeontop/svg/*
 quantil.jsdelivr.net/gh/breezeontop/svg@*
 quantil.jsdelivr.net/gh/bubbergamesites/*
-quantil.jsdelivr.net/gh/butterdogco/butterdogco.github.io/*
-quantil.jsdelivr.net/gh/butterdogco/butterdogco.github.io@*
 quantil.jsdelivr.net/gh/c00lkiddtech/*
 quantil.jsdelivr.net/gh/c3p0r2d2luke/*
 quantil.jsdelivr.net/gh/captaincss/*
@@ -12898,8 +12816,6 @@ raw.esm.sh/gh/bombedbyxander/*
 raw.esm.sh/gh/breezeontop/svg/*
 raw.esm.sh/gh/breezeontop/svg@*
 raw.esm.sh/gh/bubbergamesites/*
-raw.esm.sh/gh/butterdogco/butterdogco.github.io/*
-raw.esm.sh/gh/butterdogco/butterdogco.github.io@*
 raw.esm.sh/gh/c00lkiddtech/*
 raw.esm.sh/gh/c3p0r2d2luke/*
 raw.esm.sh/gh/captaincss/*
@@ -13219,8 +13135,6 @@ raw.githack.com/bombedbyxander/*
 raw.githack.com/breezeontop/svg/*
 raw.githack.com/breezeontop/svg@*
 raw.githack.com/bubbergamesites/*
-raw.githack.com/butterdogco/butterdogco.github.io/*
-raw.githack.com/butterdogco/butterdogco.github.io@*
 raw.githack.com/c00lkiddtech/*
 raw.githack.com/c3p0r2d2luke/*
 raw.githack.com/captaincss/*
@@ -13482,8 +13396,6 @@ rawcdn.githack.com/bombedbyxander/*
 rawcdn.githack.com/breezeontop/svg/*
 rawcdn.githack.com/breezeontop/svg@*
 rawcdn.githack.com/bubbergamesites/*
-rawcdn.githack.com/butterdogco/butterdogco.github.io/*
-rawcdn.githack.com/butterdogco/butterdogco.github.io@*
 rawcdn.githack.com/c00lkiddtech/*
 rawcdn.githack.com/c3p0r2d2luke/*
 rawcdn.githack.com/captaincss/*
@@ -13784,8 +13696,6 @@ s4.zstatic.net/combine/gh/bombedbyxander/*
 s4.zstatic.net/combine/gh/breezeontop/svg/*
 s4.zstatic.net/combine/gh/breezeontop/svg@*
 s4.zstatic.net/combine/gh/bubbergamesites/*
-s4.zstatic.net/combine/gh/butterdogco/butterdogco.github.io/*
-s4.zstatic.net/combine/gh/butterdogco/butterdogco.github.io@*
 s4.zstatic.net/combine/gh/c00lkiddtech/*
 s4.zstatic.net/combine/gh/c3p0r2d2luke/*
 s4.zstatic.net/combine/gh/captaincss/*
@@ -14044,8 +13954,6 @@ s4.zstatic.net/gh/bombedbyxander/*
 s4.zstatic.net/gh/breezeontop/svg/*
 s4.zstatic.net/gh/breezeontop/svg@*
 s4.zstatic.net/gh/bubbergamesites/*
-s4.zstatic.net/gh/butterdogco/butterdogco.github.io/*
-s4.zstatic.net/gh/butterdogco/butterdogco.github.io@*
 s4.zstatic.net/gh/c00lkiddtech/*
 s4.zstatic.net/gh/c3p0r2d2luke/*
 s4.zstatic.net/gh/captaincss/*
@@ -14477,8 +14385,6 @@ testingcf.jsdelivr.net/combine/gh/bombedbyxander/*
 testingcf.jsdelivr.net/combine/gh/breezeontop/svg/*
 testingcf.jsdelivr.net/combine/gh/breezeontop/svg@*
 testingcf.jsdelivr.net/combine/gh/bubbergamesites/*
-testingcf.jsdelivr.net/combine/gh/butterdogco/butterdogco.github.io/*
-testingcf.jsdelivr.net/combine/gh/butterdogco/butterdogco.github.io@*
 testingcf.jsdelivr.net/combine/gh/c00lkiddtech/*
 testingcf.jsdelivr.net/combine/gh/c3p0r2d2luke/*
 testingcf.jsdelivr.net/combine/gh/captaincss/*
@@ -14737,8 +14643,6 @@ testingcf.jsdelivr.net/gh/bombedbyxander/*
 testingcf.jsdelivr.net/gh/breezeontop/svg/*
 testingcf.jsdelivr.net/gh/breezeontop/svg@*
 testingcf.jsdelivr.net/gh/bubbergamesites/*
-testingcf.jsdelivr.net/gh/butterdogco/butterdogco.github.io/*
-testingcf.jsdelivr.net/gh/butterdogco/butterdogco.github.io@*
 testingcf.jsdelivr.net/gh/c00lkiddtech/*
 testingcf.jsdelivr.net/gh/c3p0r2d2luke/*
 testingcf.jsdelivr.net/gh/captaincss/*
