@@ -3208,6 +3208,8 @@ vitalitygames.com
 vividcoder.com
 *.vnagame.com
 vnagame.com
+*.volimbo.com
+volimbo.com
 tung.wallpaperimg.com
 *.wardlegame.com
 wardlegame.com
@@ -4253,6 +4255,7 @@ pocket-qb-game.weathered-boat-4f14.workers.dev
 bluewestschool.ytextreem.workers.dev
 irebrookschooldst.ytextreem.workers.dev
 redbrookhillschools.ytextreem.workers.dev
+volimbo.yowyo.dev
 *.poki.dk
 poki.dk
 *.2048.ee
@@ -4954,6 +4957,7 @@ adventure2gameonline.github.io
 ahmadnaseem1223334444-web.github.io
 ai-fam-coders.github.io
 aidentrevino-droid.github.io
+aihubmix.github.io
 airbus-a330-bruh.github.io
 airemolabs.github.io
 airoyale007.github.io
@@ -5046,6 +5050,7 @@ basketrandom.github.io
 bbauska.github.io
 bcpofficial.github.io
 beatapi.github.io
+beatboppa.github.io
 befields.github.io
 begonio.github.io
 bencho1313.github.io
@@ -8963,6 +8968,7 @@ bull-tap-arena.proud-giant-2359.chatgpt.site
 velora-vol-musical.pulssart.chatgpt.site
 blackglass-operations.rationalmorel32.chatgpt.site
 pinevale-alpine-railway.richard-mart-0470.chatgpt.site
+tiny-ai-god.rockygazelle512.chatgpt.site
 vertical-tower-rpn.rpn24.chatgpt.site
 dots-afterglow.samuravid.chatgpt.site
 trader-life-studio.scalygem256.chatgpt.site
