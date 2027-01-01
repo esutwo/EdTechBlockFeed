@@ -375,3 +375,8 @@ wirekaz.com                                               # 2026-12-31 review: "
 # 2026-12-31 review: successors named by the moved notices above
 play.opend2.com                                           # 2026-12-31 review: OpenD2, the Diablo II browser port that replaced diablo2.virtastic.app
 ogh.live                                                  # 2026-12-31 review: OGH.Live, Halo CE / Halo 2 browser ports that replaced hcemobile.com
+# 2027-01-01 review: kept blocked after the game fingerprint disappeared
+homeworkpad.b-cdn.net                                     # 2027-01-01 review: "Strawberri" bypass site behind a "homeworkpad" decoy name, from a bypass video; Bunny zone now suspended, kept blocked in case it is re-enabled
+mithul-sathish.github.io                                  # 2027-01-01 review: "Tilewind Mahjong" browser game
+pasadenastudy.s3.us-east-2.amazonaws.com                  # 2027-01-01 review: proxy behind an "AP Math Tutoring" decoy in its own S3 bucket, from a bypass video; now access denied, kept blocked
+tiptapgames.com                                           # 2027-01-01 review: "TipTap Games" browser-game portal (indie games, no installs), from a student bypass list

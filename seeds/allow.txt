@@ -166,3 +166,5 @@ gofund.me
 *.steamcommunity.com
 steam.global.ssl.fastly.net       # 2026-12-15: Valve's own Fastly entry point for the Steam store (serves the real store page). Carried by the josuha list.
 steam.freetls.fastly.net          # 2026-12-15: same, Fastly's other TLS hostname for the Steam store
+# 2027-01-01 review: coding-education platform (typed Python/JavaScript lessons as a game) used in school CS classes; was picked up from a coding-for-kids list
+*.codecombat.com
