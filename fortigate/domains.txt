@@ -653,6 +653,7 @@ kingof94.web.app
 linerider.web.app
 mycat-a93ea.web.app
 nyancat-4c97f.web.app
+orange-constellation.web.app
 ovogame.web.app
 papalouie.web.app
 paperminecraft.web.app
@@ -971,6 +972,7 @@ humanome.co
 api.15-204-116-29.my.local-ip.co
 c00lkiddtech.15-204-116-29.my.local-ip.co
 vps.15-204-116-29.my.local-ip.co
+multicalc.net.co
 *.playninja.co
 playninja.co
 games.serp.co
@@ -2515,6 +2517,8 @@ blog.petehouston.com
 *.petezahgames.com
 petezahgames.com
 arcade.photonstorm.com
+*.piarcade.com
+piarcade.com
 *.picomu.com
 picomu.com
 *.pingponggo.com
