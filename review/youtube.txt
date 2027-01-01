@@ -78,7 +78,7 @@ chromebook games viral foryou	38
 school chromebook gaming browsing	36
 school chromebook games	34
 unblocked game	31
-unblocked games website	29
+unblocked games website	30
 links for school chromebook	28
 chromebook gaming browsing etc	27
 school chromebook {year} gaming	27
@@ -93,25 +93,25 @@ UCj7OncPzm-B2TLUiu4P4Hsw	42	2027-01-01	Yakton Games
 UCm3HqPQ4kLEpOwjUxinnFPA	42	2027-01-01	Dr Niki
 UCqyOPt6_GI7KECgzcOuyNig	38	2026-12-31	Rusty Lab
 UCAV2yhlqJIod-WXIsXbpBkw	37	2027-01-01	Halcyon
-UChAvouvNO2X1OD6HQ4qM5Vw	32	2027-01-01	Liarcade
+UChAvouvNO2X1OD6HQ4qM5Vw	33	2027-01-01	Liarcade
 UC56NNsXxRLgiAwkzgzl2rJA	25	2027-01-01	RandomNoobWasTaken
 UCY1l4dll-5eJLywZLwJo3ow	25	2027-01-01	Xcloud (Ink Network)
-UCpo2WYwG2Xge-1nfuVb8Tbw	23	2026-12-31	Larp Legend
+UCpo2WYwG2Xge-1nfuVb8Tbw	24	2027-01-01	Larp Legend
 UC9k2CLj2BMC9zPr8WUJ9PQQ	22	2027-01-01	Mahel
 UCW7-y5r0IrqTOTPGIMQTh6A	22	2026-12-31	Historias Mafiosas
 UC1huXyQF0nXQqdlM8Zxy00g	21	2026-12-31	Cromebook 1
 UCLRM_PfQi2BGFsqVyDgH7Sg	21	2026-12-31	Bloom Therapy
 UCzd54wNuNpnFLGK4zsaM6cw	20	2026-12-31	MiniViral
 UC3NeuNigMypYmn45Fgdkqlg	19	2026-12-31	Fhgfvj
+UCJ6-81NVuKHUAZllOcygTGA	19	2027-01-01	Playmap Unblocked
 UCSYYL7wIE0zC0P8mEir_CUQ	19	2026-12-31	crypto analysis live  
 UC6-RMWEX33q2Jqp5WG_TtKg	18	2026-12-31	Dera
-UCJ6-81NVuKHUAZllOcygTGA	18	2027-01-01	Playmap Unblocked
 UCKq_bSh9ZFERcv6YVPWdE_Q	17	2026-12-15	caynine
+UCLDQA3YABup_PkBPc9VQDkQ	17	2027-01-01	WireKaz - Best unblocked games 
 UCazFPjoou7j5Uk-NUhBYZ7g	17	2026-12-31	Become intrested
+UCdZTRJV5PL2etkuJgLVt1Mw	17	2027-01-01	Infinitian Official
 UC90B1DjihRKajJ3AzBpGWeA	16	2027-01-01	Orbital Games
 UCFPONDHyefpy0rQx3jWAqQw	16	2027-01-01	LIGHTSPEED ZONE
-UCLDQA3YABup_PkBPc9VQDkQ	16	2026-12-31	WireKaz - Best unblocked games 
-UCdZTRJV5PL2etkuJgLVt1Mw	16	2026-12-31	Infinitian Official
 UCKB5H7PogGR1--lOlQk6KjQ	15	2026-12-31	cryptohit
 UCMN7quPhlO_GuN5YA4nmpvg	15	2026-12-15	Unblock Site
 UCrKXHzMylZnNPcIRF2MoebQ	15	2026-12-30	Luck44🍀gvmt
@@ -139,13 +139,13 @@ UCv2E5ffNxHmxtUvj_lssWgQ	10	2026-12-22	offaniche
 UC7p7x4e5EFtblmqQe3smvRA	9	2026-12-21	Unblocked Arcade
 UCNKT5aZqeeF5UzHHwAWHVvg	9	2026-12-23	MightBePurge
 UCOEA7mL3yszkBQljCeuQFAg	9	2027-01-01	ScaryBlox
+UCaHxh_suH2QnI7fZ8BVZ5oA	9	2027-01-01	Nexora
 UCdGQD7mMhSc2pBbfMVdpKiA	9	2026-12-26	Duckmath Games
 UCgP0qBMt1XMHPMY-vlHBYxg	9	2026-12-19	TeddiTechz
 UCi1OPeClM4rFs4Xv7O1gm9A	9	2026-12-31	The_Somniva
 UCrn27wbkGa_32-APv4EzZxQ	9	2026-12-23	Canguro Math
 UC-gRgwT_CRn-SP5vMKDzDMg	8	2026-12-28	Bull-33
 UCQ6L1pWYUV-cJVY2rMg8KOQ	8	2026-12-28	ProxyPro
-UCaHxh_suH2QnI7fZ8BVZ5oA	8	2026-12-29	Nexora
 UCd8cM1c1pWSQ3aoISqjlwCw	8	2026-12-26	Online Games io
 UCgRYiH9XoP9H_XAKLwcO-Hw	8	2027-01-01	Technogxyz Tips & Tricks
 UCieOzGYCwguQ42KqY116Itw	8	2026-12-30	SuperFunGames
@@ -217,6 +217,18 @@ UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 # Videos removed after the collector read them (deleted, private or taken down).
 # Their links were already handed to the filters.
 # removed	video_id	first_seen	channel_id	title	hosts
+2027-01-01	wH_dokLiYE0	2026-12-27	UCZC4S0b7FJKq7DWRw-xCJwA	How To Unblock All Websites On A School Chromebook	
+2027-01-01	qpVnt85K6_w	2026-12-31	UCqyOPt6_GI7KECgzcOuyNig	How to Play Minecraft on School Chromebook #chromebook #games #viral #foryou #fyp #2027	
+2027-01-01	ltamcC-1KeY	2026-12-30	UCZC4S0b7FJKq7DWRw-xCJwA	New Mystery Websites n7x & LuminalOS Gaming, Browsing, Movies, Etc	
+2027-01-01	aff3o2DYyPQ	2026-12-31	UCqyOPt6_GI7KECgzcOuyNig	How to Play Minecraft on School Chromebook #chromebook #games #viral #foryou #fyp #2027	
+2027-01-01	_OsdzBX4wPA	2026-12-31	UCqyOPt6_GI7KECgzcOuyNig	How to Play Minecraft on School Chromebook #chromebook #games #viral #foryou #fyp #2027	
+2027-01-01	ZCxqjP9rwKc	2026-12-31	UCqyOPt6_GI7KECgzcOuyNig	How to play Minecraft on School Chromebook #chromebook  #games #viral #foryou #fyp #2027	
+2027-01-01	WPAywQKTqUo	2026-12-29	UCZC4S0b7FJKq7DWRw-xCJwA	Gameplay #105	
+2027-01-01	ThAQ8f3RGSc	2026-12-31	UCqyOPt6_GI7KECgzcOuyNig	How to play Minecraft on School Chromebook #chromebook  #games #viral #foryou #fyp #2027	
+2027-01-01	Tc-lGv81esk	2026-12-31	UCqyOPt6_GI7KECgzcOuyNig	How to Play Minecraft on School Chromebook #chromebook #games #viral #foryou #fyp #2027	
+2027-01-01	LLj4m7PFXuQ	2026-12-31	UCqyOPt6_GI7KECgzcOuyNig	How to Play Minecraft on School Chromebook #chromebook #games #viral #foryou #fyp #2027	
+2027-01-01	C1Z00yITEl0	2026-12-31	UCqyOPt6_GI7KECgzcOuyNig	How to Play Minecraft on School Chromebook #chromebook #games #viral #foryou #fyp #2027	
+2027-01-01	8vdZkQkcKec	2026-12-31	UCqyOPt6_GI7KECgzcOuyNig	How to Play Minecraft on School Chromebook #chromebook #games #viral #foryou #fyp #2027	
 2027-01-01	uwz_TNMpcsI	2026-12-30	UCZC4S0b7FJKq7DWRw-xCJwA	Gameplay #104	
 2026-12-31	Pw3u6fq4xU4	2026-12-28	UCDjMes5S1yCsiTe_pgauSyQ	🐉 Unlock Free Fire Max Proxy Server Secrets	
 2026-12-30	Sb9e65I46d0	2026-12-25	UCpB_YUS94_LqC7TjC-YZiAA	Best unblocked games to play at school! (RNGfinite.com)	rngfinite.com
@@ -255,14 +267,3 @@ UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 2026-12-20	Uv0N1byr7zc	2026-12-18	UCAYlBjpLCMLp8arzY9CgB4g	subscribe plssss for more #proxies #unblocked	
 2026-12-20	Rg2A0HjMgiU	2026-12-18	UCAYlBjpLCMLp8arzY9CgB4g	follow for more linkssssss #proxies #unblocked	
 2026-12-20	hVR9MLIXge4	2026-12-19	UCh9ddSaIMDLFloNG8nuNuMQ	Unblocked links on school computer #fypシ゚viral	
-2026-12-19	x7XupfmjlTY	2026-12-18	UCzjgwMwseTW694kBX-okZ2g	How To Get Unblocked Sites At School	
-2026-12-19	aQWHKLfetWk	2026-12-17	UC51uj1OPvyMjxkfOXqcx7xA	How To UNBLOCK Websites On School Chromebook 2026	elffix.com
-2026-12-19	Ts5fZCxwKfo	2026-12-17	UCjkMdOwewFxbWpIEjc-92Pg	Fun games to play at school #unblocked #schoolgames	
-2026-12-18	mhUL8jmfHmE	2026-12-15	UC51uj1OPvyMjxkfOXqcx7xA	how to unblock school chromebook 2026	elffix.com
-2026-12-18	KOyJIv4Yt6k	2026-12-15	UC51uj1OPvyMjxkfOXqcx7xA	How To Download Minecraft On Chromebook in 2025	elffix.com
-2026-12-18	45zpVTzM2JQ	2026-12-14	UC51uj1OPvyMjxkfOXqcx7xA	95+ New Mysterious Unblocked Website Links for School chrome	elffix.com
-2026-12-18	-zsN-5rcfMg	2026-12-16	UC51uj1OPvyMjxkfOXqcx7xA	How To Download Minecraft On Chromebook ∩╜£ 2025	elffix.com
-2026-12-16	T7Ia781Su64	2026-12-15	UCrKXHzMylZnNPcIRF2MoebQ	Unblocked games 2026 on Chromebook and school iPad	d18hu7q61dlsva.cloudfront.net maplelearn.s3-external-1.amazonaws.com maplelearn.s3.amazonaws.com maplelearn.s3.dualstack.us-east-1.amazonaws.com s3-external-1.amazonaws.com s3.amazonaws.com s3.dualstack.us-east-1.amazonaws.com s3.us-east-1.amazonaws.com st3lla.s3-fips.dualstack.us-east-1.amazonaws.com st3lla.s3-fips.us-east-1.amazonaws.com st3lla.s3.amazonaws.com st3lla.s3.dualstack.us-east-1.amazonaws.com st3lla.s3.us-east-1.amazonaws.com usemochi.s3-fips.dualstack.us-east-1.amazonaws.com usemochi.s3.amazonaws.com
-2026-12-15	NLG6Vz4Nrr4	2026-12-14	UCAdI3_U4CiRsAbqBrHvM6lQ	40+ New Fresh Unblocked Working Links for School chromebook	elffix.com
-2026-12-15	GycVFFFXHnk	2026-12-14	UC-1KTwta78RVudrL8pQJ_JQ	How To Play Roblox Without Downloading It 2026	elffix.com
-2026-12-14	ncvlScX4ql8			(reported; already removed)	
