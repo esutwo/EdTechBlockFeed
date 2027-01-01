@@ -798,6 +798,7 @@ bill.greengarden.net.br
 agar.seprotec.net.br
 alto.seprotec.net.br
 slate.ie22br6.vpn.net.br
+afterhours.sameer.build
 techlearners.mine.bz
 *.phi.bz
 phi.bz
@@ -3592,6 +3593,7 @@ classroom8x.pages.dev
 classroomgames.pages.dev
 clephu-games.pages.dev
 cloudflare-education-26c.pages.dev
+cloudflareslop.pages.dev
 cloudmoonapp.pages.dev
 codecube-edu-github-io.pages.dev
 codyshack.pages.dev
@@ -8683,6 +8685,7 @@ unblockedgames76.org
 *.unblockedgameswtf.org
 unblockedgameswtf.org
 poki.us.org
+track.userfile.org
 *.vallejocharterschool.org
 vallejocharterschool.org
 *.vex7games.org
