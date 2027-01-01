@@ -90,7 +90,7 @@ proxy for school chromebook	24
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
 UCj7OncPzm-B2TLUiu4P4Hsw	41	2027-01-01	Yakton Games
-UCm3HqPQ4kLEpOwjUxinnFPA	40	2026-12-31	Dr Niki
+UCm3HqPQ4kLEpOwjUxinnFPA	41	2027-01-01	Dr Niki
 UCqyOPt6_GI7KECgzcOuyNig	38	2026-12-31	Rusty Lab
 UCAV2yhlqJIod-WXIsXbpBkw	37	2027-01-01	Halcyon
 UChAvouvNO2X1OD6HQ4qM5Vw	31	2027-01-01	Liarcade
@@ -146,6 +146,7 @@ UC-gRgwT_CRn-SP5vMKDzDMg	8	2026-12-28	Bull-33
 UCQ6L1pWYUV-cJVY2rMg8KOQ	8	2026-12-28	ProxyPro
 UCaHxh_suH2QnI7fZ8BVZ5oA	8	2026-12-29	Nexora
 UCd8cM1c1pWSQ3aoISqjlwCw	8	2026-12-26	Online Games io
+UCgRYiH9XoP9H_XAKLwcO-Hw	8	2027-01-01	Technogxyz Tips & Tricks
 UCieOzGYCwguQ42KqY116Itw	8	2026-12-30	SuperFunGames
 UCqib_Gr4XrQ9mud4jsIfPdw	8	2026-12-30	Phantom Games
 UC8cyf8lem5M2R40vQ9uEp4w	7	2026-12-15	Macrolo
@@ -180,6 +181,7 @@ UCHOdzXfr4SCKsbMfLyh1rOQ	4	2026-12-19	Fearlyss Game
 UCISu3TDDGnDX1C9IzqC3p6Q	4	2026-12-15	Cruzeprods!
 UCLfzPy7bzTG_u-cEiv05tGQ	4	2026-12-23	Furqan
 UCWCmE2Y6hE8e1v-WaYszWGQ	4	2026-12-25	AudaxRally
+UCXAGeXtNC-CmubuVLzEEZCQ	4	2027-01-01	Androbuntu Media
 UCaQWTpwy0DLbAdMPErJEbfA	4	2026-12-21	ViceWala
 UCgvvRo1zM_yTbueTaoBKSVw	4	2026-12-18	UnblockedGamesLegend
 UChh8vqxQYBmwrBNV-LOlSXA	4	2026-12-22	Unblocked Game Galaxy
@@ -190,6 +192,7 @@ UCwcKnLpZQJADBguMF4w6aKg	4	2026-12-24	Top School Games
 UC1c5Zy9aZD2UJx01OxJV8cg	3	2026-12-30	NAUGHTY RAUSHAN
 UC3KyvEjjNDj-4StVLDs5DdA	3	2026-12-15	I Wanna Be Famous
 UC4rnWT2i4si9RPd-v-l1d6A	3	2026-12-24	ProxyProvider
+UCDgUaG55m9JAbC3Qn_lsd3A	3	2027-01-01	RNGfinite
 UCFZ4dstHXlZrTMU2R5AAMEQ	3	2026-12-19	robloxdevhelp
 UCIYqzXHoFGo52-W6sdeP6NA	3	2026-12-18	xracky
 UCMXJnFxq2DDQuUoVLs5DrwQ	3	2026-12-29	GooGooGagaSanta
@@ -202,13 +205,10 @@ UC58yH19KjlC4BYdBAUFdBag	2	2026-12-20	Duckiezfr
 UC6DS1pJ0Y9UsjS5jz3cvU1g	2	2027-01-01	Security.org
 UC9WNYUaCmTuNQCIdu3RBzHg	2	2026-12-18	qZen
 UCAYlBjpLCMLp8arzY9CgB4g	2	2026-12-18	GammyMemes
-UCDgUaG55m9JAbC3Qn_lsd3A	2	2027-01-01	RNGfinite
 UCN10uSrGrfObghi_7gSRHDw	2	2027-01-01	VPNMike
 UCOJXV02xEUis8GgOrvKc1hw	2	2026-12-21	Zinda
 UCWpN-Ig1IWWV17iv4piP8fw	2	2026-12-22	SooliS
-UCXAGeXtNC-CmubuVLzEEZCQ	2	2027-01-01	Androbuntu Media
 UCXRkQ1tSsDJ3AJ2sugH-hxA	2	2026-12-19	Unblocked Games
-UCgRYiH9XoP9H_XAKLwcO-Hw	2	2027-01-01	Technogxyz Tips & Tricks
 UCs3za-3xz6kHaBERHfBe7fA	2	2026-12-17	Unblocked games
 UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 

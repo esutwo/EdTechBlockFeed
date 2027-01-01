@@ -1962,6 +1962,8 @@ glazegames.com
 tung.globalwireandcable.com
 *.glorpmath.com
 glorpmath.com
+*.goanygame.com
+goanygame.com
 *.gogy.com
 gogy.com
 *.golforbitgame.com
@@ -2582,6 +2584,8 @@ playhop.com
 *.playhopconnect.com
 playhopconnect.com
 developer.playkovo.com
+*.playmesa.com
+playmesa.com
 *.playmixy.com
 playmixy.com
 *.playmotox3m.com
@@ -4955,6 +4959,7 @@ ad3333m.github.io
 adamxstudios.github.io
 adarshprabhu31.github.io
 adfree-sz-games.github.io
+adguardteam.github.io
 adventure2gameonline.github.io
 ahmadnaseem1223334444-web.github.io
 ai-fam-coders.github.io
@@ -5216,6 +5221,7 @@ crossy-road-unblock.github.io
 crossyroad66.github.io
 crossyroadunblocked.github.io
 cryptoman-ship-it.github.io
+cs9104401-coder.github.io
 cubes2048io.github.io
 cuttherope.github.io
 cxkki.github.io
@@ -8055,6 +8061,8 @@ deep-seated-signal.online
 dragonballbt3.online
 *.drivemadunblocked.online
 drivemadunblocked.online
+*.gamebooth.online
+gamebooth.online
 *.grames.online
 grames.online
 *.johnnystudy.online
