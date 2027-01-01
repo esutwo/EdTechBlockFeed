@@ -428,3 +428,13 @@ hcemobile.com                      # 2026-12-31 review: kept blocked (seeds/conf
 stillbound-arcade.vercel.app       # 2026-12-31 review: kept blocked (seeds/confirmed.txt)
 stillbound.ai                      # 2026-12-31 review: kept blocked (seeds/confirmed.txt)
 wirekaz.com                        # 2026-12-31 review: kept blocked (seeds/confirmed.txt)
+searchapi.io                       # 2027-01-01 review: Google SERP scraping API service (from a public-APIs list), not a game site
+codecombat.com                     # 2027-01-01 review: CodeCombat coding-education platform used in CS classes; allowed (seeds/allow.txt)
+cdn:gh/CaptainCSS/i-love-studying-v7/assets/user files/Lunar V2 Proxy 6.svg # 2027-01-01 review: live proxy SVG loader; owner gh CaptainCSS already blocked at owner level (seeds/cdn-owners-block.txt)
+cdn:gh/task4z/classroom-15x/images/21ff1dcc66/catclass-cloak/logo.svg # 2027-01-01 review: live catclass.space loader; owner gh task4z already blocked at owner level
+cdn:gh/task4z/classroom-15x/images/5d13d8f68a/catclass-cloak/logo.svg # 2027-01-01 review: live catclass.space loader; owner gh task4z already blocked at owner level
+cdn:gh/task4z/classroom-15x/images/972c31f220/catclass-cloak/logo.svg # 2027-01-01 review: live catclass.space loader; owner gh task4z already blocked at owner level
+homeworkpad.b-cdn.net              # 2027-01-01 review: kept blocked (seeds/confirmed.txt)
+mithul-sathish.github.io           # 2027-01-01 review: kept blocked (seeds/confirmed.txt)
+pasadenastudy.s3.us-east-2.amazonaws.com # 2027-01-01 review: kept blocked (seeds/confirmed.txt)
+tiptapgames.com                    # 2027-01-01 review: kept blocked (seeds/confirmed.txt)

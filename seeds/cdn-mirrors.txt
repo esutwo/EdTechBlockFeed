@@ -71,3 +71,5 @@ cdn.gitdelivr.in                   jsdelivr   # 2026-12-28 review: jsDelivr mirr
 cdn.onmicrosoft.cn                 ignore     # 2026-12-29 review: landing page of the 渺软 CDN service, returned for every path; the actual mirror is jsd.onmicrosoft.cn (already listed)
 # 2026-12-30 review of review/new-cdns.txt
 finer-sculpin-3440.clerk.accounts.dev  ignore  # 2026-12-30 review: Clerk development instance (serves Clerk's own script), not a file mirror
+# 2027-01-01 review of review/new-cdns.txt
+clerk.playmesa.com                 ignore     # 2027-01-01 review: Clerk sign-in API proxy (serves Clerk's own script), not a file mirror; parent domain already blocked
