@@ -2711,6 +2711,8 @@ qiyaasgame.com
 duck.quackprep.com
 *.quartileswordgame.com
 quartileswordgame.com
+*.r36sgamelist.com
+r36sgamelist.com
 educational.radissontucson.com
 *.raft-life.com
 raft-life.com
@@ -5052,6 +5054,7 @@ bennw.github.io
 berrys2.github.io
 bestunblockedgame.github.io
 bidoofery.github.io
+biggiecheesesticks-642.github.io
 bighummus69.github.io
 bihong2026.github.io
 bitlife-77.github.io
@@ -6388,6 +6391,7 @@ vexgame-unblocked.github.io
 videoconsole.github.io
 vip-4.github.io
 viridianedwards29-hash.github.io
+vm-64.github.io
 voucan-us4.github.io
 wa15aa.github.io
 wah333.github.io
@@ -7871,6 +7875,8 @@ playscarymazegame.net
 playsunblocked.net
 *.racinglimits.net
 racinglimits.net
+*.raphnet.net
+raphnet.net
 *.retrobowls.net
 retrobowls.net
 *.retrobowlunblocked.net

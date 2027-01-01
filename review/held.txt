@@ -11,20 +11,30 @@
 andro.io	2026-11-19	blocked, but the game fingerprint no longer matches	https://andro.io/	Andro.io'
 audaxrally.com	2026-12-24	blocked, but the game fingerprint no longer matches	https://AudaxRally.com	https://AudaxRally.com HTTP 200 title=''
 blog.silencestar.com	2026-11-19	blocked, but the game fingerprint no longer matches	https://blog.silencestar.com/posts/tilt-labyrinth/play/	https://blog.silencestar.com/posts/tilt-labyrinth/play/ HTTP 200 title='木盘迷宫'
+cdn:gh/CaptainCSS/i-love-studying-v7/assets/user files/Lunar V2 Proxy 6.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/CaptainCSS/i-love-studying-v7/assets/user files/Lunar V2 Proxy 6.svg	HTTP 403
 cdn:gh/butterdogco/butterdogco.github.io/docs/tools/calculator.svg	2026-11-19	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/butterdogco/butterdogco.github.io/docs/tools/calculator.svg	HTTP 403
 cdn:gh/rykcbaoolNEW/duck/duckmath (2).svg	2026-11-19	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/rykcbaoolNEW/duck@main/duckmath (2).svg	https://cdn.jsdelivr.net/gh/rykcbaoolNEW/duck@main/duckmath%20(2).svg HTTP 200 title=''
+cdn:gh/task4z/classroom-15x/images/21ff1dcc66/catclass-cloak/logo.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/task4z/classroom-15x/images/21ff1dcc66/catclass-cloak/logo.svg	HTTP 403
+cdn:gh/task4z/classroom-15x/images/5d13d8f68a/catclass-cloak/logo.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/task4z/classroom-15x/images/5d13d8f68a/catclass-cloak/logo.svg	HTTP 403
+cdn:gh/task4z/classroom-15x/images/972c31f220/catclass-cloak/logo.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/task4z/classroom-15x/images/972c31f220/catclass-cloak/logo.svg	HTTP 403
 cdn:gh/zaka13alt/novenerrrrr/reference/novene.svg	2026-11-21	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/zaka13alt/novenerrrrr@main/reference/novene.svg	https://cdn.jsdelivr.net/gh/zaka13alt/novenerrrrr@main/reference/novene.svg HTTP 200 title=''
+codecombat.com	2026-12-18	blocked, but the game fingerprint no longer matches	https://codecombat.com/play	https://codecombat.com/play HTTP 200 title='CodeCombat - Coding games to learn Python and JavaScript'
 diablo2.virtastic.app	2026-11-19	blocked, but the game fingerprint no longer matches	https://diablo2.virtastic.app/	https://diablo2.virtastic.app/ HTTP 200 title='Diablo II in your browser has moved to play.opend2.com'
 gamezebo.com	2026-12-22	blocked, but the game fingerprint no longer matches	https://www.gamezebo.com/news/3dash/	https://www.gamezebo.com/news/3dash/ HTTP 200 title='Geometry Dash Is Back In 3D With 3Dash! &#8211; Gamezebo'
 geometrydash.ee	2026-12-15	blocked, but the game fingerprint no longer matches	https://geometrydash.ee/	HTTP 403
 googlesnake.org	2026-12-15	blocked, but the game fingerprint no longer matches	https://googlesnake.org/	HTTP 403
 hahaitstejas.github.io	2026-12-24	blocked, but the game fingerprint no longer matches	https://hahaitstejas.github.io/gridiron27/	https://hahaitstejas.github.io/gridiron27/ HTTP 200 title='Gridiron 27'
 hcemobile.com	2026-11-19	blocked, but the game fingerprint no longer matches	https://hcemobile.com/	https://hcemobile.com/ HTTP 200 title='Halo CE has moved to OGH.Live'
+homeworkpad.b-cdn.net	2026-12-18	blocked, but the game fingerprint no longer matches	https://homeworkpad.b-cdn.net	HTTP 403
 internetdata.io	2026-11-20	blocked, but the game fingerprint no longer matches	https://internetdata.io	https://internetdata.io HTTP 200 title='InternetData - Trusted IP data and domain intelligence'
 lowdown-proxy.vercel.app	2026-11-19	blocked, but the game fingerprint no longer matches	https://lowdown-proxy.vercel.app	https://lowdown-proxy.vercel.app HTTP 200 title='Lowdown: daily evidence about MCP servers'
+mithul-sathish.github.io	2026-12-18	blocked, but the game fingerprint no longer matches	https://mithul-sathish.github.io/tilewind/	https://mithul-sathish.github.io/tilewind/ HTTP 200 title=''
 mr-ge.global.ssl.fastly.net	2026-11-19	blocked, but the game fingerprint no longer matches	https://mr-ge.global.ssl.fastly.net	HTTP 503
+pasadenastudy.s3.us-east-2.amazonaws.com	2026-12-18	blocked, but the game fingerprint no longer matches	https://pasadenastudy.s3.us-east-2.amazonaws.com/index.html	HTTP 403
+searchapi.io	2026-11-19	blocked, but the game fingerprint no longer matches	https://www.searchapi.io/	https://www.searchapi.io/ HTTP 200 title='Google Search API for real-time SERP scraping'
 stillbound-arcade.vercel.app	2026-11-19	blocked, but the game fingerprint no longer matches	https://stillbound-arcade.vercel.app	https://stillbound.ai/arcade/ HTTP 200 title='Stillbound Arcade · Six small games from a working Irish distillery'
 stillbound.ai	2026-12-17	blocked, but the game fingerprint no longer matches	https://stillbound.ai/arcade/	https://stillbound.ai/arcade/ HTTP 200 title='Stillbound Arcade · Six small games from a working Irish distillery'
+tiptapgames.com	2026-11-19	blocked, but the game fingerprint no longer matches	https://tiptapgames.com	https://tiptapgames.com HTTP 200 title=''
 uunnblockedgames.weebly.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://uunnblockedgames.weebly.com/	HTTP 429
 wirekaz.com	2026-12-10	blocked, but the game fingerprint no longer matches	https://wirekaz.com	https://wirekaz.com HTTP 200 title=''
 yellowbirdgames.weebly.com	2026-12-15	blocked, but the game fingerprint no longer matches	https://yellowbirdgames.weebly.com/	HTTP 429
