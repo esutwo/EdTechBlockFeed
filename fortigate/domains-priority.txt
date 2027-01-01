@@ -5568,6 +5568,7 @@ jamesleycharles210-star.github.io
 jay067466-ux.github.io
 jcytech.github.io
 jeevannar16-web.github.io
+jeffcheff325.github.io
 jeffhou.github.io
 jellytruckunblocked.github.io
 jenam977-dot.github.io
@@ -6432,6 +6433,7 @@ xrompf.github.io
 xxkuba59-sketch.github.io
 yan-xbt.github.io
 yaporaa.github.io
+yatikdev99.github.io
 yeet-games.github.io
 yezihack.github.io
 ynrbsu.github.io
@@ -8135,6 +8137,8 @@ opuslist.000ooo.ooo
 math.canvas-lms.22web.org
 *.4o2.org
 4o2.org
+*.a2a-registry.org
+a2a-registry.org
 bebanndakorou-scandj.accesscam.org
 update.beta.ci.bebanndakorou-scandj.accesscam.org
 update.dev.ci.bebanndakorou-scandj.accesscam.org
