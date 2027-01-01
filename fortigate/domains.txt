@@ -1502,8 +1502,6 @@ clicker-games.com
 nurse.cliftsol.com
 *.clusterrushgame.com
 clusterrushgame.com
-*.codecombat.com
-codecombat.com
 *.coinupbtc.com
 coinupbtc.com
 duck.coldcallbot.com
@@ -6867,8 +6865,6 @@ run3.io
 run3unblocked.io
 *.saascity.io
 saascity.io
-*.searchapi.io
-searchapi.io
 *.secondstrike.io
 secondstrike.io
 *.seedle.io

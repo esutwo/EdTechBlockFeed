@@ -8,14 +8,4 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
-cdn:gh/CaptainCSS/i-love-studying-v7/assets/user files/Lunar V2 Proxy 6.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/CaptainCSS/i-love-studying-v7/assets/user files/Lunar V2 Proxy 6.svg	HTTP 403
-cdn:gh/task4z/classroom-15x/images/21ff1dcc66/catclass-cloak/logo.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/task4z/classroom-15x/images/21ff1dcc66/catclass-cloak/logo.svg	HTTP 403
-cdn:gh/task4z/classroom-15x/images/5d13d8f68a/catclass-cloak/logo.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/task4z/classroom-15x/images/5d13d8f68a/catclass-cloak/logo.svg	HTTP 403
-cdn:gh/task4z/classroom-15x/images/972c31f220/catclass-cloak/logo.svg	2026-11-20	blocked, but the game fingerprint no longer matches	https://cdn.jsdelivr.net/gh/task4z/classroom-15x/images/972c31f220/catclass-cloak/logo.svg	HTTP 403
-codecombat.com	2026-12-18	blocked, but the game fingerprint no longer matches	https://codecombat.com/play	https://codecombat.com/play HTTP 200 title='CodeCombat - Coding games to learn Python and JavaScript'
-homeworkpad.b-cdn.net	2026-12-18	blocked, but the game fingerprint no longer matches	https://homeworkpad.b-cdn.net	HTTP 403
-mithul-sathish.github.io	2026-12-18	blocked, but the game fingerprint no longer matches	https://mithul-sathish.github.io/tilewind/	https://mithul-sathish.github.io/tilewind/ HTTP 200 title=''
 mr-ge.global.ssl.fastly.net	2026-11-19	blocked, but the game fingerprint no longer matches	https://mr-ge.global.ssl.fastly.net	HTTP 503
-pasadenastudy.s3.us-east-2.amazonaws.com	2026-12-18	blocked, but the game fingerprint no longer matches	https://pasadenastudy.s3.us-east-2.amazonaws.com/index.html	HTTP 403
-searchapi.io	2026-11-19	blocked, but the game fingerprint no longer matches	https://www.searchapi.io/	https://www.searchapi.io/ HTTP 200 title='Google Search API for real-time SERP scraping'
-tiptapgames.com	2026-11-19	blocked, but the game fingerprint no longer matches	https://tiptapgames.com	https://tiptapgames.com HTTP 200 title=''
