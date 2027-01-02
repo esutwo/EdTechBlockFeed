@@ -5,58 +5,58 @@
 # Query yield since tracking began. A query with runs but no 'new' for weeks
 # belongs in rotating_queries (or can be removed).
 # query	kind	runs	videos_returned	new_videos	relevant	links	last_new
-unblocked games new site	core	37	2100	193	193	423	2027-01-01
-unblocked proxy	core	37	1644	115	115	323	2027-01-01
+unblocked games new site	core	38	2150	195	195	426	2027-01-02
+unblocked proxy	core	38	1683	116	116	324	2027-01-02
 unblocked games 2026	core	35	1800	106	106	84	2026-12-31
-unblocked games chromebook	core	37	1850	75	75	217	2027-01-01
-unblocked proxy school chromebook	core	37	1403	33	33	17	2027-01-01
-unblocked youtube at school	core	37	1798	33	32	15	2026-12-31
-games unblocked at school	core	37	1850	32	32	88	2027-01-01
-how to unblock websites on school chromebook	core	37	1850	32	32	50	2027-01-01
-unblocked proxy 2027 [relevance]	relevance	2	150	24	17	24	2027-01-01
+unblocked games chromebook	core	38	1900	76	76	218	2027-01-02
+unblocked proxy school chromebook	core	38	1432	33	33	17	2027-01-01
+unblocked youtube at school	core	38	1848	33	32	15	2026-12-31
+games unblocked at school	core	38	1900	32	32	88	2027-01-01
+how to unblock websites on school chromebook	core	38	1900	32	32	50	2027-01-01
+unblocked proxy 2027 [relevance]	relevance	3	200	25	18	25	2027-01-02
 unblocked games 2026 new [relevance]	relevance	35	1750	16	16	24	2026-12-23
-unblocked proxy new link	core	37	1046	15	15	121	2026-12-31
+unblocked proxy new link	core	38	1066	15	15	121	2026-12-31
 unblocker websites links 2026 [relevance]	relevance	35	1700	12	7	60	2026-12-18
 unblocked websites for school 2026	core	35	1750	11	11	34	2026-12-29
-unblocked roblox school	core	37	1800	9	9	6	2026-12-25
+unblocked roblox school	core	38	1850	10	10	7	2027-01-02
 unblocked websites for school 2026 [relevance]	relevance	35	1700	9	8	34	2026-12-21
 best unblocked games 2026 [relevance]	relevance	35	1750	8	7	23	2026-12-22
-ubg new link	rotating	5	14	7	2	2	2026-12-29
+ubg new link	rotating	6	16	8	2	2	2027-01-02
 unblocked proxy 2026 [relevance]	relevance	35	1700	7	7	25	2026-12-31
 classroom 6x	rotating	5	8	6	0	0	2026-12-30
 new unblocked links 2026	core	35	1700	6	6	61	2026-12-28
 nebula proxy link	rotating	6	14	5	5	0	2027-01-01
-unblocked sites for school chromebook	core	37	1850	5	5	5	2026-12-22
-unblocked discord school	core	37	429	4	4	2	2026-12-31
+unblocked discord school	core	38	435	5	5	2	2027-01-02
+unblocked sites for school chromebook	core	38	1900	5	5	5	2026-12-22
 unblocked websites for school chromebook 2026 [relevance]	relevance	35	1700	4	4	4	2026-12-16
 ublocked websites for school	rotating	5	250	3	3	2	2026-12-31
 unblocker for school chromebook 2026	rotating	5	250	3	3	5	2026-12-21
 unbiocked websites for school	rotating	5	250	2	2	0	2026-12-31
-bypass goguardian	core	37	62	1	1	0	2026-12-24
+unblocked games 2027	core	3	94	2	2	3	2027-01-02
+bypass goguardian	core	38	62	1	1	0	2026-12-24
 bypass lightspeed filter	rotating	5	1	1	1	0	2026-12-19
 bypass linewize	rotating	5	2	1	1	1	2026-12-23
 unblocked browser for school	rotating	5	250	1	1	1	2026-12-28
 unblocked tiktok school	rotating	5	24	1	1	0	2026-12-27
 unblocked websites for school new	rotating	5	250	1	1	1	2026-12-20
-best unblocked games 2027 [relevance]	relevance	2	100	0	0	0	-
-bypass securly	rotating	5	0	0	0	0	-
+best unblocked games 2027 [relevance]	relevance	3	150	0	0	0	-
+bypass securly	rotating	6	0	0	0	0	-
 eaglercraft unblocked	rotating	5	7	0	0	0	-
 gn math unblocked	rotating	5	1	0	0	0	-
 holy unblocker link	rotating	6	1	0	0	0	-
 interstellar proxy link	rotating	6	23	0	0	0	-
-new unblocked links 2027	core	2	35	0	0	0	-
+new unblocked links 2027	core	3	59	0	0	0	-
 now.gg unblocked	rotating	5	9	0	0	0	-
-rammerhead proxy link	rotating	5	0	0	0	0	-
-school proxy link in description	core	37	262	0	0	0	-
+rammerhead proxy link	rotating	6	8	0	0	0	-
+school proxy link in description	core	38	262	0	0	0	-
 scramjet proxy link	rotating	6	0	0	0	0	-
 shadow proxy unblocked	rotating	6	1	0	0	0	-
 ultraviolet proxy link	rotating	6	0	0	0	0	-
-unblocked games 2027	core	2	61	0	0	0	-
-unblocked games 2027 new [relevance]	relevance	2	100	0	0	0	-
-unblocked websites for school 2027	core	2	68	0	0	0	-
-unblocked websites for school 2027 [relevance]	relevance	2	100	0	0	0	-
-unblocked websites for school chromebook 2027 [relevance]	relevance	2	100	0	0	0	-
-unblocker websites links 2027 [relevance]	relevance	2	100	0	0	0	-
+unblocked games 2027 new [relevance]	relevance	3	150	0	0	0	-
+unblocked websites for school 2027	core	3	98	0	0	0	-
+unblocked websites for school 2027 [relevance]	relevance	3	150	0	0	0	-
+unblocked websites for school chromebook 2027 [relevance]	relevance	3	150	0	0	0	-
+unblocker websites links 2027 [relevance]	relevance	3	150	0	0	0	-
 
 # Suggested queries: phrases from the titles of relevant videos that no
 # configured query covers. To use one, add it to queries in sources.toml.
@@ -68,10 +68,10 @@ new mystery unblocker	49
 mystery unblocker websites links	47
 new mystery unblocker websites	47
 unblocker websites links unblocked	47
-free unblocked	46
-free unblocked games	42
+free unblocked	47
+free unblocked games	43
+chromebook gaming	42
 links for school	41
-chromebook gaming	41
 school chromebook gaming	39
 3 free unblocked games	38
 chromebook games viral foryou	38
@@ -91,13 +91,13 @@ proxy for school chromebook	25
 # channel_id	relevant_videos	last_seen	title
 UCj7OncPzm-B2TLUiu4P4Hsw	43	2027-01-02	Yakton Games
 UCm3HqPQ4kLEpOwjUxinnFPA	42	2027-01-01	Dr Niki
-UCAV2yhlqJIod-WXIsXbpBkw	38	2027-01-02	Halcyon
+UCAV2yhlqJIod-WXIsXbpBkw	39	2027-01-02	Halcyon
 UCqyOPt6_GI7KECgzcOuyNig	38	2026-12-31	Rusty Lab
 UChAvouvNO2X1OD6HQ4qM5Vw	36	2027-01-02	Liarcade
+UCY1l4dll-5eJLywZLwJo3ow	27	2027-01-02	Xcloud (Ink Network)
 UC56NNsXxRLgiAwkzgzl2rJA	26	2027-01-02	RandomNoobWasTaken
-UCY1l4dll-5eJLywZLwJo3ow	26	2027-01-02	Xcloud (Ink Network)
 UCpo2WYwG2Xge-1nfuVb8Tbw	24	2027-01-01	Larp Legend
-UC9k2CLj2BMC9zPr8WUJ9PQQ	22	2027-01-01	Mahel
+UC9k2CLj2BMC9zPr8WUJ9PQQ	23	2027-01-02	Mahel
 UCW7-y5r0IrqTOTPGIMQTh6A	22	2026-12-31	Historias Mafiosas
 UC1huXyQF0nXQqdlM8Zxy00g	21	2026-12-31	Cromebook 1
 UCLRM_PfQi2BGFsqVyDgH7Sg	21	2026-12-31	Bloom Therapy
@@ -115,9 +115,9 @@ UCFPONDHyefpy0rQx3jWAqQw	16	2027-01-01	LIGHTSPEED ZONE
 UCKB5H7PogGR1--lOlQk6KjQ	15	2026-12-31	cryptohit
 UCMN7quPhlO_GuN5YA4nmpvg	15	2026-12-15	Unblock Site
 UCrKXHzMylZnNPcIRF2MoebQ	15	2026-12-30	Luck44🍀gvmt
+UCIDq_QkSB12BvihSU0p57ow	14	2027-01-02	Zinda
 UCLH7CW_bO-wd0kY_Arqi1Dw	14	2026-12-26	Lorithm
 UC6u6TM1sfl_gKwkJOnTaOnw	13	2026-12-15	Unblocked Games Classroom
-UCIDq_QkSB12BvihSU0p57ow	13	2027-01-01	Zinda
 UCTfPtnKzvF4RqXOLCfvpUeA	13	2027-01-01	HH GRACE
 UCZC4S0b7FJKq7DWRw-xCJwA	13	2026-12-31	Fatima Mails
 UCZtAt6R2VUzNw4NqS_dqE2w	13	2026-12-24	Secret Games
@@ -194,6 +194,7 @@ UCwcKnLpZQJADBguMF4w6aKg	4	2026-12-24	Top School Games
 UC1c5Zy9aZD2UJx01OxJV8cg	3	2026-12-30	NAUGHTY RAUSHAN
 UC3KyvEjjNDj-4StVLDs5DdA	3	2026-12-15	I Wanna Be Famous
 UC4rnWT2i4si9RPd-v-l1d6A	3	2026-12-24	ProxyProvider
+UC5KRWgiBeMqdLAzEKYTfKCw	3	2027-01-02	mathclass uk games 
 UCDgUaG55m9JAbC3Qn_lsd3A	3	2027-01-01	RNGfinite
 UCFZ4dstHXlZrTMU2R5AAMEQ	3	2026-12-19	robloxdevhelp
 UCMXJnFxq2DDQuUoVLs5DrwQ	3	2026-12-29	GooGooGagaSanta
@@ -208,6 +209,7 @@ UC9WNYUaCmTuNQCIdu3RBzHg	2	2026-12-18	qZen
 UCAYlBjpLCMLp8arzY9CgB4g	2	2026-12-18	GammyMemes
 UCN10uSrGrfObghi_7gSRHDw	2	2027-01-01	VPNMike
 UCOJXV02xEUis8GgOrvKc1hw	2	2026-12-21	Zinda
+UCTJ8wfNmT0i0oXwKuPTtlLg	2	2027-01-02	Meld
 UCWpN-Ig1IWWV17iv4piP8fw	2	2026-12-22	SooliS
 UCXRkQ1tSsDJ3AJ2sugH-hxA	2	2026-12-19	Unblocked Games
 UCptAlZDGbyVoDjRHmtZ_y-g	2	2027-01-01	JakshPlaysMc
@@ -217,6 +219,15 @@ UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 # Videos removed after the collector read them (deleted, private or taken down).
 # Their links were already handed to the filters.
 # removed	video_id	first_seen	channel_id	title	hosts
+2027-01-02	wZ-T8-oyDpU	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Best Unblocker on School Chromebook 2027 #chromebook #games #viral #foryou #fyp #2027	
+2027-01-02	v3ttPgJX3yk	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Doge Proxy For School Chromebook 2027 #chromebook #games #viral #foryou #fyp #2027 #doge #	
+2027-01-02	rjzI2leNyhU	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	New Proxy For School Chromebook #chromebook #games #viral #foryou #fyp #2027	
+2027-01-02	kepYulJs-IY	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Best Unblocker For School Chromebook #chromebook  #games #viral #foryou #fyp #2027	
+2027-01-02	UaQ5boGXtgw	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Doge Proxy For School Chromebook 2027 #chromebook #games #viral #foryou #fyp #2027 #doge #	
+2027-01-02	Pvp6EACpiEE	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Best Unblocker For School Chromebook - Doge #chromebook #games #viral #foryou #fyp #2027	
+2027-01-02	P5HvB6jtP6o	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	New Proxy for School Chromebook 2027 #chromebook #games #viral #foryou #fyp #2027	
+2027-01-02	Nn5l385qUbE	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Best Unblocker For School Chromebook 2027 #chromebook #games #viral #foryou #fyp #2027	
+2027-01-02	5auD2oOlbsA	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Best Unblocker For school Chromebook 2027 #chromebook #games #viral #foryou #fyp #2027	
 2027-01-02	xfTXvOESaeY	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Games Your School Chromebook Doesn't Want You To Play #chromebook #games #viral #foryou #f	
 2027-01-02	xe5JOdSkDMY	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Games Your School Chromebook Doesn't Want You To Play #chromebook #games #viral #foryou #f	
 2027-01-02	jPBeOSt3T0s	2026-12-30	UCqyOPt6_GI7KECgzcOuyNig	Utopia Proxy for school Chromebook 2027 #chromebook #games #viral #foryou #fyp #2027 #utop	
@@ -258,12 +269,3 @@ UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 2026-12-30	WEe2O1grdxU	2026-12-29	UCY4ckQfEbZNOvPHghhAuO4w	BEST HACK CLIENT PROXY 🔥 THE POWER OF PARADOX! 😈 OP BARREL &  STORAGE ESP | Minecraft Life	
 2026-12-30	P3fjOrn_PGc	2026-12-29	UCY4ckQfEbZNOvPHghhAuO4w	🔥 PARADOX PROXY PLAYER FINDER! 😈 | Lifeboat SM61 Minecraft PE #shorts	
 2026-12-30	L2qjcRO-y8s	2026-12-29	UCY4ckQfEbZNOvPHghhAuO4w	THE POWER OF PARADOX PROXY 🔥👑 | No.1 Minecraft Proxy? #shorts	
-2026-12-30	mqUYXgpufq4	2026-12-28	UCYWn_o390F4inJZeMZncU9Q	Best unblocked games for school 2026	elffix.com
-2026-12-30	kbQYJ8ZK1GI	2026-12-28	UCYWn_o390F4inJZeMZncU9Q	how to unlock your school cromebook	elffix.com
-2026-12-30	eN011jhsc8I	2026-12-28	UCYWn_o390F4inJZeMZncU9Q	40+ Unblocked Links | Cherri + Aether	elffix.com
-2026-12-30	THa9I6R2Wic	2026-12-28	UCYWn_o390F4inJZeMZncU9Q	How To Unblock All Websites On A School Chromebook	elffix.com
-2026-12-30	6r7Ef78Ico4	2026-12-28	UCYWn_o390F4inJZeMZncU9Q	How To Unblock All Websites On A School Chromebook	elffix.com
-2026-12-29	za8t3bUv7cc	2026-12-28	UCYWn_o390F4inJZeMZncU9Q	100+ New Random Working Unblockers 2026	elffix.com
-2026-12-29	x8TOuBQDf_k	2026-12-28	UCW5l0GTsoIS59wwNT8I3fTw	02   18 December 2026	
-2026-12-26	vpM9MqPLelM	2026-12-25	UCb7rllTPaHB2VGOylr0NvnQ	New Mystery Unblocker Websites Links - Unblocked Websites For School Chromebook 2026 new	cedarprep.s3.amazonaws.com deskhaven.z13.web.core.windows.net is16ed1f.z13.web.core.windows.net is720408.z13.web.core.windows.net maplelearn.s3.amazonaws.com notelark.z13.web.core.windows.net quillnest.z13.web.core.windows.net s3.amazonaws.com south-focus-mcgtys.s3.dualstack.us-west-1.amazonaws.com tungmath.s3.amazonaws.com tungmath.s3.us-east-1.amazonaws.com
-2026-12-25	wL4rn_nhCkQ	2026-12-21	UCLfzPy7bzTG_u-cEiv05tGQ	New Faster Roblox Now gg Proxy For School! UNBLOCKED	elffix.com

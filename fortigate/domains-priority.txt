@@ -494,6 +494,7 @@ playland-virid.vercel.app
 playscramble.vercel.app
 playsunblocked.vercel.app
 playvault-black.vercel.app
+playviewpoint.vercel.app
 poggygames.vercel.app
 polytrackunblocked.vercel.app
 pong-game-omega.vercel.app
@@ -2415,6 +2416,8 @@ bate.noamank.com
 nodes-game.com
 *.nointernetgame.com
 nointernetgame.com
+*.norgamer.com
+norgamer.com
 z6ofyqwbgd.nosdisparus.com
 *.notesbylex.com
 notesbylex.com
@@ -5012,6 +5015,7 @@ automation4operations.github.io
 awesomemathgame111.github.io
 awesometanks-unblocked.github.io
 ayushcmd.github.io
+azadokhan.github.io
 azenark.github.io
 azproject123.github.io
 azprojectofficial.github.io
@@ -9253,6 +9257,8 @@ plutoniumnet.work
 *.deathegg.world
 deathegg.world
 scam.gamefun.world
+*.geekland.world
+geekland.world
 *.mathgames.world
 mathgames.world
 *.portalready.world
