@@ -5230,6 +5230,7 @@ crossy-road-unblock.github.io
 crossyroad66.github.io
 crossyroadunblocked.github.io
 cryptoman-ship-it.github.io
+cryptoprince9.github.io
 cs9104401-coder.github.io
 cubes2048io.github.io
 cuttherope.github.io
@@ -7860,6 +7861,8 @@ internet.isageek.net
 no.koyevi.net
 *.lax1dude.net
 lax1dude.net
+*.lbsg.net
+lbsg.net
 *.leveldevil.net
 leveldevil.net
 lum.livive.net
