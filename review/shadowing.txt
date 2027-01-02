@@ -373,6 +373,7 @@ fortiguardsucks.educationlearningcollege.lovestoblog.com	confirmed	different-ser
 forum.gdevelop.io	confirmed	different-servers-than-parent	github-readme:cy3329520/awesome-html5-game-portals
 foxes.computersforpeace.net	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 free.drzags.com	confirmed	different-servers-than-parent	youtube:h_OgHGklLRo
+free.hrsn.dev	pending	cname->wdhdev.github.io	github:wdhdev/free-for-life
 friend.learn-math.space	confirmed	different-servers-than-parent	youtube:ksJN5ShhbbU
 frog.hpsschools.org	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 fsdoifasfiao.educationlearningcollege.lovestoblog.com	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm

@@ -33,6 +33,8 @@ playgama.ai
 playmix.ai
 *.poki.ai
 poki.ai
+*.rocketsloth.ai
+rocketsloth.ai
 *.rosebud.ai
 rosebud.ai
 *.stillbound.ai
@@ -2940,6 +2942,8 @@ bind.strongson.com
 boat.strongson.com
 *.stubhall.com
 stubhall.com
+*.studyarena.com
+studyarena.com
 *.studyfetch.com
 studyfetch.com
 duck.studymenes.com
@@ -4628,6 +4632,8 @@ eaglercraft.42web.io
 67games.io
 *.911games.io
 911games.io
+*.adapty.io
+adapty.io
 *.agar.io
 agar.io
 games.aiandsons.io
@@ -8744,6 +8750,7 @@ whm.6042update.staging.89-58-60-184.plesk.page
 update.test.89-58-60-184.plesk.page
 update.www.test.89-58-60-184.plesk.page
 ksfgpwhm.test.www.89-58-60-184.plesk.page
+arcade.stephens.page
 games.stephens.page
 newsletter.stephens.page
 handbook-lantern-alley.tripo.page
