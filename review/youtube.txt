@@ -68,34 +68,34 @@ new mystery unblocker	49
 mystery unblocker websites links	47
 new mystery unblocker websites	47
 unblocker websites links unblocked	47
-free unblocked	45
-free unblocked games	41
+free unblocked	46
+free unblocked games	42
+links for school	41
 chromebook gaming	41
-links for school	40
 school chromebook gaming	39
+3 free unblocked games	38
 chromebook games viral foryou	38
-3 free unblocked games	37
 school chromebook gaming browsing	36
 school chromebook games	34
-unblocked game	31
+unblocked game	32
 unblocked games website	30
-links for school chromebook	28
+links for school chromebook	29
+unblocked gaming	29
 chromebook gaming browsing etc	27
 school chromebook {year} gaming	27
 proxy for school	27
 games for school	26
-unblocked gaming	26
 proxy for school chromebook	25
 
 # Channels followed (posted 2+ relevant videos; uploads checked every sweep).
 # channel_id	relevant_videos	last_seen	title
-UCj7OncPzm-B2TLUiu4P4Hsw	42	2027-01-01	Yakton Games
+UCj7OncPzm-B2TLUiu4P4Hsw	43	2027-01-02	Yakton Games
 UCm3HqPQ4kLEpOwjUxinnFPA	42	2027-01-01	Dr Niki
+UCAV2yhlqJIod-WXIsXbpBkw	38	2027-01-02	Halcyon
 UCqyOPt6_GI7KECgzcOuyNig	38	2026-12-31	Rusty Lab
-UCAV2yhlqJIod-WXIsXbpBkw	37	2027-01-01	Halcyon
-UChAvouvNO2X1OD6HQ4qM5Vw	33	2027-01-01	Liarcade
-UC56NNsXxRLgiAwkzgzl2rJA	25	2027-01-01	RandomNoobWasTaken
-UCY1l4dll-5eJLywZLwJo3ow	25	2027-01-01	Xcloud (Ink Network)
+UChAvouvNO2X1OD6HQ4qM5Vw	36	2027-01-02	Liarcade
+UC56NNsXxRLgiAwkzgzl2rJA	26	2027-01-02	RandomNoobWasTaken
+UCY1l4dll-5eJLywZLwJo3ow	26	2027-01-02	Xcloud (Ink Network)
 UCpo2WYwG2Xge-1nfuVb8Tbw	24	2027-01-01	Larp Legend
 UC9k2CLj2BMC9zPr8WUJ9PQQ	22	2027-01-01	Mahel
 UCW7-y5r0IrqTOTPGIMQTh6A	22	2026-12-31	Historias Mafiosas
@@ -122,45 +122,48 @@ UCTfPtnKzvF4RqXOLCfvpUeA	13	2027-01-01	HH GRACE
 UCZC4S0b7FJKq7DWRw-xCJwA	13	2026-12-31	Fatima Mails
 UCZtAt6R2VUzNw4NqS_dqE2w	13	2026-12-24	Secret Games
 UC2ixAOC8VAGQPqVj09Dg9pA	12	2026-12-26	Galatrix
+UCBgvmrFtJj2tM4xUhokiZ4A	12	2027-01-02	Purple Clash X
 UCShAj8m6NNiAZPY4ToqSK-w	12	2027-01-01	Tech insider 
 UCiCWHHXzUZNlw236ee43dHw	12	2027-01-01	Sk Techh
 UCquMaheFiQxPeRelpcWOzeA	12	2026-12-23	Honex-49
 UC86j9uxiHpWDBCU4foYS7LQ	11	2026-12-27	Arcadino
-UCBgvmrFtJj2tM4xUhokiZ4A	11	2027-01-01	Purple Clash X
 UCG9zd3pB7nlZawpsrEWGJZQ	11	2026-12-24	School Games Unblocked
 UC_RKYeMRt2zuqKVsCdi4N3Q	11	2026-12-24	Unblocked Games Play
 UCt-iXMS-Ejs2LBsTQAlfdpg	11	2027-01-01	hansonitizer
 UC1um4Ex4qvYANHY54nIyImA	10	2026-12-28	Drift Unlocked
 UCCSvKT14g-wgydKV8L36AEQ	10	2026-12-17	square hippo
+UCLQn6HK6qpx9CVByELoR80Q	10	2027-01-02	AWS unblocked 
 UCNSzZEWlyflrHFu1eEWE3Qw	10	2026-12-31	Buddy Plays
 UCY4ckQfEbZNOvPHghhAuO4w	10	2026-12-29	RAJxINFINITExAURA
+UCaHxh_suH2QnI7fZ8BVZ5oA	10	2027-01-02	Nexora
 UCnE2iGXPlsgJJnvZscD3TYA	10	2026-12-15	AIGAMESNET
 UCv2E5ffNxHmxtUvj_lssWgQ	10	2026-12-22	offaniche
 UC7p7x4e5EFtblmqQe3smvRA	9	2026-12-21	Unblocked Arcade
 UCNKT5aZqeeF5UzHHwAWHVvg	9	2026-12-23	MightBePurge
 UCOEA7mL3yszkBQljCeuQFAg	9	2027-01-01	ScaryBlox
-UCaHxh_suH2QnI7fZ8BVZ5oA	9	2027-01-01	Nexora
 UCdGQD7mMhSc2pBbfMVdpKiA	9	2026-12-26	Duckmath Games
 UCgP0qBMt1XMHPMY-vlHBYxg	9	2026-12-19	TeddiTechz
 UCi1OPeClM4rFs4Xv7O1gm9A	9	2026-12-31	The_Somniva
 UCrn27wbkGa_32-APv4EzZxQ	9	2026-12-23	Canguro Math
 UC-gRgwT_CRn-SP5vMKDzDMg	8	2026-12-28	Bull-33
+UC8cyf8lem5M2R40vQ9uEp4w	8	2027-01-02	Macrolo
 UCQ6L1pWYUV-cJVY2rMg8KOQ	8	2026-12-28	ProxyPro
 UCd8cM1c1pWSQ3aoISqjlwCw	8	2026-12-26	Online Games io
 UCgRYiH9XoP9H_XAKLwcO-Hw	8	2027-01-01	Technogxyz Tips & Tricks
 UCieOzGYCwguQ42KqY116Itw	8	2026-12-30	SuperFunGames
 UCqib_Gr4XrQ9mud4jsIfPdw	8	2026-12-30	Phantom Games
-UC8cyf8lem5M2R40vQ9uEp4w	7	2026-12-15	Macrolo
 UCO4qv2StB4I0Q_L39cIHfCg	7	2026-12-28	SENDIT
 UCYWn_o390F4inJZeMZncU9Q	7	2026-12-28	BrookWay lee
 UCb7rllTPaHB2VGOylr0NvnQ	7	2026-12-25	Christopher 2U
+UCbqjEcUqWhA9srHKwavvVHw	7	2027-01-02	Unblocked Links for YOU
+UCcDBokDZCw0twwpwTqSINAw	7	2027-01-02	Totally Science
+UCs-b2S1fMPqJJZscc9dyaIg	7	2027-01-02	Blobigames
 UCvt2HBVcz-d6Fa5vW8vD8Zg	7	2026-12-22	ManiMan
 UCyB-aAIGV4M1uLb9oTxALdA	7	2027-01-01	LoganUBG
 UC3VeRAtdJMjvVzpezE4UbzA	6	2026-12-29	Freaky Play
-UCLQn6HK6qpx9CVByELoR80Q	6	2026-12-19	AWS unblocked 
 UCbGyY8RetTq7XUolpjITRMw	6	2026-12-30	JEROX GAMING
-UCcDBokDZCw0twwpwTqSINAw	6	2026-12-18	Totally Science
 UCd4cdTMkm77RD3Y9byGaqCg	6	2026-12-30	ARIS FF
+UCi88QWfxsjavhArizBteMUg	6	2027-01-02	Tung Tung
 UCubksWTMncR0a7WMHsGVHKA	6	2027-01-01	VPN for Pakistan
 UC51uj1OPvyMjxkfOXqcx7xA	5	2026-12-17	cromebook 1
 UC93YOR98CXgLbxsaaFISdEA	5	2026-12-31	Devid
@@ -168,10 +171,7 @@ UC9BkYZ6lh4Vak8DouzBYPJA	5	2026-12-24	kyro
 UCHgocz1BSY5_6egd_gBro9A	5	2026-12-25	Chartfall
 UCIL9bGUNopxR9pTQ2NrDeGA	5	2026-12-31	StudyShelf
 UCO3KwL3f_u7u0Xq7V5lRyxg	5	2026-12-18	werid
-UCbqjEcUqWhA9srHKwavvVHw	5	2026-12-17	Unblocked Links for YOU
-UCi88QWfxsjavhArizBteMUg	5	2026-12-18	Tung Tung
 UCjsLgkS_hPHz0cBAzu7gMEw	5	2026-12-15	Highway Hesi
-UCs-b2S1fMPqJJZscc9dyaIg	5	2026-12-25	Blobigames
 UCv6eq-hK0gTsQVmCpkNiRGA	5	2026-12-29	GameCore Corp.
 UCwKR088yw2w4cwtqau7Jx1w	5	2026-12-26	Pho_oenix
 UC3OfOxv_7lU-EprHNORGjtA	4	2026-12-29	蛋黄堡
@@ -180,6 +180,7 @@ UC82nXwK7s9B_SzC6B2MRIGQ	4	2026-12-21	iBellyGirl
 UCFiUkIEgXLEzDxrgMYF2-ww	4	2026-12-17	--𝙴𝚡𝚊𝚜™--
 UCHOdzXfr4SCKsbMfLyh1rOQ	4	2026-12-19	Fearlyss Game
 UCISu3TDDGnDX1C9IzqC3p6Q	4	2026-12-15	Cruzeprods!
+UCIYqzXHoFGo52-W6sdeP6NA	4	2027-01-02	xracky
 UCLfzPy7bzTG_u-cEiv05tGQ	4	2026-12-23	Furqan
 UCWCmE2Y6hE8e1v-WaYszWGQ	4	2026-12-25	AudaxRally
 UCXAGeXtNC-CmubuVLzEEZCQ	4	2027-01-01	Androbuntu Media
@@ -195,7 +196,6 @@ UC3KyvEjjNDj-4StVLDs5DdA	3	2026-12-15	I Wanna Be Famous
 UC4rnWT2i4si9RPd-v-l1d6A	3	2026-12-24	ProxyProvider
 UCDgUaG55m9JAbC3Qn_lsd3A	3	2027-01-01	RNGfinite
 UCFZ4dstHXlZrTMU2R5AAMEQ	3	2026-12-19	robloxdevhelp
-UCIYqzXHoFGo52-W6sdeP6NA	3	2026-12-18	xracky
 UCMXJnFxq2DDQuUoVLs5DrwQ	3	2026-12-29	GooGooGagaSanta
 UCjojsEoe96ZQZCJ3XnBAsJQ	3	2026-12-31	Nicolas Parra-Koehrmann Guinea pigs are the best
 UCmWtD5sHS8qX3vihY-D0gTw	3	2026-12-23	Z3RO
@@ -217,6 +217,26 @@ UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 # Videos removed after the collector read them (deleted, private or taken down).
 # Their links were already handed to the filters.
 # removed	video_id	first_seen	channel_id	title	hosts
+2027-01-02	xfTXvOESaeY	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Games Your School Chromebook Doesn't Want You To Play #chromebook #games #viral #foryou #f	
+2027-01-02	xe5JOdSkDMY	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Games Your School Chromebook Doesn't Want You To Play #chromebook #games #viral #foryou #f	
+2027-01-02	jPBeOSt3T0s	2026-12-30	UCqyOPt6_GI7KECgzcOuyNig	Utopia Proxy for school Chromebook 2027 #chromebook #games #viral #foryou #fyp #2027 #utop	
+2027-01-02	gQhxtOvWZUw	2026-12-30	UCqyOPt6_GI7KECgzcOuyNig	New Proxy for school Chromebook 2027 #chromebook #games #viral #foryou #fyp #2027 #utopia	
+2027-01-02	g5DU5JLNu_Q	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Games Your School Chromebook Doesn't Want You To Play #chromebook #games #viral #foryou #f	
+2027-01-02	ax_iZaBxWtE	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Games Your School Chromebook Doesn't Want You To Play #chromebook #games #viral #foryou #f	
+2027-01-02	_NqUfdiKruc	2026-12-30	UCqyOPt6_GI7KECgzcOuyNig	Utopia Proxy for school Chromebook 2027 #chromebook #games #viral #foryou #fyp #2027 #utop	
+2027-01-02	WuhHl8PoH7A	2026-12-30	UCqyOPt6_GI7KECgzcOuyNig	Utopia Proxy for school Chromebook 2027 #chromebook #games #viral #foryou #fyp #2027 #utop	
+2027-01-02	TJlNIK5JhAc	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Games Your School Chromebook Doesn't Want You To Play #chromebook #games #viral #foryou #f	
+2027-01-02	RUB0vSvHSik	2026-12-30	UCqyOPt6_GI7KECgzcOuyNig	Utopia Proxy for school Chromebook 2027 #chromebook #games #viral #foryou #fyp #2027 #utop	
+2027-01-02	Q6UGr_qLR_s	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Games Your School Chromebook Doesn't Want You To Play #chromebook #games #viral #foryou #f	
+2027-01-02	O50qRNCcwrw	2026-12-30	UCqyOPt6_GI7KECgzcOuyNig	New Proxy for school Chromebook 2027 #chromebook #games #viral #foryou #fyp #2027 #utopia	
+2027-01-02	LEsWYscmxXo	2026-12-30	UCqyOPt6_GI7KECgzcOuyNig	Utopia Proxy for school Chromebook 2027 #chromebook #games #viral #foryou #fyp #2027 #utop	
+2027-01-02	HBrglrqXuNw	2026-12-30	UCqyOPt6_GI7KECgzcOuyNig	New Proxy for school Chromebook 2027 #chromebook #games #viral #foryou #fyp #2027 #utopia	
+2027-01-02	GypJ2lCtuJc	2026-12-30	UCqyOPt6_GI7KECgzcOuyNig	Utopia Proxy for school Chromebook 2027 #chromebook #games #viral #foryou #fyp #2027	
+2027-01-02	DisAagi2m-Y	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Games Your School Chromebook Doesn't Want You To Play #chromebook #games #viral #foryou #f	
+2027-01-02	9Nocvez1tsU	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Games Your School Chromebook Doesn't Want You To Play #chromebook #games #viral #foryou #f	
+2027-01-02	8X93DpQBrqw	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Games Your School Chromebook Doesn't Want You To Play #chromebook #games #viral #foryou #f	
+2027-01-02	5Gl33p5ZeQQ	2026-12-30	UCqyOPt6_GI7KECgzcOuyNig	Games Your School Chromebook Doesn't Want You To Play #chromebook #games #viral #foryou #f	
+2027-01-02	-au_Tb_PJvU	2026-12-28	UCqyOPt6_GI7KECgzcOuyNig	Games Your School Chromebook Doesn't Want You To Play #chromebook #games #viral #foryou #f	
 2027-01-01	wH_dokLiYE0	2026-12-27	UCZC4S0b7FJKq7DWRw-xCJwA	How To Unblock All Websites On A School Chromebook	
 2027-01-01	qpVnt85K6_w	2026-12-31	UCqyOPt6_GI7KECgzcOuyNig	How to Play Minecraft on School Chromebook #chromebook #games #viral #foryou #fyp #2027	
 2027-01-01	ltamcC-1KeY	2026-12-30	UCZC4S0b7FJKq7DWRw-xCJwA	New Mystery Websites n7x & LuminalOS Gaming, Browsing, Movies, Etc	
@@ -247,23 +267,3 @@ UCummyLpjUDn9L5qNCuJFyfg	2	2026-12-15	iS3rgio
 2026-12-29	x8TOuBQDf_k	2026-12-28	UCW5l0GTsoIS59wwNT8I3fTw	02   18 December 2026	
 2026-12-26	vpM9MqPLelM	2026-12-25	UCb7rllTPaHB2VGOylr0NvnQ	New Mystery Unblocker Websites Links - Unblocked Websites For School Chromebook 2026 new	cedarprep.s3.amazonaws.com deskhaven.z13.web.core.windows.net is16ed1f.z13.web.core.windows.net is720408.z13.web.core.windows.net maplelearn.s3.amazonaws.com notelark.z13.web.core.windows.net quillnest.z13.web.core.windows.net s3.amazonaws.com south-focus-mcgtys.s3.dualstack.us-west-1.amazonaws.com tungmath.s3.amazonaws.com tungmath.s3.us-east-1.amazonaws.com
 2026-12-25	wL4rn_nhCkQ	2026-12-21	UCLfzPy7bzTG_u-cEiv05tGQ	New Faster Roblox Now gg Proxy For School! UNBLOCKED	elffix.com
-2026-12-25	q-kjGlYCCVI	2026-12-23	UC9BkYZ6lh4Vak8DouzBYPJA	mosi just got it all fr #memes #basketball #iso #gaming #minecraft #school #ubg #2027 #202	
-2026-12-25	pOw2SO1mIe4	2026-12-23	UCLfzPy7bzTG_u-cEiv05tGQ	New Mystery Unblocker Websites Links - Unblocked Websites For School Chromebook 2026 new	elffix.com
-2026-12-25	aOgHTxUBGjI	2026-12-20	UCLfzPy7bzTG_u-cEiv05tGQ	How To UNBLOCK Websites In School Chromebook 2025 Guide	elffix.com
-2026-12-25	L9eq8N887bs	2026-12-22	UCLfzPy7bzTG_u-cEiv05tGQ	how to get roblox on school cromebook	elffix.com
-2026-12-25	2MuP2W6_IBA	2026-12-21	UC3eZkF3OSOLUUoAXZM6_guQ	🔥 FREE FIRE PROXY SERVER 😱 UNLIMITED DIAMONDS + ALL EVO GUNS UNLOCK? | NEW TRICK 2027 | KA	
-2026-12-24	cM4f4B430Y4	2026-12-21	UCcMw9xqe8hyepW289VaOImg	Everything unblocked for your SCHOOL CHROMEBOOK (tut)	
-2026-12-24	Vn55JO5pEuc	2026-12-19	UCXRkQ1tSsDJ3AJ2sugH-hxA	Day 2 of Making an Unblocked Games Website (I Added Skate 3!) #shorts	
-2026-12-24	2vShMt7t398	2026-12-21	UCxWXVk8I6bAiuniD2Cudbqg	How to Unblock Tiktok on School Chromebook (Easy Method)	
-2026-12-23	s02KaVWzT6E	2026-12-21	UCOJXV02xEUis8GgOrvKc1hw	How to use ad blockers on now gg	elffix.com
-2026-12-23	QQZ2QcLeTns	2026-12-20	UCOJXV02xEUis8GgOrvKc1hw	36 UnbIocked Game Websites Links!   Browsing, Movies, etc   Dec 8, 2026	elffix.com
-2026-12-23	gRRO3dXo858	2026-12-20	UC-8zY0ltYk4TZq_7DtxNJpw	3 unblocked school websites	
-2026-12-22	vUVHf771wpQ	2026-12-21	UCDaDvD5nZT9RhnNxvXT25Kw	Opium, Zaka and BestSpark links for School Chromebooks (December 2026)	s3.amazonaws.com s3.us-east-2.amazonaws.com storage.googleapis.com tinyurl.com zakasotuff.s3.us-east-2.amazonaws.com
-2026-12-22	EqvgWMs0SuM	2026-12-19	UCp-wy2H6RWWbE-49_ax9HpQ	Or they’re playing unblocked games on their Chromebook #school #fyp	
-2026-12-22	9n_0CW69nqQ	2026-12-21	UCbNMqyByqWgLj3az-k--hGw	top 3 unblocked game websites to play with your friends in school	
-2026-12-21	IiIwu95pEKU	2026-12-20	UChnSFGDBGXUgxG7vTzbsmNg	How To UNBLOCK Websites On School Chromebook 2026 BEST PROXIES	elffix.com
-2026-12-21	DSjxr9rhj-s	2026-12-20	UCCIZXujHtBqboh7c8Uaj0hg	100+ Random Unblocked Websites For School Chromebook!!! 2026   Gaming, Browsers etc	elffix.com
-2026-12-20	O8j5Iahb8yo	2026-12-19	UCgP0qBMt1XMHPMY-vlHBYxg	Unblocked Games For School In 2026	
-2026-12-20	Uv0N1byr7zc	2026-12-18	UCAYlBjpLCMLp8arzY9CgB4g	subscribe plssss for more #proxies #unblocked	
-2026-12-20	Rg2A0HjMgiU	2026-12-18	UCAYlBjpLCMLp8arzY9CgB4g	follow for more linkssssss #proxies #unblocked	
-2026-12-20	hVR9MLIXge4	2026-12-19	UCh9ddSaIMDLFloNG8nuNuMQ	Unblocked links on school computer #fypシ゚viral	

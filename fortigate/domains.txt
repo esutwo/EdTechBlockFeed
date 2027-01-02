@@ -4596,6 +4596,8 @@ games.duodev.in
 *.eaglercraft.in
 eaglercraft.in
 thinking.night.isroot.in
+*.oriz.in
+oriz.in
 *.play123.in
 play123.in
 *.prahladsingh.in
@@ -5848,6 +5850,7 @@ pietroppeter.github.io
 pigg0twin.github.io
 pixel-shooter.github.io
 pixelwarfareio.github.io
+pixelziege.github.io
 pizza-edition-unblocked.github.io
 pizzaedition-net.github.io
 pizzaeditionunblocked.github.io
@@ -9240,6 +9243,7 @@ pizzaedition.win
 *.tetosarcade.win
 tetosarcade.win
 human.adamwhite.work
+play.adamwhite.work
 *.player.work
 player.work
 *.plutoniumnet.work

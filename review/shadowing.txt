@@ -580,7 +580,6 @@ nyxlearning.rezn.ru	confirmed	different-servers-than-parent	youtube:DrMkd4tf-Io
 nyxlearning.zanottofamilywines.com	confirmed	different-servers-than-parent	youtube:azF3aFmgf7Q
 ogdoh.ceifjskdj.fwh.is	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
 oksirtkhmm.srivaishnavam.org.au	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
-okvita.ai.studio	pending	different-servers-than-parent	github-readme:JefferyLee/awesome-vibe-coded-apps
 old.en.a.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 old.en.wwwea.yuzu-4.vpn64.de	confirmed	different-servers-than-parent	urlscan:filename:"uv.bundle.js"
 onyx.airlinemeals.net	confirmed	different-servers-than-parent	youtube:yTpsS5TqgYY
@@ -592,6 +591,7 @@ opiumbest.storage.googleapis.com	confirmed	different-servers-than-parent	youtube
 opuslist.000ooo.ooo	confirmed	cname->fengyiqicoder.github.io	github:fengyiqicoder/awesome-opus-5.5
 origin.secure.website	confirmed	cname->d1p11wrjrbvq20.cloudfront.net,different-servers-than-parent	youtube:g9zy7jYa5oc
 otra-vez.haigmed.com	confirmed	different-servers-than-parent	youtube:4S2ONHpA2HM
+oyun.candiscovery.com	confirmed	cname->ismet2022can-dev.github.io,different-servers-than-parent	redirect:ismet2022can-dev.github.io
 p01--polestar--kdm7x5k2ksdf.code.run	confirmed	different-servers-than-parent	urlscan:filename:"baremux/worker.js"
 palette.stoop.games	confirmed	different-servers-than-parent	github-readme:ryviuszero/awesome-daily-games
 paloalto.oneuniversity.info	confirmed	different-servers-than-parent	aggregator:https://raw.githubusercontent.com/yourworstnightm
@@ -991,23 +991,17 @@ zoom.volticsolar.co.za	confirmed	different-servers-than-parent	youtube:xWeM1QhsX
 # parent	subdomains	examples
 assistenciapc.com	24	bestaccountingclass.assistenciapc.com boba.assistenciapc.com cancer.assistenciapc.com cancereducation.assistenciapc.com cinera.assistenciapc.com
 airlinemeals.net	10	boba.airlinemeals.net lunar.airlinemeals.net onyx.airlinemeals.net qasar.airlinemeals.net space.airlinemeals.net
-backname.io	9	210whm.whm.update.104-243-38-18.backname.io 5dgsudwhm.whm.update.104-243-38-18.backname.io 7210whm.update.104-243-38-18.backname.io 90update.104-243-38-18.backname.io notexists210update.104-243-38-18.backname.io
+backname.io	8	210whm.whm.update.104-243-38-18.backname.io 5dgsudwhm.whm.update.104-243-38-18.backname.io 7210whm.update.104-243-38-18.backname.io 90update.104-243-38-18.backname.io notexists210update.104-243-38-18.backname.io
 adirondack-camp.com	7	afterschoolcamp.adirondack-camp.com canceredu.adirondack-camp.com educare.adirondack-camp.com educationforall.adirondack-camp.com happydays.adirondack-camp.com
 jacqandwillwentupthehill.com	6	ags8s32cdn.jacqandwillwentupthehill.com e7x3dbrddz.jacqandwillwentupthehill.com jl9ggw4b9j.jacqandwillwentupthehill.com muffinsmart.jacqandwillwentupthehill.com vcftjfy9k9.jacqandwillwentupthehill.com
-syn-ack.eu	5	babo.syn-ack.eu lunar.syn-ack.eu onyx.syn-ack.eu space.syn-ack.eu strob.syn-ack.eu
-sarkargroup.asia	5	sarkarbuddhastudies.sarkargroup.asia sarkarkpreachings.sarkargroup.asia sarkatbuddhaworship.sarkargroup.asia sarkatreligious.sarkargroup.asia worship.sarkargroup.asia
-goodsrv.de	5	tsupdate.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de update.dev.ugwcscan3015facfee9d60ab6cacd31481871b45.v220221183800208764.goodsrv.de update.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de update.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de w0usupdate.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 xcel.ch	4	2.xcel.ch 3.xcel.ch 4.xcel.ch h3.xcel.ch
-urrutia.us	4	babo.urrutia.us lunar.urrutia.us soace.urrutia.us strob.urrutia.us
-eromaxe.com	4	cancerresearch.eromaxe.com researchhealth.eromaxe.com researchplanets.eromaxe.com researchscience.eromaxe.com
 indiaguru.com	4	fiwej538ey.indiaguru.com n5i3mfjo5w.indiaguru.com ryd6t2d588.indiaguru.com santa.indiaguru.com
+goodsrv.de	4	tsupdate.kdev.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de update.dev.ugwcscan3015facfee9d60ab6cacd31481871b45.v220221183800208764.goodsrv.de update.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de w0usupdate.test.ugwcscan550ec3dd6269e940e4c89a08f591a9ab.v220221183800208764.goodsrv.de
 nis3.ro	3	asd.nis3.ro erf.nis3.ro rtv.nis3.ro
 learn-math.space	3	break.learn-math.space friend.learn-math.space light.learn-math.space
 jcoenen.com	3	bull33sub.jcoenen.com hotdogisnice.jcoenen.com subtome.jcoenen.com
-ricas.eu	3	chemistrylab.ricas.eu smartbio.ricas.eu studymaterials.ricas.eu
-vpn64.de	3	dev.en.yuzu-2.vpn64.de en.cbuohhfopapp.we.yuzu-4.vpn64.de update.rxjeve.yuzu-4.vpn64.de
 cascadesterling.com	3	eagereconomicsmentor.cascadesterling.com mathwhiz.cascadesterling.com nnsxgx4oix.cascadesterling.com
 accesscam.org	3	jihgnotexists097update.cyberspeedtech.accesscam.org update.dev.qa-jenkins.bebanndakorou-scandj.accesscam.org update.sandbox.dev.scantemeh23ye32yeh.accesscam.org
-allsafevideo.com	3	purz9dmi.allsafevideo.com readingclass.allsafevideo.com v94h4qd5tc.allsafevideo.com
+sarkargroup.asia	3	sarkatbuddhaworship.sarkargroup.asia sarkatreligious.sarkargroup.asia worship.sarkargroup.asia
 tux.to	3	taco.tux.to verylongsubdomain.tux.to zad.tux.to
 govt.hu	3	taxes.govt.hu xn--qcka1pmc0174d7wta.govt.hu xn--sg4a9a4a5j3i.govt.hu

@@ -589,6 +589,8 @@ cdn.bili33.top/npm/littleengineer-krillion/*
 cdn.bili33.top/npm/littleengineer-krillion@*
 cdn.bili33.top/npm/littleengineer-strada/*
 cdn.bili33.top/npm/littleengineer-strada@*
+cdn.bili33.top/npm/littleengineer-vanillia/*
+cdn.bili33.top/npm/littleengineer-vanillia@*
 cdn.bili33.top/npm/opiumbest/*
 cdn.bili33.top/npm/opiumbest@*
 cdn.bili33.top/npm/pleasespeedineedthis/*
@@ -951,6 +953,8 @@ cdn.esm.sh/littleengineer-krillion/*
 cdn.esm.sh/littleengineer-krillion@*
 cdn.esm.sh/littleengineer-strada/*
 cdn.esm.sh/littleengineer-strada@*
+cdn.esm.sh/littleengineer-vanillia/*
+cdn.esm.sh/littleengineer-vanillia@*
 cdn.esm.sh/opiumbest/*
 cdn.esm.sh/opiumbest@*
 cdn.esm.sh/pleasespeedineedthis/*
@@ -1571,6 +1575,8 @@ cdn.gitdelivr.in/npm/littleengineer-krillion/*
 cdn.gitdelivr.in/npm/littleengineer-krillion@*
 cdn.gitdelivr.in/npm/littleengineer-strada/*
 cdn.gitdelivr.in/npm/littleengineer-strada@*
+cdn.gitdelivr.in/npm/littleengineer-vanillia/*
+cdn.gitdelivr.in/npm/littleengineer-vanillia@*
 cdn.gitdelivr.in/npm/opiumbest/*
 cdn.gitdelivr.in/npm/opiumbest@*
 cdn.gitdelivr.in/npm/pleasespeedineedthis/*
@@ -2450,6 +2456,8 @@ cdn.jsdelivr.net.cn/npm/littleengineer-krillion/*
 cdn.jsdelivr.net.cn/npm/littleengineer-krillion@*
 cdn.jsdelivr.net.cn/npm/littleengineer-strada/*
 cdn.jsdelivr.net.cn/npm/littleengineer-strada@*
+cdn.jsdelivr.net.cn/npm/littleengineer-vanillia/*
+cdn.jsdelivr.net.cn/npm/littleengineer-vanillia@*
 cdn.jsdelivr.net.cn/npm/opiumbest/*
 cdn.jsdelivr.net.cn/npm/opiumbest@*
 cdn.jsdelivr.net.cn/npm/pleasespeedineedthis/*
@@ -3071,6 +3079,8 @@ cdn.jsdelivr.net/npm/littleengineer-krillion/*
 cdn.jsdelivr.net/npm/littleengineer-krillion@*
 cdn.jsdelivr.net/npm/littleengineer-strada/*
 cdn.jsdelivr.net/npm/littleengineer-strada@*
+cdn.jsdelivr.net/npm/littleengineer-vanillia/*
+cdn.jsdelivr.net/npm/littleengineer-vanillia@*
 cdn.jsdelivr.net/npm/opiumbest*
 cdn.jsdelivr.net/npm/opiumbest/*
 cdn.jsdelivr.net/npm/opiumbest@*
@@ -3692,6 +3702,8 @@ cdn.jsdmirror.cn/npm/littleengineer-krillion/*
 cdn.jsdmirror.cn/npm/littleengineer-krillion@*
 cdn.jsdmirror.cn/npm/littleengineer-strada/*
 cdn.jsdmirror.cn/npm/littleengineer-strada@*
+cdn.jsdmirror.cn/npm/littleengineer-vanillia/*
+cdn.jsdmirror.cn/npm/littleengineer-vanillia@*
 cdn.jsdmirror.cn/npm/opiumbest/*
 cdn.jsdmirror.cn/npm/opiumbest@*
 cdn.jsdmirror.cn/npm/pleasespeedineedthis/*
@@ -4312,6 +4324,8 @@ cdn.jsdmirror.com/npm/littleengineer-krillion/*
 cdn.jsdmirror.com/npm/littleengineer-krillion@*
 cdn.jsdmirror.com/npm/littleengineer-strada/*
 cdn.jsdmirror.com/npm/littleengineer-strada@*
+cdn.jsdmirror.com/npm/littleengineer-vanillia/*
+cdn.jsdmirror.com/npm/littleengineer-vanillia@*
 cdn.jsdmirror.com/npm/opiumbest/*
 cdn.jsdmirror.com/npm/opiumbest@*
 cdn.jsdmirror.com/npm/pleasespeedineedthis/*
@@ -5190,6 +5204,8 @@ cdn.staticdelivr.com/npm/littleengineer-krillion/*
 cdn.staticdelivr.com/npm/littleengineer-krillion@*
 cdn.staticdelivr.com/npm/littleengineer-strada/*
 cdn.staticdelivr.com/npm/littleengineer-strada@*
+cdn.staticdelivr.com/npm/littleengineer-vanillia/*
+cdn.staticdelivr.com/npm/littleengineer-vanillia@*
 cdn.staticdelivr.com/npm/opiumbest/*
 cdn.staticdelivr.com/npm/opiumbest@*
 cdn.staticdelivr.com/npm/pleasespeedineedthis/*
@@ -5810,6 +5826,8 @@ code.webcache.cn/npm/littleengineer-krillion/*
 code.webcache.cn/npm/littleengineer-krillion@*
 code.webcache.cn/npm/littleengineer-strada/*
 code.webcache.cn/npm/littleengineer-strada@*
+code.webcache.cn/npm/littleengineer-vanillia/*
+code.webcache.cn/npm/littleengineer-vanillia@*
 code.webcache.cn/npm/opiumbest/*
 code.webcache.cn/npm/opiumbest@*
 code.webcache.cn/npm/pleasespeedineedthis/*
@@ -6179,6 +6197,8 @@ esm.sh/littleengineer-krillion/*
 esm.sh/littleengineer-krillion@*
 esm.sh/littleengineer-strada/*
 esm.sh/littleengineer-strada@*
+esm.sh/littleengineer-vanillia/*
+esm.sh/littleengineer-vanillia@*
 esm.sh/opiumbest/*
 esm.sh/opiumbest@*
 esm.sh/pleasespeedineedthis/*
@@ -6800,6 +6820,8 @@ fastly.jsdelivr.net/npm/littleengineer-krillion/*
 fastly.jsdelivr.net/npm/littleengineer-krillion@*
 fastly.jsdelivr.net/npm/littleengineer-strada/*
 fastly.jsdelivr.net/npm/littleengineer-strada@*
+fastly.jsdelivr.net/npm/littleengineer-vanillia/*
+fastly.jsdelivr.net/npm/littleengineer-vanillia@*
 fastly.jsdelivr.net/npm/opiumbest/*
 fastly.jsdelivr.net/npm/opiumbest@*
 fastly.jsdelivr.net/npm/pleasespeedineedthis/*
@@ -7420,6 +7442,8 @@ gcore.jsdelivr.net/npm/littleengineer-krillion/*
 gcore.jsdelivr.net/npm/littleengineer-krillion@*
 gcore.jsdelivr.net/npm/littleengineer-strada/*
 gcore.jsdelivr.net/npm/littleengineer-strada@*
+gcore.jsdelivr.net/npm/littleengineer-vanillia/*
+gcore.jsdelivr.net/npm/littleengineer-vanillia@*
 gcore.jsdelivr.net/npm/opiumbest/*
 gcore.jsdelivr.net/npm/opiumbest@*
 gcore.jsdelivr.net/npm/pleasespeedineedthis/*
@@ -8298,6 +8322,8 @@ jsd.cdn.zzko.cn/npm/littleengineer-krillion/*
 jsd.cdn.zzko.cn/npm/littleengineer-krillion@*
 jsd.cdn.zzko.cn/npm/littleengineer-strada/*
 jsd.cdn.zzko.cn/npm/littleengineer-strada@*
+jsd.cdn.zzko.cn/npm/littleengineer-vanillia/*
+jsd.cdn.zzko.cn/npm/littleengineer-vanillia@*
 jsd.cdn.zzko.cn/npm/opiumbest/*
 jsd.cdn.zzko.cn/npm/opiumbest@*
 jsd.cdn.zzko.cn/npm/pleasespeedineedthis/*
@@ -8918,6 +8944,8 @@ jsd.liiiu.cn/npm/littleengineer-krillion/*
 jsd.liiiu.cn/npm/littleengineer-krillion@*
 jsd.liiiu.cn/npm/littleengineer-strada/*
 jsd.liiiu.cn/npm/littleengineer-strada@*
+jsd.liiiu.cn/npm/littleengineer-vanillia/*
+jsd.liiiu.cn/npm/littleengineer-vanillia@*
 jsd.liiiu.cn/npm/opiumbest/*
 jsd.liiiu.cn/npm/opiumbest@*
 jsd.liiiu.cn/npm/pleasespeedineedthis/*
@@ -9538,6 +9566,8 @@ jsd.onmicrosoft.cn/npm/littleengineer-krillion/*
 jsd.onmicrosoft.cn/npm/littleengineer-krillion@*
 jsd.onmicrosoft.cn/npm/littleengineer-strada/*
 jsd.onmicrosoft.cn/npm/littleengineer-strada@*
+jsd.onmicrosoft.cn/npm/littleengineer-vanillia/*
+jsd.onmicrosoft.cn/npm/littleengineer-vanillia@*
 jsd.onmicrosoft.cn/npm/opiumbest/*
 jsd.onmicrosoft.cn/npm/opiumbest@*
 jsd.onmicrosoft.cn/npm/pleasespeedineedthis/*
@@ -10158,6 +10188,8 @@ jsd.yizex.cn/npm/littleengineer-krillion/*
 jsd.yizex.cn/npm/littleengineer-krillion@*
 jsd.yizex.cn/npm/littleengineer-strada/*
 jsd.yizex.cn/npm/littleengineer-strada@*
+jsd.yizex.cn/npm/littleengineer-vanillia/*
+jsd.yizex.cn/npm/littleengineer-vanillia@*
 jsd.yizex.cn/npm/opiumbest/*
 jsd.yizex.cn/npm/opiumbest@*
 jsd.yizex.cn/npm/pleasespeedineedthis/*
@@ -10778,6 +10810,8 @@ jsdelivr.b-cdn.net/npm/littleengineer-krillion/*
 jsdelivr.b-cdn.net/npm/littleengineer-krillion@*
 jsdelivr.b-cdn.net/npm/littleengineer-strada/*
 jsdelivr.b-cdn.net/npm/littleengineer-strada@*
+jsdelivr.b-cdn.net/npm/littleengineer-vanillia/*
+jsdelivr.b-cdn.net/npm/littleengineer-vanillia@*
 jsdelivr.b-cdn.net/npm/opiumbest/*
 jsdelivr.b-cdn.net/npm/opiumbest@*
 jsdelivr.b-cdn.net/npm/pleasespeedineedthis/*
@@ -11398,6 +11432,8 @@ jsdelivr.codeqihan.com/npm/littleengineer-krillion/*
 jsdelivr.codeqihan.com/npm/littleengineer-krillion@*
 jsdelivr.codeqihan.com/npm/littleengineer-strada/*
 jsdelivr.codeqihan.com/npm/littleengineer-strada@*
+jsdelivr.codeqihan.com/npm/littleengineer-vanillia/*
+jsdelivr.codeqihan.com/npm/littleengineer-vanillia@*
 jsdelivr.codeqihan.com/npm/opiumbest/*
 jsdelivr.codeqihan.com/npm/opiumbest@*
 jsdelivr.codeqihan.com/npm/pleasespeedineedthis/*
@@ -12019,6 +12055,8 @@ originfastly.jsdelivr.net/npm/littleengineer-krillion/*
 originfastly.jsdelivr.net/npm/littleengineer-krillion@*
 originfastly.jsdelivr.net/npm/littleengineer-strada/*
 originfastly.jsdelivr.net/npm/littleengineer-strada@*
+originfastly.jsdelivr.net/npm/littleengineer-vanillia/*
+originfastly.jsdelivr.net/npm/littleengineer-vanillia@*
 originfastly.jsdelivr.net/npm/opiumbest/*
 originfastly.jsdelivr.net/npm/opiumbest@*
 originfastly.jsdelivr.net/npm/pleasespeedineedthis/*
@@ -12639,6 +12677,8 @@ quantil.jsdelivr.net/npm/littleengineer-krillion/*
 quantil.jsdelivr.net/npm/littleengineer-krillion@*
 quantil.jsdelivr.net/npm/littleengineer-strada/*
 quantil.jsdelivr.net/npm/littleengineer-strada@*
+quantil.jsdelivr.net/npm/littleengineer-vanillia/*
+quantil.jsdelivr.net/npm/littleengineer-vanillia@*
 quantil.jsdelivr.net/npm/opiumbest/*
 quantil.jsdelivr.net/npm/opiumbest@*
 quantil.jsdelivr.net/npm/pleasespeedineedthis/*
@@ -13001,6 +13041,8 @@ raw.esm.sh/littleengineer-krillion/*
 raw.esm.sh/littleengineer-krillion@*
 raw.esm.sh/littleengineer-strada/*
 raw.esm.sh/littleengineer-strada@*
+raw.esm.sh/littleengineer-vanillia/*
+raw.esm.sh/littleengineer-vanillia@*
 raw.esm.sh/opiumbest/*
 raw.esm.sh/opiumbest@*
 raw.esm.sh/pleasespeedineedthis/*
@@ -14184,6 +14226,8 @@ s4.zstatic.net/npm/littleengineer-krillion/*
 s4.zstatic.net/npm/littleengineer-krillion@*
 s4.zstatic.net/npm/littleengineer-strada/*
 s4.zstatic.net/npm/littleengineer-strada@*
+s4.zstatic.net/npm/littleengineer-vanillia/*
+s4.zstatic.net/npm/littleengineer-vanillia@*
 s4.zstatic.net/npm/opiumbest/*
 s4.zstatic.net/npm/opiumbest@*
 s4.zstatic.net/npm/pleasespeedineedthis/*
@@ -14872,6 +14916,8 @@ testingcf.jsdelivr.net/npm/littleengineer-krillion/*
 testingcf.jsdelivr.net/npm/littleengineer-krillion@*
 testingcf.jsdelivr.net/npm/littleengineer-strada/*
 testingcf.jsdelivr.net/npm/littleengineer-strada@*
+testingcf.jsdelivr.net/npm/littleengineer-vanillia/*
+testingcf.jsdelivr.net/npm/littleengineer-vanillia@*
 testingcf.jsdelivr.net/npm/opiumbest/*
 testingcf.jsdelivr.net/npm/opiumbest@*
 testingcf.jsdelivr.net/npm/pleasespeedineedthis/*
@@ -14976,6 +15022,8 @@ unpkg-www.us-west-1.workers.dev/littleengineer-krillion/*
 unpkg-www.us-west-1.workers.dev/littleengineer-krillion@*
 unpkg-www.us-west-1.workers.dev/littleengineer-strada/*
 unpkg-www.us-west-1.workers.dev/littleengineer-strada@*
+unpkg-www.us-west-1.workers.dev/littleengineer-vanillia/*
+unpkg-www.us-west-1.workers.dev/littleengineer-vanillia@*
 unpkg-www.us-west-1.workers.dev/opiumbest/*
 unpkg-www.us-west-1.workers.dev/opiumbest@*
 unpkg-www.us-west-1.workers.dev/pleasespeedineedthis/*
@@ -15081,6 +15129,8 @@ unpkg.com/littleengineer-krillion/*
 unpkg.com/littleengineer-krillion@*
 unpkg.com/littleengineer-strada/*
 unpkg.com/littleengineer-strada@*
+unpkg.com/littleengineer-vanillia/*
+unpkg.com/littleengineer-vanillia@*
 unpkg.com/opiumbest/*
 unpkg.com/opiumbest@*
 unpkg.com/pleasespeedineedthis/*

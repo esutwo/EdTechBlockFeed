@@ -8,5 +8,11 @@
 #   allow    -> add it to seeds/allow.txt (a service students need; this also
 #               keeps curated lists from ever blocking it)
 # entry	held_since	reason	check_url	evidence
+chetaslua.github.io	2026-12-26	blocked, but the game fingerprint no longer matches	https://chetaslua.github.io/super-mario-realism/	https://chetaslua.github.io/super-mario-realism/ HTTP 200 title=''
+d288l1qu7lqos2.cloudfront.net	2026-12-26	blocked, but the game fingerprint no longer matches	https://d288l1qu7lqos2.cloudfront.net/BrewOS.html	https://d288l1qu7lqos2.cloudfront.net/ HTTP 200 title='Geometry Atlas · Eclipse'
+fairytale-studios.github.io	2026-12-12	blocked, but the game fingerprint no longer matches	https://fairytale-studios.github.io/MiniGameHub/	https://fairytale-studios.github.io/MiniGameHub/ HTTP 200 title=''
 fun-games-1009877006034.asia-east1.run.app	2027-01-01	run.app is a top-10000 site (Tranco #442); confirm manually	https://fun-games-1009877006034.asia-east1.run.app	https://fun-games-1009877006034.asia-east1.run.app (via scripts) title='Fun Games — 25 Free Online All-Ages Games' strong=[] weak=['2048', 'games'] proxy=[]
+monsterminister.github.io	2026-12-05	blocked, but the game fingerprint no longer matches	https://monsterminister.github.io/gmlets/	https://monsterminister.github.io/gmlets/ HTTP 200 title='Gmlets has moved'
 mr-ge.global.ssl.fastly.net	2026-11-19	blocked, but the game fingerprint no longer matches	https://mr-ge.global.ssl.fastly.net	HTTP 503
+puzzlday.com	2026-12-26	blocked, but the game fingerprint no longer matches	https://puzzlday.com/	Puzzlday'
+sites.google.com/view/universalunblocking	2026-11-28	blocked, but the game fingerprint no longer matches	https://sites.google.com/view/universalunblocking/unblxckers/make-your-own-pr0xy	https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/view/universalunblocking/unblxckers/make-your-own-pr0xy&followup=https://sites.google.com/view/universalunblocking/un
